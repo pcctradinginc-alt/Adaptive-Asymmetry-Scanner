@@ -3,16 +3,22 @@ name: Options-Capture (RTH, nur Quote-Archiv)
 # Unabhängig vom Scanner-Zeitpunkt: archiviert Quotes aktiver Champion-Kontrakte und fälliger, offener
 # Kandidaten-Marks, sobald ein Lauf ins RTH-Fenster fällt (NYSE-Kalender inkl. Feiertage, Sonderschließungen,
 # verkürzte Sitzungen; DST-fest über America/New_York; >= 30 min nach Eröffnung, <= 10 min vor Schluss).
-# Sechs gestaffelte Crons, weil GitHub-Crons hier 4–7 h verspätet starten: mindestens einer trifft das Fenster
-# bei JEDER Verzögerung von 0–7 h in Sommer- und Winterzeit, auch an verkürzten Sitzungen (3. Juli, Tag nach
-# Thanksgiving, Heiligabend; geprüft in tests/test_ops_readiness.py). Die übrigen enden nach Sekunden
-# (außerhalb des Fensters bzw. schon erfasst – idempotent je Symbol und NY-Handelstag).
+# Zehn gestaffelte Crons, weil GitHub-Crons hier stark verspätet starten: gemessen 16.–27.11.2026 startete der
+# 09:43-Cron regelmäßig erst 18–20 UTC (8,5–10 h); am Halbtag 27.11. (Schluss 18:00 UTC) traf deshalb KEIN Lauf
+# das Fenster und keine Depot-Position wurde bewertet. Die vier frühen Crons (03:13–07:43 UTC) decken zusammen mit
+# den sechs bisherigen jede Verzögerung von 0–11 h in Sommer- und Winterzeit ab, auch an verkürzten Sitzungen
+# (3. Juli, Tag nach Thanksgiving, Heiligabend; geprüft in tests/test_ops_readiness.py). Die übrigen enden nach
+# Sekunden (außerhalb des Fensters bzw. schon erfasst – idempotent je Symbol und NY-Handelstag).
 #
 # Schreibt NUR outputs/options_archive/ (append-only, Union-Merge) und nie Ledger, history.json, Modelle oder
 # Konfiguration; Marks berechnet candidate_ledger daraus im nächsten Scanner-/Feedback-Lauf. Eigene
 # Concurrency-Gruppe: wartet nie auf history-write und kann dort keinen wartenden Lauf verdrängen.
 on:
   schedule:
+    - cron: '13 3 * * 1-5'
+    - cron: '43 4 * * 1-5'
+    - cron: '13 6 * * 1-5'
+    - cron: '43 7 * * 1-5'
     - cron: '43 9 * * 1-5'
     - cron: '13 11 * * 1-5'
     - cron: '43 12 * * 1-5'
@@ -53,11 +59,16 @@ jobs:
           TRADIER_API_KEY: ${{ secrets.TRADIER_API_KEY }}
         run: python scripts/rth_marks.py --capture-only
 
+      # Audit 2026-11-28: Fälligkeitskalender + effektive Stichprobe nach jeder Erfassung (nur Messung, ohne Netz)
+      - name: Depot-Diagnose (Fälligkeiten, effektive Stichprobe)
+        continue-on-error: true
+        run: python -m modules.autonomous_alpha paper-diagnostics
+
       - name: Commit Quote-Archiv
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          bash scripts/ci_push.sh "chore: options capture $(date -u +%Y-%m-%dT%H:%M)" outputs/options_archive/ outputs/research/autonomous_alpha/option_link/ outputs/research/autonomous_alpha/option_link.json outputs/research/paper_account/account.json
+          bash scripts/ci_push.sh "chore: options capture $(date -u +%Y-%m-%dT%H:%M)" outputs/options_archive/ outputs/research/autonomous_alpha/option_link/ outputs/research/autonomous_alpha/option_link.json outputs/research/paper_account/account.json outputs/research/paper_account/diagnostics.json
 
       - name: Daten-Sicherung als Artefakt (nur nach Fehler)
         if: failure()

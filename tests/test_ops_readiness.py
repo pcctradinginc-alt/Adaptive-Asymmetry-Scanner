@@ -185,9 +185,10 @@ def _crons(wf: str) -> list[tuple[int, int]]:
 
 @pytest.mark.parametrize("day", ["2026-07-15", "2027-01-13", "2026-03-09", "2026-11-02",
                                  "2025-07-03", "2026-11-27", "2026-12-24"])
-def test_capture_crons_hit_the_window_for_any_github_delay_up_to_7h(day):
+def test_capture_crons_hit_the_window_for_any_github_delay_up_to_11h(day):
+    # Gemessen 16.–27.11.2026: 8,5–10 h Verzögerung; vorher galt 7 h (Halbtag 27.11. ohne einen Lauf im Fenster).
     crons = _crons("options_capture.yml")
-    for delay in range(0, 7 * 60 + 1, 5):
+    for delay in range(0, 11 * 60 + 1, 5):
         assert any(rth_marks.capture_window(utc(f"{day}T{h:02d}:{m:02d}") + timedelta(minutes=delay))[0]
                    for h, m in crons), f"{day}: kein Cron im Fenster bei {delay} min Verzögerung"
 
