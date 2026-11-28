@@ -507,3 +507,38 @@ def test_champion_protocol_line_shows_status_next_look_and_ledger_alpha():
         "feasibility": {"verdict": "INFEASIBLE_AT_CURRENT_RATE", "reliable_trades_per_trading_day": 0.05,
                         "looks": [{"n_trades": 30, "mde_mean_return_per_trade": 0.247}]}}})
     assert "INFEASIBLE_AT_CURRENT_RATE" in t and "0.05 Trades/Handelstag" in t and "+25% je Trade" in t
+
+
+def test_kpi_table_shows_previous_week_trend_and_stall_bottleneck():
+    """Audit 2026-11-28: 9 Kennzahlen mit Vorwoche, Trend und regelbasierter Engpass-Regel (>= 3 Wochen)."""
+    from reports import weekly as w
+    kpis = {k: {"label": lab, "value": None, "detail": "", "target": t, "better": b, "fmt": f}
+            for k, lab, t, b, f in w.KPI_SPECS}
+    kpis["markable_share"]["value"] = 0.875
+    kpis["verified_closed"]["value"] = 0
+    kpis["api_cost_month"]["value"] = 1.5
+    prev = {"kpis": {"markable_share": 0.75, "verified_closed": 0, "api_cost_month": 2.0},
+            "kpi_unchanged_weeks": {"verified_closed": 2}}
+    data = {"kpis": kpis, "kpi_prev": prev,
+            "paper_diag": {"exit_calendar": {"next_target_day": "2026-12-02"}, "effective_sample": {}},
+            "paper_account": {"open_risk_usd": 14837.2, "starting_cash_usd": 100000.0},
+            "champion_protocol": {"feasibility": {"verdict": "TOO_EARLY_TO_ESTIMATE"}}}
+    data["snapshot"] = {"kpi_unchanged_weeks": w.kpi_unchanged_weeks(data)}
+    assert data["snapshot"]["kpi_unchanged_weeks"]["verified_closed"] == 3
+    assert data["snapshot"]["kpi_unchanged_weeks"]["markable_share"] == 0
+    table, _, notes = w.kpi_blocks(data)
+    rows = {r[0]: r for r in table[2]}
+    assert rows["Bewertbarkeit offener Depot-Positionen"][3] == "↑ besser"
+    assert rows["Laufende LLM-Kosten (Monatsprognose, USD)"][3] == "↓ besser"      # sinkende Kosten = besser
+    assert rows["Verifizierte abgeschlossene Trades (Depot + Champion)"][3] == "→"
+    assert rows["Kursabdeckung neuer Einstiege (Depot)"][3] == "neu"
+    assert any("Verifizierte abgeschlossene Trades" in n and "2026-12-02" in n and "14.8%" in n for n in notes[1])
+
+
+def test_real_weekly_collect_has_all_kpis_in_the_snapshot(tmp_path):
+    from datetime import date
+
+    from reports import weekly as w
+    d = w.collect(w.REPO_ROOT, date(2026, 11, 30), state_path=tmp_path / "none.json")
+    assert set(d["kpis"]) == {k for k, *_ in w.KPI_SPECS} and set(d["snapshot"]["kpis"]) == set(d["kpis"])
+    assert d["kpis"]["hypotheses_decided"]["value"] is not None

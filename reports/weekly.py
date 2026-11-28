@@ -329,9 +329,160 @@ def drift_summary(drift) -> dict:
 
 
 # ── Snapshot / Diff ────────────────────────────────────────────────────────
+# ── Kennzahlen mit Vorwoche, Trend und Engpass-Regel (Audit 2026-11-28) ─────────────────────────────────
+# Nur Lesen aus vorhandenen Artefakten. Engpass-Regel: bleibt eine Kennzahl KPI_STALL_WEEKS Wochen gleich und ist
+# nicht am Ziel, nennt der Bericht den bekannten Engpass (regelbasiert, keine KI-Ursachenanalyse).
+KPI_STALL_WEEKS = 3
+KPI_SPECS = [  # key, Anzeige, Ziel, besser (up/down/None), Format
+    ("markable_share", "Bewertbarkeit offener Depot-Positionen", "100 %", "up", "pct"),
+    ("verified_closed", "Verifizierte abgeschlossene Trades (Depot + Champion)", "steigend", "up", "int"),
+    ("entry_quote_coverage", "Kursabdeckung neuer Einstiege (Depot)", "≥ 99 %", "up", "pct"),
+    ("net_expectancy", "Netto-Ertrag je geschlossenem Depot-Trade", "nachweislich > 0", "up", "pct"),
+    ("independent_periods", "Unabhängige Marktperioden (Depot-Haltefenster)", "steigend", "up", "int"),
+    ("vs_no_trade", "Learner gegenüber 'nicht handeln' (5d, je Tag)", "prospektiv > 0", "up", "pct"),
+    ("filters_evaluated", "Filter mit gemessener Wirkung (explorativ)", "einzeln bestätigt", "up", "int"),
+    ("hypotheses_decided", "Entschiedene Hypothesen (bestätigt + widerlegt)", "regelmäßig", "up", "int"),
+    ("api_cost_month", "Laufende LLM-Kosten (Monatsprognose, USD)", "≤ Budget", "down", "usd"),
+]
+
+
+def _kpi_bottleneck(key: str, data: dict) -> str:
+    diag = _d(data.get("paper_diag"))
+    cal, es = _d(diag.get("exit_calendar")), _d(diag.get("effective_sample"))
+    acct = _d(data.get("paper_account"))
+    risk, cap = _num(acct.get("open_risk_usd")), _num(acct.get("starting_cash_usd"))
+    full = f"Depot-Risiko {risk / cap:.1%} von 15 % belegt" if risk is not None and cap else "Depot-Auslastung unbekannt"
+    fz = _d(_d(data.get("champion_protocol")).get("feasibility"))
+    return {
+        "markable_share": "Erfassung außerhalb der Handelszeit (Cron-Verzug, Halbtage) – options_capture prüfen",
+        "verified_closed": (f"nächste Fälligkeit {cal.get('next_target_day') or NA}; {full}; "
+                            f"Champion-Machbarkeit {fz.get('verdict') or NA}"),
+        "entry_quote_coverage": "ENTRY_QUOTE_NOT_VERIFIED – kein archivierter Tradier-Kurs zum Entscheidungszeitpunkt",
+        "net_expectancy": f"noch keine geschlossenen verifizierten Depot-Trades (nächste Fälligkeit {cal.get('next_target_day') or NA})",
+        "independent_periods": f"Positionen im selben Haltefenster ({full}); Wochenrisiko max. {es.get('max_week_risk_share')}",
+        "vs_no_trade": "Learner unter 'nicht handeln'; Richtung (Delta) praktisch nicht vorhersagbar",
+        "filters_evaluated": "Filterwirkung nur explorativ (alpha_discovery); Bestätigung braucht registrierte Challenger",
+        "hypotheses_decided": "Forschungsumfang eingefroren; offene Forward-Tests ohne erreichten Prüfzeitpunkt",
+        "api_cost_month": "",
+    }.get(key, "")
+
+
+def weekly_kpis(root: Path, data: dict) -> dict:
+    rs = Path(root) / "outputs" / "research"
+    acct = _d(_load_json(rs / "paper_account" / "account.json"))
+    try:                         # live und rein lesend (Kalender/Stichprobe aktuell); sonst letzter ML-Lauf
+        from modules.autonomous_alpha import paper_diagnostics as _pdg
+        diag = _pdg.build(Path(root))
+    except Exception as e:  # noqa: BLE001 – Bericht darf nie abbrechen
+        log.warning(f"Depot-Diagnose live nicht berechenbar, nutze Datei: {e}")
+        diag = _d(_load_json(rs / "paper_account" / "diagnostics.json"))
+    data["paper_account"], data["paper_diag"] = acct, diag
+    marks = _d(acct.get("marks"))
+    n_open = acct.get("open_trades") if isinstance(acct.get("open_trades"), int) else len(marks)
+    markable = (sum(1 for m in marks.values() if _d(m).get("status") == "OBSERVED") / n_open) if n_open else None
+    champ = _d(data.get("champion_protocol"))
+    vc = [x for x in (_num(acct.get("verified_outcome_count")), _num(champ.get("reliable_trades"))) if x is not None]
+    cs = _d(diag.get("closed_trades"))
+    closed_n = int(_num(cs.get("n")) or 0)
+    expectancy = _num(cs.get("mean_net_return"))
+    s5 = _d(_load_json(rs / "option_learner" / "status_5d.json"))
+    vr = _d(_d(s5.get("walk_forward")).get("vs_reference"))
+    vs_none = _num(_d(vr.get("learning_minus_no_trade")).get("mean"))
+    if vs_none is None:
+        dm = _d(vr.get("daily_mean"))
+        vs_none = (_num(dm.get("learning")) - _num(dm.get("no_trade"))) if _num(dm.get("learning")) is not None \
+            and _num(dm.get("no_trade")) is not None else None
+    ge = _d(_d(_load_json(rs / "alpha_discovery.json")).get("gate_efficacy"))
+    gates = {g for h in ge.values() for g, v in _d(_d(h).get("groups")).items() if _num(_d(v).get("t_vs_day_mean")) is not None}
+    sc = _d(_d(data.get("hyp")).get("status_counts"))
+    decided = sum(int(_num(sc.get(k)) or 0) for k in ("ACCEPTED", "REJECTED")) if sc else None
+    values = {
+        "markable_share": markable,
+        "verified_closed": sum(vc) if vc else None,
+        "entry_quote_coverage": _num(_d(diag.get("entry_quote_coverage")).get("share")),
+        "net_expectancy": expectancy,
+        "independent_periods": _num(_d(diag.get("effective_sample")).get("independent_holding_windows")),
+        "vs_no_trade": vs_none,
+        "filters_evaluated": len(gates) if ge else None,
+        "hypotheses_decided": decided,
+        "api_cost_month": _num(_d(data.get("api_cost")).get("projected_month_usd")),
+    }
+    eq, es = _d(diag.get("entry_quote_coverage")), _d(diag.get("effective_sample"))
+    details = {
+        "markable_share": f"{sum(1 for m in marks.values() if _d(m).get('status') == 'OBSERVED')}/{n_open} mit Kurs, "
+                          f"Bewertungstag {acct.get('valuation_day') or NA}" if n_open else NO_DATA,
+        "verified_closed": f"Depot {acct.get('verified_outcome_count', NA)} · Champion-v3 {champ.get('reliable_trades', NA)}",
+        "entry_quote_coverage": f"{eq.get('opened', NA)} eröffnet, {eq.get('skipped_unverified_quote', NA)} "
+                                f"ohne verifizierten Kurs",
+        "net_expectancy": (f"{closed_n} geschlossen, {cs.get('wins', NA)} Gewinne, adverse "
+                           f"{_kpi_fmt(_num(cs.get('mean_net_return_adverse')), 'pct')}") if closed_n
+                          else "noch keine geschlossenen Trades",
+        "independent_periods": f"{es.get('n_positions', NA)} Positionen, {es.get('n_issuers', NA)} Emittenten, "
+                               f"{es.get('effective_issuers_by_risk', NA)} effektiv nach Risiko",
+        "vs_no_trade": f"{_d(s5.get('walk_forward')).get('dates', NA)} Testtage, "
+                       f"{_d(s5.get('walk_forward')).get('independent_periods', NA)} Perioden, Stand {s5.get('as_of', NA)}",
+        "filters_evaluated": f"Stand {_d(_load_json(rs / 'alpha_discovery.json')).get('generated_at', NA)[:10]}, bestätigt 0",
+        "hypotheses_decided": f"bestätigt {sc.get('ACCEPTED', NA)} · widerlegt {sc.get('REJECTED', NA)}" if sc else NO_DATA,
+        "api_cost_month": f"Budget {_d(data.get('api_cost')).get('budget_usd', NA)} USD, MTD "
+                          f"{_fv(_num(_d(data.get('api_cost')).get('cost_month_to_date_usd')))}",
+    }
+    return {k: {"label": lab, "value": values[k], "detail": details[k], "target": tgt, "better": better, "fmt": fmt}
+            for k, lab, tgt, better, fmt in KPI_SPECS}
+
+
+def kpi_unchanged_weeks(data: dict) -> dict:
+    prev = _d(data.get("kpi_prev"))
+    pv, pn = _d(prev.get("kpis")), _d(prev.get("kpi_unchanged_weeks"))
+    out = {}
+    for k, v in _d(data.get("kpis")).items():
+        cur = _d(v).get("value")
+        out[k] = (int(pn.get(k, 0)) + 1) if (k in pv and pv.get(k) == cur) else 0
+    return out
+
+
+def _kpi_fmt(v, fmt: str) -> str:
+    if v is None:
+        return NA
+    if fmt == "pct":
+        return f"{v:.1%}"
+    if fmt == "usd":
+        return f"{v:.2f}"
+    return f"{v:.0f}" if float(v).is_integer() else f"{v:.2f}"
+
+
+def kpi_blocks(data: dict) -> list:
+    kp = _d(data.get("kpis"))
+    if not kp:
+        return []
+    pv = _d(_d(data.get("kpi_prev")).get("kpis"))
+    stall = _d(_d(data.get("snapshot")).get("kpi_unchanged_weeks"))
+    rows, notes = [], []
+    for k, v in kp.items():
+        cur, prev = v.get("value"), pv.get(k)
+        if k not in pv:
+            trend = "neu"
+        elif cur is None or prev is None:
+            trend = "–"
+        elif cur == prev:
+            trend = "→"
+        else:
+            better = (cur > prev) if v.get("better") == "up" else (cur < prev) if v.get("better") == "down" else None
+            trend = ("↑" if cur > prev else "↓") + (" besser" if better else " schlechter" if better is False else "")
+        rows.append([v["label"], _kpi_fmt(cur, v["fmt"]), _kpi_fmt(prev, v["fmt"]) if k in pv else NA, trend,
+                     v["target"], v["detail"]])
+        n = int(stall.get(k) or 0)
+        at_target = k == "markable_share" and cur == 1.0
+        if n + 1 >= KPI_STALL_WEEKS and not at_target and _kpi_bottleneck(k, data):
+            notes.append(f"{v['label']}: seit {n + 1} Wochen unverändert – Engpass: {_kpi_bottleneck(k, data)}")
+    return [("table", ["Kennzahl", "Aktuell", "Vorwoche", "Trend", "Ziel", "Grundlage"], rows, []),
+            ("para", f"Stagnation (≥ {KPI_STALL_WEEKS} Wochen unverändert):"), ("list", notes or ["keine"])]
+
+
 def build_snapshot(data: dict) -> dict:
     ml, meta, hyp = data["ml"], data["meta"], data["hyp"]
     return {
+        "kpis": {k: _d(v).get("value") for k, v in _d(data.get("kpis")).items()},
+        "kpi_unchanged_weeks": kpi_unchanged_weeks(data),
         "date": data["date"],
         "hypotheses": {k: _d(v).get("status") for k, v in _d(_d(hyp).get("hypotheses")).items()},
         "model_verdicts": {k: _d(_d(v).get("decision")).get("verdict") for k, v in _d(_d(ml).get("models")).items()
@@ -534,6 +685,7 @@ def collect(root, date, state_path=None) -> dict:
     sp = Path(state_path) if state_path else out_dir / "reports" / "weekly_state.json"
     data["state_path"] = str(sp)
     prev = _load_json(sp)
+    data["kpi_prev"] = prev if isinstance(prev, dict) else {}
     data["snapshot"] = build_snapshot(data)
     data["prev_snapshot_date"] = _d(prev).get("date") if prev else None
     data["learned"] = diff_snapshots(prev if isinstance(prev, dict) else None, data["snapshot"])
@@ -558,6 +710,13 @@ def collect(root, date, state_path=None) -> dict:
     except (OSError, ValueError, KeyError, TypeError) as e:
         log.warning(f"API-Kosten nicht ableitbar: {e}")
         data["api_cost"] = {}
+    try:                                              # Kennzahlen + Vorwoche (Audit 2026-11-28, rein lesend)
+        data["kpis"] = weekly_kpis(root, data)
+    except Exception as e:  # noqa: BLE001 – Report darf nie abbrechen
+        log.warning(f"Kennzahlen nicht ableitbar: {e}")
+        data["kpis"] = {}
+    data["snapshot"]["kpis"] = {k: _d(v).get("value") for k, v in data["kpis"].items()}
+    data["snapshot"]["kpi_unchanged_weeks"] = kpi_unchanged_weeks(data)
     data["surprise"] = _load_json(rs / "surprise_study.json")
     data["inquiry"] = _load_json(rs / "inquiry_chains.json")
     try:                                         # Final-MC-Population (eigener Ledger, nie mit Champion verrechnet)
@@ -1507,7 +1666,7 @@ def monday_sections(data: dict) -> list[tuple[int, str, list]]:
     ]), ("para", "LEARNING_HEALTH: " + (_d(data.get("learning_health")).get("overall") or NO_DATA)
          + (" – STALLED/BROKEN: " + ", ".join(_d(data.get("learning_health")).get("stalled_or_broken") or [])
             if _d(data.get("learning_health")).get("stalled_or_broken") else "")),
-        ("kv", _learning_rows(data))] + shadow_lifecycle_blocks(data) + workflow_status_blocks(data)))
+        ("kv", _learning_rows(data))] + kpi_blocks(data) + shadow_lifecycle_blocks(data) + workflow_status_blocks(data)))
 
     # 2 WHAT THE SYSTEM LEARNED
     tr = [t for t in data.get("promo_transitions") or [] if _recent(t.get("timestamp"), today)]

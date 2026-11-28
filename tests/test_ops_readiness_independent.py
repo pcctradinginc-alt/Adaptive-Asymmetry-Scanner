@@ -1501,9 +1501,10 @@ def test_options_capture_fehlerpfad_artefakt_nur_archiv():
     ]
 
 
-def test_options_capture_crons_sechs_stueck_mo_bis_fr():
+def test_options_capture_crons_zehn_stueck_mo_bis_fr():
+    # Audit 2026-11-28: 6 -> 10 (gemessene GitHub-Verzögerung 8,5–10 h; Halbtag 27.11. ohne Lauf im Fenster).
     crons = _crons("options_capture.yml")
-    assert len(crons) == 6 and len(set(crons)) == 6
+    assert len(crons) == 10 and len(set(crons)) == 10
     assert "workflow_dispatch" in _trigger(_lade_wf("options_capture.yml"))
 
 
@@ -1527,6 +1528,18 @@ def test_capture_crons_alle_handelstage_2025_bis_2027_bei_jeder_verzoegerung_bis
     while tag <= d("2027-12-31"):
         if ms.is_trading_day(tag):
             schlecht += [(tag.isoformat(), v) for v in range(0, 421, 5) if not _trifft(tag, crons, v)]
+        tag += timedelta(days=1)
+    assert not schlecht, schlecht[:5]
+
+
+def test_capture_crons_alle_handelstage_2025_bis_2027_bei_jeder_verzoegerung_bis_11h():
+    """Audit 2026-11-28: gemessen 8,5–10 h Verzögerung – Abdeckung jedes Handelstags (inkl. Halbtagen) bis 11 h."""
+    crons = _crons("options_capture.yml")
+    schlecht = []
+    tag = d("2025-06-01")
+    while tag <= d("2027-12-31"):
+        if ms.is_trading_day(tag):
+            schlecht += [(tag.isoformat(), v) for v in range(0, 11 * 60 + 1, 5) if not _trifft(tag, crons, v)]
         tag += timedelta(days=1)
     assert not schlecht, schlecht[:5]
 
