@@ -370,7 +370,12 @@ def _kpi_bottleneck(key: str, data: dict) -> str:
 def weekly_kpis(root: Path, data: dict) -> dict:
     rs = Path(root) / "outputs" / "research"
     acct = _d(_load_json(rs / "paper_account" / "account.json"))
-    diag = _d(_load_json(rs / "paper_account" / "diagnostics.json"))
+    try:                         # live und rein lesend (Kalender/Stichprobe aktuell); sonst letzter ML-Lauf
+        from modules.autonomous_alpha import paper_diagnostics as _pdg
+        diag = _pdg.build(Path(root))
+    except Exception as e:  # noqa: BLE001 – Bericht darf nie abbrechen
+        log.warning(f"Depot-Diagnose live nicht berechenbar, nutze Datei: {e}")
+        diag = _d(_load_json(rs / "paper_account" / "diagnostics.json"))
     data["paper_account"], data["paper_diag"] = acct, diag
     marks = _d(acct.get("marks"))
     n_open = acct.get("open_trades") if isinstance(acct.get("open_trades"), int) else len(marks)

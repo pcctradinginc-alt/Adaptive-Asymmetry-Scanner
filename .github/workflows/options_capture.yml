@@ -59,16 +59,11 @@ jobs:
           TRADIER_API_KEY: ${{ secrets.TRADIER_API_KEY }}
         run: python scripts/rth_marks.py --capture-only
 
-      # Audit 2026-11-28: Fälligkeitskalender + effektive Stichprobe nach jeder Erfassung (nur Messung, ohne Netz)
-      - name: Depot-Diagnose (Fälligkeiten, effektive Stichprobe)
-        continue-on-error: true
-        run: python -m modules.autonomous_alpha paper-diagnostics
-
       - name: Commit Quote-Archiv
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          bash scripts/ci_push.sh "chore: options capture $(date -u +%Y-%m-%dT%H:%M)" outputs/options_archive/ outputs/research/autonomous_alpha/option_link/ outputs/research/autonomous_alpha/option_link.json outputs/research/paper_account/account.json outputs/research/paper_account/diagnostics.json
+          bash scripts/ci_push.sh "chore: options capture $(date -u +%Y-%m-%dT%H:%M)" outputs/options_archive/ outputs/research/autonomous_alpha/option_link/ outputs/research/autonomous_alpha/option_link.json outputs/research/paper_account/account.json
 
       - name: Daten-Sicherung als Artefakt (nur nach Fehler)
         if: failure()

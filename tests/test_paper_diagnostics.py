@@ -78,9 +78,10 @@ def test_real_data_build_is_consistent_and_read_only():
     assert all(r["state"] != "OVERDUE_UNSETTLED" for r in cal["rows"] if r["exit_deadline_day"] >= "2026-11-28")
 
 
-def test_workflows_run_the_diagnostics_and_commit_the_file():
+def test_diagnostics_run_in_ml_research_not_in_the_minimal_capture_workflow():
+    # options_capture bleibt bewusst minimal (nur rth_marks --capture-only, nur Archiv-Push; Leitplanken-Tests).
     cap = (REPO / ".github/workflows/options_capture.yml").read_text(encoding="utf-8")
-    assert "paper-diagnostics" in cap and "outputs/research/paper_account/diagnostics.json" in cap
+    assert "paper-diagnostics" not in cap
     ml = yaml.safe_load((REPO / ".github/workflows/ml_research.yml").read_text(encoding="utf-8"))
     steps = [s.get("run", "") for j in ml["jobs"].values() for s in j["steps"]]
     assert any("paper-diagnostics --with-prices" in r for r in steps)
