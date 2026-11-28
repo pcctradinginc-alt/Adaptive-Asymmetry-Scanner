@@ -249,6 +249,12 @@ jobs:
         continue-on-error: true
         run: python -m modules.autonomous_alpha paper-account --paper-mode weekly
 
+      # Audit 2026-11-28: zusätzlich Bias abgewiesener Signale (yfinance-Schlusskurs am Exit-Zieltag; nur Messung)
+      - name: Paper-Konto – Diagnose (Fälligkeiten, effektive Stichprobe, Bias abgewiesener Signale)
+        id: paper_diagnostics
+        continue-on-error: true
+        run: python -m modules.autonomous_alpha paper-diagnostics --with-prices
+
       - name: Alpha C – autonomous reflection and next research priorities
         id: alpha_reflection
         continue-on-error: true

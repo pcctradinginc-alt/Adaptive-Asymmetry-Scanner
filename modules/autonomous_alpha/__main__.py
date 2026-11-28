@@ -10,12 +10,14 @@ from . import registry as reg
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Experiment registry and research cycle")
     ap.add_argument("command", choices=["run", "ingest", "explore", "option-forward", "factor-forward", "option-link",
-                                        "option-link-correct", "paper-account", "paper-report", "data-quality", "e2e-audit", "reflect", "status", "leaderboard", "verify"])
+                                        "option-link-correct", "paper-account", "paper-diagnostics", "paper-report", "data-quality", "e2e-audit", "reflect", "status", "leaderboard", "verify"])
     ap.add_argument("--root", type=Path, default=Path("."))
     ap.add_argument("--panel-cache", type=Path)
     ap.add_argument("--timeout", type=int, default=3600)
     ap.add_argument("--strict", action="store_true")
     ap.add_argument("--paper-mode", choices=["capture", "weekly"], default="weekly")
+    ap.add_argument("--with-prices", action="store_true",
+                    help="paper-diagnostics: Bias-Check mit yfinance-Schlusskursen (nur im ML-Lauf installiert)")
     ap.add_argument("--limit", type=int, default=15)
     # option-link-correct (human use only): versioned, never deletes or re-labels
     ap.add_argument("--kind", choices=["signals", "decisions", "outcomes"])
@@ -57,6 +59,11 @@ def main(argv=None):
             from .paper_account import sync
             result = sync(root, capture=(args.paper_mode == "capture"),
                           persist_report=(args.paper_mode == "weekly"))
+            code = 0
+        elif args.command == "paper-diagnostics":
+            # Audit 2026-11-28: Fälligkeitskalender, effektive Stichprobe, Bias abgewiesener Signale (nur Messung)
+            from .paper_diagnostics import write as diag_write
+            result = diag_write(root, with_prices=args.with_prices)
             code = 0
         elif args.command == "paper-report":
             from .paper_report import send
