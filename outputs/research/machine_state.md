@@ -1,25 +1,25 @@
-# Machine Intelligence State – 2026-11-21T16:26:42+00:00
+# Machine Intelligence State – 2026-11-28T17:10:29+00:00
 
 ## Selbsteinschätzung
 
 - overall_calibration: **WEAK**
 - world_model_uncertainty: **MODERATE**
 - world_model_validation: **MODIFY**
-- meta_learning: **NEED_MORE_DATA**
+- meta_learning: **REJECT**
 - next_architecture: **KEEP_CHAMPION**
-- safe_mode: **True**
+- safe_mode: **False**
 
 ## Was wissen wir?
 
-- Referenz (statisches Ensemble; KEIN registrierter Champion) OOS 2021–2025H1: Expectancy 0.00116 je Position, Sharpe 0.162, Trefferquote 0.4861
-- Regime-Abhängigkeit: vix_lt_20 -0.00313, vix_ge_20 0.0079, spy_uptrend -0.00127, spy_downtrend 0.00892
+- Referenz (statisches Ensemble; KEIN registrierter Champion) OOS 2021–2025H1: Expectancy 0.00099 je Position, Sharpe 0.148, Trefferquote 0.4874
+- Regime-Abhängigkeit: vix_lt_20 -0.00354, vix_ge_20 0.0081, spy_uptrend -0.00187, spy_downtrend 0.01012
 - Abstinenz-Regel historisch [2019, 2020] (Status CONTAMINATED, zählt nicht): aktiv 0.01658 vs. inaktiv 0.00311 (t=1.68)
 - Abstinenz-Regel VORWÄRTS ab 2026-09-29: 0 aktive / 2 inaktive fertige Kohorten, Status ACCUMULATING
 
 ## Worüber sind wir unsicher?
 
 - 80-%-Intervalle: roh 0.6691, korrigiert 0.7818; P(>+10 %) Skill -0.1344
-- World-Model-Unsicherheit 0.4727; nicht verfügbar: ['earnings_momentum', 'inventories']
+- World-Model-Unsicherheit 0.3442; nicht verfügbar: ['earnings_momentum']
 
 ## Wo liegen wir systematisch falsch?
 
@@ -34,18 +34,19 @@
 - UNKNOWN_CLUSTER_009: {'momentum': 'loser_12m', 'beta': 'high_beta'} (Fehler -0.1672, Lift 1.59, Abdeckung LOW)
 - UNKNOWN_CLUSTER_010: {'momentum': 'winner_12m', 'recent_move': 'extreme_5d_move'} (Fehler -0.1644, Lift 1.53, Abdeckung LOW)
 - UNKNOWN_CLUSTER_011: {'liquidity': 'liquid', 'recent_move': 'extreme_5d_move'} (Fehler -0.1638, Lift 1.5, Abdeckung LOW)
-- Überkonfident im Bucket 55–60 %: prognostiziert 0.5759, realisiert 0.4651 (n=215)
+- Überkonfident im Bucket 55–60 %: prognostiziert 0.5708, realisiert 0.4659 (n=279)
+- Überkonfident im Bucket 60–65 %: prognostiziert 0.6253, realisiert 0.4395 (n=248)
 
 ## Welche Annahmen sind veraltet?
 
-- vix: Wert 35.89 außerhalb Trainingsband [12.2374, 33.3101]
-- vix_chg_21: Wert 16.86 außerhalb Trainingsband [-11.8762, 13.7307]
-- tnx: Wert 4.912 außerhalb Trainingsband [1.0993, 4.7817]
+- tnx: Wert 4.936 außerhalb Trainingsband [1.0993, 4.7817]
 
 ## Welche Modelle sind redundant?
 
 - rs_63 ≡ mom_3m (identische Querschnittsränge, Audit A1)
-- hgb_asym20_v1: Leave-one-out-Beitrag -5e-05 (≤ 0 = entbehrlich)
+- momentum_12_1: Leave-one-out-Beitrag -0.00022 (≤ 0 = entbehrlich)
+- enet_xs20_v1: Leave-one-out-Beitrag -9e-05 (≤ 0 = entbehrlich)
+- hgb_asym20_v1: Leave-one-out-Beitrag -0.00064 (≤ 0 = entbehrlich)
 
 ## Welche Merkmale verlieren Kraft?
 
@@ -56,11 +57,11 @@
 
 ## Wo ist die Datenqualität niedrig?
 
-- imf_portwatch_ports: WARN
+- (keine gemessene Aussage)
 
 ## Wo ist die Uneinigkeit hoch?
 
-- aktuell LOW (mittlere Rang-Streuung 0.185)
+- aktuell LOW (mittlere Rang-Streuung 0.2239)
 
 ## Research-Tracks mit echtem OOS-Wert
 
@@ -77,36 +78,35 @@
 
 ## Options-Lernmodell: erkannte Lücken (research_director --options)
 
-- [1.0] Merkmal news_novelty nur in 0% der 356 geprüften Labels befüllt – vom Modell verworfen
-- [1.0] Merkmal news_novelty nur in 0% der 963 geprüften Labels befüllt – vom Modell verworfen
-- [0.541] Merkmal dealer_oi_ratio nur in 46% der 963 geprüften Labels befüllt – vom Modell verworfen
-- [0.513] Merkmal impact nur in 49% der 963 geprüften Labels befüllt – vom Modell verworfen
-- [0.513] Merkmal options_skew_25d nur in 49% der 963 geprüften Labels befüllt – vom Modell verworfen
-- [0.513] Merkmal surprise nur in 49% der 963 geprüften Labels befüllt – vom Modell verworfen
-- [0.511] Merkmal options_skew_ratio nur in 49% der 963 geprüften Labels befüllt – vom Modell verworfen
-- [0.461] 33 Merkmale auf 356 geprüfte Labels (11 je Merkmal, Faustregel >= 20)
+- [1.0] Merkmal news_novelty nur in 0% der 492 geprüften Labels befüllt – vom Modell verworfen
+- [1.0] Merkmal news_novelty nur in 0% der 1487 geprüften Labels befüllt – vom Modell verworfen
+- [0.677] Merkmal dealer_oi_ratio nur in 32% der 1487 geprüften Labels befüllt – vom Modell verworfen
+- [0.661] Merkmal options_skew_25d nur in 34% der 1487 geprüften Labels befüllt – vom Modell verworfen
+- [0.659] Merkmal impact nur in 34% der 1487 geprüften Labels befüllt – vom Modell verworfen
+- [0.659] Merkmal surprise nur in 34% der 1487 geprüften Labels befüllt – vom Modell verworfen
+- [0.658] Merkmal options_skew_ratio nur in 34% der 1487 geprüften Labels befüllt – vom Modell verworfen
+- [0.5] walk_forward: Entscheidungen im Segment sector=Technology netto Ø -0.248454 (n=23, 5 Tage) unter dem Gesamtmittel -0.097501
 
 ## Offene technische Verbesserungsaufgaben (--notify)
 
 - [P1] IMP-4a0d2d31 Merkmal news_novelty im Options-Lernmodell leer (NOTIFIED)
-- [P2] IMP-8c83b133 Merkmal impact im Options-Lernmodell kaum befüllt (OPEN)
-- [P2] IMP-8ea10f58 Merkmal dealer_oi_ratio im Options-Lernmodell kaum befüllt (OPEN)
 - [P2] IMP-b4f3b983 Workflow source_health muss regelmäßig nachgestartet werden (NOTIFIED)
+- [P3] IMP-c24022c5 Evidenz einseitig: überwiegend bullische Call-Strukturen (OPEN)
 
 ## Alpha-to-Options: Prüfpläne und Lernbefunde
 
 - Status NEED_MORE_DATA · Prüfpläne 0 · Einstufungen {} · Abdeckung NEED_MORE_DATA · Ökonomie NEED_MORE_DATA
-- Fehlende Daten: {'ABSTAIN:CAPITAL_ABOVE_MAX': 19, 'ABSTAIN:LONG_OPEN_INTEREST_BELOW_MIN': 36, 'ABSTAIN:LONG_SPREAD_TOO_WIDE': 6, 'ABSTAIN:NO_EXPIRY_IN_DTE_WINDOW': 6, 'ABSTAIN:SHORT_BID_BELOW_MIN': 1}
+- Fehlende Daten: {'ABSTAIN:CAPITAL_ABOVE_MAX': 22, 'ABSTAIN:IV_UNKNOWN': 4, 'ABSTAIN:LONG_OPEN_INTEREST_BELOW_MIN': 60, 'ABSTAIN:LONG_SPREAD_TOO_WIDE': 14, 'ABSTAIN:NO_EXPIRY_IN_DTE_WINDOW': 10}
 
 ## Fehlergetriebene Forschung: Forward-Fehler, Hypothesen, Lücken
 
-- 5 T: 9471 geprüfte Forward-Fehler an 31 Stichtagen; Ensemble-IC je unabhängigem Fenster -0.0352 (t=-0.315, 3 Fenster); Muster: DATA_GAP
-- 20 T: 5618 geprüfte Forward-Fehler an 16 Stichtagen; Ensemble-IC je unabhängigem Fenster None (t=None, 0 Fenster); Muster: DATA_GAP
+- 5 T: 10164 geprüfte Forward-Fehler an 36 Stichtagen; Ensemble-IC je unabhängigem Fenster -0.09258 (t=-0.947, 4 Fenster); Muster: DATA_GAP
+- 20 T: 7342 geprüfte Forward-Fehler an 21 Stichtagen; Ensemble-IC je unabhängigem Fenster -0.33939 (t=None, 1 Fenster); Muster: DATA_GAP
 - Testbudget: 1/24 Slots belegt, Slot-Alpha 0.00208 (familienweise <= 0.05)
-- ERR-d6695229 sentiment_score (5 T): PENDING_FORWARD – 0 unabhängige Forward-Fenster fertig; nächste Prüfung 1/1 bei 4 Fenstern
+- ERR-d6695229 sentiment_score (5 T): PENDING_FORWARD – 1 unabhängige Forward-Fenster fertig; nächste Prüfung 1/1 bei 4 Fenstern
 
 Letzter Versand der Verbesserungsvorschläge: critical **nothing_to_send**, weekly **sent**
 
 Höchste Research-Priorität: Warum verliert enet_xs20_v1 an Prognosekraft (t=-2.5)?
 
-Safe Mode: **AKTIV** – ['MODEL: PERFORMANCE BREAKDOWN: Forward-Expectancy t=-4.81', "DRIFT: FEATURE DRIFT SEVERE: ['vix', 'vix_chg_21', 'tnx']"]
+Safe Mode: **aus** – –

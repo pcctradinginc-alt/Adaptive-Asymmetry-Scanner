@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-21T16:21:20+00:00",
+  "generated": "2026-11-28T17:05:35+00:00",
   "mode": "weekly",
-  "n_rows": 296140,
+  "n_rows": 296642,
   "n_tickers": 600,
-  "panel_hash": "f2326edcf7425eb7",
-  "code_sha": "f8b35afbdb2c",
-  "period": "2014-06-06..2026-11-20",
+  "panel_hash": "422d9e1489b54a41",
+  "code_sha": "3eb4423e9556",
+  "period": "2014-06-06..2026-11-27",
   "locked_from": "2025-07-01",
   "locked_status": "CONTAMINATED",
   "forward_holdout_from": "2026-09-29",
@@ -19,15 +19,15 @@
     "first_change": "1976-07-01",
     "n_tickers_ever": 762,
     "n_removed_since_start": 259,
-    "n_removed_with_prices": 123,
-    "removed_price_coverage": 0.475,
+    "n_removed_with_prices": 124,
+    "removed_price_coverage": 0.479,
     "residual_bias": "entfernte Titel ohne Yahoo-Kurse fehlen weiterhin",
     "sector_assignment": "point-in-time: Sektor erst ab erster Beobachtung (Candidate-Ledger/Abrufdatum, outputs/research/sector_history.jsonl); davor 'unknown' – historische Sektor-Attribution daher meist unknown",
-    "sector_pit_coverage": 0.0167,
+    "sector_pit_coverage": 0.0184,
     "survivorship": {
       "available": true,
       "label": "fwd_xs_20",
-      "mean_missing_member_share": 0.1066,
+      "mean_missing_member_share": 0.1064,
       "max_missing_member_share": 0.247,
       "missing_share_by_year": {
         "2014": 0.244,
@@ -42,19 +42,19 @@
         "2023": 0.0422,
         "2024": 0.0351,
         "2025": 0.0228,
-        "2026": 0.0074
+        "2026": 0.0073
       },
       "worst_case_xs_mean_shift": -0.00807,
       "note": "Schranke: fehlende Mitglieder am 10-%-Quantil des Stichtags; verschiebt das Querschnittsmittel (Benchmark der Top-Dezil-Rendite) um diesen Betrag – Top-Dezil-Überrenditen darunter sind nicht von Survivorship unterscheidbar"
     }
   },
   "new_predictions": [
-    "momentum_12_1@2026-11-20",
-    "enet_xs20_v1@2026-11-20",
-    "hgb_xs20_v1@2026-11-20",
-    "hgb_asym20_v1@2026-11-20",
-    "hgb_xs20_momentum_v1@2026-11-20",
-    "hgb_xs20_risk_regime_v1@2026-11-20"
+    "momentum_12_1@2026-11-27",
+    "enet_xs20_v1@2026-11-27",
+    "hgb_xs20_v1@2026-11-27",
+    "hgb_asym20_v1@2026-11-27",
+    "hgb_xs20_momentum_v1@2026-11-27",
+    "hgb_xs20_risk_regime_v1@2026-11-27"
   ],
   "calibration": {
     "status": "ok",
@@ -254,7 +254,7 @@
     "p_up_informative": false
   },
   "cards": {
-    "date": "2026-11-20",
+    "date": "2026-11-27",
     "n": 502
   },
   "forward": {

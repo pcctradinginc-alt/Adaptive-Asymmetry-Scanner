@@ -18,13 +18,13 @@
     "SELECTED": 1,
     "VALID": 1
   },
-  "generated": "2026-11-21T16:27:20+00:00",
+  "generated": "2026-11-28T17:11:13+00:00",
   "locked_holdout_policy": "CONTAMINATED",
   "n_experiments": 120,
   "n_forward_observation_sets_unvalidated": 6,
   "n_historically_tested": 75,
   "n_prospectively_confirmed": 0,
-  "n_unique_events": 335,
+  "n_unique_events": 341,
   "next_action": "KEEP_SHADOW_AND_COLLECT_FORWARD",
   "production_effect": "NONE",
   "schema": "alpha-experiment-v1",
@@ -46,7 +46,7 @@
       "ml_forward": {
         "path": "outputs/research/ml_forward.json",
         "records": 6,
-        "sha256": "1e27351bc300d43c9b09e256c6812f75ba1b78bbd9f90d07f9b26cac28778df2"
+        "sha256": "33404fe278802e264db4247be325b98fd13b5eebe53455da2c882c4eab2c285a"
       },
       "ml_models": {
         "path": "outputs/research/ml_research.json",
@@ -60,5 +60,5 @@
       }
     }
   },
-  "total_unique": 335
+  "total_unique": 341
 }

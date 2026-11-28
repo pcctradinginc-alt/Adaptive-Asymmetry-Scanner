@@ -1,4 +1,4 @@
-# Options-Feature-Diagnose – 2026-11-21
+# Options-Feature-Diagnose – 2026-11-28
 
 Research- und Observability-Bericht; **keine Modelländerung, keine Alpha-Bestätigung**.
 
@@ -6,57 +6,57 @@ Diagnose: **READ_PATH_CONSISTENT__COHORT_AND_STAGE_COMPOSITION_TO_REVIEW**
 
 | Merkmal | 5-T-Labels | 5-T-Abdeckung | 20-T-Labels | 20-T-Abdeckung |
 |---|---:|---:|---:|---:|
-| impact | 507/1487 | 0.341 | 445/492 | 0.9045 |
-| surprise | 507/1487 | 0.341 | 445/492 | 0.9045 |
-| options_skew_ratio | 509/1487 | 0.3423 | 445/492 | 0.9045 |
-| options_skew_25d | 504/1487 | 0.3389 | 443/492 | 0.9004 |
-| dealer_oi_ratio | 480/1487 | 0.3228 | 416/492 | 0.8455 |
+| impact | 523/1990 | 0.2628 | 466/954 | 0.4885 |
+| surprise | 523/1990 | 0.2628 | 466/954 | 0.4885 |
+| options_skew_ratio | 527/1990 | 0.2648 | 468/954 | 0.4906 |
+| options_skew_25d | 522/1990 | 0.2623 | 466/954 | 0.4885 |
+| dealer_oi_ratio | 495/1990 | 0.2487 | 439/954 | 0.4602 |
 
-## 5 Tage – 1487 archivverifizierte Labels
+## 5 Tage – 1990 archivverifizierte Labels
 Bestandsstatus: REPRODUCED; Reader: CONSISTENT.
 
 | Kandidatengruppe | Labels | surprise | skew_ratio | skew_25d |
 |---|---:|---:|---:|---:|
-| directional | 507 | 1.0 | 1.0 | 0.9901 |
-| research_census | 980 | 0.0 | 0.002 | 0.002 |
+| directional | 523 | 1.0 | 1.0 | 0.9904 |
+| research_census | 1467 | 0.0 | 0.0027 | 0.0027 |
 
 | Zeitraum | Labels | surprise | skew_ratio | skew_25d |
 |---|---:|---:|---:|---:|
 | before_research_census | 446 | 1.0 | 1.0 | 0.9955 |
-| from_research_census_start | 1041 | 0.0586 | 0.0605 | 0.0576 |
+| from_research_census_start | 1544 | 0.0499 | 0.0525 | 0.0505 |
 
 Quellen-Audit (pro archivverifiziertem Label):
 
 | Merkmal | Kein Feld | Null | Ungültig | Reader-Abweichung |
 |---|---:|---:|---:|---:|
-| impact | 980 | 0 | 0 | 0 |
-| surprise | 980 | 0 | 0 | 0 |
-| options_skew_ratio | 978 | 0 | 0 | 0 |
-| options_skew_25d | 978 | 5 | 0 | 0 |
-| dealer_oi_ratio | 978 | 29 | 0 | 0 |
+| impact | 1467 | 0 | 0 | 0 |
+| surprise | 1467 | 0 | 0 | 0 |
+| options_skew_ratio | 1463 | 0 | 0 | 0 |
+| options_skew_25d | 1463 | 5 | 0 | 0 |
+| dealer_oi_ratio | 1463 | 32 | 0 | 0 |
 
-## 20 Tage – 492 archivverifizierte Labels
+## 20 Tage – 954 archivverifizierte Labels
 Bestandsstatus: REPRODUCED; Reader: CONSISTENT.
 
 | Kandidatengruppe | Labels | surprise | skew_ratio | skew_25d |
 |---|---:|---:|---:|---:|
-| directional | 445 | 1.0 | 1.0 | 0.9955 |
-| research_census | 47 | 0.0 | 0.0 | 0.0 |
+| directional | 466 | 1.0 | 1.0 | 0.9957 |
+| research_census | 488 | 0.0 | 0.0041 | 0.0041 |
 
 | Zeitraum | Labels | surprise | skew_ratio | skew_25d |
 |---|---:|---:|---:|---:|
 | before_research_census | 443 | 1.0 | 1.0 | 0.9955 |
-| from_research_census_start | 49 | 0.0408 | 0.0408 | 0.0408 |
+| from_research_census_start | 511 | 0.045 | 0.0489 | 0.0489 |
 
 Quellen-Audit (pro archivverifiziertem Label):
 
 | Merkmal | Kein Feld | Null | Ungültig | Reader-Abweichung |
 |---|---:|---:|---:|---:|
-| impact | 47 | 0 | 0 | 0 |
-| surprise | 47 | 0 | 0 | 0 |
-| options_skew_ratio | 47 | 0 | 0 | 0 |
-| options_skew_25d | 47 | 2 | 0 | 0 |
-| dealer_oi_ratio | 47 | 29 | 0 | 0 |
+| impact | 488 | 0 | 0 | 0 |
+| surprise | 488 | 0 | 0 | 0 |
+| options_skew_ratio | 486 | 0 | 0 | 0 |
+| options_skew_25d | 486 | 2 | 0 | 0 |
+| dealer_oi_ratio | 486 | 29 | 0 | 0 |
 
 ## Interpretation
 

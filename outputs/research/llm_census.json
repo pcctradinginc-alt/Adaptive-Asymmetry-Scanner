@@ -1,8 +1,8 @@
 {
  "policy": "uniform-without-replacement-v1",
- "as_of": "2026-11-21",
- "analyzed_rows": 0,
- "days": 0,
+ "as_of": "2026-11-28",
+ "analyzed_rows": 5,
+ "days": 1,
  "production_influence": "NONE",
  "horizons": {
   "20d": {
@@ -11,7 +11,8 @@
    "ic_census_impact": null,
    "ic_census_mismatch": null,
    "ic_census_mismatch_dir_48h": null,
-   "ic_census_mismatch_dir_news": null
+   "ic_census_mismatch_dir_news": null,
+   "by_red_team": {}
   },
   "45d": {
    "n": 0,
@@ -19,7 +20,8 @@
    "ic_census_impact": null,
    "ic_census_mismatch": null,
    "ic_census_mismatch_dir_48h": null,
-   "ic_census_mismatch_dir_news": null
+   "ic_census_mismatch_dir_news": null,
+   "by_red_team": {}
   }
  },
  "note": "Zufallsstichprobe der Hard-Filter-Population (π je Zeile protokolliert); Rangkorrelation mit der richtungsbereinigten Underlying-Rendite; beschreibend, keine Bestätigung."

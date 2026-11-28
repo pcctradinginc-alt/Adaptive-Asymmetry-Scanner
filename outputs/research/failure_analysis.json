@@ -1,76 +1,76 @@
 {
   "last_n": 100,
-  "n_cases": 194,
-  "n_losses_total": 138,
-  "n_wins_total": 53,
+  "n_cases": 294,
+  "n_losses_total": 207,
+  "n_wins_total": 84,
   "reliable": {
-    "n": 38,
-    "mean_outcome": -0.6604815789473683,
+    "n": 71,
+    "mean_outcome": -0.632350704225352,
     "primary": {
       "underlying_unknown": {
-        "n": 31,
-        "share": 0.8157894736842105,
-        "mean_outcome": -0.7176870967741935
+        "n": 64,
+        "share": 0.9014084507042254,
+        "mean_outcome": -0.6569828125
       },
       "structure_decay": {
         "n": 3,
-        "share": 0.07894736842105263,
+        "share": 0.04225352112676056,
         "mean_outcome": -0.32226666666666665
       },
       "signal_wrong": {
         "n": 2,
-        "share": 0.05263157894736842,
+        "share": 0.028169014084507043,
         "mean_outcome": -0.52995
       },
       "timing_too_early": {
         "n": 2,
-        "share": 0.05263157894736842,
+        "share": 0.028169014084507043,
         "mean_outcome": -0.41165
       }
     },
     "labels": {
       "underlying_unknown": {
-        "n": 31,
-        "share": 0.8157894736842105
+        "n": 64,
+        "share": 0.9014084507042254
       },
       "regime_changed": {
-        "n": 21,
-        "share": 0.5526315789473685
+        "n": 48,
+        "share": 0.676056338028169
       },
       "entry_cost_high": {
-        "n": 10,
-        "share": 0.2631578947368421
+        "n": 16,
+        "share": 0.22535211267605634
       },
       "structure_decay": {
         "n": 3,
-        "share": 0.07894736842105263
+        "share": 0.04225352112676056
       },
       "low_data_confidence": {
         "n": 2,
-        "share": 0.05263157894736842
+        "share": 0.028169014084507043
       },
       "signal_wrong": {
         "n": 2,
-        "share": 0.05263157894736842
+        "share": 0.028169014084507043
       },
       "timing_too_early": {
         "n": 2,
-        "share": 0.05263157894736842
+        "share": 0.028169014084507043
       },
       "weak_adverse_move": {
         "n": 2,
-        "share": 0.05263157894736842
+        "share": 0.028169014084507043
       }
     }
   },
   "unreliable": {
     "n": 100,
-    "mean_outcome": -0.5515499999999999,
+    "mean_outcome": -0.329841,
     "primary": {
       "unreliable_outcome": {
         "n": 100,
         "share": 1.0,
-        "mean_outcome": -0.5515499999999999
+        "mean_outcome": -0.329841
       }
     },
     "labels": {
@@ -82,68 +82,68 @@
   },
   "winner_vs_loser": {
     "impact": {
-      "mean_winners": 4.555555555555555,
-      "mean_losers": 4.342105263157895,
-      "n_winners": 9,
-      "n_losers": 38,
-      "diff": 0.21345029239766067,
-      "effect_size": 0.3765003962741211
+      "mean_winners": 4.533333333333333,
+      "mean_losers": 4.408450704225352,
+      "n_winners": 15,
+      "n_losers": 71,
+      "diff": 0.1248826291079812,
+      "effect_size": 0.222543923335147
     },
     "surprise": {
       "mean_winners": 3.3333333333333335,
-      "mean_losers": 3.1315789473684212,
-      "n_winners": 9,
-      "n_losers": 38,
-      "diff": 0.20175438596491224,
-      "effect_size": 0.47060639650112956
+      "mean_losers": 3.1267605633802815,
+      "n_winners": 15,
+      "n_losers": 71,
+      "diff": 0.20657276995305196,
+      "effect_size": 0.48315132900142654
     },
     "mismatch": {
-      "mean_winners": 2.106666666666667,
-      "mean_losers": 2.196710526315789,
-      "n_winners": 9,
-      "n_losers": 38,
-      "diff": -0.0900438596491222,
-      "effect_size": -0.0710804953364209
+      "mean_winners": 2.2522,
+      "mean_losers": 2.272211267605633,
+      "n_winners": 15,
+      "n_losers": 71,
+      "diff": -0.020011267605632987,
+      "effect_size": -0.015558820146642133
     },
     "z_score": {
-      "mean_winners": 0.489888888888889,
-      "mean_losers": 0.4290789473684211,
-      "n_winners": 9,
-      "n_losers": 38,
-      "diff": 0.06080994152046787,
-      "effect_size": 0.22491305822947236
+      "mean_winners": 0.4562666666666667,
+      "mean_losers": 0.42726760563380295,
+      "n_winners": 15,
+      "n_losers": 71,
+      "diff": 0.02899906103286376,
+      "effect_size": 0.1105616127284842
     },
     "sigma_30d": {
-      "mean_winners": 0.02153333333333333,
-      "mean_losers": 0.0313921052631579,
-      "n_winners": 9,
-      "n_losers": 38,
-      "diff": -0.00985877192982457,
-      "effect_size": -0.8902717734280722
+      "mean_winners": 0.019873333333333337,
+      "mean_losers": 0.02941126760563381,
+      "n_winners": 15,
+      "n_losers": 71,
+      "diff": -0.009537934272300472,
+      "effect_size": -0.9639336255599474
     },
     "price_move_48h": {
-      "mean_winners": 0.010500000000000002,
-      "mean_losers": 0.013955263157894734,
-      "n_winners": 9,
-      "n_losers": 38,
-      "diff": -0.003455263157894732,
-      "effect_size": -0.3321529544296396
+      "mean_winners": 0.008840000000000002,
+      "mean_losers": 0.012764788732394361,
+      "n_winners": 15,
+      "n_losers": 71,
+      "diff": -0.003924788732394359,
+      "effect_size": -0.4336665721132141
     },
     "eps_drift": {
       "mean_winners": 0.0,
-      "mean_losers": 0.0010157894736842106,
-      "n_winners": 9,
-      "n_losers": 38,
-      "diff": -0.0010157894736842106,
-      "effect_size": -0.18236241945474121
+      "mean_losers": 0.000543661971830986,
+      "n_winners": 15,
+      "n_losers": 71,
+      "diff": -0.000543661971830986,
+      "effect_size": -0.13138041811552417
     },
     "quick_mc_hit_rate": {
-      "mean_winners": 0.5349555555555556,
-      "mean_losers": 0.5902210526315791,
-      "n_winners": 9,
-      "n_losers": 38,
-      "diff": -0.05526549707602346,
-      "effect_size": -0.8179573941587934
+      "mean_winners": 0.5499066666666668,
+      "mean_losers": 0.5862028169014085,
+      "n_winners": 15,
+      "n_losers": 71,
+      "diff": -0.03629615023474175,
+      "effect_size": -0.5647633014430844
     }
   },
   "note": "Kleine Stichprobe: Anteile sind deskriptiv, keine Signifikanzaussage.",

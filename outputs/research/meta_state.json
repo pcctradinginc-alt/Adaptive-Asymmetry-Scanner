@@ -1,11 +1,11 @@
 {
  "meta_active": false,
- "system_state_version": 143,
+ "system_state_version": 163,
  "active_ensemble": "static_equal",
  "meta_version": "meta-v1",
  "reasons": [
-  "Meta-Learning nicht promoted (NEED_MORE_DATA) \u2013 Referenz aktiv",
-  "SystemState Safe Mode: MODEL: EXCESSIVE MODEL DISAGREEMENT; MODEL: PERFORMANCE BREAKDOWN: Forward-Expectancy t=-7.70"
+  "Meta-Learning nicht promoted (REJECT) \u2013 Referenz aktiv",
+  "SystemState Safe Mode: MODEL: PERFORMANCE BREAKDOWN: Forward-Expectancy t=-4.81; DRIFT: FEATURE DRIFT SEVERE: ['vix', 'vix_chg_21', 'tnx']"
  ],
- "updated": "2026-11-21T16:26:27+00:00"
+ "updated": "2026-11-28T17:10:17+00:00"
 }

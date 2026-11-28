@@ -1,26 +1,26 @@
 {
- "generated": "2026-11-21T16:22:21+00:00",
- "as_of": "2026-11-21",
+ "generated": "2026-11-28T17:06:36+00:00",
+ "as_of": "2026-11-28",
  "protocol": "error-research-v3",
  "protocol_sha256": "b2a493966867763406a01525bc8c91d36544b34bf9d9dc6e792173e2e3f56823",
  "seen_until": "2026-11-06",
  "window_method": "alternierende Haltefenster mit Purging (v2)",
- "code_sha": "f8b35afbdb2c",
+ "code_sha": "3eb4423e9556",
  "forecast_provenance": {
-  "TOO_FEW_MODELS": 480,
-  "VERIFIED": 10170
+  "TOO_FEW_MODELS": 504,
+  "VERIFIED": 10523
  },
  "horizons": {
   "5": {
-   "verified_errors": 9471,
-   "dates": 31,
-   "mean_abs_error": 0.3417,
+   "verified_errors": 10164,
+   "dates": 36,
+   "mean_abs_error": 0.3404,
    "ensemble_ic": {
-    "n_periods": 3,
-    "mean": -0.0352,
-    "t": -0.315,
-    "p_one_sided": 0.6085485716097964,
-    "p_two_sided": 0.7829028567804073
+    "n_periods": 4,
+    "mean": -0.09258,
+    "t": -0.947,
+    "p_one_sided": 0.7932595131974447,
+    "p_two_sided": 0.4134809736051105
    },
    "ensemble_ic_blocks": [
     {
@@ -61,32 +61,72 @@
       "2026-10-29",
       "2026-10-30"
      ]
+    },
+    {
+     "start": "2026-11-09",
+     "end": "2026-11-15",
+     "n_dates": 5,
+     "n_purged": 0,
+     "mean_ic": -0.264698,
+     "dates": [
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13"
+     ]
     }
    ],
    "patterns": {
     "status": "DATA_GAP",
-    "windows": 3,
-    "reason": "3 unabhängige Haltefenster: Entdeckungsanteil 0.6 ergibt 2 < 3 – Muster erst prüfbar, wenn mehr Fenster fertig sind"
+    "windows": 4,
+    "reason": "4 unabhängige Haltefenster: Entdeckungsanteil 0.6 ergibt 2 < 3 – Muster erst prüfbar, wenn mehr Fenster fertig sind"
    },
    "candidates": [],
    "unexplained_segments": []
   },
   "20": {
-   "verified_errors": 5618,
-   "dates": 16,
-   "mean_abs_error": 0.3897,
+   "verified_errors": 7342,
+   "dates": 21,
+   "mean_abs_error": 0.3816,
    "ensemble_ic": {
-    "n_periods": 0,
-    "mean": null,
+    "n_periods": 1,
+    "mean": -0.33939,
     "t": null,
     "p_one_sided": null,
     "p_two_sided": null
    },
-   "ensemble_ic_blocks": [],
+   "ensemble_ic_blocks": [
+    {
+     "start": "2026-09-28",
+     "end": "2026-10-25",
+     "n_dates": 16,
+     "n_purged": 0,
+     "mean_ic": -0.339386,
+     "dates": [
+      "2026-09-29",
+      "2026-09-30",
+      "2026-10-01",
+      "2026-10-02",
+      "2026-10-06",
+      "2026-10-07",
+      "2026-10-08",
+      "2026-10-09",
+      "2026-10-14",
+      "2026-10-15",
+      "2026-10-16",
+      "2026-10-19",
+      "2026-10-20",
+      "2026-10-21",
+      "2026-10-22",
+      "2026-10-23"
+     ]
+    }
+   ],
    "patterns": {
     "status": "DATA_GAP",
-    "windows": 0,
-    "reason": "0 unabhängige Haltefenster: Entdeckungsanteil 0.6 ergibt 0 < 3 – Muster erst prüfbar, wenn mehr Fenster fertig sind"
+    "windows": 1,
+    "reason": "1 unabhängige Haltefenster: Entdeckungsanteil 0.6 ergibt 1 < 3 – Muster erst prüfbar, wenn mehr Fenster fertig sind"
    },
    "candidates": [],
    "unexplained_segments": []
@@ -193,17 +233,17 @@
    },
    "audits": [],
    "status": "PENDING_FORWARD",
-   "reason": "0 unabhängige Forward-Fenster fertig; nächste Prüfung 1/1 bei 4 Fenstern",
+   "reason": "1 unabhängige Forward-Fenster fertig; nächste Prüfung 1/1 bei 4 Fenstern",
    "forward": {
     "start_after": "2026-11-07",
-    "complete_periods": 0,
+    "complete_periods": 1,
     "looks": []
    },
    "option_check": {
     "status": "NOT_REACHED",
     "reason": "Aktienhypothese (noch) nicht erfolgreich"
    },
-   "next_decision": "0 unabhängige Forward-Fenster fertig; nächste Prüfung 1/1 bei 4 Fenstern"
+   "next_decision": "1 unabhängige Forward-Fenster fertig; nächste Prüfung 1/1 bei 4 Fenstern"
   }
  ],
  "data_gaps": [
@@ -211,7 +251,7 @@
    "gap_id": "error:periods:5d",
    "kind": "independent_periods",
    "horizon": 5,
-   "finding": "3 unabhängige Haltefenster: Entdeckungsanteil 0.6 ergibt 2 < 3 – Muster erst prüfbar, wenn mehr Fenster fertig sind",
+   "finding": "4 unabhängige Haltefenster: Entdeckungsanteil 0.6 ergibt 2 < 3 – Muster erst prüfbar, wenn mehr Fenster fertig sind",
    "severity": 1.0,
    "dimensions": [],
    "sources": [],
@@ -221,7 +261,7 @@
    "gap_id": "error:periods:20d",
    "kind": "independent_periods",
    "horizon": 20,
-   "finding": "0 unabhängige Haltefenster: Entdeckungsanteil 0.6 ergibt 0 < 3 – Muster erst prüfbar, wenn mehr Fenster fertig sind",
+   "finding": "1 unabhängige Haltefenster: Entdeckungsanteil 0.6 ergibt 1 < 3 – Muster erst prüfbar, wenn mehr Fenster fertig sind",
    "severity": 1.0,
    "dimensions": [],
    "sources": [],
@@ -269,7 +309,7 @@
   "problems": []
  },
  "summary": {
-  "verified_forecast_rows": 10170,
+  "verified_forecast_rows": 10523,
   "patterns_recurring": 0,
   "patterns_explained_by_known_factor": 0,
   "registered_total": 1,

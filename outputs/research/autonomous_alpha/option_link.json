@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-25",
+  "as_of": "2026-11-28",
   "decisions_by_class": {
     "ABSTAIN": 114,
     "TRADE": 94
@@ -18,7 +18,7 @@
     "n_real_trades": 5,
     "note": "The trade outcomes are scanner paper trades valued from archived bid/ask quotes, without broker fills: they are never EXECUTED evidence. EXECUTED needs a documented broker execution AND an ex-ante alpha_signal_id (neither exists today; trading path unchanged)."
   },
-  "generated_at": "2026-11-25T20:27:48+00:00",
+  "generated_at": "2026-11-28T17:10:34+00:00",
   "hypotheses": {
     "AUTO-9F3C98A8BD0B": {
       "by_structure": {
@@ -68,15 +68,15 @@
         }
       },
       "comparison_group": "TREATMENT",
-      "distinct_signal_dates": 2,
+      "distinct_signal_dates": 3,
       "excluded_by_correction": 0,
       "hypothesis_source": "autonomous_factor",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 12,
+      "pending_decision": 6,
+      "signals": 18,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 6
+        "NO_ALLOWED_STRUCTURE": 9
       },
       "versions": [
         "9f3c98a8bd0bd050d1617c7bfe703c3a6d2bfda880fd99202963e7024736978f"
@@ -124,15 +124,15 @@
         }
       },
       "comparison_group": "TREATMENT",
-      "distinct_signal_dates": 2,
+      "distinct_signal_dates": 3,
       "excluded_by_correction": 0,
       "hypothesis_source": "autonomous_factor",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 12,
+      "pending_decision": 6,
+      "signals": 18,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 6
+        "NO_ALLOWED_STRUCTURE": 9
       },
       "versions": [
         "f34e5c6bbf7d947e7f6961ab1b39904d5d1b04e686e16f739f337e54d60898fd"
@@ -186,12 +186,12 @@
         }
       },
       "comparison_group": "CONTROL",
-      "distinct_signal_dates": 4,
+      "distinct_signal_dates": 5,
       "excluded_by_correction": 0,
       "hypothesis_source": "control",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 20,
+      "pending_decision": 10,
+      "signals": 25,
       "status": "NEED_MORE_DATA",
       "untradable": {},
       "versions": [
@@ -239,15 +239,15 @@
         }
       },
       "comparison_group": "TREATMENT",
-      "distinct_signal_dates": 4,
+      "distinct_signal_dates": 5,
       "excluded_by_correction": 0,
       "hypothesis_source": "ml_registry",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 24,
+      "pending_decision": 6,
+      "signals": 30,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 12
+        "NO_ALLOWED_STRUCTURE": 15
       },
       "versions": [
         "8de25a33fe281eb9"
@@ -298,15 +298,15 @@
         }
       },
       "comparison_group": "TREATMENT",
-      "distinct_signal_dates": 4,
+      "distinct_signal_dates": 5,
       "excluded_by_correction": 0,
       "hypothesis_source": "ml_registry",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 24,
+      "pending_decision": 6,
+      "signals": 30,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 12
+        "NO_ALLOWED_STRUCTURE": 15
       },
       "versions": [
         "7422b09c3c93c911"
@@ -354,15 +354,15 @@
         }
       },
       "comparison_group": "TREATMENT",
-      "distinct_signal_dates": 4,
+      "distinct_signal_dates": 5,
       "excluded_by_correction": 0,
       "hypothesis_source": "ml_registry",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 24,
+      "pending_decision": 6,
+      "signals": 30,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 12
+        "NO_ALLOWED_STRUCTURE": 15
       },
       "versions": [
         "dbbebe4ad1475752"
@@ -410,15 +410,15 @@
         }
       },
       "comparison_group": "TREATMENT",
-      "distinct_signal_dates": 4,
+      "distinct_signal_dates": 5,
       "excluded_by_correction": 0,
       "hypothesis_source": "ml_registry",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 24,
+      "pending_decision": 6,
+      "signals": 30,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 12
+        "NO_ALLOWED_STRUCTURE": 15
       },
       "versions": [
         "bc68f4e5430f286f"
@@ -466,15 +466,15 @@
         }
       },
       "comparison_group": "TREATMENT",
-      "distinct_signal_dates": 4,
+      "distinct_signal_dates": 5,
       "excluded_by_correction": 0,
       "hypothesis_source": "ml_registry",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 24,
+      "pending_decision": 6,
+      "signals": 30,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 12
+        "NO_ALLOWED_STRUCTURE": 15
       },
       "versions": [
         "1d342821148821bd"
@@ -521,15 +521,15 @@
         }
       },
       "comparison_group": "REFERENCE",
-      "distinct_signal_dates": 4,
+      "distinct_signal_dates": 5,
       "excluded_by_correction": 0,
       "hypothesis_source": "ml_registry",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 24,
+      "pending_decision": 6,
+      "signals": 30,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 12
+        "NO_ALLOWED_STRUCTURE": 15
       },
       "versions": [
         "60f816ac9441b233"
@@ -557,8 +557,8 @@
       },
       "signals": {
         "conflicting_duplicates": 0,
-        "rows": 188,
-        "unique": 188
+        "rows": 241,
+        "unique": 241
       }
     },
     "status": "OK"
@@ -568,7 +568,7 @@
   "llm_calls": 0,
   "n_decisions": 208,
   "n_outcomes": 0,
-  "n_signals": 188,
+  "n_signals": 241,
   "order_placed": false,
   "outcomes_by_evidence_class": {
     "EXECUTED": 0,
@@ -595,7 +595,11 @@
   "rule_version": "alpha-option-rule-v1",
   "schema": "alpha-option-link-coverage-v1",
   "source_stats": {
-    "status": "SKIPPED_CAPTURE_LIGHTWEIGHT"
+    "auto_late_or_future": 4,
+    "fd3_source_status_missing": 1,
+    "ml_broken_lines": 0,
+    "ml_late_not_registered": 24,
+    "ml_pre_link_rows": 48
   },
   "status": "NEED_MORE_DATA"
 }
