@@ -206,7 +206,7 @@ def send(root: Path = Path("."), *, now: datetime | None = None) -> dict:
         raise ValueError("missing configured Gmail sender, app password or recipient")
     msg = EmailMessage()
     msg["From"], msg["To"] = sender, recipient
-    msg["Subject"] = f"GitHub Paper-Trading – Wochenbericht {week}"
+    msg["Subject"] = f"Adaptive Asymmetry Scanner Wochenbericht – {(now or datetime.now(timezone.utc)):%d.%m.%Y}"
     msg["Message-ID"] = f"<github-paper-account-{week}@weekly.local>"
     msg.set_content(body)
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as smtp:
