@@ -1,17 +1,10 @@
 {
-  "run_id": "20261122T225029Z-b3f78d8f",
-  "now": "2026-11-22T22:50:29+00:00",
+  "run_id": "20261129T232132Z-18592dce",
+  "now": "2026-11-29T23:21:32+00:00",
   "sources": {
     "imf_fsi": {
       "status": "PASS",
-      "counts": {
-        "new": 12,
-        "duplicate": 337,
-        "revision": 0
-      },
-      "pit_errors": 0,
-      "archive_error": "",
-      "dq_issues": []
+      "skipped": "min_refetch_days"
     },
     "imf_weo": {
       "status": "PASS",
@@ -19,14 +12,7 @@
     },
     "imf_mfs": {
       "status": "PASS",
-      "counts": {
-        "new": 0,
-        "duplicate": 320,
-        "revision": 0
-      },
-      "pit_errors": 0,
-      "archive_error": "",
-      "dq_issues": []
+      "skipped": "min_refetch_days"
     },
     "imf_gdd": {
       "status": "PASS",
