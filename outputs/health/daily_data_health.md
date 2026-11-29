@@ -1,4 +1,4 @@
-# Daily Data Health Report – 2026-11-28
+# Daily Data Health Report – 2026-11-29
 
 **Safe Mode (Daten): aus** – gewichtete Data Quality 0.976
 
