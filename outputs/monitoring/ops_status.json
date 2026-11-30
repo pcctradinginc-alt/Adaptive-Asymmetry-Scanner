@@ -1,20 +1,20 @@
 {
  "schema": "ops-report-v1",
- "as_of": "2026-11-27",
- "generated": "2026-11-27T17:05:38+00:00",
+ "as_of": "2026-11-30",
+ "generated": "2026-11-30T16:24:21+00:00",
  "read_only": true,
  "status": {
   "schema": "ops-status-v1",
-  "generated": "2026-11-27T17:05:38+00:00",
-  "as_of": "2026-11-27",
+  "generated": "2026-11-30T16:24:21+00:00",
+  "as_of": "2026-11-30",
   "read_only": true,
   "run": {
    "workflows": {
     "external_data": {
      "state": "OK",
-     "conclusion": "success",
-     "last_run": "2026-11-27T16:42:17Z",
-     "delay_hours": 10.4
+     "conclusion": null,
+     "last_run": null,
+     "delay_hours": null
     },
     "source_health": {
      "state": "RECOVERY_TRIGGERED",
@@ -23,30 +23,30 @@
      "delay_hours": null
     },
     "scanner": {
-     "state": "MISSED",
+     "state": "PENDING",
      "conclusion": null,
      "last_run": null,
      "delay_hours": null
     },
     "feedback": {
-     "state": "OK",
-     "conclusion": "success",
-     "last_run": "2026-11-27T02:18:59Z",
-     "delay_hours": -13.2
+     "state": "PENDING",
+     "conclusion": null,
+     "last_run": null,
+     "delay_hours": null
     }
    },
-   "report_date": "2026-11-27",
+   "report_date": "2026-11-30",
    "report_is_today": true,
    "scanner": {
     "universe": 518,
     "analyzed": 1,
-    "champion_candidates": 0,
-    "contracts_designed": null,
+    "champion_candidates": 1,
+    "contracts_designed": 1,
     "trades": 0,
-    "stop_reason": "Alle Signale bearish (Bearish-Trades deaktiviert).",
+    "stop_reason": "Alle Options-Kontrakte scheitern am ROI-Gate.",
     "session": "regular",
-    "direction_conflicts": 0,
-    "direction_conflict_share": 0.0
+    "direction_conflicts": 1,
+    "direction_conflict_share": 1.0
    },
    "definitions": {
     "champion_candidates": "stats.final_mc (Final-MC bestanden)",
@@ -101,34 +101,6 @@
       "excluded_no_contract": 0
      },
      "exit_closed": {
-      "denominator": 0,
-      "by_status": {},
-      "excluded_no_contract": 0,
-      "observed": 0,
-      "coverage": null
-     },
-     "complete": {
-      "denominator": 0,
-      "evaluable": 0,
-      "coverage": null,
-      "by_status": {},
-      "by_tier": {},
-      "reasons": {}
-     }
-    },
-    "30d": {
-     "entry": {
-      "denominator": 0,
-      "observed": 0,
-      "ok": 0,
-      "suspect": 0,
-      "unusable": 0,
-      "missing": 0,
-      "coverage": null,
-      "by_status": {},
-      "excluded_no_contract": 0
-     },
-     "exit_closed": {
       "denominator": 1,
       "by_status": {
        "EXIT_OBSERVED_ARCHIVED": 1
@@ -145,7 +117,42 @@
        "OK": 1
       },
       "by_tier": {
-       "OBSERVED": 1
+       "REALIZED_RTH_REPRODUCIBLE": 1
+      },
+      "reasons": {}
+     }
+    },
+    "30d": {
+     "entry": {
+      "denominator": 0,
+      "observed": 0,
+      "ok": 0,
+      "suspect": 0,
+      "unusable": 0,
+      "missing": 0,
+      "coverage": null,
+      "by_status": {},
+      "excluded_no_contract": 0
+     },
+     "exit_closed": {
+      "denominator": 2,
+      "by_status": {
+       "EXIT_OBSERVED_ARCHIVED": 2
+      },
+      "excluded_no_contract": 0,
+      "observed": 2,
+      "coverage": 1.0
+     },
+     "complete": {
+      "denominator": 2,
+      "evaluable": 2,
+      "coverage": 1.0,
+      "by_status": {
+       "OK": 2
+      },
+      "by_tier": {
+       "OBSERVED": 1,
+       "REALIZED_RTH_REPRODUCIBLE": 1
       },
       "reasons": {}
      }
@@ -160,81 +167,79 @@
     "excluded": "NO_CONTRACT (Kontrakt unbekannt) zählt in keinen Entry-/Exit-Nenner, wird separat ausgewiesen"
    },
    "exit_active": {
-    "denominator": 2,
-    "by_status": {
-     "EXIT_MARK_TODAY": 2
-    },
-    "mark_today": 2,
-    "coverage": 1.0,
-    "oldest_mark_age_days": 0.0,
+    "denominator": 0,
+    "by_status": {},
+    "mark_today": 0,
+    "coverage": null,
+    "oldest_mark_age_days": null,
     "trading_day": true
    },
    "entry_by_provider_30d": {},
    "entry_by_strategy_30d": {},
    "candidate_marks": {
     "real_opt_ret_5d": {
-     "due": 1290,
-     "marked": 1289,
-     "pending": 0,
+     "due": 1329,
+     "marked": 1327,
+     "pending": 1,
      "late_marks": 50,
      "unavailable": 1,
-     "oldest_pending_days": null
+     "oldest_pending_days": 2
     },
     "real_opt_ret_20d": {
-     "due": 894,
-     "marked": 890,
+     "due": 974,
+     "marked": 970,
      "pending": 1,
      "late_marks": 50,
      "unavailable": 3,
-     "oldest_pending_days": 1
+     "oldest_pending_days": 4
     },
     "real_opt_ret_45d": {
-     "due": 273,
-     "marked": 271,
-     "pending": 2,
-     "late_marks": 50,
-     "unavailable": 0,
-     "oldest_pending_days": 13
-    },
-    "real_opt_ret_60d": {
-     "due": 18,
-     "marked": 0,
-     "pending": 18,
-     "late_marks": 0,
-     "unavailable": 0,
-     "oldest_pending_days": 0
-    },
-    "real_strat_ret_5d": {
-     "due": 1290,
-     "marked": 1289,
-     "pending": 0,
+     "due": 393,
+     "marked": 389,
+     "pending": 3,
      "late_marks": 50,
      "unavailable": 1,
-     "oldest_pending_days": null
+     "oldest_pending_days": 7
+    },
+    "real_opt_ret_60d": {
+     "due": 73,
+     "marked": 0,
+     "pending": 73,
+     "late_marks": 0,
+     "unavailable": 0,
+     "oldest_pending_days": 3
+    },
+    "real_strat_ret_5d": {
+     "due": 1329,
+     "marked": 1327,
+     "pending": 1,
+     "late_marks": 50,
+     "unavailable": 1,
+     "oldest_pending_days": 2
     },
     "real_strat_ret_20d": {
-     "due": 894,
-     "marked": 890,
+     "due": 974,
+     "marked": 970,
      "pending": 1,
      "late_marks": 50,
      "unavailable": 3,
-     "oldest_pending_days": 1
+     "oldest_pending_days": 4
     },
     "real_strat_ret_45d": {
-     "due": 273,
-     "marked": 270,
-     "pending": 3,
+     "due": 393,
+     "marked": 388,
+     "pending": 4,
      "late_marks": 50,
-     "unavailable": 0,
-     "oldest_pending_days": 13
+     "unavailable": 1,
+     "oldest_pending_days": 8
     },
     "real_strat_ret_60d": {
-     "due": 18,
+     "due": 73,
      "marked": 0,
-     "pending": 18,
+     "pending": 73,
      "late_marks": 0,
      "unavailable": 0,
-     "oldest_pending_days": 0
+     "oldest_pending_days": 3
     }
    }
   },
@@ -244,10 +249,10 @@
      "SIGNAL": 0,
      "CONTRACT_SELECTED": 0,
      "ENTRY_OBSERVED": 0,
-     "EXIT_PENDING": 2,
+     "EXIT_PENDING": 0,
      "OUTCOME_FINAL": 110,
      "LEARNING_ELIGIBLE": 3,
-     "LEARNED": 5
+     "LEARNED": 6
     },
     "issues": {
      "ENTRY_NOT_CAPTURED_BEFORE_ARCHIVE": 117,
@@ -263,7 +268,7 @@
      "note": "Altbestand vor Quote-Archiv/Consume-once (2026-10-10); nie lernbar bzw. ohne Schlüssel gelernt – keine Exactly-once-Verletzung"
     },
     "exactly_once": {
-     "learned_keys": 134,
+     "learned_keys": 149,
      "duplicate_closed_trades": 0,
      "duplicate_learnable_trades": 0,
      "learned_not_eligible": 0,
@@ -274,12 +279,12 @@
     }
    },
    "candidates": {
-    "SIGNAL": 1057,
-    "CONTRACT_SELECTED": 691,
-    "ENTRY_OBSERVED": 691,
-    "OUTCOME_FINAL": 688,
+    "SIGNAL": 1058,
+    "CONTRACT_SELECTED": 692,
+    "ENTRY_OBSERVED": 692,
+    "OUTCOME_FINAL": 689,
     "LATE_MARK": 0,
-    "PRICE_BASIS_CHANGED": 35,
+    "PRICE_BASIS_CHANGED": 37,
     "MARK_UNAVAILABLE": 1,
     "EXCLUDED_BUDGET_RANDOM_EXCLUSION": 366,
     "EXIT_PENDING": 2
@@ -294,20 +299,20 @@
   "forward": {
    "champion": {
     "observed": {
-     "n": 8,
-     "n_independent_days": 7,
-     "sum_net": -2.372801,
-     "mean_net": -0.2966,
-     "median_net": -0.393044,
-     "hit_rate": 0.125,
+     "n": 9,
+     "n_independent_days": 8,
+     "sum_net": -2.458634,
+     "mean_net": -0.273182,
+     "median_net": -0.317385,
+     "hit_rate": 0.1111,
      "worst": -0.74429,
-     "max_drawdown_cum": -2.372801,
+     "max_drawdown_cum": -2.458634,
      "loss_distribution": {
-      "n_losses": 7,
-      "p50_loss": -0.468703,
+      "n_losses": 8,
+      "p50_loss": -0.317385,
       "share_total_loss": 0.0
      },
-     "stdev": 0.393869,
+     "stdev": 0.37507,
      "verdict": "NEED_MORE_DATA",
      "ci": null
     },
@@ -336,40 +341,40 @@
       "ci": null
      },
      "LONG_CALL": {
-      "n": 3,
-      "n_independent_days": 3,
-      "sum_net": -0.007512,
-      "mean_net": -0.002504,
-      "median_net": -0.047244,
-      "hit_rate": 0.3333,
+      "n": 4,
+      "n_independent_days": 4,
+      "sum_net": -0.093345,
+      "mean_net": -0.023336,
+      "median_net": -0.066539,
+      "hit_rate": 0.25,
       "worst": -0.468703,
-      "max_drawdown_cum": -0.515947,
+      "max_drawdown_cum": -0.60178,
       "loss_distribution": {
-       "n_losses": 2,
-       "p50_loss": -0.047244,
+       "n_losses": 3,
+       "p50_loss": -0.085833,
        "share_total_loss": 0.0
       },
-      "stdev": 0.490103,
+      "stdev": 0.402331,
       "verdict": "NEED_MORE_DATA",
       "ci": null
      }
     },
     "by_regime": {
      "unknown": {
-      "n": 8,
-      "n_independent_days": 7,
-      "sum_net": -2.372801,
-      "mean_net": -0.2966,
-      "median_net": -0.393044,
-      "hit_rate": 0.125,
+      "n": 9,
+      "n_independent_days": 8,
+      "sum_net": -2.458634,
+      "mean_net": -0.273182,
+      "median_net": -0.317385,
+      "hit_rate": 0.1111,
       "worst": -0.74429,
-      "max_drawdown_cum": -2.372801,
+      "max_drawdown_cum": -2.458634,
       "loss_distribution": {
-       "n_losses": 7,
-       "p50_loss": -0.468703,
+       "n_losses": 8,
+       "p50_loss": -0.317385,
        "share_total_loss": 0.0
       },
-      "stdev": 0.393869,
+      "stdev": 0.37507,
       "verdict": "NEED_MORE_DATA",
       "ci": null
      }
@@ -983,8 +988,8 @@
     }
    },
    "meta_label": {
-    "generated": "2026-11-27T02:21:45+00:00",
-    "as_of": "2026-11-27",
+    "generated": "2026-11-28T02:05:46+00:00",
+    "as_of": "2026-11-28",
     "spec_hash": "68d6d2eafa354139d66544c0f183964095f3fc25f1aa94508b297b5bd4432f6a",
     "n_labels": 236,
     "n_label_dates": 19,
@@ -996,7 +1001,7 @@
     "population_shift": {
      "status": "OK",
      "n_target": 241,
-     "n_other": 815,
+     "n_other": 816,
      "n_shifted": 10,
      "shifted": [
       "final_mc_hit_rate",
@@ -1013,49 +1018,49 @@
      "top": [
       {
        "feature": "ml_q10_ret_60",
-       "smd": -1.248,
+       "smd": -1.249,
        "missing_target": 0.12,
-       "missing_other": 0.052
+       "missing_other": 0.051
       },
       {
        "feature": "sigma_30d",
        "smd": 1.036,
        "missing_target": 0.0,
-       "missing_other": 0.872
+       "missing_other": 0.873
       },
       {
        "feature": "ml_exp_ret_60",
-       "smd": 0.941,
+       "smd": 0.936,
        "missing_target": 0.12,
-       "missing_other": 0.052
+       "missing_other": 0.051
       },
       {
        "feature": "ml_exp_dd_60",
-       "smd": -0.465,
+       "smd": -0.463,
        "missing_target": 0.12,
-       "missing_other": 0.052
+       "missing_other": 0.051
       },
       {
        "feature": "sentiment_score",
-       "smd": 0.388,
+       "smd": 0.39,
        "missing_target": 0.062,
        "missing_other": 0.025
       },
       {
        "feature": "ml_disagreement_sd",
-       "smd": 0.242,
+       "smd": 0.243,
        "missing_target": 0.12,
-       "missing_other": 0.052
+       "missing_other": 0.051
       },
       {
        "feature": "sentiment_drift",
-       "smd": 0.216,
+       "smd": 0.217,
        "missing_target": 0.062,
        "missing_other": 0.025
       },
       {
        "feature": "impact",
-       "smd": 0.167,
+       "smd": 0.163,
        "missing_target": 0.0,
        "missing_other": 0.0
       }
@@ -1067,17 +1072,17 @@
    },
    "scorecard": {
     "CANDIDATE_5d|ALL": {
-     "n": 1054,
-     "n_signal_days": 35,
+     "n": 1055,
+     "n_signal_days": 36,
      "n_entities": 337,
-     "mean_net": -0.000276,
+     "mean_net": -0.000355,
      "median_net": 0.0016,
-     "hit_rate": 0.5228,
-     "mean_gross": 0.001724,
+     "hit_rate": 0.5223,
+     "mean_gross": 0.001645,
      "worst": -0.2024,
      "ci": [
-      -0.008659,
-      0.004832
+      -0.008383,
+      0.00506
      ],
      "verdict": "INCONCLUSIVE"
     },
@@ -1091,8 +1096,8 @@
      "mean_gross": 0.000615,
      "worst": -0.1679,
      "ci": [
-      -0.014056,
-      0.014155
+      -0.014095,
+      0.014183
      ],
      "verdict": "INCONCLUSIVE"
     },
@@ -1108,17 +1113,17 @@
      "verdict": "NEED_MORE_DATA"
     },
     "CANDIDATE_20d|ALL": {
-     "n": 1035,
-     "n_signal_days": 26,
+     "n": 1038,
+     "n_signal_days": 27,
      "n_entities": 336,
-     "mean_net": -0.003835,
-     "median_net": 0.0095,
-     "hit_rate": 0.5459,
-     "mean_gross": -0.001835,
+     "mean_net": -0.003777,
+     "median_net": 0.0093,
+     "hit_rate": 0.5453,
+     "mean_gross": -0.001777,
      "worst": -0.3968,
      "ci": [
-      -0.020568,
-      0.00919
+      -0.020958,
+      0.009147
      ],
      "verdict": "INCONCLUSIVE"
     },
@@ -1145,35 +1150,35 @@
      "verdict": "NEED_MORE_DATA"
     },
     "CANDIDATE_45d|ALL": {
-     "n": 475,
-     "n_signal_days": 8,
-     "n_entities": 251,
-     "mean_net": -0.046197,
-     "median_net": -0.0294,
-     "hit_rate": 0.4126,
-     "mean_gross": -0.044197,
+     "n": 622,
+     "n_signal_days": 10,
+     "n_entities": 283,
+     "mean_net": -0.031293,
+     "median_net": -0.0238,
+     "hit_rate": 0.4293,
+     "mean_gross": -0.029293,
      "worst": -0.5954,
      "verdict": "NEED_MORE_DATA"
     },
     "CANDIDATE_45d|LATE_STAGE": {
-     "n": 133,
-     "n_signal_days": 8,
-     "n_entities": 92,
-     "mean_net": -0.098529,
-     "median_net": -0.0758,
-     "hit_rate": 0.3684,
-     "mean_gross": -0.096529,
+     "n": 158,
+     "n_signal_days": 10,
+     "n_entities": 106,
+     "mean_net": -0.087757,
+     "median_net": -0.0568,
+     "hit_rate": 0.3797,
+     "mean_gross": -0.085757,
      "worst": -0.5249,
      "verdict": "NEED_MORE_DATA"
     },
     "CANDIDATE_45d|CHAMPION": {
-     "n": 3,
-     "n_signal_days": 2,
-     "n_entities": 2,
-     "mean_net": -0.2926,
-     "median_net": -0.2167,
-     "hit_rate": 0.0,
-     "mean_gross": -0.2906,
+     "n": 6,
+     "n_signal_days": 4,
+     "n_entities": 5,
+     "mean_net": -0.128483,
+     "median_net": -0.09595,
+     "hit_rate": 0.5,
+     "mean_gross": -0.126483,
      "worst": -0.4472,
      "verdict": "NEED_MORE_DATA"
     },
@@ -1187,8 +1192,8 @@
      "mean_gross": -0.094927,
      "worst": -0.98239,
      "ci": [
-      -0.131083,
-      -0.064696
+      -0.131117,
+      -0.064694
      ],
      "verdict": "NEGATIVE"
     },
@@ -1202,8 +1207,8 @@
      "mean_gross": -0.097321,
      "worst": -0.8198,
      "ci": [
-      -0.136214,
-      -0.034033
+      -0.13622,
+      -0.033997
      ],
      "verdict": "NEGATIVE"
     },
@@ -1219,28 +1224,28 @@
      "verdict": "NEED_MORE_DATA"
     },
     "CANDIDATE_OPTION_20d|ALL": {
-     "n": 665,
-     "n_signal_days": 25,
+     "n": 667,
+     "n_signal_days": 26,
      "n_entities": 288,
-     "mean_net": -0.051469,
-     "median_net": -0.098517,
-     "hit_rate": 0.4271,
-     "mean_gross": -0.050192,
+     "mean_net": -0.052321,
+     "median_net": -0.101349,
+     "hit_rate": 0.4258,
+     "mean_gross": -0.051048,
      "worst": -0.935352,
      "ci": [
-      -0.153634,
-      0.015462
+      -0.127785,
+      0.02155
      ],
      "verdict": "INCONCLUSIVE"
     },
     "CANDIDATE_OPTION_20d|LATE_STAGE": {
-     "n": 154,
-     "n_signal_days": 18,
-     "n_entities": 102,
-     "mean_net": -0.181669,
-     "median_net": -0.239623,
-     "hit_rate": 0.3182,
-     "mean_gross": -0.180692,
+     "n": 155,
+     "n_signal_days": 19,
+     "n_entities": 103,
+     "mean_net": -0.183028,
+     "median_net": -0.247853,
+     "hit_rate": 0.3161,
+     "mean_gross": -0.182052,
      "worst": -0.935352,
      "verdict": "NEED_MORE_DATA"
     },
@@ -1298,8 +1303,8 @@
      "mean_gross": -0.140826,
      "worst": -0.98239,
      "ci": [
-      -0.195074,
-      -0.100126
+      -0.19512,
+      -0.100121
      ],
      "verdict": "NEGATIVE"
     },
@@ -1313,8 +1318,8 @@
      "mean_gross": -0.189352,
      "worst": -0.8198,
      "ci": [
-      -0.257756,
-      -0.11229
+      -0.257864,
+      -0.112193
      ],
      "verdict": "NEGATIVE"
     },
@@ -1330,28 +1335,28 @@
      "verdict": "NEED_MORE_DATA"
     },
     "CANDIDATE_STRATEGY_20d|ALL": {
-     "n": 665,
-     "n_signal_days": 25,
+     "n": 667,
+     "n_signal_days": 26,
      "n_entities": 288,
-     "mean_net": -0.098347,
-     "median_net": -0.146696,
-     "hit_rate": 0.3865,
-     "mean_gross": -0.096461,
+     "mean_net": -0.099376,
+     "median_net": -0.149591,
+     "hit_rate": 0.3853,
+     "mean_gross": -0.097492,
      "worst": -1.00486,
      "ci": [
-      -0.200581,
-      -0.021884
+      -0.176702,
+      -0.019704
      ],
      "verdict": "NEGATIVE"
     },
     "CANDIDATE_STRATEGY_20d|LATE_STAGE": {
-     "n": 154,
-     "n_signal_days": 18,
-     "n_entities": 102,
-     "mean_net": -0.262423,
-     "median_net": -0.34731,
-     "hit_rate": 0.2662,
-     "mean_gross": -0.260432,
+     "n": 155,
+     "n_signal_days": 19,
+     "n_entities": 103,
+     "mean_net": -0.263924,
+     "median_net": -0.347649,
+     "hit_rate": 0.2645,
+     "mean_gross": -0.261929,
      "worst": -1.001444,
      "verdict": "NEED_MORE_DATA"
     },
@@ -1420,7 +1425,7 @@
     "min_labels": 200,
     "min_dates": 20
    },
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-28",
    "versions": 0,
    "active": null,
    "hold": null,
@@ -1428,7 +1433,7 @@
    "manifest_violations": []
   },
   "promotion": {
-   "generated": "2026-11-27T02:21:46+00:00",
+   "generated": "2026-11-28T02:05:47+00:00",
    "max_automatic_influence": "ABSTENTION_ONLY",
    "kill_switch_active": false,
    "safe_mode": true,
@@ -1631,20 +1636,20 @@
    "registry_problems": [],
    "decision_ledger_duplicates": 0,
    "trade_outcome_duplicates": 0,
-   "quote_records_30d": 6901,
+   "quote_records_30d": 7548,
    "quote_duplicate_ids": 0,
    "quote_reobserved_ids": 0,
    "quote_non_observed_prices": 0,
    "closed_trade_quarantine": 7,
    "external_archive": {
-    "ok": 10730,
-    "legacy": 4800
+    "ok": 10419,
+    "legacy": 4795
    },
    "issues": []
   },
   "data_health": {
    "nasdaq100_source_check": {
-    "date": "2026-11-27",
+    "date": "2026-11-29",
     "mismatch": 0,
     "only_official": [],
     "only_production": [],
@@ -1653,12 +1658,12 @@
     "production_source": "nasdaq_official"
    },
    "source_health": {
-    "generated": "2026-11-27T16:52:11+00:00",
+    "generated": "2026-11-30T16:12:16+00:00",
     "by_status": {
-     "HEALTHY": 49,
+     "HEALTHY": 48,
      "UNVALIDATED": 13,
-     "STALE": 1,
-     "DEGRADED": 1
+     "DEGRADED": 2,
+     "STALE": 1
     },
     "inactive_by_design": {
      "disabled": 2,
@@ -1668,22 +1673,48 @@
    },
    "external_data": {
     "by_status": {
-     "PASS": 39,
+     "PASS": 38,
+     "FAIL": 1,
      "DEFERRED": 18
     }
    },
    "quote_archive_days": {
-    "2026-11-27": {
-     "n": 237,
+    "2026-11-30": {
+     "n": 1139,
      "by_context": {
-      "exit_mark": 12,
+      "alpha_link_entry": 30,
+      "trade_mark_rth": 3,
+      "candidate_mark_rth": 457,
+      "candidate_mark": 509,
+      "candidate_entry": 120,
+      "exit_mark": 20
+     },
+     "by_quality": {
+      "OK": 1097,
+      "SUSPECT": 42
+     }
+    },
+    "2026-11-28": {
+     "n": 13,
+     "by_context": {
+      "exit_mark": 13
+     },
+     "by_quality": {
+      "OK": 12,
+      "SUSPECT": 1
+     }
+    },
+    "2026-11-27": {
+     "n": 241,
+     "by_context": {
+      "exit_mark": 16,
       "candidate_mark": 103,
       "trade_mark_rth": 2,
       "candidate_entry": 120
      },
      "by_quality": {
-      "SUSPECT": 22,
-      "OK": 215
+      "SUSPECT": 24,
+      "OK": 217
      }
     },
     "2026-11-26": {
@@ -1799,61 +1830,38 @@
       "OK": 280,
       "SUSPECT": 12
      }
-    },
-    "2026-11-16": {
-     "n": 747,
-     "by_context": {
-      "candidate_mark": 558,
-      "trade_mark_rth": 2,
-      "candidate_entry": 116,
-      "exit_mark": 45,
-      "alpha_link_entry": 26
-     },
-     "by_quality": {
-      "OK": 724,
-      "SUSPECT": 23
-     }
-    },
-    "2026-11-14": {
-     "n": 10,
-     "by_context": {
-      "exit_mark": 10
-     },
-     "by_quality": {
-      "OK": 10
-     }
     }
    },
-   "quote_archive_median_14d": 241.0,
+   "quote_archive_median_14d": 243.0,
    "quote_archive_root_exists": true
   },
   "timing": {
    "current_policy": "timing-v2",
    "by_policy": {
-    "active": {
-     "timing-v2": 2
+    "active": {},
+    "exit_pending": {
+     "timing-v2": 1
     },
-    "exit_pending": {},
     "closed": {
      "timing-v1": 117,
-     "timing-v2": 1
+     "timing-v2": 2
     },
     "unusable": {},
     "counterfactual_exit_pending": {},
     "counterfactual_unusable": {}
    },
-   "v2_active_entry": {
-    "FILLED": 2
+   "v2_active_entry": {},
+   "v2_exit_pending": 1,
+   "v2_exit_pending_oldest_days": 0.0,
+   "v2_exit_pending_reasons": {
+    "EXIT_AWAITING_ADMISSIBLE_QUOTE": 1
    },
-   "v2_exit_pending": 0,
-   "v2_exit_pending_oldest_days": null,
-   "v2_exit_pending_reasons": {},
-   "v2_closed": 1,
+   "v2_closed": 2,
    "v2_unusable": 0,
    "v2_unusable_reasons": {},
    "v2_deviation_vs_decision": {
-    "n": 1,
-    "mean": 0.697,
+    "n": 2,
+    "mean": 0.30585,
     "definition": "Outcome zur zulässigen Ausführung minus Return zum Entscheid"
    }
   },
@@ -1863,53 +1871,53 @@
     "need": 200,
     "have_dates": 19,
     "need_dates": 20,
-    "pending_maturing": 5,
+    "pending_maturing": 6,
     "new_rows_per_day": 0.14,
     "eta": "2026-12-01",
     "basis": "Zielpopulation ['CHAMPION', 'LATE'], Horizont 20 T; offene Labels reifen an label_available_at, Zulauf aus den letzten 14 T"
    },
    "champion_evidence": {
-    "have": 8,
+    "have": 9,
     "need": 30,
-    "have_days": 7,
+    "have_days": 8,
     "need_days": 20,
-    "evaluable_per_day_30d": 0.033,
-    "eta": null
+    "evaluable_per_day_30d": 0.067,
+    "eta": "2027-10-11"
    },
    "note": "Projektion bei unverändertem Zulauf; frühestens-Datum, keine Qualitätsaussage"
   },
   "workflows": {
    "status": "OK",
-   "window_hours": 50,
-   "since": "2026-11-25T15:05:38Z",
-   "runs_total": 69,
+   "window_hours": 74,
+   "since": "2026-11-27T14:24:21Z",
+   "runs_total": 64,
    "failed": [
     {
-     "workflow": "PortWatch HDX Shadow (OCHA mirror, no fallback)",
-     "file": ".github/workflows/portwatch_hdx_shadow.yml",
-     "run_id": 45742367465,
-     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/45742367465",
-     "created_at": "2026-11-26T02:25:53Z",
+     "workflow": "PortWatch Recovery (read-only source, fail-closed)",
+     "file": ".github/workflows/portwatch_recovery.yml",
+     "run_id": 46402218479,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/46402218479",
+     "created_at": "2026-11-30T10:40:33Z",
      "event": "schedule",
      "conclusion": "failure",
      "failed_jobs": [
-      "validate"
+      "retry-maritime"
      ],
      "failed_steps": [
-      "Fail check on stale, empty or unverified HDX data"
+      "Verify archival integrity and classify official publisher delay"
      ],
      "error_lines": [
-      "##[error]HDX shadow failed validation (no primary-source recovery and no Safe Mode override)",
+      "##[error]PortWatch recovery not verified: imf_portwatch_chokepoints: ingest/archival status is not PASS",
       "##[error]Process completed with exit code 1."
      ]
     }
    ],
    "failed_by_workflow": {
-    "PortWatch HDX Shadow (OCHA mirror, no fallback)": 1
+    "PortWatch Recovery (read-only source, fail-closed)": 1
    },
    "scanner_start": {
-    "started_et": "2026-11-27T11:52-05:00",
-    "run_id": 46037222756,
+    "started_et": "2026-11-30T11:12-05:00",
+    "run_id": 46459174068,
     "late": false,
     "late_after_et": "15:00",
     "trading_day": true
@@ -1917,8 +1925,8 @@
    "recent_outcomes": [
     {
      "workflow": "Adaptive Asymmetry Scanner (nach Source Health)",
-     "run_id": 46037222756,
-     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/46037222756",
+     "run_id": 46459174068,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/46459174068",
      "conclusion": "unknown",
      "effective_status": "UNVERIFIED",
      "skipped_jobs": [],
@@ -1927,8 +1935,18 @@
     },
     {
      "workflow": "Source Health Check (täglich, vor dem Scanner)",
-     "run_id": 46037047988,
-     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/46037047988",
+     "run_id": 46458942825,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/46458942825",
+     "conclusion": "success",
+     "effective_status": "TECHNICALLY_SUCCESSFUL",
+     "skipped_jobs": [],
+     "failed_steps": [],
+     "business_evidence": "NOT_EVALUATED"
+    },
+    {
+     "workflow": "Options-Capture (RTH, nur Quote-Archiv)",
+     "run_id": 46458726694,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/46458726694",
      "conclusion": "success",
      "effective_status": "TECHNICALLY_SUCCESSFUL",
      "skipped_jobs": [],
@@ -1937,8 +1955,8 @@
     },
     {
      "workflow": "Research – Technische Verbesserungsvorschläge (täglich P0, manuell)",
-     "run_id": 45935968714,
-     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/45935968714",
+     "run_id": 46343733299,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/46343733299",
      "conclusion": "success",
      "effective_status": "TECHNICALLY_SUCCESSFUL",
      "skipped_jobs": [],
@@ -1946,9 +1964,9 @@
      "business_evidence": "NOT_EVALUATED"
     },
     {
-     "workflow": "Feedback Loop (Exit-Alarme + Lernen)",
-     "run_id": 45927592463,
-     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/45927592463",
+     "workflow": "Research – ML-Kreislauf (Shadow, Walk-Forward, Champion/Challenger)",
+     "run_id": 46168134152,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/46168134152",
      "conclusion": "success",
      "effective_status": "TECHNICALLY_SUCCESSFUL",
      "skipped_jobs": [],
@@ -1957,14 +1975,15 @@
      "stage_balance": "NO_FAILURE_REPORTED"
     },
     {
-     "workflow": "Options-Capture (RTH, nur Quote-Archiv)",
-     "run_id": 45919919282,
-     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/45919919282",
+     "workflow": "Feedback Loop (Exit-Alarme + Lernen)",
+     "run_id": 46096140031,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/46096140031",
      "conclusion": "success",
      "effective_status": "TECHNICALLY_SUCCESSFUL",
      "skipped_jobs": [],
      "failed_steps": [],
-     "business_evidence": "NOT_EVALUATED"
+     "business_evidence": "NOT_EVALUATED",
+     "stage_balance": "NO_FAILURE_REPORTED"
     }
    ],
    "governance": {
@@ -1975,6 +1994,17 @@
     "merged_checked": 15,
     "codeowner_patterns": 66,
     "unreviewed_codeowner_merges": [
+     {
+      "number": 226,
+      "title": "Depot-Messung: frühe Capture-Crons, Fälligkeitskalender, effektive Stichprobe, Bias-Check, 9 Wochen-Kennzahlen",
+      "merged_at": "2026-11-28T19:54:30Z",
+      "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/pull/226",
+      "codeowner_paths": [
+       ".github/workflows/ml_research.yml",
+       ".github/workflows/options_capture.yml"
+      ],
+      "n_codeowner_paths": 2
+     },
      {
       "number": 225,
       "title": "Deep Audit 27.11.: Recovery-Zählfehler beheben, Data Health am echten Endpunkt, Machbarkeit des Champion-Protokolls",
@@ -2033,16 +2063,6 @@
        ".github/workflows/portwatch_reliability.yml"
       ],
       "n_codeowner_paths": 2
-     },
-     {
-      "number": 209,
-      "title": "ops(portwatch): run recovery after merge and require fresh complete archived evidence",
-      "merged_at": "2026-11-22T08:29:46Z",
-      "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/pull/209",
-      "codeowner_paths": [
-       ".github/workflows/portwatch_recovery.yml"
-      ],
-      "n_codeowner_paths": 1
      }
     ]
    }
@@ -2050,65 +2070,65 @@
  },
  "row": {
   "schema": "ops-history-v1",
-  "as_of": "2026-11-27",
-  "generated": "2026-11-27T17:05:38+00:00",
+  "as_of": "2026-11-30",
+  "generated": "2026-11-30T16:24:21+00:00",
   "run.scanner.universe": 518,
   "run.scanner.analyzed": 1,
-  "run.scanner.champion_candidates": 0,
-  "run.scanner.contracts_designed": null,
+  "run.scanner.champion_candidates": 1,
+  "run.scanner.contracts_designed": 1,
   "run.scanner.trades": 0,
-  "run.scanner.direction_conflicts": 0,
-  "run.scanner.direction_conflict_share": 0.0,
+  "run.scanner.direction_conflicts": 1,
+  "run.scanner.direction_conflict_share": 1.0,
   "workflows.failed_runs": 1,
   "data.nasdaq100_mismatch": 0,
   "learning.meta_label.have": 236,
-  "learning.champion_evidence.have": 8,
+  "learning.champion_evidence.have": 9,
   "run.report_is_today": true,
   "quote.entry.7d.coverage": null,
   "quote.entry.7d.denominator": 0,
   "quote.entry.7d.observed": 0,
-  "quote.exit_closed.7d.coverage": null,
-  "quote.exit_closed.7d.denominator": 0,
-  "quote.exit_closed.7d.observed": 0,
-  "quote.complete.7d.coverage": null,
-  "quote.complete.7d.denominator": 0,
-  "quote.complete.7d.evaluable": 0,
+  "quote.exit_closed.7d.coverage": 1.0,
+  "quote.exit_closed.7d.denominator": 1,
+  "quote.exit_closed.7d.observed": 1,
+  "quote.complete.7d.coverage": 1.0,
+  "quote.complete.7d.denominator": 1,
+  "quote.complete.7d.evaluable": 1,
   "quote.entry.7d.legacy": 0,
   "quote.entry.30d.coverage": null,
   "quote.entry.30d.denominator": 0,
   "quote.entry.30d.observed": 0,
   "quote.exit_closed.30d.coverage": 1.0,
-  "quote.exit_closed.30d.denominator": 1,
-  "quote.exit_closed.30d.observed": 1,
+  "quote.exit_closed.30d.denominator": 2,
+  "quote.exit_closed.30d.observed": 2,
   "quote.complete.30d.coverage": 1.0,
-  "quote.complete.30d.denominator": 1,
-  "quote.complete.30d.evaluable": 1,
+  "quote.complete.30d.denominator": 2,
+  "quote.complete.30d.evaluable": 2,
   "quote.entry.30d.legacy": 0,
-  "quote.exit_active.coverage": 1.0,
-  "quote.exit_active.denominator": 2,
-  "quote.exit_active.mark_today": 2,
-  "marks.real_opt_ret_5d.pending": 0,
-  "marks.real_opt_ret_5d.oldest_pending_days": null,
-  "marks.real_strat_ret_5d.pending": 0,
-  "marks.real_strat_ret_5d.oldest_pending_days": null,
+  "quote.exit_active.coverage": null,
+  "quote.exit_active.denominator": 0,
+  "quote.exit_active.mark_today": 0,
+  "marks.real_opt_ret_5d.pending": 1,
+  "marks.real_opt_ret_5d.oldest_pending_days": 2,
+  "marks.real_strat_ret_5d.pending": 1,
+  "marks.real_strat_ret_5d.oldest_pending_days": 2,
   "lifecycle.champion.state.SIGNAL": 0,
   "lifecycle.champion.state.CONTRACT_SELECTED": 0,
   "lifecycle.champion.state.ENTRY_OBSERVED": 0,
-  "lifecycle.champion.state.EXIT_PENDING": 2,
+  "lifecycle.champion.state.EXIT_PENDING": 0,
   "lifecycle.champion.state.OUTCOME_FINAL": 110,
   "lifecycle.champion.state.LEARNING_ELIGIBLE": 3,
-  "lifecycle.champion.state.LEARNED": 5,
+  "lifecycle.champion.state.LEARNED": 6,
   "lifecycle.champion.issue.EXIT_OVERDUE": 0,
   "lifecycle.champion.issue.ELIGIBLE_NOT_LEARNED": 0,
   "lifecycle.champion.issue.LEARNED_NOT_ELIGIBLE": 0,
   "lifecycle.champion.exactly_once_ok": true,
   "lifecycle.candidates.EXIT_OVERDUE": 0,
   "lifecycle.candidates.EXIT_PENDING": 2,
-  "lifecycle.candidates.OUTCOME_FINAL": 688,
-  "forward.champion.n": 8,
-  "forward.champion.n_independent_days": 7,
-  "forward.champion.mean_net": -0.2966,
-  "forward.champion.sum_net": -2.372801,
+  "lifecycle.candidates.OUTCOME_FINAL": 689,
+  "forward.champion.n": 9,
+  "forward.champion.n_independent_days": 8,
+  "forward.champion.mean_net": -0.273182,
+  "forward.champion.sum_net": -2.458634,
   "forward.champion.verdict": "NEED_MORE_DATA",
   "training.status": "NEED_MORE_DATA",
   "training.n_labels": 236,
@@ -2116,13 +2136,13 @@
   "promotion.unjustified_influence": 0,
   "promotion.kill_switch_active": false,
   "integrity.issues": 0,
-  "data.source_health.DEGRADED": 1,
-  "data.source_health.HEALTHY": 49,
+  "data.source_health.DEGRADED": 2,
+  "data.source_health.HEALTHY": 48,
   "data.source_health.STALE": 1,
   "data.source_health.UNVALIDATED": 13,
-  "data.source_health.n_bad": 2,
-  "data.quote_archive_median_14d": 241.0,
-  "data.quote_archive_today": 237
+  "data.source_health.n_bad": 3,
+  "data.quote_archive_median_14d": 243.0,
+  "data.quote_archive_today": 1139
  },
  "deltas": {
   "run.scanner.universe": {
@@ -2136,26 +2156,26 @@
   },
   "run.scanner.analyzed": {
    "value": 1,
-   "prev": 0,
-   "d7": 2,
-   "d30": 1,
-   "diff_prev": 1,
-   "diff_d7": -1,
-   "diff_d30": 0
+   "prev": 1,
+   "d7": 1,
+   "d30": 2,
+   "diff_prev": 0,
+   "diff_d7": 0,
+   "diff_d30": -1
   },
   "run.scanner.champion_candidates": {
-   "value": 0,
+   "value": 1,
    "prev": 0,
-   "d7": 1,
+   "d7": 0,
    "d30": 0,
-   "diff_prev": 0,
-   "diff_d7": -1,
-   "diff_d30": 0
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": 1
   },
   "run.scanner.contracts_designed": {
-   "value": null,
+   "value": 1,
    "prev": null,
-   "d7": 1,
+   "d7": null,
    "d30": null,
    "diff_prev": null,
    "diff_d7": null,
@@ -2171,31 +2191,31 @@
    "diff_d30": 0
   },
   "run.scanner.direction_conflicts": {
-   "value": 0,
-   "prev": null,
-   "d7": 1,
-   "d30": 0,
-   "diff_prev": null,
-   "diff_d7": -1,
+   "value": 1,
+   "prev": 0,
+   "d7": 0,
+   "d30": 1,
+   "diff_prev": 1,
+   "diff_d7": 1,
    "diff_d30": 0
   },
   "run.scanner.direction_conflict_share": {
-   "value": 0.0,
-   "prev": null,
-   "d7": 0.5,
-   "d30": 0.0,
-   "diff_prev": null,
-   "diff_d7": -0.5,
-   "diff_d30": 0.0
+   "value": 1.0,
+   "prev": 0.0,
+   "d7": 0.0,
+   "d30": 0.5,
+   "diff_prev": 1.0,
+   "diff_d7": 1.0,
+   "diff_d30": 0.5
   },
   "workflows.failed_runs": {
    "value": 1,
-   "prev": 0,
-   "d7": 1,
-   "d30": 2,
-   "diff_prev": 1,
-   "diff_d7": 0,
-   "diff_d30": -1
+   "prev": 1,
+   "d7": 3,
+   "d30": 0,
+   "diff_prev": 0,
+   "diff_d7": -2,
+   "diff_d30": 1
   },
   "data.nasdaq100_mismatch": {
    "value": 0,
@@ -2208,21 +2228,21 @@
   },
   "learning.meta_label.have": {
    "value": 236,
-   "prev": 235,
+   "prev": 236,
    "d7": 235,
-   "d30": 83,
-   "diff_prev": 1,
+   "d30": 133,
+   "diff_prev": 0,
    "diff_d7": 1,
-   "diff_d30": 153
+   "diff_d30": 103
   },
   "learning.champion_evidence.have": {
-   "value": 8,
+   "value": 9,
    "prev": 8,
    "d7": 8,
    "d30": 7,
-   "diff_prev": 0,
-   "diff_d7": 0,
-   "diff_d30": 1
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": 2
   },
   "quote.entry.7d.denominator": {
    "value": 0,
@@ -2243,58 +2263,58 @@
    "diff_d30": 0
   },
   "quote.exit_closed.7d.coverage": {
-   "value": null,
+   "value": 1.0,
    "prev": null,
    "d7": null,
-   "d30": 1.0,
+   "d30": null,
    "diff_prev": null,
    "diff_d7": null,
    "diff_d30": null
   },
   "quote.exit_closed.7d.denominator": {
-   "value": 0,
+   "value": 1,
    "prev": 0,
    "d7": 0,
-   "d30": 1,
-   "diff_prev": 0,
-   "diff_d7": 0,
-   "diff_d30": -1
+   "d30": 0,
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": 1
   },
   "quote.exit_closed.7d.observed": {
-   "value": 0,
+   "value": 1,
    "prev": 0,
    "d7": 0,
-   "d30": 1,
-   "diff_prev": 0,
-   "diff_d7": 0,
-   "diff_d30": -1
+   "d30": 0,
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": 1
   },
   "quote.complete.7d.coverage": {
-   "value": null,
+   "value": 1.0,
    "prev": null,
    "d7": null,
-   "d30": 1.0,
+   "d30": null,
    "diff_prev": null,
    "diff_d7": null,
    "diff_d30": null
   },
   "quote.complete.7d.denominator": {
-   "value": 0,
+   "value": 1,
    "prev": 0,
    "d7": 0,
-   "d30": 1,
-   "diff_prev": 0,
-   "diff_d7": 0,
-   "diff_d30": -1
+   "d30": 0,
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": 1
   },
   "quote.complete.7d.evaluable": {
-   "value": 0,
+   "value": 1,
    "prev": 0,
    "d7": 0,
-   "d30": 1,
-   "diff_prev": 0,
-   "diff_d7": 0,
-   "diff_d30": -1
+   "d30": 0,
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": 1
   },
   "quote.entry.7d.legacy": {
    "value": 0,
@@ -2342,22 +2362,22 @@
    "diff_d30": 0.0
   },
   "quote.exit_closed.30d.denominator": {
-   "value": 1,
+   "value": 2,
    "prev": 1,
-   "d7": 2,
-   "d30": 7,
-   "diff_prev": 0,
-   "diff_d7": -1,
-   "diff_d30": -6
+   "d7": 1,
+   "d30": 6,
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": -4
   },
   "quote.exit_closed.30d.observed": {
-   "value": 1,
+   "value": 2,
    "prev": 1,
-   "d7": 2,
-   "d30": 7,
-   "diff_prev": 0,
-   "diff_d7": -1,
-   "diff_d30": -6
+   "d7": 1,
+   "d30": 6,
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": -4
   },
   "quote.complete.30d.coverage": {
    "value": 1.0,
@@ -2369,22 +2389,22 @@
    "diff_d30": 0.0
   },
   "quote.complete.30d.denominator": {
-   "value": 1,
+   "value": 2,
    "prev": 1,
-   "d7": 2,
-   "d30": 7,
-   "diff_prev": 0,
-   "diff_d7": -1,
-   "diff_d30": -6
+   "d7": 1,
+   "d30": 6,
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": -4
   },
   "quote.complete.30d.evaluable": {
-   "value": 1,
+   "value": 2,
    "prev": 1,
-   "d7": 2,
-   "d30": 7,
-   "diff_prev": 0,
-   "diff_d7": -1,
-   "diff_d30": -6
+   "d7": 1,
+   "d30": 6,
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": -4
   },
   "quote.entry.30d.legacy": {
    "value": 0,
@@ -2396,49 +2416,67 @@
    "diff_d30": -2
   },
   "quote.exit_active.coverage": {
-   "value": 1.0,
+   "value": null,
    "prev": 1.0,
    "d7": 1.0,
    "d30": 1.0,
-   "diff_prev": 0.0,
-   "diff_d7": 0.0,
-   "diff_d30": 0.0
+   "diff_prev": null,
+   "diff_d7": null,
+   "diff_d30": null
   },
   "quote.exit_active.denominator": {
-   "value": 2,
+   "value": 0,
    "prev": 2,
    "d7": 2,
    "d30": 3,
-   "diff_prev": 0,
-   "diff_d7": 0,
-   "diff_d30": -1
+   "diff_prev": -2,
+   "diff_d7": -2,
+   "diff_d30": -3
   },
   "quote.exit_active.mark_today": {
-   "value": 2,
+   "value": 0,
    "prev": 2,
    "d7": 2,
    "d30": 3,
-   "diff_prev": 0,
-   "diff_d7": 0,
-   "diff_d30": -1
+   "diff_prev": -2,
+   "diff_d7": -2,
+   "diff_d30": -3
   },
   "marks.real_opt_ret_5d.pending": {
-   "value": 0,
+   "value": 1,
    "prev": 0,
    "d7": 0,
    "d30": 0,
-   "diff_prev": 0,
-   "diff_d7": 0,
-   "diff_d30": 0
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": 1
+  },
+  "marks.real_opt_ret_5d.oldest_pending_days": {
+   "value": 2,
+   "prev": null,
+   "d7": null,
+   "d30": null,
+   "diff_prev": null,
+   "diff_d7": null,
+   "diff_d30": null
   },
   "marks.real_strat_ret_5d.pending": {
-   "value": 0,
+   "value": 1,
    "prev": 0,
-   "d7": 0,
+   "d7": 1,
    "d30": 0,
-   "diff_prev": 0,
+   "diff_prev": 1,
    "diff_d7": 0,
-   "diff_d30": 0
+   "diff_d30": 1
+  },
+  "marks.real_strat_ret_5d.oldest_pending_days": {
+   "value": 2,
+   "prev": null,
+   "d7": 2,
+   "d30": null,
+   "diff_prev": null,
+   "diff_d7": 0,
+   "diff_d30": null
   },
   "lifecycle.champion.state.SIGNAL": {
    "value": 0,
@@ -2468,13 +2506,13 @@
    "diff_d30": 0
   },
   "lifecycle.champion.state.EXIT_PENDING": {
-   "value": 2,
+   "value": 0,
    "prev": 2,
    "d7": 2,
    "d30": 3,
-   "diff_prev": 0,
-   "diff_d7": 0,
-   "diff_d30": -1
+   "diff_prev": -2,
+   "diff_d7": -2,
+   "diff_d30": -3
   },
   "lifecycle.champion.state.OUTCOME_FINAL": {
    "value": 110,
@@ -2495,13 +2533,13 @@
    "diff_d30": 0
   },
   "lifecycle.champion.state.LEARNED": {
-   "value": 5,
+   "value": 6,
    "prev": 5,
    "d7": 5,
    "d30": 4,
-   "diff_prev": 0,
-   "diff_d7": 0,
-   "diff_d30": 1
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": 2
   },
   "lifecycle.champion.issue.EXIT_OVERDUE": {
    "value": 0,
@@ -2541,66 +2579,66 @@
   },
   "lifecycle.candidates.EXIT_PENDING": {
    "value": 2,
-   "prev": 1,
-   "d7": 6,
-   "d30": 64,
-   "diff_prev": 1,
-   "diff_d7": -4,
-   "diff_d30": -62
+   "prev": 2,
+   "d7": 5,
+   "d30": 69,
+   "diff_prev": 0,
+   "diff_d7": -3,
+   "diff_d30": -67
   },
   "lifecycle.candidates.OUTCOME_FINAL": {
-   "value": 688,
+   "value": 689,
    "prev": 688,
-   "d7": 682,
+   "d7": 684,
    "d30": 592,
-   "diff_prev": 0,
-   "diff_d7": 6,
-   "diff_d30": 96
+   "diff_prev": 1,
+   "diff_d7": 5,
+   "diff_d30": 97
   },
   "forward.champion.n": {
-   "value": 8,
+   "value": 9,
    "prev": 8,
    "d7": 8,
    "d30": 7,
-   "diff_prev": 0,
-   "diff_d7": 0,
-   "diff_d30": 1
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": 2
   },
   "forward.champion.n_independent_days": {
-   "value": 7,
+   "value": 8,
    "prev": 7,
    "d7": 7,
    "d30": 6,
-   "diff_prev": 0,
-   "diff_d7": 0,
-   "diff_d30": 1
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": 2
   },
   "forward.champion.mean_net": {
-   "value": -0.2966,
+   "value": -0.273182,
    "prev": -0.2966,
    "d7": -0.2966,
    "d30": -0.332222,
-   "diff_prev": 0.0,
-   "diff_d7": 0.0,
-   "diff_d30": 0.035622
+   "diff_prev": 0.023418,
+   "diff_d7": 0.023418,
+   "diff_d30": 0.05904
   },
   "forward.champion.sum_net": {
-   "value": -2.372801,
+   "value": -2.458634,
    "prev": -2.372801,
    "d7": -2.372801,
    "d30": -2.325557,
-   "diff_prev": 0.0,
-   "diff_d7": 0.0,
-   "diff_d30": -0.047244
+   "diff_prev": -0.085833,
+   "diff_d7": -0.085833,
+   "diff_d30": -0.133077
   },
   "training.n_labels": {
    "value": 236,
-   "prev": 235,
+   "prev": 236,
    "d7": 235,
-   "d30": 66,
-   "diff_prev": 1,
+   "d30": 112,
+   "diff_prev": 0,
    "diff_d7": 1,
-   "diff_d30": 170
+   "diff_d30": 124
   },
   "promotion.active_influence": {
    "value": 0,
@@ -2630,30 +2668,30 @@
    "diff_d30": 0
   },
   "data.source_health.DEGRADED": {
-   "value": 1,
-   "prev": 2,
-   "d7": 1,
-   "d30": null,
-   "diff_prev": -1,
+   "value": 2,
+   "prev": 1,
+   "d7": 2,
+   "d30": 3,
+   "diff_prev": 1,
    "diff_d7": 0,
-   "diff_d30": null
+   "diff_d30": -1
   },
   "data.source_health.HEALTHY": {
-   "value": 49,
-   "prev": 48,
+   "value": 48,
+   "prev": 49,
    "d7": 48,
-   "d30": 46,
-   "diff_prev": 1,
-   "diff_d7": 1,
-   "diff_d30": 3
+   "d30": 42,
+   "diff_prev": -1,
+   "diff_d7": 0,
+   "diff_d30": 6
   },
   "data.source_health.STALE": {
    "value": 1,
-   "prev": null,
-   "d7": 1,
+   "prev": 1,
+   "d7": null,
    "d30": 1,
-   "diff_prev": null,
-   "diff_d7": 0,
+   "diff_prev": 0,
+   "diff_d7": null,
    "diff_d30": 0
   },
   "data.source_health.UNVALIDATED": {
@@ -2666,31 +2704,31 @@
    "diff_d30": 5
   },
   "data.source_health.n_bad": {
-   "value": 2,
+   "value": 3,
    "prev": 2,
    "d7": 2,
-   "d30": 1,
-   "diff_prev": 0,
-   "diff_d7": 0,
-   "diff_d30": 1
+   "d30": 5,
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": -2
   },
   "data.quote_archive_median_14d": {
-   "value": 241.0,
-   "prev": 253.5,
-   "d7": 292,
+   "value": 243.0,
+   "prev": 241.0,
+   "d7": 277.0,
    "d30": 220.0,
-   "diff_prev": -12.5,
-   "diff_d7": -51.0,
-   "diff_d30": 21.0
+   "diff_prev": 2.0,
+   "diff_d7": -34.0,
+   "diff_d30": 23.0
   },
   "data.quote_archive_today": {
-   "value": 237,
-   "prev": 268,
-   "d7": 241,
-   "d30": 238,
-   "diff_prev": -31,
-   "diff_d7": -4,
-   "diff_d30": -1
+   "value": 1139,
+   "prev": 237,
+   "d7": 843,
+   "d30": 79,
+   "diff_prev": 902,
+   "diff_d7": 296,
+   "diff_d30": 1060
   },
   "learning.rl_arming.have": {
    "value": null,
@@ -2700,37 +2738,62 @@
    "diff_prev": null,
    "diff_d7": null,
    "diff_d30": null
+  },
+  "data.source_health.BROKEN": {
+   "value": null,
+   "prev": null,
+   "d7": null,
+   "d30": 1,
+   "diff_prev": null,
+   "diff_d7": null,
+   "diff_d30": null
   }
  },
  "delta_refs": {
-  "prev": "2026-11-25",
-  "d7": "2026-11-20",
-  "d30": "2026-10-28"
+  "prev": "2026-11-27",
+  "d7": "2026-11-23",
+  "d30": "2026-10-30"
  },
  "alerts": [
   {
-   "id": "SCANNER_FAILED:scanner",
+   "id": "WORKFLOW_FAILED:PortWatch Recovery (read-only source, fail-closed)",
    "severity": "WARNING",
    "component": "Lauf",
-   "cause": "Workflow „scanner“ heute nicht ausgeführt (verpasst): Status MISSED, Ergebnis N/A, letzter Lauf N/A",
-   "since": "2026-11-27",
+   "cause": "„PortWatch Recovery (read-only source, fail-closed)“: 1 fehlgeschlagene(r) Lauf/Läufe seit 2026-11-27T14:24:21Z; Schritte: Verify archival integrity and classify official publisher delay; letzte Fehlerzeile: ##[error]Process completed with exit code 1.; https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/46402218479",
+   "since": "2026-11-30",
    "status": "NEW"
   },
   {
-   "id": "WORKFLOW_FAILED:PortWatch HDX Shadow (OCHA mirror, no fallback)",
+   "id": "OUTCOMES_OVERDUE:marks",
    "severity": "WARNING",
-   "component": "Lauf",
-   "cause": "„PortWatch HDX Shadow (OCHA mirror, no fallback)“: 1 fehlgeschlagene(r) Lauf/Läufe seit 2026-11-25T15:05:38Z; Schritte: Fail check on stale, empty or unverified HDX data; letzte Fehlerzeile: ##[error]Process completed with exit code 1.; https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/45742367465",
-   "since": "2026-11-27",
-   "status": "NEW"
+   "component": "Quote-Abdeckung",
+   "cause": "Fällige Marks offen: real_opt_ret_20d 1 von 974 offen, ältester 4 Tage; real_opt_ret_45d 3 von 393 offen, ältester 7 Tage; real_strat_ret_20d 1 von 974 offen, ältester 4 Tage; real_strat_ret_45d 4 von 393 offen, ältester 8 Tage (Schwelle > 3 Tage).",
+   "since": "2026-11-13",
+   "status": "CHANGED"
   },
   {
    "id": "UNREVIEWED_CRITICAL_MERGE",
    "severity": "WARNING",
    "component": "Governance",
-   "cause": "6 PR(s) mit CODEOWNERS-Pfaden ohne freigebendes Review gemergt (letzte 14 Tage): #225 (.github/workflows/scanner.yml, .github/workflows/source_health.yml, config/source_health.yaml); #224 (.github/workflows/llm_census_offline.yml, modules/llm_census.py); #220 (.github/workflows/options_capture.yml); #217 (config/production_kill_switch.yaml, modules/production_intelligence_adapter.py); #211 (.github/workflows/portwatch_recovery.yml, .github/workflows/portwatch_reliability.yml)",
+   "cause": "6 PR(s) mit CODEOWNERS-Pfaden ohne freigebendes Review gemergt (letzte 14 Tage): #226 (.github/workflows/ml_research.yml, .github/workflows/options_capture.yml); #225 (.github/workflows/scanner.yml, .github/workflows/source_health.yml, config/source_health.yaml); #224 (.github/workflows/llm_census_offline.yml, modules/llm_census.py); #220 (.github/workflows/options_capture.yml); #217 (config/production_kill_switch.yaml, modules/production_intelligence_adapter.py)",
    "since": "2026-11-10",
    "status": "CHANGED"
+  },
+  {
+   "id": "SCANNER_FAILED:scanner",
+   "severity": "WARNING",
+   "component": "Lauf",
+   "cause": "Nicht mehr aktiv – Bedingung behoben.",
+   "since": "2026-11-27",
+   "status": "RESOLVED"
+  },
+  {
+   "id": "WORKFLOW_FAILED:PortWatch HDX Shadow (OCHA mirror, no fallback)",
+   "severity": "WARNING",
+   "component": "Lauf",
+   "cause": "Nicht mehr aktiv – Bedingung behoben.",
+   "since": "2026-11-27",
+   "status": "RESOLVED"
   },
   {
    "id": "BRANCH_UNPROTECTED",
@@ -2738,14 +2801,6 @@
    "component": "Governance",
    "cause": "Branch „main“ ist nicht geschützt: CODEOWNERS-Reviews (Bewertungsprotokolle, Gates, Datenkatalog, Workflows) werden nicht erzwungen. Nur der Owner kann das ändern (Settings → Rules).",
    "since": "2026-11-10",
-   "status": "ONGOING"
-  },
-  {
-   "id": "OUTCOMES_OVERDUE:marks",
-   "severity": "WARNING",
-   "component": "Quote-Abdeckung",
-   "cause": "Fällige Marks offen: real_opt_ret_45d 2 von 273 offen, ältester 13 Tage; real_strat_ret_45d 3 von 273 offen, ältester 13 Tage (Schwelle > 3 Tage).",
-   "since": "2026-11-13",
    "status": "ONGOING"
   }
  ],
@@ -2757,7 +2812,7 @@
   "recipients": [
    "p***@gmail.com"
   ],
-  "subject": "[Scanner-Monitor] 2026-11-27: 3 neue Warnung(en)"
+  "subject": "[Scanner-Monitor] 2026-11-30: 3 neue Warnung(en), 2 behoben"
  },
  "history": {
   "appended": true,

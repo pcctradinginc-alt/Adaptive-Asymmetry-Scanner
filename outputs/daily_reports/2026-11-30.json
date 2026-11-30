@@ -1,0 +1,550 @@
+{
+  "date": "2026-11-30",
+  "proposals": [],
+  "stats": {
+    "vix": 23.1200008392334,
+    "universe": 518,
+    "candidates": 58,
+    "prescreened": 2,
+    "sector_ok": 36,
+    "pre_mc": 1,
+    "analyzed": 1,
+    "mismatch_ok": 1,
+    "quick_mc": 1,
+    "intraday_ok": 1,
+    "final_mc": 1,
+    "final_selected": 1,
+    "roi_ok": 0,
+    "trades": 0,
+    "stop_reason": "Alle Options-Kontrakte scheitern am ROI-Gate.",
+    "cost_budget": {
+      "level": "OK",
+      "week_usd": 0.0,
+      "month_usd": 1.5236,
+      "warnings": [],
+      "projected_month_usd": 1.63,
+      "monthly_api_budget_usd": 10.0,
+      "soft_pressure": false,
+      "deferred_tiers": []
+    },
+    "session": "regular",
+    "data_health": {
+      "proceed": true,
+      "blocked_decisions": [],
+      "data_quality": 0.961,
+      "source": "snapshot",
+      "fallbacks": [],
+      "data_safe_mode": false,
+      "reasons": []
+    },
+    "system_state": {
+      "state_version": 168,
+      "active": false,
+      "reasons": [],
+      "drift_level": "MILD",
+      "known": true
+    },
+    "hard_filter": {
+      "total": 518,
+      "no_data": 0,
+      "market_cap": 0,
+      "avg_volume": 69,
+      "dollar_volume": 0,
+      "rel_volume": 391,
+      "no_news": 0,
+      "passed": 58
+    },
+    "external_context": {
+      "enabled": true,
+      "mode": "shadow",
+      "snapshot_id": "c9c45c1507c78080",
+      "as_of": "2026-11-30T16:16:17+00:00",
+      "sources": {
+        "destatis_truck_toll": "OK",
+        "destatis_truck_toll_download": "NO_DATA",
+        "bts_freight_tsi": "OK",
+        "bts_open_data_tsi": "OK",
+        "eurostat_road_freight": "OK",
+        "eurostat_road_freight_quarterly": "OK",
+        "estat_jp_truck": "OK",
+        "imf_portwatch_ports": "OK",
+        "imf_portwatch_chokepoints": "OK",
+        "imf_portwatch_disruptions": "OK",
+        "nws_forecast": "OK",
+        "nws_alerts": "OK",
+        "ncei_normals": "OK",
+        "nhc_storms": "OK",
+        "eurostat_sentiment": "OK",
+        "eurostat_industrial_production": "OK",
+        "fred_us_macro": "OK",
+        "fred_regime_macro": "OK",
+        "entsoe_power": "OK"
+      },
+      "quality": {
+        "errors": [],
+        "families_with_data": [
+          "road_freight",
+          "maritime",
+          "weather",
+          "real_economy"
+        ],
+        "hard_data_vs_survey_divergence_reason": null
+      },
+      "ledger_noted": 58
+    },
+    "economics_first": {
+      "mode": "active",
+      "input": 36,
+      "probed": 8,
+      "quoted_pass": 4,
+      "unknown_selected": 2,
+      "haiku": 6,
+      "audit_haiku": 2,
+      "deferred": 30
+    },
+    "economics_first_candidates": 6,
+    "economics_first_sonnet_input": 1,
+    "economics_first_sonnet_deferred": 0,
+    "direction_conflicts": 1,
+    "after_isf": 1,
+    "final_mc_shadow": [
+      {
+        "ticker": "MU",
+        "mode": "legacy_45",
+        "dte_used": 45,
+        "hit_rate_used": 0.5004,
+        "dte_shadow": 140,
+        "hit_rate_shadow": 0.4789,
+        "passed_real": true,
+        "would_pass_shadow": false
+      }
+    ],
+    "final_mc_ledger": {
+      "observations": 1
+    },
+    "roi_learning_shadow": {
+      "mode": "research_shadow_only",
+      "input_rejects": 1,
+      "already_registered_today": 0,
+      "registered": 0,
+      "production_impact": false,
+      "llm_calls": 0
+    },
+    "roi_rejects": {
+      "n": 1,
+      "gap_min": -0.1289,
+      "gap_median": -0.1289,
+      "gap_max": -0.1289
+    },
+    "booked_trades": 0,
+    "expectation_alpha": {
+      "mode": "shadow",
+      "enabled": true,
+      "production_influence": "NONE",
+      "candidate_count": 1,
+      "date": "2026-11-30",
+      "context_id": "375e2e4695d88428",
+      "enriched_count": 1,
+      "recorded": 1,
+      "status_counts": {
+        "TRADE": 0,
+        "WAIT": 0,
+        "ABSTAIN": 1,
+        "ERROR": 0
+      },
+      "shadow_trade_count": 0,
+      "wait_count": 0,
+      "abstain_count": 1,
+      "error_count": 0,
+      "missing_counts": {
+        "credit": "UNAVAILABLE",
+        "equity_earnings": "UNAVAILABLE"
+      },
+      "stale_components": [],
+      "gap_z": {
+        "inflation": 0.617,
+        "policy_rates": -0.3734,
+        "growth": 0.8019,
+        "oil": 0.1632,
+        "credit": null,
+        "equity_earnings": null
+      },
+      "confirmation_ratio": {
+        "n": 1,
+        "min": 0.1111,
+        "median": 0.1111,
+        "max": 0.1111
+      },
+      "effective_vs_raw_confirmation": {
+        "raw": 1,
+        "effective": 1.0,
+        "ratio": 1.0
+      },
+      "claims": {
+        "extraction_status_counts": {
+          "OK": 1
+        },
+        "n_claims": 4,
+        "n_verified": 0,
+        "n_unverified": 4,
+        "n_contradicted": 0,
+        "verified_claim_fraction": {
+          "n": 1,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        }
+      },
+      "insufficient_history_count": {
+        "gaps": 0,
+        "roc_fields": 3,
+        "regime": 0,
+        "signals": 0,
+        "total": 3
+      },
+      "family_diversity": {
+        "n": 1,
+        "min": 8.0,
+        "median": 8.0,
+        "max": 8.0
+      },
+      "regime_uncertainty": 0.424,
+      "groups": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "E": 0,
+        "X": 0
+      },
+      "errors": [],
+      "run_errors": [],
+      "runtime_seconds": 22.2
+    },
+    "throughput_shadow": {
+      "status": "OK",
+      "mode": "research_only",
+      "day": "2026-11-30",
+      "population": 36,
+      "production_influence": "NONE",
+      "probed": 24,
+      "quote_budget_cap": 24,
+      "sample_sources": {
+        "champion_cached": 8,
+        "legacy_rank": 5,
+        "cheap_rank_v1": 5,
+        "random_audit": 6,
+        "legacy_backfill": 0
+      },
+      "cached_champion_probes": 8,
+      "new_probes": 16,
+      "quoted_pass": 11,
+      "quota_selected": 12,
+      "additional_haiku_inputs": 8,
+      "haiku_yes": 2,
+      "sonnet_inputs": 2,
+      "sonnet_analyzed": 2,
+      "ledger_noted": 36
+    },
+    "tradier_data_health": {
+      "state": "NOT_OBSERVED",
+      "total_provider_failures": 0,
+      "valid_empty_results": 0,
+      "by_endpoint_category": {},
+      "scope": "current scanner process only",
+      "additional_api_requests": 0
+    },
+    "candidate_ledger_flush": {
+      "status": "ok",
+      "rows": 58,
+      "research_evaluable": true
+    }
+  },
+  "rejects": {
+    "sector_momentum_weak": {
+      "count": 22,
+      "tickers": [
+        "GOOGL",
+        "INTC",
+        "GOOG",
+        "TER",
+        "CAT",
+        "ARM",
+        "NBIS",
+        "SNDK",
+        "COIN",
+        "NOW"
+      ]
+    },
+    "economics_first_quote_probe_budget": {
+      "count": 28,
+      "tickers": [
+        "DIS",
+        "OKTA",
+        "COST",
+        "VRTX",
+        "STX",
+        "WDC",
+        "MA",
+        "HRL",
+        "VZ",
+        "MSFT"
+      ]
+    },
+    "economics_first_excessive_quote_friction": {
+      "count": 2,
+      "tickers": [
+        "SHOP",
+        "COHR"
+      ]
+    },
+    "prescreen_no": {
+      "count": 4,
+      "tickers": [
+        "TSLA",
+        "AMD",
+        "V",
+        "MKC"
+      ]
+    },
+    "earnings_gate": {
+      "count": 1,
+      "tickers": [
+        "CRWD"
+      ]
+    },
+    "options_design_roi_or_edge": {
+      "count": 1,
+      "tickers": [
+        "MU"
+      ]
+    }
+  },
+  "health": {
+    "status": "WARN",
+    "warnings": [
+      "D\u00fcrre-Streak: 29 Tage ohne Trade in Folge (dominanter Killer: roi_ok, 14x). Durchsatz: \u00d8 12.2 LLM-Analysen/Tag im Streak (letzte 5: 1.0) vs. \u00d8 33.1 in den 30 Tagen davor; bei deren Quote (1.11% Trades je Analyse) w\u00e4ren 3.9 Trades zu erwarten, P(0 Trades) = 2%. Durchsatz seit 2026-10-28 unter 25% der Basis (seitdem erwartet 0.4 Trades): bei so wenigen Analysen ist der Killer-Befund dieser Tage kein Beleg f\u00fcr ein zu scharfes Gate."
+    ],
+    "metrics": {
+      "duerre": {
+        "streak": 29,
+        "streak_capped": false,
+        "killer_counts": {
+          "roi_ok": 14,
+          "mismatch_ok": 11,
+          "prescreened": 1,
+          "analyzed": 1,
+          "intraday_ok": 1,
+          "quick_mc": 1
+        },
+        "last_10_days": [
+          {
+            "date": "2026-11-30",
+            "trades": 0,
+            "killer": "roi_ok"
+          },
+          {
+            "date": "2026-11-27",
+            "trades": 0,
+            "killer": "mismatch_ok"
+          },
+          {
+            "date": "2026-11-25",
+            "trades": 0,
+            "killer": "prescreened"
+          },
+          {
+            "date": "2026-11-23",
+            "trades": 0,
+            "killer": "mismatch_ok"
+          },
+          {
+            "date": "2026-11-20",
+            "trades": 0,
+            "killer": "roi_ok"
+          },
+          {
+            "date": "2026-11-19",
+            "trades": 0,
+            "killer": "mismatch_ok"
+          },
+          {
+            "date": "2026-11-18",
+            "trades": 0,
+            "killer": "analyzed"
+          },
+          {
+            "date": "2026-11-17",
+            "trades": 0,
+            "killer": "mismatch_ok"
+          },
+          {
+            "date": "2026-11-16",
+            "trades": 0,
+            "killer": "roi_ok"
+          },
+          {
+            "date": "2026-11-13",
+            "trades": 0,
+            "killer": "mismatch_ok"
+          }
+        ],
+        "throughput": {
+          "baseline_days": 30,
+          "baseline_from": "2026-09-02",
+          "baseline_to": "2026-10-16",
+          "baseline_analyzed_per_day": 33.1,
+          "baseline_trades_per_analysis": 0.01108,
+          "streak_analyzed": 355,
+          "streak_analyzed_per_day": 12.24,
+          "recent_analyzed_per_day": 1.0,
+          "expected_trades": 3.93,
+          "p_zero_trades": 0.0196,
+          "throughput_collapsed_since": "2026-10-28",
+          "expected_trades_since_collapse": 0.4
+        }
+      },
+      "parallel_tests": {
+        "shadow_by_reason": {
+          "final_mc_survivor": {
+            "total": 196,
+            "evaluated": 98,
+            "ready_in_14d": 91,
+            "next_eval_date": "2026-11-29"
+          },
+          "roi_gate": {
+            "total": 101,
+            "evaluated": 74,
+            "ready_in_14d": 20,
+            "next_eval_date": "2026-11-29"
+          },
+          "score_54": {
+            "total": 1,
+            "evaluated": 1,
+            "ready_in_14d": 0,
+            "next_eval_date": null
+          },
+          "score_45": {
+            "total": 1,
+            "evaluated": 1,
+            "ready_in_14d": 0,
+            "next_eval_date": null
+          },
+          "score_49": {
+            "total": 1,
+            "evaluated": 1,
+            "ready_in_14d": 0,
+            "next_eval_date": null
+          },
+          "score_47": {
+            "total": 1,
+            "evaluated": 1,
+            "ready_in_14d": 0,
+            "next_eval_date": null
+          },
+          "score_40": {
+            "total": 1,
+            "evaluated": 0,
+            "ready_in_14d": 1,
+            "next_eval_date": "2026-12-03"
+          }
+        },
+        "trailing_sim": {
+          "open": 0,
+          "closed": 2,
+          "avg_delta": -0.5492
+        }
+      },
+      "learn_loop": {
+        "learn_loop_frozen": false,
+        "feature_corr": {},
+        "weight_update_status": "REMOVED",
+        "weight_learning": "REMOVED (2026-11-09: Pearson-Update mit QuasiML/RL entfernt; Korrelationen nur Diagnose)",
+        "n_reliable": 8,
+        "n_non_reliable": 110,
+        "min_reliable_for_weight_update": 5,
+        "feature_corr_exploratory": {
+          "impact": -0.008,
+          "mismatch": -0.043,
+          "eps_drift": -0.046
+        }
+      },
+      "external": {
+        "missingness": {
+          "freight_global_z": {
+            "missing_ratio": 0.0,
+            "constant": false,
+            "constant_days": 0,
+            "stale": false,
+            "n": 2061
+          },
+          "us_freight_tsi_z": {
+            "missing_ratio": 0.0,
+            "constant": true,
+            "constant_days": 25,
+            "stale": false,
+            "n": 2061
+          },
+          "shipping_global_z": {
+            "missing_ratio": 0.0,
+            "constant": false,
+            "constant_days": 0,
+            "stale": false,
+            "n": 2061
+          },
+          "suez_z": {
+            "missing_ratio": 0.0,
+            "constant": false,
+            "constant_days": 0,
+            "stale": false,
+            "n": 2061
+          },
+          "panama_z": {
+            "missing_ratio": 0.0,
+            "constant": false,
+            "constant_days": 0,
+            "stale": false,
+            "n": 2061
+          },
+          "hormuz_z": {
+            "missing_ratio": 0.0,
+            "constant": false,
+            "constant_days": 0,
+            "stale": false,
+            "n": 2061
+          },
+          "malacca_z": {
+            "missing_ratio": 0.0,
+            "constant": false,
+            "constant_days": 0,
+            "stale": false,
+            "n": 2061
+          },
+          "bab_el_mandeb_z": {
+            "missing_ratio": 0.0,
+            "constant": false,
+            "constant_days": 0,
+            "stale": false,
+            "n": 2061
+          },
+          "weather_disruption_index": {
+            "missing_ratio": 0.0,
+            "constant": false,
+            "constant_days": 0,
+            "stale": false,
+            "n": 2061
+          }
+        },
+        "source_health": {
+          "stale_high_criticality": []
+        },
+        "feature_stats_external": {
+          "tiny_effective_n_buckets": []
+        },
+        "promoted_dominance": {
+          "promoted_external_features": []
+        }
+      }
+    }
+  }
+}
