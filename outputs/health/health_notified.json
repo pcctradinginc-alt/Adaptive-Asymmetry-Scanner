@@ -1,5 +1,13 @@
 {
- "at": "2026-11-29T20:52:34+00:00",
- "changes": [],
- "mail": "no_change"
+ "at": "2026-11-30T16:12:16+00:00",
+ "changes": [
+  {
+   "source_id": "imf_portwatch_chokepoints",
+   "type": "degradation",
+   "from": "HEALTHY",
+   "to": "DEGRADED",
+   "error": "Ingest FAIL: [Isolation basis=FAIL(400) where=FAIL(400) outFields=FAIL(400) orderByFields=FAIL(400) paging=FAIL(400)] ArcGIS-Query-Fehler: {'code': 400, 'message': 'Invalid URL', 'details': ['Invalid URL']} (where; Data-Quality-Befund schwerwiegend"
+  }
+ ],
+ "mail": "sent"
 }
