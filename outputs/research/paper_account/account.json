@@ -1,19 +1,19 @@
 {
-  "account_skips": 42,
+  "account_skips": 50,
   "activated_at": "2026-11-09T20:00:47+00:00",
   "broker_connection": "NONE",
   "broker_orders": 0,
-  "cash_usd": 85178.4,
+  "cash_usd": 85081.1,
   "closed_trades": 0,
-  "generated_at": "2026-11-30T16:10:40+00:00",
+  "generated_at": "2026-11-30T19:15:16+00:00",
   "marks": {
     "ALD-027e0651c036231ffa36": {
       "day": "2026-11-30",
       "quote_record_ids": [
-        "3a8dc14a082ded1e5c4b"
+        "f1b9049329d6653670b0"
       ],
       "status": "OBSERVED",
-      "value_usd": 285.35
+      "value_usd": 264.35
     },
     "ALD-11c5878fee60c804f2c8": {
       "day": "2026-11-30",
@@ -24,13 +24,18 @@
       "status": "OBSERVED",
       "value_usd": 718.7
     },
+    "ALD-142e0143cf339e62f6b4": {
+      "day": null,
+      "status": "NO_VERIFIED_MARK",
+      "value_usd": null
+    },
     "ALD-1e380a112c34cc31df65": {
       "day": "2026-11-30",
       "quote_record_ids": [
-        "5bd732747b821633fedf"
+        "8ac2392e30abf7f08666"
       ],
       "status": "OBSERVED",
-      "value_usd": 194.35
+      "value_usd": 196.35
     },
     "ALD-22371462f0c32233dd27": {
       "day": "2026-11-30",
@@ -88,10 +93,10 @@
       "day": "2026-11-30",
       "quote_record_ids": [
         "a78dacf72abd6d843f80",
-        "63deaaed4d769043a7a4"
+        "2688d83c2ed7335f9786"
       ],
       "status": "OBSERVED",
-      "value_usd": 528.7
+      "value_usd": 498.7
     },
     "ALD-a082fe0999cbe7385abb": {
       "day": "2026-11-30",
@@ -112,10 +117,10 @@
     "ALD-d59d1fc4792bf6077adf": {
       "day": "2026-11-30",
       "quote_record_ids": [
-        "f4d7dbd6002524856cfc"
+        "cdbe3bfa03397a4a345a"
       ],
       "status": "OBSERVED",
-      "value_usd": 2139.35
+      "value_usd": 2269.35
     },
     "ALD-e43c18fbcdc453acb2ba": {
       "day": "2026-11-30",
@@ -138,7 +143,7 @@
       "day": "2026-11-30",
       "quote_record_ids": [
         "a8f03b8c677f9293c31a",
-        "a46f7d0d337ceba56e00"
+        "a214fe6bd70c6fbc954d"
       ],
       "status": "OBSERVED",
       "value_usd": 83.7
@@ -146,21 +151,21 @@
   },
   "max_drawdown_closed_book": 0.0,
   "nav_at_cost_usd": 100000.0,
-  "nav_last_observed_usd": 100638.8,
-  "nav_market_status": "VERIFIED_MARKS",
-  "nav_market_usd": 100638.8,
+  "nav_last_observed_usd": null,
+  "nav_market_status": "INCOMPLETE_MISSING_QUOTES",
+  "nav_market_usd": null,
   "net_pnl_adverse_usd": 0.0,
   "net_pnl_base_usd": 0.0,
   "new_close": 0,
-  "new_events": 12,
-  "new_open_or_skip": 12,
+  "new_events": 9,
+  "new_open_or_skip": 9,
   "observed_mark_days": [
     "2026-11-30"
   ],
-  "open_cost_basis_usd": 14821.6,
-  "open_market_value_usd": 15460.4,
-  "open_risk_usd": 14837.2,
-  "open_trades": 16,
+  "open_cost_basis_usd": 14918.9,
+  "open_market_value_usd": null,
+  "open_risk_usd": 14935.8,
+  "open_trades": 17,
   "production_influence": "NONE",
   "profit_factor_closed": null,
   "realized_pnl_usd": 0.0,
@@ -172,7 +177,7 @@
   "statistical_alpha_status": "NOT_ESTABLISHED_BY_ACCOUNT_PERFORMANCE",
   "status": "ACTIVE",
   "trades_by_structure": {},
-  "unrealized_pnl_usd": 638.8,
+  "unrealized_pnl_usd": null,
   "valuation_day": "2026-11-30",
   "verified_outcome_count": 0,
   "winrate_closed": null
