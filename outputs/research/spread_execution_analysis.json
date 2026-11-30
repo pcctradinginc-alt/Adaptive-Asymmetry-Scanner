@@ -1,5 +1,5 @@
 {
- "n_spreads": 99,
+ "n_spreads": 100,
  "buckets": {
   "<5%": {
    "n_candidates": 2,
@@ -42,22 +42,22 @@
    "median_dte": 58.5
   },
   "20-30%": {
-   "n_candidates": 18,
-   "n_with_outcome": 11,
-   "n_reliable": 3,
+   "n_candidates": 19,
+   "n_with_outcome": 13,
+   "n_reliable": 5,
    "status": "NEED_MORE_DATA",
-   "mean_outcome_exploratory": -0.2181,
-   "stop_frequency": 0.273,
+   "mean_outcome_exploratory": -0.2895,
+   "stop_frequency": 0.231,
    "false_stop_frequency": 0.333,
-   "median_dte": 157.5
+   "median_dte": 160
   },
   ">=30%": {
    "n_candidates": 52,
-   "n_with_outcome": 29,
-   "n_reliable": 13,
-   "status": "NEED_MORE_DATA",
-   "mean_outcome_exploratory": -0.5933,
-   "stop_frequency": 0.138,
+   "n_with_outcome": 35,
+   "n_reliable": 19,
+   "status": "OK",
+   "mean_outcome_exploratory": -0.6174,
+   "stop_frequency": 0.114,
    "false_stop_frequency": 0.5,
    "median_dte": 167.0
   }
@@ -68,145 +68,169 @@
   "label": "SHADOW_ONLY – keine Produktionsentscheidung, keine Schwellensuche",
   "ivrv_spread_min": 1.0,
   "iv_rank_vs_contract_iv": {
-   "n": 1269,
-   "rank_corr": 0.072,
+   "n": 1388,
+   "rank_corr": 0.1054,
    "note": "Rangkorrelation 'IV-Rank' (Produktionsformel) gegen die IV des Kontrakts"
   },
   "entry_cost_vs_mid_median": {
-   "spread": 0.191,
-   "long": 0.04
+   "spread": 0.1933,
+   "long": 0.0398
   },
-  "rows_with_ivrv": 396,
-  "rows_with_spread_counterfactual": 148,
+  "rows_with_ivrv": 515,
+  "rows_with_spread_counterfactual": 186,
   "horizons": {
    "5d": {
     "executable": {
      "production_minus_long_only": {
-      "n": 1082,
-      "days": 31,
-      "mean_daily_diff": -0.0843,
+      "n": 1316,
+      "days": 37,
+      "mean_daily_diff": -0.0949,
       "ci95": [
-       -0.1101,
-       -0.0599
+       -0.1194,
+       -0.0715
       ],
-      "t": -6.36,
-      "days_negative": 29,
+      "t": -7.79,
+      "days_negative": 35,
       "verdict": "A_WORSE"
      },
      "ivrv_minus_long_only": {
-      "n": 200,
-      "days": 5,
-      "mean_daily_diff": -0.0401,
+      "n": 433,
+      "days": 11,
+      "mean_daily_diff": -0.0509,
       "ci95": [
-       -0.0558,
-       -0.0215
+       -0.0728,
+       -0.0322
       ],
-      "t": -4.11,
-      "days_negative": 5,
-      "verdict": "NEED_MORE_DATA"
+      "t": -4.52,
+      "days_negative": 11,
+      "verdict": "A_WORSE"
      },
      "ivrv_minus_production": {
-      "n": 200,
-      "days": 5,
-      "mean_daily_diff": 0.1106,
+      "n": 433,
+      "days": 11,
+      "mean_daily_diff": 0.0997,
       "ci95": [
-       0.0626,
-       0.1562
+       0.0728,
+       0.1277
       ],
-      "t": 4.07,
+      "t": 6.83,
       "days_negative": 0,
-      "verdict": "NEED_MORE_DATA"
+      "verdict": "A_BETTER"
      }
     },
     "mid": {
      "production_minus_long_only": {
-      "n": 1082,
-      "days": 31,
-      "mean_daily_diff": -0.001,
+      "n": 1316,
+      "days": 37,
+      "mean_daily_diff": 0.0013,
       "ci95": [
-       -0.0092,
-       0.006
+       -0.0061,
+       0.0081
       ],
-      "t": -0.26,
-      "days_negative": 16,
+      "t": 0.36,
+      "days_negative": 17,
       "verdict": "NO_SIGNIFICANT_DIFFERENCE"
      },
      "ivrv_minus_long_only": {
-      "n": 200,
-      "days": 5,
-      "mean_daily_diff": 0.0014,
+      "n": 433,
+      "days": 11,
+      "mean_daily_diff": 0.0034,
       "ci95": [
-       -0.003,
-       0.0061
+       -0.0025,
+       0.0098
       ],
-      "t": 0.54,
-      "days_negative": 2,
-      "verdict": "NEED_MORE_DATA"
+      "t": 1.05,
+      "days_negative": 5,
+      "verdict": "NO_SIGNIFICANT_DIFFERENCE"
      },
      "ivrv_minus_production": {
-      "n": 200,
-      "days": 5,
-      "mean_daily_diff": -0.009,
+      "n": 433,
+      "days": 11,
+      "mean_daily_diff": -0.0084,
       "ci95": [
-       -0.0195,
-       0.003
+       -0.018,
+       0.0009
       ],
-      "t": -1.45,
-      "days_negative": 4,
-      "verdict": "NEED_MORE_DATA"
+      "t": -1.71,
+      "days_negative": 7,
+      "verdict": "NO_SIGNIFICANT_DIFFERENCE"
      }
     }
    },
    "20d": {
     "executable": {
      "production_minus_long_only": {
-      "n": 686,
-      "days": 21,
-      "mean_daily_diff": -0.0529,
+      "n": 959,
+      "days": 28,
+      "mean_daily_diff": -0.0725,
       "ci95": [
-       -0.0831,
-       -0.032
+       -0.1008,
+       -0.0494
       ],
-      "t": -3.89,
-      "days_negative": 20,
+      "t": -5.45,
+      "days_negative": 27,
       "verdict": "A_WORSE"
      },
      "ivrv_minus_long_only": {
-      "n": 0,
-      "days": 0,
-      "mean_daily_diff": null,
+      "n": 80,
+      "days": 2,
+      "mean_daily_diff": -0.0164,
+      "ci95": [
+       -0.0183,
+       -0.0144
+      ],
+      "t": -8.42,
+      "days_negative": 2,
       "verdict": "NEED_MORE_DATA"
      },
      "ivrv_minus_production": {
-      "n": 0,
-      "days": 0,
-      "mean_daily_diff": null,
+      "n": 80,
+      "days": 2,
+      "mean_daily_diff": 0.1645,
+      "ci95": [
+       0.1598,
+       0.1693
+      ],
+      "t": 34.74,
+      "days_negative": 0,
       "verdict": "NEED_MORE_DATA"
      }
     },
     "mid": {
      "production_minus_long_only": {
-      "n": 686,
-      "days": 21,
-      "mean_daily_diff": -0.0004,
+      "n": 959,
+      "days": 28,
+      "mean_daily_diff": 0.0054,
       "ci95": [
-       -0.008,
-       0.0083
+       -0.0028,
+       0.0141
       ],
-      "t": -0.09,
-      "days_negative": 12,
+      "t": 1.19,
+      "days_negative": 13,
       "verdict": "NO_SIGNIFICANT_DIFFERENCE"
      },
      "ivrv_minus_long_only": {
-      "n": 0,
-      "days": 0,
-      "mean_daily_diff": null,
+      "n": 80,
+      "days": 2,
+      "mean_daily_diff": 0.0137,
+      "ci95": [
+       0.0117,
+       0.0157
+      ],
+      "t": 6.89,
+      "days_negative": 0,
       "verdict": "NEED_MORE_DATA"
      },
      "ivrv_minus_production": {
-      "n": 0,
-      "days": 0,
-      "mean_daily_diff": null,
+      "n": 80,
+      "days": 2,
+      "mean_daily_diff": 0.0068,
+      "ci95": [
+       -0.0173,
+       0.031
+      ],
+      "t": 0.28,
+      "days_negative": 1,
       "verdict": "NEED_MORE_DATA"
      }
     }
@@ -214,8 +238,8 @@
   }
  },
  "sources": {
-  "closed": 118,
-  "active": 2,
+  "closed": 119,
+  "active": 0,
   "shadow_view": 300,
   "archive": true
  }
