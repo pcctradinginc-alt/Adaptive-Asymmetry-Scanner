@@ -1,12 +1,26 @@
 {
- "at": "2026-12-01T03:05:32+00:00",
+ "at": "2026-12-01T19:35:02+00:00",
  "changes": [
   {
-   "source_id": "imf_portwatch_ports",
+   "source_id": "cftc_cot",
    "type": "degradation",
    "from": "HEALTHY",
-   "to": "DEGRADED",
-   "error": "Ingest FAIL: [Isolation basis=OK where=FAIL(400) outFields=OK orderByFields=OK paging=FAIL(400)] ArcGIS-Query-Fehler: {'code': 400, 'message': 'Cannot perform query. Invalid query parameters.', 'details': ['Unable; Data-Quality-Befund schwerwiegend"
+   "to": "STALE",
+   "error": "letzte erfolgreiche Aktualisierung 10.2 T > 10 T"
+  },
+  {
+   "source_id": "imf_portwatch_chokepoints",
+   "type": "recovery",
+   "from": "DEGRADED",
+   "to": "HEALTHY",
+   "error": null
+  },
+  {
+   "source_id": "imf_portwatch_ports",
+   "type": "recovery",
+   "from": "DEGRADED",
+   "to": "HEALTHY",
+   "error": null
   }
  ],
  "mail": "sent"
