@@ -1,0 +1,59 @@
+{
+  "run_id": "20261201T180921Z-2157d97f",
+  "generated_at": "2026-12-01T18:09:21+00:00",
+  "git_sha": "66a2bf7f97fd54736f409f3a74ed51db49097533",
+  "config_hash": "9aaf7a892de0",
+  "entries": [
+    {
+      "source_id": "imf_portwatch_chokepoints",
+      "dataset": "daily_chokepoints",
+      "fingerprint": "d193db2164d035f0",
+      "retrieved_at": "2026-12-01T18:09:21+00:00",
+      "content_hash": "",
+      "content_type": "application/json",
+      "bytes": 0,
+      "bytes_written": 1981161,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 2744,
+        "duplicate": 5096,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "imf_portwatch_disruptions",
+      "dataset": "disruptions",
+      "fingerprint": "948df0c59b0b50eb",
+      "retrieved_at": "2026-12-01T18:09:21+00:00",
+      "content_hash": "",
+      "content_type": "application/json",
+      "bytes": 0,
+      "bytes_written": 0,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 944,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "imf_portwatch_ports",
+      "dataset": "daily_ports",
+      "fingerprint": "03a01542b9d2d3b3",
+      "retrieved_at": "2026-12-01T18:09:21+00:00",
+      "content_hash": "",
+      "content_type": "application/json",
+      "bytes": 0,
+      "bytes_written": 5384333,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 5341,
+        "duplicate": 2398,
+        "revision": 2180
+      }
+    }
+  ]
+}
