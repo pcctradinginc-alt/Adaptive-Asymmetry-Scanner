@@ -1399,11 +1399,11 @@
         "runs_today": 0,
         "recovered": false,
         "recoveries_today": 0,
-        "artifact_ok": false,
+        "artifact_ok": true,
         "action": null,
         "stale_upstream": [],
         "reason": null,
-        "state": "PENDING"
+        "state": "OK"
       },
       "source_health": {
         "file": "source_health.yml",
@@ -1413,13 +1413,13 @@
         "conclusion": "success",
         "delay_hours": -9.6,
         "runs_today": 1,
-        "recovered": false,
-        "recoveries_today": 0,
-        "artifact_ok": true,
-        "action": null,
+        "recovered": true,
+        "recoveries_today": 1,
+        "artifact_ok": false,
+        "action": "DISPATCH",
         "stale_upstream": [],
-        "reason": null,
-        "state": "OK"
+        "reason": "Frist 2026-12-01T15:41+00:00 \u00fcberschritten, Tag nicht versorgt",
+        "state": "RECOVERY_TRIGGERED"
       },
       "scanner": {
         "file": "scanner.yml",
@@ -1433,18 +1433,20 @@
         "recoveries_today": 0,
         "artifact_ok": false,
         "action": null,
-        "stale_upstream": [],
-        "reason": null,
-        "state": "PENDING"
+        "stale_upstream": [
+          "source_health"
+        ],
+        "reason": "Pflicht-Upstream source_health nicht versorgt \u2013 kein Dispatch",
+        "state": "MISSED"
       },
       "feedback": {
         "file": "feedback.yml",
         "expected": "2026-12-01T15:30+00:00",
         "deadline": "2026-12-01T23:30+00:00",
-        "actual_last_run": "2026-12-01T05:55:50Z",
+        "actual_last_run": "2026-12-01T09:00:01Z",
         "conclusion": "success",
         "delay_hours": -9.6,
-        "runs_today": 1,
+        "runs_today": 2,
         "recovered": false,
         "recoveries_today": 0,
         "artifact_ok": null,
@@ -1508,6 +1510,9 @@
       "source_health": 1
     },
     "2026-11-30": {
+      "source_health": 1
+    },
+    "2026-12-01": {
       "source_health": 1
     }
   }
