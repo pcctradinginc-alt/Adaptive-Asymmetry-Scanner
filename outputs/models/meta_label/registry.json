@@ -1,0 +1,34 @@
+{
+ "spec_hash": "68d6d2eafa354139d66544c0f183964095f3fc25f1aa94508b297b5bd4432f6a",
+ "versions": [
+  {
+   "version": "meta_label_take_v1-20261201T060046",
+   "spec_hash": "68d6d2eafa354139d66544c0f183964095f3fc25f1aa94508b297b5bd4432f6a",
+   "trained_at": "2026-12-01T06:00:46+00:00",
+   "label_cutoff": "2026-12-01",
+   "n_train": 237,
+   "train_ids_hash": "1a92584f1f69e7d9a5203ed0f9b740d4b855463ce15752a87d71fb226b8402a0",
+   "new_labels_since_previous": 237,
+   "active_model": "logit_l2",
+   "artifacts": {
+    "logit_l2": {
+     "path": "versions/meta_label_take_v1-20261201T060046/logit_l2.pkl",
+     "sha256": "786bfd37d873c2c201ca9bba47c3b0858a2540f2acccb9c4f10dccda37885b34"
+    },
+    "hgb": {
+     "path": "versions/meta_label_take_v1-20261201T060046/hgb.pkl",
+     "sha256": "631803aa9b0928e9f52e3aff5b191c79f82e210377f3225b0ff568f2687e965b"
+    }
+   }
+  }
+ ],
+ "active": "meta_label_take_v1-20261201T060046",
+ "history": [
+  {
+   "at": "2026-12-01T06:00:46+00:00",
+   "action": "TRAINED_AND_ACTIVATED",
+   "version": "meta_label_take_v1-20261201T060046",
+   "previous": null
+  }
+ ]
+}

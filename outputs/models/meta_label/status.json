@@ -1,17 +1,17 @@
 {
- "generated": "2026-11-28T02:05:46+00:00",
- "as_of": "2026-11-28",
+ "generated": "2026-12-01T06:00:46+00:00",
+ "as_of": "2026-12-01",
  "spec_hash": "68d6d2eafa354139d66544c0f183964095f3fc25f1aa94508b297b5bd4432f6a",
- "n_labels": 236,
- "n_label_dates": 19,
+ "n_labels": 237,
+ "n_label_dates": 20,
  "required": {
   "min_labels": 200,
   "min_dates": 20
  },
- "n_labels_target_population": 236,
+ "n_labels_target_population": 237,
  "population_shift": {
   "status": "OK",
-  "n_target": 241,
+  "n_target": 242,
   "n_other": 816,
   "n_shifted": 10,
   "shifted": [
@@ -29,55 +29,64 @@
   "top": [
    {
     "feature": "ml_q10_ret_60",
-    "smd": -1.249,
+    "smd": -1.252,
     "missing_target": 0.12,
     "missing_other": 0.051
    },
    {
     "feature": "sigma_30d",
-    "smd": 1.036,
+    "smd": 1.034,
     "missing_target": 0.0,
     "missing_other": 0.873
    },
    {
     "feature": "ml_exp_ret_60",
-    "smd": 0.936,
+    "smd": 0.941,
     "missing_target": 0.12,
     "missing_other": 0.051
    },
    {
     "feature": "ml_exp_dd_60",
-    "smd": -0.463,
+    "smd": -0.472,
     "missing_target": 0.12,
     "missing_other": 0.051
    },
    {
     "feature": "sentiment_score",
-    "smd": 0.39,
+    "smd": 0.384,
     "missing_target": 0.062,
     "missing_other": 0.025
    },
    {
     "feature": "ml_disagreement_sd",
-    "smd": 0.243,
+    "smd": 0.25,
     "missing_target": 0.12,
     "missing_other": 0.051
    },
    {
     "feature": "sentiment_drift",
-    "smd": 0.217,
+    "smd": 0.212,
     "missing_target": 0.062,
     "missing_other": 0.025
    },
    {
     "feature": "impact",
-    "smd": 0.163,
+    "smd": 0.167,
     "missing_target": 0.0,
     "missing_other": 0.0
    }
   ],
   "verdict": "SHIFT"
  },
- "status": "NEED_MORE_DATA",
- "active": null
+ "status": "TRAINED",
+ "version": "meta_label_take_v1-20261201T060046",
+ "active_model": "logit_l2",
+ "activated": true,
+ "active": "meta_label_take_v1-20261201T060046",
+ "new_labels_since_previous": 237,
+ "evaluation": {
+  "status": "NEED_MORE_DATA",
+  "reason": "keine g\u00fcltigen Purged-Folds",
+  "folds": 0
+ }
 }

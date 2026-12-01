@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-28T02:05:47+00:00",
+ "generated": "2026-12-01T06:00:49+00:00",
  "policy_version": "promo-v1",
  "policy_hash": "3c13594cc843f89d",
  "max_automatic_influence": "ABSTENTION_ONLY",
- "code_version": "a13084ff02ab",
- "data_version": "7855256418e9709b",
+ "code_version": "34bb7823f8cd",
+ "data_version": "9f3cd02b7f8f9d98",
  "integrity": {
   "registry": [],
   "transitions": []
@@ -35,9 +35,9 @@
    "registered_at": "2026-10-03T12:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 3/60; unabhängige Tage 2/20; Kalenderspanne 8/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet"
+    "NEED_MORE_DATA: n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet"
    ],
-   "next_requirement": "n 3/60; unabhängige Tage 2/20; Kalenderspanne 8/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet",
+   "next_requirement": "n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -49,55 +49,55 @@
     "alpha_regime": "legacy_family_0.05_outside_global_budget"
    },
    "evidence": {
-    "n_observations": 3,
-    "n_independent_dates": 2,
-    "calendar_span_days": 8,
+    "n_observations": 5,
+    "n_independent_dates": 4,
+    "calendar_span_days": 9,
     "first_observation": "2026-10-06",
-    "last_observation": "2026-10-15",
+    "last_observation": "2026-10-16",
     "data_kind": "prospective_forward",
     "n_fired": 0,
     "n_fired_independent_dates": 0,
     "all": {
-     "n": 3,
+     "n": 5,
      "win_rate": 0.0,
-     "average_return": -0.38593,
-     "median_return": -0.4681,
-     "expectancy": -0.38593,
+     "average_return": -0.279,
+     "median_return": -0.1818,
+     "expectancy": -0.279,
      "profit_factor": 0.0,
-     "max_drawdown": -1.1578,
+     "max_drawdown": -1.395,
      "mfe": null,
      "mae": null,
-     "brier": 0.5076,
-     "ece": 0.7121
+     "brier": 0.4954,
+     "ece": 0.7028
     },
     "fired": {
      "n": 0
     },
     "not_fired": {
-     "n": 3,
+     "n": 5,
      "win_rate": 0.0,
-     "average_return": -0.38593,
-     "median_return": -0.4681,
-     "expectancy": -0.38593,
+     "average_return": -0.279,
+     "median_return": -0.1818,
+     "expectancy": -0.279,
      "profit_factor": 0.0,
-     "max_drawdown": -1.1578,
+     "max_drawdown": -1.395,
      "mfe": null,
      "mae": null,
-     "brier": 0.5076,
-     "ece": 0.7121
+     "brier": 0.4954,
+     "ece": 0.7028
     },
     "policy": {
-     "n": 3,
+     "n": 5,
      "win_rate": 0.0,
-     "average_return": -0.38593,
-     "median_return": -0.4681,
-     "expectancy": -0.38593,
+     "average_return": -0.279,
+     "median_return": -0.1818,
+     "expectancy": -0.279,
      "profit_factor": 0.0,
-     "max_drawdown": -1.1578,
+     "max_drawdown": -1.395,
      "mfe": null,
      "mae": null,
-     "brier": 0.5076,
-     "ece": 0.7121
+     "brier": 0.4954,
+     "ece": 0.7028
     },
     "delta_expectancy": 0.0,
     "ci": [
@@ -106,7 +106,7 @@
     ],
     "outlier_trims": {
      "top1": 0.0,
-     "top3": null,
+     "top3": 0.0,
      "top5pct": 0.0
     },
     "time_windows": [
@@ -161,9 +161,9 @@
    "registered_at": "2026-10-03T12:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 3/60; unabhängige Tage 2/20; Kalenderspanne 8/90 T; Regel-Treffer 2/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet"
+    "NEED_MORE_DATA: n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 2/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet"
    ],
-   "next_requirement": "n 3/60; unabhängige Tage 2/20; Kalenderspanne 8/90 T; Regel-Treffer 2/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet",
+   "next_requirement": "n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 2/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -175,26 +175,26 @@
     "alpha_regime": "legacy_family_0.05_outside_global_budget"
    },
    "evidence": {
-    "n_observations": 3,
-    "n_independent_dates": 2,
-    "calendar_span_days": 8,
+    "n_observations": 5,
+    "n_independent_dates": 4,
+    "calendar_span_days": 9,
     "first_observation": "2026-10-06",
-    "last_observation": "2026-10-15",
+    "last_observation": "2026-10-16",
     "data_kind": "prospective_forward",
     "n_fired": 2,
     "n_fired_independent_dates": 1,
     "all": {
-     "n": 3,
+     "n": 5,
      "win_rate": 0.0,
-     "average_return": -0.38593,
-     "median_return": -0.4681,
-     "expectancy": -0.38593,
+     "average_return": -0.279,
+     "median_return": -0.1818,
+     "expectancy": -0.279,
      "profit_factor": 0.0,
-     "max_drawdown": -1.1578,
+     "max_drawdown": -1.395,
      "mfe": null,
      "mae": null,
-     "brier": 0.5076,
-     "ece": 0.7121
+     "brier": 0.4954,
+     "ece": 0.7028
     },
     "fired": {
      "n": 2,
@@ -210,40 +210,40 @@
      "ece": 0.6976
     },
     "not_fired": {
-     "n": 1,
+     "n": 3,
      "win_rate": 0.0,
-     "average_return": -0.1818,
-     "median_return": -0.1818,
-     "expectancy": -0.1818,
+     "average_return": -0.13967,
+     "median_return": -0.1519,
+     "expectancy": -0.13967,
      "profit_factor": 0.0,
-     "max_drawdown": -0.1818,
+     "max_drawdown": -0.419,
      "mfe": null,
      "mae": null,
-     "brier": 0.5494,
-     "ece": 0.7412
+     "brier": 0.5013,
+     "ece": 0.7063
     },
     "policy": {
-     "n": 1,
+     "n": 3,
      "win_rate": 0.0,
-     "average_return": -0.1818,
-     "median_return": -0.1818,
-     "expectancy": -0.1818,
+     "average_return": -0.13967,
+     "median_return": -0.1519,
+     "expectancy": -0.13967,
      "profit_factor": 0.0,
-     "max_drawdown": -0.1818,
+     "max_drawdown": -0.419,
      "mfe": null,
      "mae": null,
-     "brier": 0.5494,
-     "ece": 0.7412
+     "brier": 0.5013,
+     "ece": 0.7063
     },
-    "delta_expectancy": 0.20413,
+    "delta_expectancy": 0.13933,
     "ci": [
-     null,
-     null
+     0.0,
+     0.34517
     ],
     "outlier_trims": {
-     "top1": null,
-     "top3": null,
-     "top5pct": null
+     "top1": 0.08211,
+     "top3": 0.0,
+     "top5pct": 0.08211
     },
     "time_windows": [
      null,
@@ -254,7 +254,7 @@
      "vix_normal"
     ],
     "max_sector_share_fired": 0.5,
-    "dominant_sector_fired": "Technology",
+    "dominant_sector_fired": "Financial Services",
     "abstention": {
      "n_blocked": 2,
      "blocked_trade_win_rate": 0.0,
@@ -263,7 +263,7 @@
      "avoided_losses": 0.976,
      "missed_winners": 0,
      "missed_winner_return": 0,
-     "net_value_of_abstention": 0.32533,
+     "net_value_of_abstention": 0.1952,
      "precision": 1.0,
      "false_positive_rate": 0.0
     }
@@ -297,9 +297,9 @@
    "registered_at": "2026-10-03T12:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 3/60; unabhängige Tage 2/20; Kalenderspanne 8/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet"
+    "NEED_MORE_DATA: n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet"
    ],
-   "next_requirement": "n 3/60; unabhängige Tage 2/20; Kalenderspanne 8/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet",
+   "next_requirement": "n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -311,55 +311,55 @@
     "alpha_regime": "legacy_family_0.05_outside_global_budget"
    },
    "evidence": {
-    "n_observations": 3,
-    "n_independent_dates": 2,
-    "calendar_span_days": 8,
+    "n_observations": 5,
+    "n_independent_dates": 4,
+    "calendar_span_days": 9,
     "first_observation": "2026-10-06",
-    "last_observation": "2026-10-15",
+    "last_observation": "2026-10-16",
     "data_kind": "prospective_forward",
     "n_fired": 0,
     "n_fired_independent_dates": 0,
     "all": {
-     "n": 3,
+     "n": 5,
      "win_rate": 0.0,
-     "average_return": -0.38593,
-     "median_return": -0.4681,
-     "expectancy": -0.38593,
+     "average_return": -0.279,
+     "median_return": -0.1818,
+     "expectancy": -0.279,
      "profit_factor": 0.0,
-     "max_drawdown": -1.1578,
+     "max_drawdown": -1.395,
      "mfe": null,
      "mae": null,
-     "brier": 0.5076,
-     "ece": 0.7121
+     "brier": 0.4954,
+     "ece": 0.7028
     },
     "fired": {
      "n": 0
     },
     "not_fired": {
-     "n": 3,
+     "n": 5,
      "win_rate": 0.0,
-     "average_return": -0.38593,
-     "median_return": -0.4681,
-     "expectancy": -0.38593,
+     "average_return": -0.279,
+     "median_return": -0.1818,
+     "expectancy": -0.279,
      "profit_factor": 0.0,
-     "max_drawdown": -1.1578,
+     "max_drawdown": -1.395,
      "mfe": null,
      "mae": null,
-     "brier": 0.5076,
-     "ece": 0.7121
+     "brier": 0.4954,
+     "ece": 0.7028
     },
     "policy": {
-     "n": 3,
+     "n": 5,
      "win_rate": 0.0,
-     "average_return": -0.38593,
-     "median_return": -0.4681,
-     "expectancy": -0.38593,
+     "average_return": -0.279,
+     "median_return": -0.1818,
+     "expectancy": -0.279,
      "profit_factor": 0.0,
-     "max_drawdown": -1.1578,
+     "max_drawdown": -1.395,
      "mfe": null,
      "mae": null,
-     "brier": 0.5076,
-     "ece": 0.7121
+     "brier": 0.4954,
+     "ece": 0.7028
     },
     "delta_expectancy": 0.0,
     "ci": [
@@ -368,7 +368,7 @@
     ],
     "outlier_trims": {
      "top1": 0.0,
-     "top3": null,
+     "top3": 0.0,
      "top5pct": 0.0
     },
     "time_windows": [
@@ -423,9 +423,9 @@
    "registered_at": "2026-10-03T12:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 3/60; unabhängige Tage 2/20; Kalenderspanne 8/90 T; Regel-Treffer 1/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet; Sektor Financial Services dominiert (100%) – nur sektor-gescopte neue Hypothese zulässig"
+    "NEED_MORE_DATA: n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 1/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet; Sektor Financial Services dominiert (100%) – nur sektor-gescopte neue Hypothese zulässig"
    ],
-   "next_requirement": "n 3/60; unabhängige Tage 2/20; Kalenderspanne 8/90 T; Regel-Treffer 1/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet; Sektor Financial Services dominiert (100%) – nur sektor-gescopte neue Hypothese zulässig",
+   "next_requirement": "n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 1/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet; Sektor Financial Services dominiert (100%) – nur sektor-gescopte neue Hypothese zulässig",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -437,26 +437,26 @@
     "alpha_regime": "legacy_family_0.05_outside_global_budget"
    },
    "evidence": {
-    "n_observations": 3,
-    "n_independent_dates": 2,
-    "calendar_span_days": 8,
+    "n_observations": 5,
+    "n_independent_dates": 4,
+    "calendar_span_days": 9,
     "first_observation": "2026-10-06",
-    "last_observation": "2026-10-15",
+    "last_observation": "2026-10-16",
     "data_kind": "prospective_forward",
     "n_fired": 1,
     "n_fired_independent_dates": 1,
     "all": {
-     "n": 3,
+     "n": 5,
      "win_rate": 0.0,
-     "average_return": -0.38593,
-     "median_return": -0.4681,
-     "expectancy": -0.38593,
+     "average_return": -0.279,
+     "median_return": -0.1818,
+     "expectancy": -0.279,
      "profit_factor": 0.0,
-     "max_drawdown": -1.1578,
+     "max_drawdown": -1.395,
      "mfe": null,
      "mae": null,
-     "brier": 0.5076,
-     "ece": 0.7121
+     "brier": 0.4954,
+     "ece": 0.7028
     },
     "fired": {
      "n": 1,
@@ -472,40 +472,40 @@
      "ece": 0.7022
     },
     "not_fired": {
-     "n": 2,
+     "n": 4,
      "win_rate": 0.0,
-     "average_return": -0.34485,
-     "median_return": -0.34485,
-     "expectancy": -0.34485,
+     "average_return": -0.23173,
+     "median_return": -0.16685,
+     "expectancy": -0.23173,
      "profit_factor": 0.0,
-     "max_drawdown": -0.6897,
+     "max_drawdown": -0.9269,
      "mfe": null,
      "mae": null,
-     "brier": 0.5148,
-     "ece": 0.7171
+     "brier": 0.496,
+     "ece": 0.703
     },
     "policy": {
-     "n": 2,
+     "n": 4,
      "win_rate": 0.0,
-     "average_return": -0.34485,
-     "median_return": -0.34485,
-     "expectancy": -0.34485,
+     "average_return": -0.23173,
+     "median_return": -0.16685,
+     "expectancy": -0.23173,
      "profit_factor": 0.0,
-     "max_drawdown": -0.6897,
+     "max_drawdown": -0.9269,
      "mfe": null,
      "mae": null,
-     "brier": 0.5148,
-     "ece": 0.7171
+     "brier": 0.496,
+     "ece": 0.703
     },
-    "delta_expectancy": 0.04108,
+    "delta_expectancy": 0.04728,
     "ci": [
      -0.0199,
-     0.04108
+     0.05717
     ],
     "outlier_trims": {
-     "top1": -0.0199,
-     "top3": null,
-     "top5pct": -0.0199
+     "top1": 0.04689,
+     "top3": 0.0,
+     "top5pct": 0.04689
     },
     "time_windows": [
      -0.0199,
@@ -525,7 +525,7 @@
      "avoided_losses": 0.4681,
      "missed_winners": 0,
      "missed_winner_return": 0,
-     "net_value_of_abstention": 0.15603,
+     "net_value_of_abstention": 0.09362,
      "precision": 1.0,
      "false_positive_rate": 0.0
     }
@@ -559,9 +559,9 @@
    "registered_at": "2026-10-03T12:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 3/60; unabhängige Tage 2/20; Kalenderspanne 8/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet"
+    "NEED_MORE_DATA: n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet"
    ],
-   "next_requirement": "n 3/60; unabhängige Tage 2/20; Kalenderspanne 8/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet",
+   "next_requirement": "n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -573,55 +573,55 @@
     "alpha_regime": "legacy_family_0.05_outside_global_budget"
    },
    "evidence": {
-    "n_observations": 3,
-    "n_independent_dates": 2,
-    "calendar_span_days": 8,
+    "n_observations": 5,
+    "n_independent_dates": 4,
+    "calendar_span_days": 9,
     "first_observation": "2026-10-06",
-    "last_observation": "2026-10-15",
+    "last_observation": "2026-10-16",
     "data_kind": "prospective_forward",
     "n_fired": 0,
     "n_fired_independent_dates": 0,
     "all": {
-     "n": 3,
+     "n": 5,
      "win_rate": 0.0,
-     "average_return": -0.38593,
-     "median_return": -0.4681,
-     "expectancy": -0.38593,
+     "average_return": -0.279,
+     "median_return": -0.1818,
+     "expectancy": -0.279,
      "profit_factor": 0.0,
-     "max_drawdown": -1.1578,
+     "max_drawdown": -1.395,
      "mfe": null,
      "mae": null,
-     "brier": 0.5076,
-     "ece": 0.7121
+     "brier": 0.4954,
+     "ece": 0.7028
     },
     "fired": {
      "n": 0
     },
     "not_fired": {
-     "n": 3,
+     "n": 5,
      "win_rate": 0.0,
-     "average_return": -0.38593,
-     "median_return": -0.4681,
-     "expectancy": -0.38593,
+     "average_return": -0.279,
+     "median_return": -0.1818,
+     "expectancy": -0.279,
      "profit_factor": 0.0,
-     "max_drawdown": -1.1578,
+     "max_drawdown": -1.395,
      "mfe": null,
      "mae": null,
-     "brier": 0.5076,
-     "ece": 0.7121
+     "brier": 0.4954,
+     "ece": 0.7028
     },
     "policy": {
-     "n": 3,
+     "n": 5,
      "win_rate": 0.0,
-     "average_return": -0.38593,
-     "median_return": -0.4681,
-     "expectancy": -0.38593,
+     "average_return": -0.279,
+     "median_return": -0.1818,
+     "expectancy": -0.279,
      "profit_factor": 0.0,
-     "max_drawdown": -1.1578,
+     "max_drawdown": -1.395,
      "mfe": null,
      "mae": null,
-     "brier": 0.5076,
-     "ece": 0.7121
+     "brier": 0.4954,
+     "ece": 0.7028
     },
     "delta_expectancy": 0.0,
     "ci": [
@@ -630,7 +630,7 @@
     ],
     "outlier_trims": {
      "top1": 0.0,
-     "top3": null,
+     "top3": 0.0,
      "top5pct": 0.0
     },
     "time_windows": [
@@ -685,9 +685,9 @@
    "registered_at": "2026-10-03T20:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 50/150; unabhängige Tage 4/30; Kalenderspanne 3/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Ereignis-Cluster 37/80; Treffer-Cluster 0/15"
+    "NEED_MORE_DATA: n 63/150; unabhängige Tage 7/30; Kalenderspanne 9/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Ereignis-Cluster 44/80; Treffer-Cluster 0/15"
    ],
-   "next_requirement": "n 50/150; unabhängige Tage 4/30; Kalenderspanne 3/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Ereignis-Cluster 37/80; Treffer-Cluster 0/15",
+   "next_requirement": "n 63/150; unabhängige Tage 7/30; Kalenderspanne 9/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Ereignis-Cluster 44/80; Treffer-Cluster 0/15",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -702,60 +702,60 @@
     "stage": "FINAL_MC_SURVIVOR",
     "data_kind": "prospective_forward",
     "horizon_days": 45,
-    "n_observations": 50,
-    "n_independent_dates": 4,
-    "n_event_clusters": 37,
-    "calendar_span_days": 3,
+    "n_observations": 63,
+    "n_independent_dates": 7,
+    "n_event_clusters": 44,
+    "calendar_span_days": 9,
     "first_observation": "2026-10-06",
-    "last_observation": "2026-10-09",
+    "last_observation": "2026-10-16",
     "n_fired": 0,
     "n_fired_independent_dates": 0,
     "n_fired_event_clusters": 0,
     "all": {
-     "n": 50,
-     "win_rate": 0.36,
-     "average_return": -0.11536,
-     "median_return": -0.09128,
-     "expectancy": -0.11536,
-     "profit_factor": 0.209,
-     "max_drawdown": -6.1503,
-     "mfe": 0.0947,
-     "mae": -0.185,
+     "n": 63,
+     "win_rate": 0.4127,
+     "average_return": -0.10402,
+     "median_return": -0.06537,
+     "expectancy": -0.10402,
+     "profit_factor": 0.261,
+     "max_drawdown": -7.3261,
+     "mfe": 0.1048,
+     "mae": -0.1841,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.47326
+     "downside_tail_10pct": -0.46526
     },
     "fired": {
      "n": 0,
      "downside_tail_10pct": null
     },
     "not_fired": {
-     "n": 50,
-     "win_rate": 0.36,
-     "average_return": -0.11536,
-     "median_return": -0.09128,
-     "expectancy": -0.11536,
-     "profit_factor": 0.209,
-     "max_drawdown": -6.1503,
-     "mfe": 0.0947,
-     "mae": -0.185,
+     "n": 63,
+     "win_rate": 0.4127,
+     "average_return": -0.10402,
+     "median_return": -0.06537,
+     "expectancy": -0.10402,
+     "profit_factor": 0.261,
+     "max_drawdown": -7.3261,
+     "mfe": 0.1048,
+     "mae": -0.1841,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.47326
+     "downside_tail_10pct": -0.46526
     },
     "policy": {
-     "n": 50,
-     "win_rate": 0.36,
-     "average_return": -0.11536,
-     "median_return": -0.09128,
-     "expectancy": -0.11536,
-     "profit_factor": 0.209,
-     "max_drawdown": -6.1503,
-     "mfe": 0.0947,
-     "mae": -0.185,
+     "n": 63,
+     "win_rate": 0.4127,
+     "average_return": -0.10402,
+     "median_return": -0.06537,
+     "expectancy": -0.10402,
+     "profit_factor": 0.261,
+     "max_drawdown": -7.3261,
+     "mfe": 0.1048,
+     "mae": -0.1841,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.47326
+     "downside_tail_10pct": -0.46526
     },
     "delta_expectancy": 0.0,
     "triggered_minus_non_triggered": null,
@@ -778,7 +778,7 @@
     },
     "time_windows": [
      0.0,
-     0.0,
+     null,
      0.0
     ],
     "regimes": [
@@ -796,7 +796,7 @@
     },
     "secondary_horizons": {
      "20": {
-      "n": 183,
+      "n": 185,
       "fired_expectancy": NaN,
       "non_fired_expectancy": NaN
      },
@@ -836,9 +836,9 @@
    "registered_at": "2026-10-03T20:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 45/150; unabhängige Tage 4/30; Kalenderspanne 3/90 T; Regel-Treffer 14/30; Treffer-Tage 4/10; Ereignis-Cluster 34/80; Treffer-Cluster 12/15"
+    "NEED_MORE_DATA: n 56/150; unabhängige Tage 6/30; Kalenderspanne 9/90 T; Regel-Treffer 18/30; Treffer-Tage 6/10; Ereignis-Cluster 42/80; Treffer-Cluster 14/15"
    ],
-   "next_requirement": "n 45/150; unabhängige Tage 4/30; Kalenderspanne 3/90 T; Regel-Treffer 14/30; Treffer-Tage 4/10; Ereignis-Cluster 34/80; Treffer-Cluster 12/15",
+   "next_requirement": "n 56/150; unabhängige Tage 6/30; Kalenderspanne 9/90 T; Regel-Treffer 18/30; Treffer-Tage 6/10; Ereignis-Cluster 42/80; Treffer-Cluster 14/15",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -853,111 +853,111 @@
     "stage": "FINAL_MC_SURVIVOR",
     "data_kind": "prospective_forward",
     "horizon_days": 45,
-    "n_observations": 45,
-    "n_independent_dates": 4,
-    "n_event_clusters": 34,
-    "calendar_span_days": 3,
+    "n_observations": 56,
+    "n_independent_dates": 6,
+    "n_event_clusters": 42,
+    "calendar_span_days": 9,
     "first_observation": "2026-10-06",
-    "last_observation": "2026-10-09",
-    "n_fired": 14,
-    "n_fired_independent_dates": 4,
-    "n_fired_event_clusters": 12,
+    "last_observation": "2026-10-16",
+    "n_fired": 18,
+    "n_fired_independent_dates": 6,
+    "n_fired_event_clusters": 14,
     "all": {
-     "n": 45,
-     "win_rate": 0.4,
-     "average_return": -0.10323,
-     "median_return": -0.06537,
-     "expectancy": -0.10323,
-     "profit_factor": 0.248,
-     "max_drawdown": -5.0273,
-     "mfe": 0.0989,
-     "mae": -0.1726,
+     "n": 56,
+     "win_rate": 0.4286,
+     "average_return": -0.10309,
+     "median_return": -0.06493,
+     "expectancy": -0.10309,
+     "profit_factor": 0.254,
+     "max_drawdown": -6.2896,
+     "mfe": 0.1038,
+     "mae": -0.1751,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.48035
+     "downside_tail_10pct": -0.47326
     },
     "fired": {
-     "n": 14,
-     "win_rate": 0.2143,
-     "average_return": -0.21163,
-     "median_return": -0.15472,
-     "expectancy": -0.21163,
-     "profit_factor": 0.012,
-     "max_drawdown": -2.9628,
-     "mfe": 0.0519,
-     "mae": -0.2533,
+     "n": 18,
+     "win_rate": 0.2222,
+     "average_return": -0.22815,
+     "median_return": -0.19908,
+     "expectancy": -0.22815,
+     "profit_factor": 0.011,
+     "max_drawdown": -4.1167,
+     "mfe": 0.0614,
+     "mae": -0.2723,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.50184
     },
     "not_fired": {
-     "n": 31,
-     "win_rate": 0.4839,
-     "average_return": -0.05427,
-     "median_return": -0.02009,
-     "expectancy": -0.05427,
-     "profit_factor": 0.47,
-     "max_drawdown": -2.2469,
-     "mfe": 0.1202,
-     "mae": -0.1362,
+     "n": 38,
+     "win_rate": 0.5263,
+     "average_return": -0.04385,
+     "median_return": 0.00706,
+     "expectancy": -0.04385,
+     "profit_factor": 0.536,
+     "max_drawdown": -2.3553,
+     "mfe": 0.1239,
+     "mae": -0.129,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.45583
     },
     "policy": {
-     "n": 31,
-     "win_rate": 0.4839,
-     "average_return": -0.05427,
-     "median_return": -0.02009,
-     "expectancy": -0.05427,
-     "profit_factor": 0.47,
-     "max_drawdown": -2.2469,
-     "mfe": 0.1202,
-     "mae": -0.1362,
+     "n": 38,
+     "win_rate": 0.5263,
+     "average_return": -0.04385,
+     "median_return": 0.00706,
+     "expectancy": -0.04385,
+     "profit_factor": 0.536,
+     "max_drawdown": -2.3553,
+     "mfe": 0.1239,
+     "mae": -0.129,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.45583
     },
-    "delta_expectancy": 0.04896,
-    "triggered_minus_non_triggered": -0.15736,
+    "delta_expectancy": 0.05924,
+    "triggered_minus_non_triggered": -0.1843,
     "ci_by_date": [
-     -0.01744,
-     0.14766
+     0.00196,
+     0.16041
     ],
     "ci_by_cluster": [
-     -0.0559,
-     0.1742
+     0.00117,
+     0.15107
     ],
     "ci": [
-     -0.0559,
-     0.1742
+     0.00117,
+     0.16041
     ],
     "outlier_trims": {
-     "top1": 0.0399,
-     "top3": 0.02903,
-     "top5pct": 0.02903
+     "top1": 0.05199,
+     "top3": 0.04352,
+     "top5pct": 0.04352
     },
     "time_windows": [
-     0.14766,
-     0.02171,
-     -0.00548
+     0.0535,
+     null,
+     0.1051
     ],
     "regimes": [
      "vix_low",
      "vix_normal"
     ],
-    "max_sector_share_fired": 0.571,
+    "max_sector_share_fired": 0.5,
     "dominant_sector_fired": "Technology",
     "abstention": {
-     "n_blocked": 14,
-     "avoided_loss_potential": 2.9994,
-     "missed_gain": 0.0366,
-     "net_value_of_abstention": 0.06584,
-     "precision": 0.7857
+     "n_blocked": 18,
+     "avoided_loss_potential": 4.1533,
+     "missed_gain": 0.0467,
+     "net_value_of_abstention": 0.07333,
+     "precision": 0.7778
     },
     "secondary_horizons": {
      "20": {
-      "n": 170,
+      "n": 172,
       "fired_expectancy": NaN,
       "non_fired_expectancy": NaN
      },
@@ -997,9 +997,9 @@
    "registered_at": "2026-10-03T20:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 50/150; unabhängige Tage 4/30; Kalenderspanne 3/90 T; Regel-Treffer 5/30; Treffer-Tage 4/10; Ereignis-Cluster 37/80; Treffer-Cluster 3/15"
+    "NEED_MORE_DATA: n 63/150; unabhängige Tage 7/30; Kalenderspanne 9/90 T; Regel-Treffer 5/30; Treffer-Tage 4/10; Ereignis-Cluster 44/80; Treffer-Cluster 3/15"
    ],
-   "next_requirement": "n 50/150; unabhängige Tage 4/30; Kalenderspanne 3/90 T; Regel-Treffer 5/30; Treffer-Tage 4/10; Ereignis-Cluster 37/80; Treffer-Cluster 3/15",
+   "next_requirement": "n 63/150; unabhängige Tage 7/30; Kalenderspanne 9/90 T; Regel-Treffer 5/30; Treffer-Tage 4/10; Ereignis-Cluster 44/80; Treffer-Cluster 3/15",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -1014,28 +1014,28 @@
     "stage": "FINAL_MC_SURVIVOR",
     "data_kind": "prospective_forward",
     "horizon_days": 45,
-    "n_observations": 50,
-    "n_independent_dates": 4,
-    "n_event_clusters": 37,
-    "calendar_span_days": 3,
+    "n_observations": 63,
+    "n_independent_dates": 7,
+    "n_event_clusters": 44,
+    "calendar_span_days": 9,
     "first_observation": "2026-10-06",
-    "last_observation": "2026-10-09",
+    "last_observation": "2026-10-16",
     "n_fired": 5,
     "n_fired_independent_dates": 4,
     "n_fired_event_clusters": 3,
     "all": {
-     "n": 50,
-     "win_rate": 0.36,
-     "average_return": -0.11536,
-     "median_return": -0.09128,
-     "expectancy": -0.11536,
-     "profit_factor": 0.209,
-     "max_drawdown": -6.1503,
-     "mfe": 0.0947,
-     "mae": -0.185,
+     "n": 63,
+     "win_rate": 0.4127,
+     "average_return": -0.10402,
+     "median_return": -0.06537,
+     "expectancy": -0.10402,
+     "profit_factor": 0.261,
+     "max_drawdown": -7.3261,
+     "mfe": 0.1048,
+     "mae": -0.1841,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.47326
+     "downside_tail_10pct": -0.46526
     },
     "fired": {
      "n": 5,
@@ -1052,56 +1052,56 @@
      "downside_tail_10pct": -0.15147
     },
     "not_fired": {
-     "n": 45,
-     "win_rate": 0.3556,
-     "average_return": -0.11927,
-     "median_return": -0.08976,
-     "expectancy": -0.11927,
-     "profit_factor": 0.218,
-     "max_drawdown": -5.7495,
-     "mfe": 0.0938,
-     "mae": -0.191,
+     "n": 58,
+     "win_rate": 0.4138,
+     "average_return": -0.10608,
+     "median_return": -0.06493,
+     "expectancy": -0.10608,
+     "profit_factor": 0.27,
+     "max_drawdown": -6.9253,
+     "mfe": 0.105,
+     "mae": -0.1887,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.48035
+     "downside_tail_10pct": -0.47326
     },
     "policy": {
-     "n": 45,
-     "win_rate": 0.3556,
-     "average_return": -0.11927,
-     "median_return": -0.08976,
-     "expectancy": -0.11927,
-     "profit_factor": 0.218,
-     "max_drawdown": -5.7495,
-     "mfe": 0.0938,
-     "mae": -0.191,
+     "n": 58,
+     "win_rate": 0.4138,
+     "average_return": -0.10608,
+     "median_return": -0.06493,
+     "expectancy": -0.10608,
+     "profit_factor": 0.27,
+     "max_drawdown": -6.9253,
+     "mfe": 0.105,
+     "mae": -0.1887,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.48035
+     "downside_tail_10pct": -0.47326
     },
-    "delta_expectancy": -0.00391,
-    "triggered_minus_non_triggered": 0.0391,
+    "delta_expectancy": -0.00206,
+    "triggered_minus_non_triggered": 0.02591,
     "ci_by_date": [
-     -0.01055,
-     0.02439
+     -0.01031,
+     0.01537
     ],
     "ci_by_cluster": [
-     -0.03533,
-     0.02239
+     -0.02514,
+     0.01591
     ],
     "ci": [
-     -0.03533,
-     0.02439
+     -0.02514,
+     0.01591
     ],
     "outlier_trims": {
-     "top1": -0.00493,
-     "top3": -0.00666,
-     "top5pct": -0.00666
+     "top1": -0.00264,
+     "top3": -0.00379,
+     "top5pct": -0.00433
     },
     "time_windows": [
-     -0.01055,
-     0.02439,
-     0.00146
+     -0.00331,
+     null,
+     0.0
     ],
     "regimes": [
      "vix_low",
@@ -1113,12 +1113,12 @@
      "n_blocked": 5,
      "avoided_loss_potential": 0.4347,
      "missed_gain": 0.0339,
-     "net_value_of_abstention": 0.00802,
+     "net_value_of_abstention": 0.00636,
      "precision": 0.6
     },
     "secondary_horizons": {
      "20": {
-      "n": 183,
+      "n": 185,
       "fired_expectancy": NaN,
       "non_fired_expectancy": NaN
      },
@@ -1158,9 +1158,9 @@
    "registered_at": "2026-10-03T20:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 45/150; unabhängige Tage 4/30; Kalenderspanne 3/90 T; Regel-Treffer 16/30; Treffer-Tage 4/10; Sektor Technology dominiert (75%) – nur sektor-gescopte neue Hypothese zulässig; Ereignis-Cluster 34/80; Treffer-Cluster 14/15"
+    "NEED_MORE_DATA: n 56/150; unabhängige Tage 6/30; Kalenderspanne 9/90 T; Regel-Treffer 20/30; Treffer-Tage 6/10; Sektor Technology dominiert (70%) – nur sektor-gescopte neue Hypothese zulässig; Ereignis-Cluster 42/80"
    ],
-   "next_requirement": "n 45/150; unabhängige Tage 4/30; Kalenderspanne 3/90 T; Regel-Treffer 16/30; Treffer-Tage 4/10; Sektor Technology dominiert (75%) – nur sektor-gescopte neue Hypothese zulässig; Ereignis-Cluster 34/80; Treffer-Cluster 14/15",
+   "next_requirement": "n 56/150; unabhängige Tage 6/30; Kalenderspanne 9/90 T; Regel-Treffer 20/30; Treffer-Tage 6/10; Sektor Technology dominiert (70%) – nur sektor-gescopte neue Hypothese zulässig; Ereignis-Cluster 42/80",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -1175,111 +1175,111 @@
     "stage": "FINAL_MC_SURVIVOR",
     "data_kind": "prospective_forward",
     "horizon_days": 45,
-    "n_observations": 45,
-    "n_independent_dates": 4,
-    "n_event_clusters": 34,
-    "calendar_span_days": 3,
+    "n_observations": 56,
+    "n_independent_dates": 6,
+    "n_event_clusters": 42,
+    "calendar_span_days": 9,
     "first_observation": "2026-10-06",
-    "last_observation": "2026-10-09",
-    "n_fired": 16,
-    "n_fired_independent_dates": 4,
-    "n_fired_event_clusters": 14,
+    "last_observation": "2026-10-16",
+    "n_fired": 20,
+    "n_fired_independent_dates": 6,
+    "n_fired_event_clusters": 16,
     "all": {
-     "n": 45,
-     "win_rate": 0.4,
-     "average_return": -0.10323,
-     "median_return": -0.06537,
-     "expectancy": -0.10323,
-     "profit_factor": 0.248,
-     "max_drawdown": -5.0273,
-     "mfe": 0.0989,
-     "mae": -0.1726,
+     "n": 56,
+     "win_rate": 0.4286,
+     "average_return": -0.10309,
+     "median_return": -0.06493,
+     "expectancy": -0.10309,
+     "profit_factor": 0.254,
+     "max_drawdown": -6.2896,
+     "mfe": 0.1038,
+     "mae": -0.1751,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.48035
+     "downside_tail_10pct": -0.47326
     },
     "fired": {
-     "n": 16,
+     "n": 20,
      "win_rate": 0.0,
-     "average_return": -0.30585,
-     "median_return": -0.33857,
-     "expectancy": -0.30585,
+     "average_return": -0.31402,
+     "median_return": -0.36905,
+     "expectancy": -0.31402,
      "profit_factor": 0.0,
-     "max_drawdown": -4.8936,
-     "mfe": 0.0374,
-     "mae": -0.3572,
+     "max_drawdown": -6.2803,
+     "mfe": 0.0483,
+     "mae": -0.3648,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.5186
+     "downside_tail_10pct": -0.51022
     },
     "not_fired": {
-     "n": 29,
-     "win_rate": 0.6207,
-     "average_return": 0.00857,
-     "median_return": 0.00856,
-     "expectancy": 0.00857,
-     "profit_factor": 1.194,
-     "max_drawdown": -0.3564,
-     "mfe": 0.1329,
-     "mae": -0.0708,
+     "n": 36,
+     "win_rate": 0.6667,
+     "average_return": 0.0141,
+     "median_return": 0.0117,
+     "expectancy": 0.0141,
+     "profit_factor": 1.347,
+     "max_drawdown": -0.3461,
+     "mfe": 0.1347,
+     "mae": -0.0697,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.22434
+     "downside_tail_10pct": -0.21051
     },
     "policy": {
-     "n": 29,
-     "win_rate": 0.6207,
-     "average_return": 0.00857,
-     "median_return": 0.00856,
-     "expectancy": 0.00857,
-     "profit_factor": 1.194,
-     "max_drawdown": -0.3564,
-     "mfe": 0.1329,
-     "mae": -0.0708,
+     "n": 36,
+     "win_rate": 0.6667,
+     "average_return": 0.0141,
+     "median_return": 0.0117,
+     "expectancy": 0.0141,
+     "profit_factor": 1.347,
+     "max_drawdown": -0.3461,
+     "mfe": 0.1347,
+     "mae": -0.0697,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.22434
+     "downside_tail_10pct": -0.21051
     },
-    "delta_expectancy": 0.11179,
-    "triggered_minus_non_triggered": -0.31442,
+    "delta_expectancy": 0.11718,
+    "triggered_minus_non_triggered": -0.32812,
     "ci_by_date": [
-     0.02171,
-     0.211
+     0.04381,
+     0.2137
     ],
     "ci_by_cluster": [
-     0.03196,
-     0.25135
+     0.03349,
+     0.23071
     ],
     "ci": [
-     0.02171,
-     0.25135
+     0.03349,
+     0.23071
     ],
     "outlier_trims": {
-     "top1": 0.10235,
-     "top3": 0.09177,
-     "top5pct": 0.09177
+     "top1": 0.10963,
+     "top3": 0.10139,
+     "top5pct": 0.10139
     },
     "time_windows": [
-     0.211,
-     0.02171,
-     0.06205
+     0.11086,
+     null,
+     0.16581
     ],
     "regimes": [
      "vix_low",
      "vix_normal"
     ],
-    "max_sector_share_fired": 0.75,
+    "max_sector_share_fired": 0.7,
     "dominant_sector_fired": "Technology",
     "abstention": {
-     "n_blocked": 16,
-     "avoided_loss_potential": 4.8936,
+     "n_blocked": 20,
+     "avoided_loss_potential": 6.2803,
      "missed_gain": 0,
-     "net_value_of_abstention": 0.10875,
+     "net_value_of_abstention": 0.11215,
      "precision": 1.0
     },
     "secondary_horizons": {
      "20": {
-      "n": 170,
+      "n": 172,
       "fired_expectancy": NaN,
       "non_fired_expectancy": NaN
      },
@@ -1319,9 +1319,9 @@
    "registered_at": "2026-10-03T20:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 50/150; unabhängige Tage 4/30; Kalenderspanne 3/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Ereignis-Cluster 37/80; Treffer-Cluster 0/15"
+    "NEED_MORE_DATA: n 63/150; unabhängige Tage 7/30; Kalenderspanne 9/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Ereignis-Cluster 44/80; Treffer-Cluster 0/15"
    ],
-   "next_requirement": "n 50/150; unabhängige Tage 4/30; Kalenderspanne 3/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Ereignis-Cluster 37/80; Treffer-Cluster 0/15",
+   "next_requirement": "n 63/150; unabhängige Tage 7/30; Kalenderspanne 9/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Ereignis-Cluster 44/80; Treffer-Cluster 0/15",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -1336,60 +1336,60 @@
     "stage": "FINAL_MC_SURVIVOR",
     "data_kind": "prospective_forward",
     "horizon_days": 45,
-    "n_observations": 50,
-    "n_independent_dates": 4,
-    "n_event_clusters": 37,
-    "calendar_span_days": 3,
+    "n_observations": 63,
+    "n_independent_dates": 7,
+    "n_event_clusters": 44,
+    "calendar_span_days": 9,
     "first_observation": "2026-10-06",
-    "last_observation": "2026-10-09",
+    "last_observation": "2026-10-16",
     "n_fired": 0,
     "n_fired_independent_dates": 0,
     "n_fired_event_clusters": 0,
     "all": {
-     "n": 50,
-     "win_rate": 0.36,
-     "average_return": -0.11536,
-     "median_return": -0.09128,
-     "expectancy": -0.11536,
-     "profit_factor": 0.209,
-     "max_drawdown": -6.1503,
-     "mfe": 0.0947,
-     "mae": -0.185,
+     "n": 63,
+     "win_rate": 0.4127,
+     "average_return": -0.10402,
+     "median_return": -0.06537,
+     "expectancy": -0.10402,
+     "profit_factor": 0.261,
+     "max_drawdown": -7.3261,
+     "mfe": 0.1048,
+     "mae": -0.1841,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.47326
+     "downside_tail_10pct": -0.46526
     },
     "fired": {
      "n": 0,
      "downside_tail_10pct": null
     },
     "not_fired": {
-     "n": 50,
-     "win_rate": 0.36,
-     "average_return": -0.11536,
-     "median_return": -0.09128,
-     "expectancy": -0.11536,
-     "profit_factor": 0.209,
-     "max_drawdown": -6.1503,
-     "mfe": 0.0947,
-     "mae": -0.185,
+     "n": 63,
+     "win_rate": 0.4127,
+     "average_return": -0.10402,
+     "median_return": -0.06537,
+     "expectancy": -0.10402,
+     "profit_factor": 0.261,
+     "max_drawdown": -7.3261,
+     "mfe": 0.1048,
+     "mae": -0.1841,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.47326
+     "downside_tail_10pct": -0.46526
     },
     "policy": {
-     "n": 50,
-     "win_rate": 0.36,
-     "average_return": -0.11536,
-     "median_return": -0.09128,
-     "expectancy": -0.11536,
-     "profit_factor": 0.209,
-     "max_drawdown": -6.1503,
-     "mfe": 0.0947,
-     "mae": -0.185,
+     "n": 63,
+     "win_rate": 0.4127,
+     "average_return": -0.10402,
+     "median_return": -0.06537,
+     "expectancy": -0.10402,
+     "profit_factor": 0.261,
+     "max_drawdown": -7.3261,
+     "mfe": 0.1048,
+     "mae": -0.1841,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.47326
+     "downside_tail_10pct": -0.46526
     },
     "delta_expectancy": 0.0,
     "triggered_minus_non_triggered": null,
@@ -1412,7 +1412,7 @@
     },
     "time_windows": [
      0.0,
-     0.0,
+     null,
      0.0
     ],
     "regimes": [
@@ -1430,7 +1430,7 @@
     },
     "secondary_horizons": {
      "20": {
-      "n": 166,
+      "n": 168,
       "fired_expectancy": null,
       "non_fired_expectancy": NaN
      },
@@ -1501,7 +1501,7 @@
     "n_fired": 0,
     "n_fired_independent_dates": 0,
     "n_fired_event_clusters": 0,
-    "n_reference": 0,
+    "n_reference": 20,
     "fired": {
      "n": 0
     },
@@ -1509,13 +1509,76 @@
      "n": 0
     },
     "all": {
-     "n": 0
+     "n": 20,
+     "win_rate": 0.3,
+     "average_return": -0.2164,
+     "median_return": -0.17801,
+     "expectancy": -0.2164,
+     "profit_factor": 0.375,
+     "max_drawdown": -4.3699,
+     "mfe": 0.1118,
+     "mae": -0.1252,
+     "brier": 0.297,
+     "ece": 0.2473,
+     "net_expectancy": -0.2164,
+     "raw_expectancy": -0.007897,
+     "theoretical_expectancy": -0.089924,
+     "avg_spread": 0.076558,
+     "avg_slippage": 0.048556,
+     "avg_execution_cost": 0.126476,
+     "downside_tail_10pct": -0.98221,
+     "trade_count": 20,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.45,
+     "precision_at_k": 0.3333
     },
     "not_fired": {
-     "n": 0
+     "n": 20,
+     "win_rate": 0.3,
+     "average_return": -0.2164,
+     "median_return": -0.17801,
+     "expectancy": -0.2164,
+     "profit_factor": 0.375,
+     "max_drawdown": -4.3699,
+     "mfe": 0.1118,
+     "mae": -0.1252,
+     "brier": 0.297,
+     "ece": 0.2473,
+     "net_expectancy": -0.2164,
+     "raw_expectancy": -0.007897,
+     "theoretical_expectancy": -0.089924,
+     "avg_spread": 0.076558,
+     "avg_slippage": 0.048556,
+     "avg_execution_cost": 0.126476,
+     "downside_tail_10pct": -0.98221,
+     "trade_count": 20,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.45,
+     "precision_at_k": 0.3333
     },
     "reference_v1": {
-     "n": 0
+     "n": 20,
+     "win_rate": 0.3,
+     "average_return": -0.2164,
+     "median_return": -0.17801,
+     "expectancy": -0.2164,
+     "profit_factor": 0.375,
+     "max_drawdown": -4.3699,
+     "mfe": 0.1118,
+     "mae": -0.1252,
+     "brier": 0.297,
+     "ece": 0.2473,
+     "net_expectancy": -0.2164,
+     "raw_expectancy": -0.007897,
+     "theoretical_expectancy": -0.089924,
+     "avg_spread": 0.076558,
+     "avg_slippage": 0.048556,
+     "avg_execution_cost": 0.126476,
+     "downside_tail_10pct": -0.98221,
+     "trade_count": 20,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.45,
+     "precision_at_k": 0.3333
     },
     "delta_expectancy": null,
     "delta_vs_v1_reference": null,
@@ -1600,7 +1663,7 @@
     "n_fired": 0,
     "n_fired_independent_dates": 0,
     "n_fired_event_clusters": 0,
-    "n_reference": 0,
+    "n_reference": 20,
     "fired": {
      "n": 0
     },
@@ -1608,13 +1671,76 @@
      "n": 0
     },
     "all": {
-     "n": 0
+     "n": 20,
+     "win_rate": 0.3,
+     "average_return": -0.2164,
+     "median_return": -0.17801,
+     "expectancy": -0.2164,
+     "profit_factor": 0.375,
+     "max_drawdown": -4.3699,
+     "mfe": 0.1118,
+     "mae": -0.1252,
+     "brier": 0.297,
+     "ece": 0.2473,
+     "net_expectancy": -0.2164,
+     "raw_expectancy": -0.007897,
+     "theoretical_expectancy": -0.089924,
+     "avg_spread": 0.076558,
+     "avg_slippage": 0.048556,
+     "avg_execution_cost": 0.126476,
+     "downside_tail_10pct": -0.98221,
+     "trade_count": 20,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.45,
+     "precision_at_k": 0.3333
     },
     "not_fired": {
-     "n": 0
+     "n": 20,
+     "win_rate": 0.3,
+     "average_return": -0.2164,
+     "median_return": -0.17801,
+     "expectancy": -0.2164,
+     "profit_factor": 0.375,
+     "max_drawdown": -4.3699,
+     "mfe": 0.1118,
+     "mae": -0.1252,
+     "brier": 0.297,
+     "ece": 0.2473,
+     "net_expectancy": -0.2164,
+     "raw_expectancy": -0.007897,
+     "theoretical_expectancy": -0.089924,
+     "avg_spread": 0.076558,
+     "avg_slippage": 0.048556,
+     "avg_execution_cost": 0.126476,
+     "downside_tail_10pct": -0.98221,
+     "trade_count": 20,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.45,
+     "precision_at_k": 0.3333
     },
     "reference_v1": {
-     "n": 0
+     "n": 20,
+     "win_rate": 0.3,
+     "average_return": -0.2164,
+     "median_return": -0.17801,
+     "expectancy": -0.2164,
+     "profit_factor": 0.375,
+     "max_drawdown": -4.3699,
+     "mfe": 0.1118,
+     "mae": -0.1252,
+     "brier": 0.297,
+     "ece": 0.2473,
+     "net_expectancy": -0.2164,
+     "raw_expectancy": -0.007897,
+     "theoretical_expectancy": -0.089924,
+     "avg_spread": 0.076558,
+     "avg_slippage": 0.048556,
+     "avg_execution_cost": 0.126476,
+     "downside_tail_10pct": -0.98221,
+     "trade_count": 20,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.45,
+     "precision_at_k": 0.3333
     },
     "delta_expectancy": null,
     "delta_vs_v1_reference": null,
@@ -1671,9 +1797,9 @@
    "registered_at": "2026-10-03T21:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 0/100; unabhängige Tage 0/30; Kalenderspanne 0/90 T; Regel-Treffer 0/100; Treffer-Tage 0/30; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/60"
+    "NEED_MORE_DATA: n 6/100; unabhängige Tage 1/30; Kalenderspanne 0/90 T; Regel-Treffer 6/100; Treffer-Tage 1/30; nur 1 Marktregime beobachtet; Ereignis-Cluster 6/60; Treffer-Cluster 6/60"
    ],
-   "next_requirement": "n 0/100; unabhängige Tage 0/30; Kalenderspanne 0/90 T; Regel-Treffer 0/100; Treffer-Tage 0/30; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/60",
+   "next_requirement": "n 6/100; unabhängige Tage 1/30; Kalenderspanne 0/90 T; Regel-Treffer 6/100; Treffer-Tage 1/30; nur 1 Marktregime beobachtet; Ereignis-Cluster 6/60; Treffer-Cluster 6/60",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -1690,52 +1816,163 @@
     "data_kind": "prospective_forward",
     "outcome_basis": "net_realizable_return",
     "horizon_days": 45,
-    "n_observations": 0,
-    "n_independent_dates": 0,
-    "n_event_clusters": 0,
+    "n_observations": 6,
+    "n_independent_dates": 1,
+    "n_event_clusters": 6,
     "calendar_span_days": 0,
-    "first_observation": null,
-    "last_observation": null,
-    "n_fired": 0,
-    "n_fired_independent_dates": 0,
-    "n_fired_event_clusters": 0,
-    "n_reference": 0,
+    "first_observation": "2026-10-16",
+    "last_observation": "2026-10-16",
+    "n_fired": 6,
+    "n_fired_independent_dates": 1,
+    "n_fired_event_clusters": 6,
+    "n_reference": 20,
     "fired": {
-     "n": 0
+     "n": 6,
+     "win_rate": 0.1667,
+     "average_return": -0.47821,
+     "median_return": -0.5598,
+     "expectancy": -0.47821,
+     "profit_factor": 0.057,
+     "max_drawdown": -3.0416,
+     "mfe": 0.2325,
+     "mae": -0.1583,
+     "brier": 0.3242,
+     "ece": 0.4177,
+     "net_expectancy": -0.47821,
+     "raw_expectancy": -0.026214,
+     "theoretical_expectancy": -0.353155,
+     "avg_spread": 0.114201,
+     "avg_slippage": 0.063876,
+     "avg_execution_cost": 0.12506,
+     "downside_tail_10pct": -0.95727,
+     "trade_count": 6,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.0,
+     "precision_at_k": 0.3333
     },
     "policy": {
-     "n": 0
+     "n": 6,
+     "win_rate": 0.1667,
+     "average_return": -0.47821,
+     "median_return": -0.5598,
+     "expectancy": -0.47821,
+     "profit_factor": 0.057,
+     "max_drawdown": -3.0416,
+     "mfe": 0.2325,
+     "mae": -0.1583,
+     "brier": 0.3242,
+     "ece": 0.4177,
+     "net_expectancy": -0.47821,
+     "raw_expectancy": -0.026214,
+     "theoretical_expectancy": -0.353155,
+     "avg_spread": 0.114201,
+     "avg_slippage": 0.063876,
+     "avg_execution_cost": 0.12506,
+     "downside_tail_10pct": -0.95727,
+     "trade_count": 6,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.0,
+     "precision_at_k": 0.3333
     },
     "all": {
-     "n": 0
+     "n": 20,
+     "win_rate": 0.3,
+     "average_return": -0.2164,
+     "median_return": -0.17801,
+     "expectancy": -0.2164,
+     "profit_factor": 0.375,
+     "max_drawdown": -4.3699,
+     "mfe": 0.1118,
+     "mae": -0.1252,
+     "brier": 0.297,
+     "ece": 0.2473,
+     "net_expectancy": -0.2164,
+     "raw_expectancy": -0.007897,
+     "theoretical_expectancy": -0.089924,
+     "avg_spread": 0.076558,
+     "avg_slippage": 0.048556,
+     "avg_execution_cost": 0.126476,
+     "downside_tail_10pct": -0.98221,
+     "trade_count": 20,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.45,
+     "precision_at_k": 0.3333
     },
     "not_fired": {
-     "n": 0
+     "n": 20,
+     "win_rate": 0.3,
+     "average_return": -0.2164,
+     "median_return": -0.17801,
+     "expectancy": -0.2164,
+     "profit_factor": 0.375,
+     "max_drawdown": -4.3699,
+     "mfe": 0.1118,
+     "mae": -0.1252,
+     "brier": 0.297,
+     "ece": 0.2473,
+     "net_expectancy": -0.2164,
+     "raw_expectancy": -0.007897,
+     "theoretical_expectancy": -0.089924,
+     "avg_spread": 0.076558,
+     "avg_slippage": 0.048556,
+     "avg_execution_cost": 0.126476,
+     "downside_tail_10pct": -0.98221,
+     "trade_count": 20,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.45,
+     "precision_at_k": 0.3333
     },
     "reference_v1": {
-     "n": 0
+     "n": 20,
+     "win_rate": 0.3,
+     "average_return": -0.2164,
+     "median_return": -0.17801,
+     "expectancy": -0.2164,
+     "profit_factor": 0.375,
+     "max_drawdown": -4.3699,
+     "mfe": 0.1118,
+     "mae": -0.1252,
+     "brier": 0.297,
+     "ece": 0.2473,
+     "net_expectancy": -0.2164,
+     "raw_expectancy": -0.007897,
+     "theoretical_expectancy": -0.089924,
+     "avg_spread": 0.076558,
+     "avg_slippage": 0.048556,
+     "avg_execution_cost": 0.126476,
+     "downside_tail_10pct": -0.98221,
+     "trade_count": 20,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.45,
+     "precision_at_k": 0.3333
     },
-    "delta_expectancy": null,
-    "delta_vs_v1_reference": null,
+    "delta_expectancy": -0.47821,
+    "delta_vs_v1_reference": -0.26181,
     "ci_by_date": [
      null,
      null
     ],
     "ci_by_cluster": [
-     null,
-     null
+     -0.940853,
+     0.040265
     ],
     "ci": [
      null,
      null
     ],
     "outlier_trims": {
-     "top1": null,
-     "top3": null,
-     "top5pct": null
+     "top1": -0.608322,
+     "top3": -0.924442,
+     "top5pct": -0.608322
     },
-    "time_windows": [],
-    "regimes": [],
+    "time_windows": [
+     null,
+     null,
+     -0.478215
+    ],
+    "regimes": [
+     "vix_normal"
+    ],
     "max_sector_share_fired": null
    },
    "post_promotion_evidence": null,
@@ -1770,9 +2007,9 @@
    "registered_at": "2026-10-03T21:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 0/100; unabhängige Tage 0/30; Kalenderspanne 0/90 T; Regel-Treffer 0/100; Treffer-Tage 0/30; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/60"
+    "NEED_MORE_DATA: n 12/100; unabhängige Tage 1/30; Kalenderspanne 0/90 T; Regel-Treffer 12/100; Treffer-Tage 1/30; nur 1 Marktregime beobachtet; Ereignis-Cluster 12/60; Treffer-Cluster 12/60"
    ],
-   "next_requirement": "n 0/100; unabhängige Tage 0/30; Kalenderspanne 0/90 T; Regel-Treffer 0/100; Treffer-Tage 0/30; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/60",
+   "next_requirement": "n 12/100; unabhängige Tage 1/30; Kalenderspanne 0/90 T; Regel-Treffer 12/100; Treffer-Tage 1/30; nur 1 Marktregime beobachtet; Ereignis-Cluster 12/60; Treffer-Cluster 12/60",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -1789,52 +2026,163 @@
     "data_kind": "prospective_forward",
     "outcome_basis": "net_realizable_return",
     "horizon_days": 45,
-    "n_observations": 0,
-    "n_independent_dates": 0,
-    "n_event_clusters": 0,
+    "n_observations": 12,
+    "n_independent_dates": 1,
+    "n_event_clusters": 12,
     "calendar_span_days": 0,
-    "first_observation": null,
-    "last_observation": null,
-    "n_fired": 0,
-    "n_fired_independent_dates": 0,
-    "n_fired_event_clusters": 0,
-    "n_reference": 0,
+    "first_observation": "2026-10-16",
+    "last_observation": "2026-10-16",
+    "n_fired": 12,
+    "n_fired_independent_dates": 1,
+    "n_fired_event_clusters": 12,
+    "n_reference": 20,
     "fired": {
-     "n": 0
+     "n": 12,
+     "win_rate": 0.25,
+     "average_return": -0.32189,
+     "median_return": -0.61081,
+     "expectancy": -0.32189,
+     "profit_factor": 0.387,
+     "max_drawdown": -3.8627,
+     "mfe": 0.1892,
+     "mae": -0.1985,
+     "brier": 0.2889,
+     "ece": 0.3413,
+     "net_expectancy": -0.32189,
+     "raw_expectancy": -0.068252,
+     "theoretical_expectancy": -0.22395,
+     "avg_spread": 0.107532,
+     "avg_slippage": 0.061997,
+     "avg_execution_cost": 0.097945,
+     "downside_tail_10pct": -0.9844,
+     "trade_count": 12,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.4167,
+     "precision_at_k": 0.3333
     },
     "policy": {
-     "n": 0
+     "n": 12,
+     "win_rate": 0.25,
+     "average_return": -0.32189,
+     "median_return": -0.61081,
+     "expectancy": -0.32189,
+     "profit_factor": 0.387,
+     "max_drawdown": -3.8627,
+     "mfe": 0.1892,
+     "mae": -0.1985,
+     "brier": 0.2889,
+     "ece": 0.3413,
+     "net_expectancy": -0.32189,
+     "raw_expectancy": -0.068252,
+     "theoretical_expectancy": -0.22395,
+     "avg_spread": 0.107532,
+     "avg_slippage": 0.061997,
+     "avg_execution_cost": 0.097945,
+     "downside_tail_10pct": -0.9844,
+     "trade_count": 12,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.4167,
+     "precision_at_k": 0.3333
     },
     "all": {
-     "n": 0
+     "n": 20,
+     "win_rate": 0.3,
+     "average_return": -0.2164,
+     "median_return": -0.17801,
+     "expectancy": -0.2164,
+     "profit_factor": 0.375,
+     "max_drawdown": -4.3699,
+     "mfe": 0.1118,
+     "mae": -0.1252,
+     "brier": 0.297,
+     "ece": 0.2473,
+     "net_expectancy": -0.2164,
+     "raw_expectancy": -0.007897,
+     "theoretical_expectancy": -0.089924,
+     "avg_spread": 0.076558,
+     "avg_slippage": 0.048556,
+     "avg_execution_cost": 0.126476,
+     "downside_tail_10pct": -0.98221,
+     "trade_count": 20,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.45,
+     "precision_at_k": 0.3333
     },
     "not_fired": {
-     "n": 0
+     "n": 20,
+     "win_rate": 0.3,
+     "average_return": -0.2164,
+     "median_return": -0.17801,
+     "expectancy": -0.2164,
+     "profit_factor": 0.375,
+     "max_drawdown": -4.3699,
+     "mfe": 0.1118,
+     "mae": -0.1252,
+     "brier": 0.297,
+     "ece": 0.2473,
+     "net_expectancy": -0.2164,
+     "raw_expectancy": -0.007897,
+     "theoretical_expectancy": -0.089924,
+     "avg_spread": 0.076558,
+     "avg_slippage": 0.048556,
+     "avg_execution_cost": 0.126476,
+     "downside_tail_10pct": -0.98221,
+     "trade_count": 20,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.45,
+     "precision_at_k": 0.3333
     },
     "reference_v1": {
-     "n": 0
+     "n": 20,
+     "win_rate": 0.3,
+     "average_return": -0.2164,
+     "median_return": -0.17801,
+     "expectancy": -0.2164,
+     "profit_factor": 0.375,
+     "max_drawdown": -4.3699,
+     "mfe": 0.1118,
+     "mae": -0.1252,
+     "brier": 0.297,
+     "ece": 0.2473,
+     "net_expectancy": -0.2164,
+     "raw_expectancy": -0.007897,
+     "theoretical_expectancy": -0.089924,
+     "avg_spread": 0.076558,
+     "avg_slippage": 0.048556,
+     "avg_execution_cost": 0.126476,
+     "downside_tail_10pct": -0.98221,
+     "trade_count": 20,
+     "n_delisted": 0,
+     "execution_quality_ok_share": 0.45,
+     "precision_at_k": 0.3333
     },
-    "delta_expectancy": null,
-    "delta_vs_v1_reference": null,
+    "delta_expectancy": -0.32189,
+    "delta_vs_v1_reference": -0.10549,
     "ci_by_date": [
      null,
      null
     ],
     "ci_by_cluster": [
-     null,
-     null
+     -0.844443,
+     0.394879
     ],
     "ci": [
      null,
      null
     ],
     "outlier_trims": {
-     "top1": null,
-     "top3": null,
-     "top5pct": null
+     "top1": -0.462065,
+     "top3": -0.700362,
+     "top5pct": -0.462065
     },
-    "time_windows": [],
-    "regimes": [],
+    "time_windows": [
+     null,
+     null,
+     -0.321895
+    ],
+    "regimes": [
+     "vix_normal"
+    ],
     "max_sector_share_fired": null
    },
    "post_promotion_evidence": null,
@@ -1929,9 +2277,9 @@
     "dominant_sector_fired": null,
     "secondary_horizons": {
      "20": {
-      "n": 538,
-      "fired_expectancy": -0.03808,
-      "non_fired_expectancy": 0.02666
+      "n": 543,
+      "fired_expectancy": -0.03765,
+      "non_fired_expectancy": 0.02613
      },
      "120": {
       "n": 0,
@@ -2037,9 +2385,9 @@
     "dominant_sector_fired": null,
     "secondary_horizons": {
      "20": {
-      "n": 494,
+      "n": 499,
       "fired_expectancy": 0.02905,
-      "non_fired_expectancy": -0.00875
+      "non_fired_expectancy": -0.00882
      },
      "120": {
       "n": 0,
@@ -2145,9 +2493,9 @@
     "dominant_sector_fired": null,
     "secondary_horizons": {
      "20": {
-      "n": 284,
+      "n": 287,
       "fired_expectancy": null,
-      "non_fired_expectancy": -0.03808
+      "non_fired_expectancy": -0.03765
      },
      "120": {
       "n": 0,
@@ -2341,9 +2689,9 @@
     "dominant_sector_fired": null,
     "secondary_horizons": {
      "20": {
-      "n": 486,
-      "fired_expectancy": -0.09692,
-      "non_fired_expectancy": 0.0248
+      "n": 491,
+      "fired_expectancy": -0.0959,
+      "non_fired_expectancy": 0.02428
      },
      "120": {
       "n": 0,
@@ -2456,9 +2804,9 @@
     },
     "secondary_horizons": {
      "20": {
-      "n": 542,
-      "fired_expectancy": 0.00329,
-      "non_fired_expectancy": -0.09408
+      "n": 547,
+      "fired_expectancy": 0.00306,
+      "non_fired_expectancy": -0.09224
      },
      "120": {
       "n": 0,
@@ -2653,11 +3001,8 @@
  },
  "notices": [],
  "safe_mode": {
-  "active": true,
-  "reasons": [
-   "MODEL: PERFORMANCE BREAKDOWN: Forward-Expectancy t=-4.81",
-   "DRIFT: FEATURE DRIFT SEVERE: ['vix', 'vix_chg_21', 'tnx']"
-  ]
+  "active": false,
+  "reasons": []
  },
  "multiple_testing": {
   "number_of_hypotheses_tested": 84,
@@ -2672,56 +3017,56 @@
  },
  "evaluation": {
   "CHAMPION_ONLY": {
-   "n": 3,
+   "n": 5,
    "win_rate": 0.0,
-   "average_return": -0.38593,
-   "median_return": -0.4681,
-   "expectancy": -0.38593,
+   "average_return": -0.279,
+   "median_return": -0.1818,
+   "expectancy": -0.279,
    "profit_factor": 0.0,
-   "max_drawdown": -1.1578,
+   "max_drawdown": -1.395,
    "mfe": null,
    "mae": null,
-   "brier": 0.5076,
-   "ece": 0.7121,
-   "sharpe": null,
-   "sortino": null,
-   "trade_count": 3,
+   "brier": 0.4954,
+   "ece": 0.7028,
+   "sharpe": -1.268,
+   "sortino": -0.826,
+   "trade_count": 5,
    "missed_winners": 0,
    "avoided_losers": 0
   },
   "ADAPTIVE_ACTUAL": {
-   "n": 3,
+   "n": 5,
    "win_rate": 0.0,
-   "average_return": -0.38593,
-   "median_return": -0.4681,
-   "expectancy": -0.38593,
+   "average_return": -0.279,
+   "median_return": -0.1818,
+   "expectancy": -0.279,
    "profit_factor": 0.0,
-   "max_drawdown": -1.1578,
+   "max_drawdown": -1.395,
    "mfe": null,
    "mae": null,
-   "brier": 0.5076,
-   "ece": 0.7121,
-   "sharpe": null,
-   "sortino": null,
-   "trade_count": 3,
+   "brier": 0.4954,
+   "ece": 0.7028,
+   "sharpe": -1.268,
+   "sortino": -0.826,
+   "trade_count": 5,
    "missed_winners": 0,
    "avoided_losers": 0
   },
   "CHAMPION_PLUS_ABSTENTION_SHADOW": {
-   "n": 1,
+   "n": 3,
    "win_rate": 0.0,
-   "average_return": -0.1818,
-   "median_return": -0.1818,
-   "expectancy": -0.1818,
+   "average_return": -0.13967,
+   "median_return": -0.1519,
+   "expectancy": -0.13967,
    "profit_factor": 0.0,
-   "max_drawdown": -0.1818,
+   "max_drawdown": -0.419,
    "mfe": null,
    "mae": null,
-   "brier": 0.5494,
-   "ece": 0.7412,
-   "sharpe": null,
-   "sortino": null,
-   "trade_count": 1,
+   "brier": 0.5013,
+   "ece": 0.7063,
+   "sharpe": -2.827,
+   "sortino": -0.961,
+   "trade_count": 3,
    "missed_winners": 0,
    "avoided_losers": 2
   },
@@ -2729,19 +3074,19 @@
    "champion": {
     "precision_at_1": 0.0,
     "precision_at_3": 0.0,
-    "mean_return_top1": -0.32495,
-    "mean_return_top3": -0.38593
+    "mean_return_top1": -0.22177,
+    "mean_return_top3": -0.279
    },
    "intelligence": {
     "precision_at_1": 0.0,
     "precision_at_3": 0.0,
-    "mean_return_top1": -0.32495,
-    "mean_return_top3": -0.38593
+    "mean_return_top1": -0.22177,
+    "mean_return_top3": -0.279
    }
   },
   "data_kind": "prospective_forward_only",
-  "n_resolved_decisions": 3,
+  "n_resolved_decisions": 5,
   "n_excluded_approximate_outcomes": 0
  },
- "state_hash": "9bbc8f9bb9c799a6423e01187c81d86b9d30488166716da93349c11a1679d622"
+ "state_hash": "dbe7f80c9901cf15a4d9c6aa0750534d86bd07fab06ead88cdfc5451133f7233"
 }
