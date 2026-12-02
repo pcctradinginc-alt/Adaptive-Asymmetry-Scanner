@@ -129,3 +129,16 @@ def test_deduplicate_same_signal():
     quotes = []
     rows = [row("2026-08-03", "AAPL", 1, 0.2, quotes)] * 3
     assert discover(rows, "2026-10-30", quotes=quotes)["genuine_option_labels"] == 1
+
+
+def test_quote_index_uses_only_first_observation_of_duplicate_id(monkeypatch):
+    from modules import research_evidence_discovery as evidence
+
+    monkeypatch.setattr(evidence.oq, "usable_rth_quote", lambda row: True)
+    monkeypatch.setattr(evidence.oq, "usable_rth_exit_quote", lambda row, side: True)
+    first = {"record_id": "id-1", "occ_symbol": "OPT", "retrieved_at": "2026-11-10T18:00:00Z"}
+    duplicate = {**first, "retrieved_at": "2026-11-11T18:00:00Z"}
+    index = evidence.quote_index([duplicate, first])
+    assert index["by_id"] == {"id-1": first}
+    assert index["by_symbol"]["OPT"] == [first]
+    assert index["by_symbol_long_exit"]["OPT"] == [first]
