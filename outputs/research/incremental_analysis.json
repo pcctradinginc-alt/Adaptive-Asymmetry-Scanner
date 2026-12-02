@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-01T14:08:49+00:00",
+  "generated_at": "2026-12-02T04:06:58+00:00",
   "label": "EXPLORATORY ONLY — keine Produktions- oder Promotionsaussage",
   "closed_trades_pit_safe": {
     "sample": {
-      "n_trades": 117,
-      "n_independent_dates": 40,
+      "n_trades": 120,
+      "n_independent_dates": 43,
       "calendar_span": [
         "2026-04-11",
-        "2026-10-15"
+        "2026-10-16"
       ],
       "n_months": 6,
       "n_sectors": null,
@@ -15,7 +15,7 @@
       "regimes": {
         "CONTRACTION": 68,
         "STRONG_EXPANSION": 43,
-        "STRONG_CONTRACTION": 6
+        "STRONG_CONTRACTION": 9
       },
       "regime_x_month": {
         "CONTRACTION": {
@@ -27,18 +27,18 @@
           "2026-07": 3
         },
         "STRONG_CONTRACTION": {
-          "2026-09": 3,
-          "2026-10": 3
+          "2026-09": 4,
+          "2026-10": 5
         }
       }
     },
     "us_freight_filter": {
       "base": {
-        "n": 117,
-        "mean": 0.0502,
-        "median": -0.4681,
-        "win_rate": 0.316,
-        "large_loss_rate": 0.274
+        "n": 120,
+        "mean": 0.0465,
+        "median": -0.3927,
+        "win_rate": 0.308,
+        "large_loss_rate": 0.267
       },
       "with_filter": {
         "n": 52,
@@ -47,53 +47,53 @@
         "win_rate": 0.269,
         "large_loss_rate": 0.231
       },
-      "n_removed": 65,
-      "removed_dates": 23,
-      "avoided_losers": 42,
+      "n_removed": 68,
+      "removed_dates": 26,
+      "avoided_losers": 45,
       "lost_winners": 23,
       "lost_big_winners": 14,
-      "net_removed_return": 9.3584,
-      "expected_return_per_signal_base": 0.0502,
-      "expected_return_per_signal_filter": -0.0298,
-      "delta_mean": -0.1173,
-      "delta_median": 0.0379,
-      "delta_large_loss_rate": -0.043,
-      "delta_expected_per_signal": -0.08,
+      "net_removed_return": 9.0743,
+      "expected_return_per_signal_base": 0.0465,
+      "expected_return_per_signal_filter": -0.0291,
+      "delta_mean": -0.1136,
+      "delta_median": -0.0375,
+      "delta_large_loss_rate": -0.036,
+      "delta_expected_per_signal": -0.0756,
       "cluster_ci_delta_expected_per_signal": [
-        -0.2791,
-        0.1209
+        -0.2629,
+        0.123
       ]
     },
     "orthogonality_us_freight_z": {
       "impact": {
-        "per_trade": -0.167,
-        "per_date": 0.059,
-        "n_dates": 40
+        "per_trade": -0.108,
+        "per_date": 0.153,
+        "n_dates": 43
       },
       "surprise": {
-        "per_trade": -0.143,
-        "per_date": 0.099,
-        "n_dates": 40
+        "per_trade": -0.091,
+        "per_date": 0.189,
+        "n_dates": 43
       },
       "mismatch": {
-        "per_trade": -0.473,
-        "per_date": -0.226,
-        "n_dates": 40
+        "per_trade": -0.419,
+        "per_date": -0.117,
+        "n_dates": 43
       },
       "z_score": {
-        "per_trade": 0.482,
-        "per_date": 0.351,
-        "n_dates": 40
+        "per_trade": 0.453,
+        "per_date": 0.277,
+        "n_dates": 43
       },
       "eps_drift": {
-        "per_trade": 0.116,
-        "per_date": 0.157,
-        "n_dates": 40
+        "per_trade": 0.119,
+        "per_date": 0.169,
+        "n_dates": 43
       },
       "sigma_30d": {
-        "per_trade": 0.089,
-        "per_date": 0.157,
-        "n_dates": 40
+        "per_trade": 0.125,
+        "per_date": 0.273,
+        "n_dates": 43
       }
     },
     "not_pit_safe_families": [
@@ -105,11 +105,190 @@
   },
   "ledger": {
     "sample": {
-      "n_trades": 0,
-      "n_independent_dates": 0,
-      "calendar_span": null,
-      "n_months": 0,
-      "n_sectors": null
+      "n_trades": 5,
+      "n_independent_dates": 4,
+      "calendar_span": [
+        "2026-10-06",
+        "2026-10-16"
+      ],
+      "n_months": 1,
+      "n_sectors": 3
+    },
+    "families": {
+      "us_freight": {
+        "base": {
+          "n": 5,
+          "mean": -0.5964,
+          "median": -0.7355,
+          "win_rate": 0.0,
+          "large_loss_rate": 0.2
+        },
+        "with_filter": {
+          "n": 5,
+          "mean": -0.5964,
+          "median": -0.7355,
+          "win_rate": 0.0,
+          "large_loss_rate": 0.2
+        },
+        "n_removed": 0,
+        "removed_dates": 0,
+        "avoided_losers": 0,
+        "lost_winners": 0,
+        "lost_big_winners": 0,
+        "net_removed_return": 0,
+        "expected_return_per_signal_base": -0.5964,
+        "expected_return_per_signal_filter": -0.5964,
+        "delta_mean": 0.0,
+        "delta_median": 0.0,
+        "delta_large_loss_rate": 0.0,
+        "delta_expected_per_signal": 0.0,
+        "cluster_ci_delta_expected_per_signal": null
+      },
+      "eu_freight": {
+        "base": {
+          "n": 5,
+          "mean": -0.5964,
+          "median": -0.7355,
+          "win_rate": 0.0,
+          "large_loss_rate": 0.2
+        },
+        "with_filter": {
+          "n": 5,
+          "mean": -0.5964,
+          "median": -0.7355,
+          "win_rate": 0.0,
+          "large_loss_rate": 0.2
+        },
+        "n_removed": 0,
+        "removed_dates": 0,
+        "avoided_losers": 0,
+        "lost_winners": 0,
+        "lost_big_winners": 0,
+        "net_removed_return": 0,
+        "expected_return_per_signal_base": -0.5964,
+        "expected_return_per_signal_filter": -0.5964,
+        "delta_mean": 0.0,
+        "delta_median": 0.0,
+        "delta_large_loss_rate": 0.0,
+        "delta_expected_per_signal": 0.0,
+        "cluster_ci_delta_expected_per_signal": null
+      },
+      "asia_freight": {
+        "base": {
+          "n": 5,
+          "mean": -0.5964,
+          "median": -0.7355,
+          "win_rate": 0.0,
+          "large_loss_rate": 0.2
+        },
+        "with_filter": {
+          "n": 5,
+          "mean": -0.5964,
+          "median": -0.7355,
+          "win_rate": 0.0,
+          "large_loss_rate": 0.2
+        },
+        "n_removed": 0,
+        "removed_dates": 0,
+        "avoided_losers": 0,
+        "lost_winners": 0,
+        "lost_big_winners": 0,
+        "net_removed_return": 0,
+        "expected_return_per_signal_base": -0.5964,
+        "expected_return_per_signal_filter": -0.5964,
+        "delta_mean": 0.0,
+        "delta_median": 0.0,
+        "delta_large_loss_rate": 0.0,
+        "delta_expected_per_signal": 0.0,
+        "cluster_ci_delta_expected_per_signal": null
+      },
+      "shipping": {
+        "base": {
+          "n": 5,
+          "mean": -0.5964,
+          "median": -0.7355,
+          "win_rate": 0.0,
+          "large_loss_rate": 0.2
+        },
+        "with_filter": {
+          "n": 5,
+          "mean": -0.5964,
+          "median": -0.7355,
+          "win_rate": 0.0,
+          "large_loss_rate": 0.2
+        },
+        "n_removed": 0,
+        "removed_dates": 0,
+        "avoided_losers": 0,
+        "lost_winners": 0,
+        "lost_big_winners": 0,
+        "net_removed_return": 0,
+        "expected_return_per_signal_base": -0.5964,
+        "expected_return_per_signal_filter": -0.5964,
+        "delta_mean": 0.0,
+        "delta_median": 0.0,
+        "delta_large_loss_rate": 0.0,
+        "delta_expected_per_signal": 0.0,
+        "cluster_ci_delta_expected_per_signal": null
+      },
+      "road_plus_shipping": {
+        "base": {
+          "n": 5,
+          "mean": -0.5964,
+          "median": -0.7355,
+          "win_rate": 0.0,
+          "large_loss_rate": 0.2
+        },
+        "with_filter": {
+          "n": 5,
+          "mean": -0.5964,
+          "median": -0.7355,
+          "win_rate": 0.0,
+          "large_loss_rate": 0.2
+        },
+        "n_removed": 0,
+        "removed_dates": 0,
+        "avoided_losers": 0,
+        "lost_winners": 0,
+        "lost_big_winners": 0,
+        "net_removed_return": 0,
+        "expected_return_per_signal_base": -0.5964,
+        "expected_return_per_signal_filter": -0.5964,
+        "delta_mean": 0.0,
+        "delta_median": 0.0,
+        "delta_large_loss_rate": 0.0,
+        "delta_expected_per_signal": 0.0,
+        "cluster_ci_delta_expected_per_signal": null
+      },
+      "weather": {
+        "base": {
+          "n": 5,
+          "mean": -0.5964,
+          "median": -0.7355,
+          "win_rate": 0.0,
+          "large_loss_rate": 0.2
+        },
+        "with_filter": {
+          "n": 5,
+          "mean": -0.5964,
+          "median": -0.7355,
+          "win_rate": 0.0,
+          "large_loss_rate": 0.2
+        },
+        "n_removed": 0,
+        "removed_dates": 0,
+        "avoided_losers": 0,
+        "lost_winners": 0,
+        "lost_big_winners": 0,
+        "net_removed_return": 0,
+        "expected_return_per_signal_base": -0.5964,
+        "expected_return_per_signal_filter": -0.5964,
+        "delta_mean": 0.0,
+        "delta_median": 0.0,
+        "delta_large_loss_rate": 0.0,
+        "delta_expected_per_signal": 0.0,
+        "cluster_ci_delta_expected_per_signal": null
+      }
     }
   }
 }

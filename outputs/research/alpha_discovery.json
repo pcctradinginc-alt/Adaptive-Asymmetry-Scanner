@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-01T14:08:50+00:00",
+  "generated_at": "2026-12-02T04:06:58+00:00",
   "label": "EXPLORATORY — Bestätigung nur prospektiv über challengers.yaml",
   "results": {
     "20": {
       "horizon": 20,
-      "n_rows": 477,
-      "n_dates": 8,
+      "n_rows": 1040,
+      "n_dates": 28,
       "findings": [],
       "tested": 0,
       "status": "INSUFFICIENT_DATA (benötigt 300 Zeilen / 30 Tage)"
     },
     "45": {
       "horizon": 45,
-      "n_rows": 0,
-      "n_dates": 0,
+      "n_rows": 699,
+      "n_dates": 11,
       "findings": [],
       "tested": 0,
       "status": "INSUFFICIENT_DATA (benötigt 300 Zeilen / 30 Tage)"
@@ -26,88 +26,123 @@
       "horizon": 20,
       "groups": {
         "bearish_disabled": {
-          "n": 143,
-          "n_dates": 8,
-          "mean_adj": -0.0417,
-          "t_vs_day_mean": -7.98,
-          "p": 0.0001
+          "n": 311,
+          "n_dates": 24,
+          "mean_adj": -0.0097,
+          "t_vs_day_mean": 0.69,
+          "p": 0.4977
         },
         "deep_analysis_veto_or_invalid": {
-          "n": 68,
-          "n_dates": 7,
-          "mean_adj": -0.0397,
-          "t_vs_day_mean": -2.86,
-          "p": 0.0287
+          "n": 162,
+          "n_dates": 19,
+          "mean_adj": -0.048,
+          "t_vs_day_mean": -3.13,
+          "p": 0.0058
         },
         "earnings_gate": {
-          "n": 36,
+          "n": 439,
+          "n_dates": 19,
+          "mean_adj": -0.0097,
+          "t_vs_day_mean": 1.26,
+          "p": 0.2254
+        },
+        "economics_first_earnings_gate": {
+          "n": 21,
           "n_dates": 9,
-          "mean_adj": 0.0219,
-          "t_vs_day_mean": 1.95,
-          "p": 0.0864
+          "mean_adj": -0.0588,
+          "t_vs_day_mean": -2.63,
+          "p": 0.0299
+        },
+        "economics_first_excessive_quote_friction": {
+          "n": 4,
+          "n_dates": 3,
+          "mean_adj": -0.0538,
+          "t_vs_day_mean": -21.22,
+          "p": 0.0022
+        },
+        "economics_first_quote_probe_budget": {
+          "n": 2403,
+          "n_dates": 10,
+          "mean_adj": 0.0039,
+          "t_vs_day_mean": 3.41,
+          "p": 0.0077
         },
         "impact_x_surprise_below_floor": {
-          "n": 17,
-          "n_dates": 6,
-          "mean_adj": -0.0052,
-          "t_vs_day_mean": -0.14,
-          "p": 0.8952
+          "n": 36,
+          "n_dates": 16,
+          "mean_adj": 0.0076,
+          "t_vs_day_mean": 1.1,
+          "p": 0.2877
         },
         "intraday_too_late": {
-          "n": 1,
-          "n_dates": 1,
-          "mean_adj": -0.2477,
-          "t_vs_day_mean": null,
-          "p": null
+          "n": 3,
+          "n_dates": 3,
+          "mean_adj": -0.0274,
+          "t_vs_day_mean": -0.24,
+          "p": 0.8359
         },
         "mc_below_threshold": {
-          "n": 46,
-          "n_dates": 7,
-          "mean_adj": 0.0317,
-          "t_vs_day_mean": 2.58,
-          "p": 0.0416
+          "n": 100,
+          "n_dates": 18,
+          "mean_adj": 0.0334,
+          "t_vs_day_mean": 2.94,
+          "p": 0.0092
         },
         "mismatch_below_min": {
-          "n": 129,
-          "n_dates": 7,
-          "mean_adj": -0.0257,
-          "t_vs_day_mean": -0.83,
-          "p": 0.4399
+          "n": 345,
+          "n_dates": 24,
+          "mean_adj": -0.0188,
+          "t_vs_day_mean": -1.45,
+          "p": 0.1592
         },
         "options_design_roi_or_edge": {
-          "n": 112,
-          "n_dates": 7,
-          "mean_adj": -0.045,
-          "t_vs_day_mean": -3.14,
-          "p": 0.0201
+          "n": 166,
+          "n_dates": 19,
+          "mean_adj": -0.0398,
+          "t_vs_day_mean": -2.4,
+          "p": 0.0277
         },
         "pre_mc_sigma_too_low": {
-          "n": 141,
-          "n_dates": 9,
-          "mean_adj": 0.0464,
-          "t_vs_day_mean": 7.14,
-          "p": 0.0001
+          "n": 204,
+          "n_dates": 19,
+          "mean_adj": 0.05,
+          "t_vs_day_mean": 7.47,
+          "p": 0.0
+        },
+        "pre_mc_sigma_unavailable": {
+          "n": 9,
+          "n_dates": 7,
+          "mean_adj": 0.0988,
+          "t_vs_day_mean": 2.89,
+          "p": 0.0278
+        },
+        "prescreen_bearish_prefilter": {
+          "n": 39,
+          "n_dates": 4,
+          "mean_adj": 0.0019,
+          "t_vs_day_mean": 0.26,
+          "p": 0.8107
         },
         "prescreen_no": {
-          "n": 1915,
-          "n_dates": 9,
-          "mean_adj": 0.0067,
-          "t_vs_day_mean": 5.5,
-          "p": 0.0006
+          "n": 3923,
+          "n_dates": 29,
+          "mean_adj": 0.0041,
+          "t_vs_day_mean": 2.01,
+          "p": 0.0542
         },
         "proposed": {
-          "n": 3,
-          "n_dates": 2,
-          "mean_adj": -0.1248,
-          "t_vs_day_mean": null,
-          "p": null
+          "n": 7,
+          "n_dates": 5,
+          "mean_adj": -0.0541,
+          "t_vs_day_mean": -1.73,
+          "p": 0.1586
         },
         "sector_momentum_weak": {
-          "n": 263,
-          "n_dates": 9,
-          "mean_adj": 0.0084,
-          "t_vs_day_mean": 2.23,
-          "p": 0.0567
+          "n": 902,
+          "n_dates": 29,
+          "mean_adj": -0.0047,
+          "t_vs_day_mean": -0.98,
+          "p": 0.3369
         },
         "time_budget_exceeded": {
           "n": 252,
@@ -124,11 +159,11 @@
           "p": null
         },
         "unlabeled_after_options_design": {
-          "n": 17,
-          "n_dates": 3,
-          "mean_adj": -0.0419,
-          "t_vs_day_mean": 1.0,
-          "p": 0.4219
+          "n": 20,
+          "n_dates": 5,
+          "mean_adj": -0.0378,
+          "t_vs_day_mean": 0.57,
+          "p": 0.5986
         },
         "unlabeled_after_universe": {
           "n": 5,
@@ -141,7 +176,123 @@
       "note": "positiv = besser als der Tagesdurchschnitt aller Kandidaten"
     },
     "45": {
-      "status": "NO_DATA"
+      "status": "OK",
+      "horizon": 45,
+      "groups": {
+        "bearish_disabled": {
+          "n": 223,
+          "n_dates": 11,
+          "mean_adj": 0.0236,
+          "t_vs_day_mean": -0.15,
+          "p": 0.8811
+        },
+        "deep_analysis_veto_or_invalid": {
+          "n": 101,
+          "n_dates": 10,
+          "mean_adj": -0.0567,
+          "t_vs_day_mean": -2.77,
+          "p": 0.0218
+        },
+        "earnings_gate": {
+          "n": 117,
+          "n_dates": 12,
+          "mean_adj": -0.0123,
+          "t_vs_day_mean": 0.8,
+          "p": 0.4433
+        },
+        "impact_x_surprise_below_floor": {
+          "n": 23,
+          "n_dates": 9,
+          "mean_adj": -0.0194,
+          "t_vs_day_mean": -0.62,
+          "p": 0.5536
+        },
+        "intraday_too_late": {
+          "n": 1,
+          "n_dates": 1,
+          "mean_adj": -0.432,
+          "t_vs_day_mean": null,
+          "p": null
+        },
+        "mc_below_threshold": {
+          "n": 64,
+          "n_dates": 10,
+          "mean_adj": 0.0209,
+          "t_vs_day_mean": 0.58,
+          "p": 0.575
+        },
+        "mismatch_below_min": {
+          "n": 215,
+          "n_dates": 10,
+          "mean_adj": -0.051,
+          "t_vs_day_mean": -2.37,
+          "p": 0.0422
+        },
+        "options_design_roi_or_edge": {
+          "n": 127,
+          "n_dates": 10,
+          "mean_adj": -0.1016,
+          "t_vs_day_mean": -2.47,
+          "p": 0.0356
+        },
+        "pre_mc_sigma_too_low": {
+          "n": 164,
+          "n_dates": 12,
+          "mean_adj": 0.0886,
+          "t_vs_day_mean": 12.26,
+          "p": 0.0
+        },
+        "prescreen_no": {
+          "n": 2546,
+          "n_dates": 12,
+          "mean_adj": 0.0045,
+          "t_vs_day_mean": 2.28,
+          "p": 0.0433
+        },
+        "proposed": {
+          "n": 7,
+          "n_dates": 5,
+          "mean_adj": -0.1039,
+          "t_vs_day_mean": -1.43,
+          "p": 0.2253
+        },
+        "sector_momentum_weak": {
+          "n": 352,
+          "n_dates": 12,
+          "mean_adj": 0.0284,
+          "t_vs_day_mean": 5.01,
+          "p": 0.0004
+        },
+        "time_budget_exceeded": {
+          "n": 252,
+          "n_dates": 4,
+          "mean_adj": -0.0356,
+          "t_vs_day_mean": -3.97,
+          "p": 0.0285
+        },
+        "unlabeled_after_deep_analysis": {
+          "n": 8,
+          "n_dates": 1,
+          "mean_adj": -0.0688,
+          "t_vs_day_mean": null,
+          "p": null
+        },
+        "unlabeled_after_options_design": {
+          "n": 19,
+          "n_dates": 4,
+          "mean_adj": -0.0017,
+          "t_vs_day_mean": -1.42,
+          "p": 0.2503
+        },
+        "unlabeled_after_universe": {
+          "n": 5,
+          "n_dates": 1,
+          "mean_adj": -0.0955,
+          "t_vs_day_mean": null,
+          "p": null
+        }
+      },
+      "note": "positiv = besser als der Tagesdurchschnitt aller Kandidaten"
     }
   }
 }
