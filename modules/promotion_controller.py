@@ -1017,7 +1017,9 @@ def evaluate_arms(rows: list[dict], outs: dict[str, dict]) -> dict:
     """CHAMPION ONLY vs. +ABSTENTION vs. +RERANK vs. +LIMITED INTELLIGENCE auf denselben
     prospektiven Champion-Trades. Abstinierte Trades werden über ihr Shadow-Outcome bewertet."""
     res = [(r, outs.get(r["decision_id"])) for r in rows if r.get("champion_decision") == "TRADE"]
-    n_approx = sum(1 for _, o in res if o and not _net_promotion_outcome(o))
+    n_approx = sum(1 for _, o in res if o and o.get("outcome_method") not in REAL_OUTCOME_METHODS)
+    n_unverified = sum(1 for _, o in res if o and o.get("outcome_method") in REAL_OUTCOME_METHODS
+                       and not _net_promotion_outcome(o))
     res = [(r, o) for r, o in res if _net_promotion_outcome(o)]
     arms = {}
 
@@ -1059,6 +1061,7 @@ def evaluate_arms(rows: list[dict], outs: dict[str, dict]) -> dict:
     arms["data_kind"] = "prospective_forward_only"
     arms["n_resolved_decisions"] = len(res)
     arms["n_excluded_approximate_outcomes"] = n_approx
+    arms["n_excluded_unverified_outcomes"] = n_unverified
     return arms
 
 

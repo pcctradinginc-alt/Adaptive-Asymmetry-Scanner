@@ -637,3 +637,12 @@ def test_safe_mode_blocks_promotion_but_not_demotion(tmp_path, monkeypatch):
     assert h["state"] == "PROSPECTIVE_CHALLENGER" and h["influence_level"] == "NONE" and st["safe_mode"]["active"]
     assert any("SAFE MODE" in r for r in h["reasons"])
     assert [x["new_state"] for x in pc.read_transitions(e.tr)[0]] == ["PROSPECTIVE_CHALLENGER"]
+
+
+def test_legacy_gross_outcome_remains_visible_but_ineligible():
+    decision = {"decision_id": "old", "champion_decision": "TRADE"}
+    gross = {"outcome": .3, "outcome_method": "option_quote"}
+    arms = pc.evaluate_arms([decision], {"old": gross})
+    assert arms["CHAMPION_ONLY"]["trade_count"] == 0
+    assert arms["n_excluded_approximate_outcomes"] == 0
+    assert arms["n_excluded_unverified_outcomes"] == 1
