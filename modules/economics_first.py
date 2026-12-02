@@ -227,7 +227,9 @@ def select_before_haiku(candidates: list[dict], *, day: str, probe,
     for c in qualified:
         t = c["ticker"]
         if t not in selected_ids:
-            decisions[t].update(status="deferred", reason="haiku_budget")
+            decision = decisions[t]
+            decision.update(probe_status=decision["status"], probe_reason=decision["reason"],
+                            status="deferred", reason="haiku_budget")
     for t in selected_ids:
         decisions[t]["selected_for_haiku"] = True
     if mode == "shadow":

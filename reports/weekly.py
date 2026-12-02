@@ -1192,7 +1192,14 @@ def champion_protocol_text(data: dict) -> str:
     if fz.get("verdict"):
         feas = (f" · Machbarkeit {fz['verdict']}"
                 + (f" ({rate:.2f} Trades/Handelstag)" if isinstance(rate, (int, float)) else "")
-                + (f", nachweisbar erst ab Ø {mde:+.0%} je Trade" if isinstance(mde, (int, float)) else ""))
+                + (f", optimistische MDE-Näherung {mde:+.0%} je Trade" if isinstance(mde, (int, float)) else ""))
+    cohort = _d(fz.get("cohort"))
+    if cohort:
+        feas += (f" · {cohort['opened']} eröffnet, {cohort['open']} offen "
+                 f"(davon {cohort['due_open']} fällig), {cohort['closed']} geschlossen, "
+                 f"{cohort['verified']} mit verifiziertem Netto-Outcome · "
+                 f"{cohort['verified_entry_days']} verifizierte Entry-Tage, "
+                 f"{cohort['verified_holding_blocks']} getrennte Halteblöcke")
     return (f"{cp.get('status', NA)} · {cp.get('protocol', NA)} ab {cp.get('start_date', NA)} · "
             f"{int(n) if n is not None else NA} verlässliche Netto-Trades"
             + (f" (nächste Prüfung bei {nxt})" if nxt else "")

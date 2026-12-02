@@ -188,3 +188,21 @@ def test_real_protocol_status_carries_feasibility_and_keeps_pinned_hash():
     fz = res["feasibility"]
     assert fz["verdict"] in ("TOO_EARLY_TO_ESTIMATE", "INFEASIBLE_AT_CURRENT_RATE", "FEASIBLE")
     assert all(isinstance(r["mde_mean_return_per_trade"], float) for r in fz["looks"])
+
+
+def test_cohort_progress_distinguishes_unverified_and_overlapping_paper_trades():
+    from modules.champion_protocol import cohort_progress
+
+    history = {
+        "active_trades": [{"entry_date": "2026-09-10"}, {"entry_date": "2026-11-25"}],
+        "exit_pending_trades": [{"entry_date": "2026-11-20"}],
+        "closed_trades_unusable": [{"entry_date": "2026-11-18"}],
+        "closed_trades": [
+            {"entry_date": "2026-09-15", "close_date": "2026-11-02"},
+            {"entry_date": "2026-10-25", "close_date": "2026-11-30"},
+            {"entry_date": "2026-08-25", "close_date": "2026-10-08"},
+        ],
+    }
+    result = cohort_progress(history, history["closed_trades"][:2], date(2026, 9, 1), date(2026, 12, 1), 45)
+    assert result == {"opened": 6, "open": 3, "due_open": 2, "closed": 3, "verified": 2,
+                      "verified_entry_days": 2, "verified_holding_blocks": 1}

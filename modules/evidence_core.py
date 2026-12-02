@@ -37,6 +37,19 @@ def group_bootstrap_ci(values, groups, *, n: int = 2000, seed: int = 47, alpha: 
     return round(float(lo), 6), round(float(hi), 6)
 
 
+def holding_window_groups(windows: list[tuple[date, date]]) -> list[int]:
+    """Assign the same block to all transitively overlapping closed intervals."""
+    groups = [0] * len(windows)
+    block, block_end = 0, date.min
+    for i in sorted(range(len(windows)), key=windows.__getitem__):
+        start, end = windows[i]
+        if start > block_end:
+            block += 1
+        block_end = max(block_end, end)
+        groups[i] = block
+    return groups
+
+
 def bonferroni_alpha(alpha: float, n_tests: int) -> float:
     return float(alpha) / max(1, int(n_tests))
 
