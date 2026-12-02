@@ -443,9 +443,17 @@ def read(start: str, end: str | None = None, *, root: Path | None = None) -> lis
         lo = date.fromisoformat(str(start)).isoformat()
         hi = date.fromisoformat(str(end)).isoformat() if end is not None else None
         out: list[dict] = []
+        seen: set[str] = set()
         for p in sorted(base.glob("*.jsonl")):
-            if _DAY_FILE_RE.match(p.stem) and p.stem >= lo and (hi is None or p.stem <= hi):
-                out.extend(_read_day(p))
+            if not (_DAY_FILE_RE.match(p.stem) and p.stem >= lo and (hi is None or p.stem <= hi)):
+                continue
+            for row in _read_day(p):
+                record_id = row.get("record_id")
+                if isinstance(record_id, str) and record_id:
+                    if record_id in seen:
+                        continue
+                    seen.add(record_id)
+                out.append(row)
         return out
     except Exception as e:  # noqa: BLE001
         log.warning(f"option_quotes.read: {type(e).__name__}: {e}")

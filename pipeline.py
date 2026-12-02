@@ -571,6 +571,8 @@ def build_trade_record(p: dict, today: str) -> dict:
         "decision_time": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "timing_policy": _timing_policy_current(),
     }
+    if p.get("intelligence_decision_id"):
+        _at_dict["intelligence_decision_id"] = p["intelligence_decision_id"]
     if p.get("final_mc_shadow"):
         _at_dict["final_mc_shadow"] = p["final_mc_shadow"]
     if p.get("external_context"):

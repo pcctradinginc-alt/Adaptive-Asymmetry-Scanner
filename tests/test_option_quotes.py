@@ -431,3 +431,15 @@ def test_every_archived_record_is_observed_quote(tmp_path):
     assert len(rows) == 4
     assert {r["price_type"] for r in rows} == {"OBSERVED_QUOTE"}
     assert all(set(r) == ALL_KEYS for r in rows)
+
+
+def test_read_deduplicates_records_after_archive_merge(tmp_path):
+    import json
+    from modules import option_quotes
+
+    first = {"record_id": "id-1", "retrieved_at": "2026-11-10T18:00:00Z"}
+    duplicate = {**first, "retrieved_at": "2026-11-11T18:00:00Z"}
+    second = {"record_id": "id-2", "retrieved_at": "2026-11-11T18:01:00Z"}
+    (tmp_path / "2026-11-10.jsonl").write_text(json.dumps(first) + "\n")
+    (tmp_path / "2026-11-11.jsonl").write_text(json.dumps(duplicate) + "\n" + json.dumps(second) + "\n")
+    assert option_quotes.read("2026-11-10", "2026-11-11", root=tmp_path) == [first, second]

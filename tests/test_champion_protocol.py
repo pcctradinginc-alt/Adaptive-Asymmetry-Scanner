@@ -72,7 +72,7 @@ def test_protocol_needs_allocation_breaks_on_config_change_and_freezes_looks(tmp
     res = cp.evaluate(date(2026, 11, 30), alpha_ledger_path=lp, **kw)
     assert res["reliable_trades"] == 10 and res["look_alpha"] == pytest.approx(res["ledger_alpha"] / 2)
     assert res["looks"][0]["n_trades"] == 5 and res["status"] in ("CONFIRMED_POSITIVE", "CONTINUE")
-    frozen = json.loads((tmp_path / "out" / "look_1.json").read_text())
+    frozen = json.loads((tmp_path / "out" / cp._sha("champion-test") / "look_1.json").read_text())
     _hist(tmp_path, [-0.9] * 10)                                               # spätere Daten ändern Prüfung 1 nie
     again = cp.evaluate(date(2026, 12, 30), alpha_ledger_path=lp, **kw)
     assert again["looks"][0]["test"] == frozen["test"]
@@ -206,3 +206,48 @@ def test_cohort_progress_distinguishes_unverified_and_overlapping_paper_trades()
     result = cohort_progress(history, history["closed_trades"][:2], date(2026, 9, 1), date(2026, 12, 1), 45)
     assert result == {"opened": 6, "open": 3, "due_open": 2, "closed": 3, "verified": 2,
                       "verified_entry_days": 2, "verified_holding_blocks": 1}
+
+
+def test_future_closes_and_late_fills_are_not_available_at_cutoff(tmp_path):
+    p = _hist(tmp_path, [0.2, 0.3])
+    h = json.loads(p.read_text())
+    h["closed_trades"][0]["exit_fill_time"] = "2026-12-03T19:00:00Z"
+    assert [t["ticker"] for t in cp.reliable_trades(h, date(2026, 11, 10), date(2026, 12, 2))] == ["T1"]
+
+
+def test_freeze_validates_version_hash_and_cutoff(tmp_path):
+    a = {"protocol": "a", "look": 1, "n_trades": 5, "look_alpha": .01,
+         "evaluated_on": "2026-12-01", "verdict": "CONTINUE"}
+    assert cp._freeze(tmp_path, 1, a)["protocol"] == "a"
+    assert cp._freeze(tmp_path, 1, {**a, "protocol": "b"})["protocol"] == "b"
+    assert cp._freeze(tmp_path, 1, {**a, "evaluated_on": "2026-11-30"},
+                      persist=False)["verdict"] == "LOOK_REPORT_UNVERIFIED"
+    p = tmp_path / cp._sha("a") / "look_1.json"
+    p.write_text(p.read_text().replace("CONTINUE", "CONFIRMED_POSITIVE"))
+    assert cp._freeze(tmp_path, 1, a)["verdict"] == "LOOK_REPORT_UNVERIFIED"
+
+
+def test_overlapping_entry_days_cannot_confirm_champion(tmp_path):
+    proto = _proto(tmp_path, cp.decision_config_sha())
+    path = _hist(tmp_path, [.2, .21, .22, .23, .24])
+    history = json.loads(path.read_text())
+    for trade in history["closed_trades"]:
+        trade["close_date"] = "2026-11-20"
+    path.write_text(json.dumps(history))
+    lp = _ledger_with(tmp_path, lr.champion_test_id(cp.load_protocol(proto)), "champion", "h")
+    result = cp.evaluate(date(2026, 12, 1), protocol_path=proto, history_path=path,
+                         out=tmp_path / "out", alpha_ledger_path=lp, persist=False)
+    assert result["status"] == "DEPENDENCE_UNVALIDATED"
+    assert result["looks"][0]["test"]["holding_blocks"] == 1
+
+
+def test_concurrent_freeze_publishes_one_complete_report(tmp_path):
+    from concurrent.futures import ThreadPoolExecutor
+
+    report = {"protocol": "a", "look": 1, "n_trades": 5, "look_alpha": .01,
+              "evaluated_on": "2026-12-01", "verdict": "CONTINUE"}
+    with ThreadPoolExecutor(max_workers=8) as threads:
+        saved = list(threads.map(lambda i: cp._freeze(tmp_path, 1, {**report, "writer": i}), range(8)))
+    assert all(record == saved[0] for record in saved)
+    assert saved[0]["verdict"] == "CONTINUE"
+    assert 0 <= saved[0]["writer"] < 8

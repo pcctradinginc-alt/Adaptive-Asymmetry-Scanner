@@ -351,6 +351,7 @@ def apply_to_proposals(proposals: list[dict], *, vix=None, today: str | None = N
             d["abstain_applied_by"] = [k for k, v in d["hypotheses"].items() if v["applied"]]
         rec = {"decision_id": hashlib.sha256(f"{today}|{p.get('ticker')}|{now.isoformat()}|{rank}".encode()
                                              ).hexdigest()[:16],
+               "strategy": p.get("strategy"), "occ_symbols": pc.contract_symbols(p),
                "timestamp": now.isoformat(timespec="seconds"), "date": today, "ticker": p.get("ticker"),
                "sector": sector, "regime": regime, "champion_decision": TRADE, "champion_score": base,
                "champion_probability": env.get("champion_probability"), "champion_rank": rank,
@@ -382,6 +383,7 @@ def apply_to_proposals(proposals: list[dict], *, vix=None, today: str | None = N
                "non_reproducible_inputs": ["live_option_chain", "llm_response", "live_quotes"],
                "confidence": None, "evidence_snapshot": {k: v["state"] for k, v in active.items()}}
         records.append(rec)
+        p["intelligence_decision_id"] = rec["decision_id"]
         if d["final_production_decision"] == ABSTAIN:
             blocked.append((p, "intelligence_abstention:" + ",".join(d["abstain_applied_by"])))
         else:

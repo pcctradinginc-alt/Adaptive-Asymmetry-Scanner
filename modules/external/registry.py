@@ -338,7 +338,7 @@ def compute_readiness(source_cfg: dict, health: dict, stats: dict | None = None)
         return DataReadiness.COLLECTING
 
     if not stats.get("schema_ok", health.get("parse_failures", 0) == 0):
-        return DataReadiness.SCHEMA_VALIDATED  # Schema (noch) nicht sauber genug für PIT
+        return DataReadiness.DEGRADED
 
     confirmatory = int(stats.get("confirmatory_observation_count", 0) or 0)
     pit_ok = bool(stats.get("pit_ok", confirmatory > 0
