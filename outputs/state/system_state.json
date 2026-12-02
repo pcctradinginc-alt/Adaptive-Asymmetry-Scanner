@@ -6,37 +6,18 @@
  "safe_mode_effect": "Wirkt nur auf den Research-Einfluss: keine positiven Boosts/Gewichte des Production Intelligence Adapters (validierte Abstinenz bleibt erlaubt), Promotionen pausiert, Meta-Learning nicht aktiv. Champion-Entscheidungen (Gates, Filter, Optionsauswahl) unverändert.",
  "data_health": {
   "status": "OK",
-  "data_quality": 0.976,
+  "data_quality": 0.941,
   "blocked_decisions": [],
   "disabled_signals": [],
-  "unavailable_features": [
-   "cmdx_copper__cot_copper_mm_net_chg_4w",
-   "cmdx_copper__cot_copper_mm_pctile_1y",
-   "cmdx_copper__div_copper_positioning_price",
-   "cmdx_corn__cot_corn_mm_net_chg_4w",
-   "cmdx_corn__cot_corn_mm_pctile_1y",
-   "cmdx_gold__cot_gold_mm_net_chg_4w",
-   "cmdx_gold__cot_gold_mm_pctile_1y",
-   "cmdx_natural_gas__cot_natural_gas_mm_net_chg_4w",
-   "cmdx_natural_gas__cot_natural_gas_mm_pctile_1y",
-   "cmdx_oil__cot_crude_oil_mm_net_chg_4w",
-   "cmdx_oil__cot_crude_oil_mm_pctile_1y",
-   "cmdx_oil__div_oil_positioning_price",
-   "cmdx_silver__cot_silver_mm_net_chg_4w",
-   "cmdx_silver__cot_silver_mm_pctile_1y",
-   "cmdx_soybeans__cot_soybeans_mm_net_chg_4w",
-   "cmdx_soybeans__cot_soybeans_mm_pctile_1y",
-   "cmdx_wheat__cot_wheat_mm_net_chg_4w",
-   "cmdx_wheat__cot_wheat_mm_pctile_1y"
-  ],
+  "unavailable_features": [],
   "stale_features": [],
   "global_reasons": [],
-  "generated": "2026-12-01T19:35:02+00:00",
+  "generated": "2026-12-02T11:16:16+00:00",
   "counts": {
-   "HEALTHY": 48,
-   "DEGRADED": 1,
-   "STALE": 2,
-   "BROKEN": 0,
+   "HEALTHY": 46,
+   "DEGRADED": 3,
+   "STALE": 1,
+   "BROKEN": 1,
    "UNVALIDATED": 13
   },
   "fallbacks": []
@@ -110,7 +91,7 @@
    },
    "data": {
     "level": "NORMAL",
-    "data_quality": 0.976
+    "data_quality": 0.941
    }
   },
   "reasons": [
@@ -125,7 +106,7 @@
    "safe_mode": false
   },
   "drift_input_timestamp": "2026-11-28T17:10:17+00:00",
-  "drift_input_age_days": 3.1,
+  "drift_input_age_days": 3.8,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -164,13 +145,13 @@
   "v2_latest_snapshot": "2026-11-29"
  },
  "commodity_data_health": {
-  "overall": "STALE",
+  "overall": "DEGRADED",
   "sources": {
    "eia_petroleum_weekly": "HEALTHY",
    "eia_natural_gas": "HEALTHY",
    "fred_commodities": "HEALTHY",
    "fred_regime_macro": "HEALTHY",
-   "cftc_cot": "STALE"
+   "cftc_cot": "DEGRADED"
   },
   "research_status": "RESEARCH_ONLY",
   "unavailable_series": [],
@@ -192,22 +173,22 @@
    "universe_v1": "OK",
    "universe_v2": "SHADOW",
    "commodity_intelligence": "RESEARCH",
-   "commodity_sources": "STALE",
+   "commodity_sources": "DEGRADED",
    "research_memory": "ACTIVE"
   }
  },
  "inputs": {
   "model_health": "d45406176a84",
   "meta_learning": "e1b1486784aa",
-  "data_health": "620848f9386e",
+  "data_health": "d9301429a00c",
   "promotion": "4f2a455bf6d8",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
   "commodity_status": "43e268c160db"
  },
- "state_version": 171,
- "fingerprint": "11be25684d56be43",
- "updated_at": "2026-12-01T19:35:02+00:00",
- "code_version": "ba7bb15e6d15"
+ "state_version": 172,
+ "fingerprint": "78f6ef4f3521694d",
+ "updated_at": "2026-12-02T11:16:16+00:00",
+ "code_version": "065e3f5e98f3"
 }
