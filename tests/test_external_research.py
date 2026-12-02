@@ -211,7 +211,7 @@ def test_analyze_external_buckets_tolerates_missing_external_key():
 def test_bucket_counts_exclude_missing_outcomes_and_group_overlapping_windows():
     start = date(2026, 1, 1)
     rows = [_row(start + timedelta(days=50 * i), 0.1) for i in range(5)]
-    overlapping = _row(start + timedelta(days=20), -0.1)
+    overlapping = _row(start + timedelta(days=2), -0.1)
     missing = _row(start + timedelta(days=300), None)
     invalid_date = _row(start, 0.5)
     invalid_date["date"] = "invalid"
