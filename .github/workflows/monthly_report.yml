@@ -28,13 +28,6 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Send monthly report
-        env:
-          GMAIL_SENDER: ${{ secrets.GMAIL_SENDER }}
-          GMAIL_APP_PW: ${{ secrets.GMAIL_APP_PW }}
-          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
-        run: python monthly_report.py
-
       - name: Inkrementalanalyse Base vs. externe Familien (EXPLORATIV)
         id: incremental
         continue-on-error: true
@@ -55,6 +48,13 @@ jobs:
         id: factor
         continue-on-error: true
         run: python -m modules.factor_monitor
+
+      - name: Send monthly report
+        env:
+          GMAIL_SENDER: ${{ secrets.GMAIL_SENDER }}
+          GMAIL_APP_PW: ${{ secrets.GMAIL_APP_PW }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+        run: python monthly_report.py
 
       - name: Commit research outputs
         env:

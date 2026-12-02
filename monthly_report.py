@@ -24,7 +24,7 @@ from html import escape
 import statistics
 import sys
 from collections import Counter
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from modules.email_reporter import _send_smtp
@@ -337,6 +337,92 @@ def funnel_summary(key: str) -> dict:
         "top_rejects": rejects.most_common(5),
         "top_stops":   stop_reasons.most_common(3),
     }
+
+
+def quote_probe_audit(rows: list[dict], month: str, as_of: date) -> dict:
+    """Compare existing probe slots using ledger rows and archived quotes only."""
+    from modules import option_learner, option_quotes, research_evidence_discovery as evidence
+
+    horizon = 5
+    cutoff = as_of.isoformat()
+    days: dict[str, dict[str, Counter]] = {}
+    labelled = []
+    for row in rows:
+        day = row.get("date", "")
+        if not isinstance(day, str) or day[:7] != month or day > cutoff:
+            continue
+        features = row.get("features") or {}
+        decision = features.get("economics_first")
+        if not isinstance(decision, dict):
+            continue
+        counts = days.setdefault(day, {name: Counter() for name in ("priority", "audit", "deferred")})
+        reason = decision.get("reason")
+        if reason in ("quote_probe_budget", "time_budget"):
+            counts["deferred"][reason] += 1
+            continue
+        arm = counts["audit" if decision.get("audit") else "priority"]
+        arm["candidates"] += 1
+        probe_reason = decision.get("probe_reason", reason)
+        if probe_reason in ("quoted_economics", "excessive_quote_friction"):
+            arm["valid_quote"] += 1
+        arm[probe_reason or "missing_probe_details"] += 1
+        fail_gates = features.get("options_roi_fail_gates") or {}
+        if fail_gates and set(fail_gates.values()) == {"roi_initial"}:
+            arm["roi_rejected"] += 1
+        elif fail_gates or row.get("reject_reason") == "options_design_roi_or_edge":
+            arm["roi_or_other"] += 1
+
+        candidates = []
+        for expression in option_learner.expressions(row):
+            candidate = expression["row"]
+            mark = (candidate["outcomes"].get(f"real_strat_mark_date_{horizon}d") or "")
+            if day <= str(mark) <= cutoff and option_learner.net_label(candidate, horizon) is not None:
+                candidates.append(candidate)
+        if candidates:
+            labelled.append((arm, candidates))
+
+    if labelled:
+        quotes = option_quotes.read(min(days), cutoff)
+        index = evidence.quote_index(quotes)
+        for arm, candidates in labelled:
+            arm["verified"] += int(any(evidence.provenance(c, index, horizon) == "VERIFIED"
+                                       for c in candidates))
+    return days
+
+
+def build_quote_probe_html(month: str, as_of: date) -> str:
+    from modules.challenger import load_ledger_rows
+
+    days = quote_probe_audit(load_ledger_rows(), month, as_of)
+    if not days:
+        return "<p>Quote-Probe-Audit: keine Economics-first-Entscheidungen im Monats-Ledger.</p>"
+    rows = []
+    for day, cohorts in sorted(days.items()):
+        for group, cohort in (("Priorisiert", cohorts["priority"]), ("Zufallsaudit", cohorts["audit"])):
+            invalid = sum(cohort[reason] for reason in
+                          ("invalid_quote", "invalid_combo_quote", "inconsistent_combo_debit"))
+            other = cohort["candidates"] - cohort["valid_quote"] - cohort["earnings_gate"] - invalid
+            cells = (cohort["candidates"], cohort["valid_quote"], cohort["quoted_economics"],
+                     cohort["excessive_quote_friction"], cohort["earnings_gate"], invalid, other,
+                     cohort["roi_rejected"], cohort["roi_or_other"], cohort["verified"])
+            rows.append(f"<tr><td>{escape(day)}</td><td>{group}</td>" +
+                        "".join(f"<td>{value}</td>" for value in cells) + "</tr>")
+    budget = sum(c["deferred"]["quote_probe_budget"] for c in days.values())
+    time = sum(c["deferred"]["time_budget"] for c in days.values())
+    return (
+        "<h4>Economics-first Quote-Probe-Audit</h4>"
+        f"<p>Kohorte: Kandidaten-Ledger nach Scan-Datum im {escape(month)}, Stand {as_of.isoformat()}. "
+        f"Zurückgestellt vor Quote-Prüfung: {budget} (Quote-Budget), {time} (Zeitbudget). "
+        "Verifiziert zählt Kandidaten mit mindestens einem archivgeprüften 5-Tage-Optionslabel nach Kommission "
+        "für eine im Ledger erfasste Struktur. Die Struktur kann vom Probe-Kontrakt abweichen. "
+        "Fehlende und bei Altdaten nicht dokumentierte Quotes stehen unter „Übrige ohne Quote“. "
+        "ROI abgelehnt bedeutet: Alle geprüften Laufzeitstufen scheiterten an der initialen ROI-Hürde. "
+        "Die übrigen oder historisch nicht genauer dokumentierten Optionsdesign-Ablehnungen stehen unter ROI/Edge.</p>"
+        "<table><tr><th>Scan-Datum</th><th>Gruppe</th><th>Kandidaten</th><th>Quote gültig</th>"
+        "<th>Kostenhürde bestanden</th><th>Spread-Kosten zu hoch</th><th>Earnings</th>"
+        "<th>Quote ungültig</th><th>Übrige ohne Quote</th><th>ROI abgelehnt</th><th>ROI/Edge</th><th>Verifiziert</th></tr>"
+        + "".join(rows) + "</table>"
+    )
 
 
 def spy_return(key: str) -> float | None:
@@ -679,7 +765,7 @@ def build_rolling_stats_html(closed: list[dict], prev_closed_stats: dict | None 
         stats = rolling_stats(sorted_trades, window)
 
         if stats["n"] == 0:
-            rows += f"<tr><td style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'>{label}</td><td colspan='7' style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'><i>keine Daten</i></td></tr>"
+            rows += f"<tr><td style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'>{label}</td><td colspan='8' style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'><i>keine Daten</i></td></tr>"
             continue
 
         win_rate_str = f"{stats['win_rate'] * 100:.0f}%" if stats['win_rate'] is not None else "—"
@@ -808,10 +894,10 @@ def _external_row_html(label: str, stats: dict) -> str:
     if not stats or not stats.get("n"):
         return (
             f"<tr><td style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'>{label}</td>"
-            f"<td colspan='7' style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'>"
+            f"<td colspan='8' style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'>"
             f"<i>keine Daten</i></td></tr>"
         )
-    ci = ""
+    ci = "–"
     if stats.get("ci_lower") is not None and stats.get("ci_upper") is not None:
         ci = f"[{_fmt_signed_pct2(stats['ci_lower'])}, {_fmt_signed_pct2(stats['ci_upper'])}]"
     win = f"{stats['win_rate']:.0%}" if stats.get("win_rate") is not None else "–"
@@ -820,6 +906,7 @@ def _external_row_html(label: str, stats: dict) -> str:
         f"<td style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'>{stats.get('n', 0)}</td>"
         f"<td style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'>{stats.get('independent_date_count', 0)}</td>"
         f"<td style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'>{stats.get('effective_n', 0):.1f}</td>"
+        f"<td style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'>{stats.get('holding_windows', 0)}</td>"
         f"<td style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'>{win}</td>"
         f"<td style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'>{_fmt_signed_pct2(stats.get('mean'))}</td>"
         f"<td style='padding:4px 8px;border-bottom:1px solid #e2e8f0;'>{_fmt_signed_pct2(stats.get('median'))}</td>"
@@ -836,7 +923,8 @@ def _external_bucket_table_html(title: str, group: dict) -> str:
     <table style="border-collapse:collapse;font-size:12px;width:100%;">
       <tr style="text-align:left;color:#64748b;">
         <th style="padding:4px 8px;">Bucket</th><th style="padding:4px 8px;">n</th>
-        <th style="padding:4px 8px;">Unabh. Tage</th><th style="padding:4px 8px;">Eff. n</th>
+        <th style="padding:4px 8px;">Signaltage</th><th style="padding:4px 8px;">Eff. n (je Tag)</th>
+        <th style="padding:4px 8px;">Getrennte Halteblöcke</th>
         <th style="padding:4px 8px;">Win-Rate</th><th style="padding:4px 8px;">Ø</th>
         <th style="padding:4px 8px;">Median</th><th style="padding:4px 8px;">90%-KI</th>
       </tr>
@@ -883,6 +971,11 @@ def build_external_context_html() -> str:
     tables_html = ""
     try:
         buckets = analyze_external_buckets(rows)
+        tables_html = (
+            "<p>Kohorte: gesamte Ledger-Historie mit externem Kontext und gültiger 45-Tage-Optionsmarkierung. "
+            "Rendite: konservative Ein- und Ausstiegskurse vor Kommission. Das 90%-KI erscheint ab fünf "
+            "zeitlich getrennten Halteblöcken. Überlappende Haltedauern bilden jeweils einen gemeinsamen Block.</p>"
+        )
         tables_html += _external_bucket_table_html("Freight-Zustand (global_freight_state)",
                                                      buckets.get("freight_state", {}))
         tables_html += _external_bucket_table_html("Maritime-Zustand (global_maritime_state)",
@@ -1314,10 +1407,20 @@ def build_loss_causes_html(path: Path | None = None) -> str:
     n = rel.get("n") or 0
     prim = ", ".join(f"{k} {v.get('n')}" for k, v in (rel.get("primary") or {}).items()) or "keine"
     labels = ", ".join(f"{k} {v.get('n')}/{n}" for k, v in (rel.get("labels") or {}).items()) or "keine"
+    span = fa.get("sample_close_date_range")
+    period = " bis ".join(map(str, span)) if isinstance(span, list) and len(span) == 2 else "Altbestand, Zeitraum nicht protokolliert"
+    generated = str(fa.get("generated_at") or "im Altbestand nicht protokolliert")
+    sources = fa.get("sample_sources") or {}
+    cohort = (f"{sources.get('closed_trades', 0)} geschlossene Paper-Trades, "
+              f"{sources.get('shadow_trades', 0)} Schattenfälle") if sources else "Paper- und Schattenfälle möglich"
     supported = ("keine – n=" + str(n) + f" verifizierte Verluste (unter {MIN_EVIDENCE_N}), keine Signifikanzaussage"
                  if n < MIN_EVIDENCE_N else "nur mit eigenem, vorab registriertem Test")
     return f"""
     <h3>🧩 Verlustursachen (Failure Analyzer, deterministische Regeln)</h3>
+    <p>Kohorte: Trade Memory aus closed_trades und shadow_trades, jüngste
+        {escape(str(fa.get("last_n", "–")))} Verluste je Evidenzgruppe ({escape(cohort)}).
+        Close-Zeitraum: {escape(period)}. Analysestand: {escape(generated)}. Rendite: das gespeicherte Outcome der jeweiligen Preisquelle,
+        klassifiziert nach RELIABLE.</p>
     <ul>
       <li><b>Beobachtete Tatsache</b> ({n} RELIABLE-Verluste): primäre Ursache {escape(prim)}; Merkmale
           {escape(labels)}.</li>
@@ -1383,12 +1486,22 @@ def build_html(report_month: str, cur: dict | None, prev: dict | None,
             items = "".join(f"<li>{r} ({c}×)</li>" for r, c in funnel["top_stops"])
             funnel_html += f"<p><b>Häufigste Stop-Gründe (0-Trade-Tage):</b></p><ul>{items}</ul>"
 
+    as_of = datetime.now(timezone.utc).date()
+    if funnel["days"]:
+        try:
+            funnel_html += build_quote_probe_html(report_month, as_of)
+        except Exception as exc:
+            log.warning("Quote-Probe-Audit nicht verfügbar: %s", exc)
+            funnel_html += "<p>Quote-Probe-Audit nicht verfügbar.</p>"
+
     evidence_html = build_evidence_html(evidence, report_month) if evidence else ""
     research_html = build_research_html(research) if research else ""
     return f"""
     <html><body style="font-family:Arial,sans-serif;max-width:640px">
       <h2>📊 Monats-Report — {REPO_NAME}</h2>
-      <p>Berichtsmonat: <b>{report_month}</b> (Trades mit Close-Datum in diesem Monat)</p>
+      <p>Berichtsmonat: <b>{report_month}</b> · erstellt am {as_of.isoformat()} (UTC).
+        Monatsperformance nach Close-Datum, historische Summen über alle erfassten Abschlüsse.
+        Forschungssektionen verwenden den zuletzt verfügbaren Stand der jeweiligen Artefakte.</p>
       {evidence_html}
       <hr>
       <h3>🧪 B. Historische Performance – explorativ</h3>
@@ -1414,9 +1527,7 @@ def build_html(report_month: str, cur: dict | None, prev: dict | None,
       {commodity_html(report_month)}
       <hr>
       <p style="color:#888;font-size:0.85em">
-        Automatisch generiert durch {REPO_NAME} · monthly_report.py<br>
-        Hinweis: Outcomes basieren auf Trades, die nach
-        {os.getenv("CLOSE_AFTER_DAYS", "45")} Tagen geschlossen wurden.
+        Automatisch generiert durch {REPO_NAME} · monthly_report.py
       </p>
     </body></html>
     """

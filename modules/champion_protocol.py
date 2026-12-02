@@ -25,7 +25,7 @@ import hashlib
 import json
 import logging
 import math
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
@@ -113,6 +113,42 @@ FEASIBILITY_POWER = 0.80
 FEASIBILITY_MIN_DAYS = 20      # erst ab so vielen Handelstagen ist die Trade-Rate schätzbar
 
 
+def _date_field(trade: dict, key: str) -> date | None:
+    try:
+        return date.fromisoformat(str(trade.get(key))[:10])
+    except ValueError:
+        return None
+
+
+def cohort_progress(history: dict, trades: list[dict], start: date, today: date,
+                    holding_days: int) -> dict:
+    """Describe the registered cohort; the formal looks still use reliable_trades()."""
+    from modules.evidence_core import holding_window_groups
+
+    def cohort(key: str) -> list[dict]:
+        return [t for t in (history.get(key) or []) if isinstance(t, dict)
+                and (entry := _date_field(t, "entry_date")) is not None and start <= entry <= today]
+
+    active = cohort("active_trades")
+    pending = cohort("exit_pending_trades")
+    closed = sum(len(cohort(key)) for key in ("closed_trades", "closed_trades_unusable"))
+    verified_days, windows = set(), []
+    for trade in trades:
+        entry, exit_day = _date_field(trade, "entry_date"), _date_field(trade, "close_date")
+        if entry is not None and start <= entry <= today:
+            verified_days.add(entry)
+            if exit_day is not None and entry <= exit_day <= today:
+                windows.append((entry, exit_day))
+    elapsed = timedelta(days=holding_days)
+    due = len(pending) + sum(_date_field(t, "entry_date") + elapsed <= today for t in active)
+    open_count = len(active) + len(pending)
+    return {
+        "opened": open_count + closed, "open": open_count, "due_open": due, "closed": closed,
+        "verified": len(trades), "verified_entry_days": len(verified_days),
+        "verified_holding_blocks": len(set(holding_window_groups(windows))),
+    }
+
+
 def feasibility(history: dict, trades: list[dict], start: date, today: date, looks: list[int],
                 look_alpha: float | None, max_duration_days: int) -> dict:
     """Ist der vorregistrierte Test bei der beobachteten Trade-Rate überhaupt entscheidbar? (Audit 2026-11-27)
@@ -190,6 +226,9 @@ def evaluate(today: date | None = None, *, protocol_path: Path = PROTOCOL, histo
     try:
         res["feasibility"] = feasibility(history, trades, start, today, looks, look_alpha,
                                          int(proto.get("max_duration_days", 365)))
+        learning = (yaml.safe_load(Path(config).read_text(encoding="utf-8")) or {}).get("learning") or {}
+        res["feasibility"]["cohort"] = cohort_progress(
+            history, trades, start, today, int(learning.get("close_after_days", 45)))
     except Exception as e:  # noqa: BLE001 – reine Diagnose, darf die Auswertung nie verhindern
         log.warning("Champion-Machbarkeitsdiagnose nicht berechenbar: %s", e)
         res["feasibility"] = {"verdict": "UNKNOWN", "error": f"{type(e).__name__}: {e}"[:160]}

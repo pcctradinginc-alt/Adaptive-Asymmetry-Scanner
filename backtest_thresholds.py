@@ -198,7 +198,6 @@ def suggest_thresholds(history: dict, current: dict) -> list[dict]:
 SLOT_MIN_N_TRAILING     = 5     # Guardrail: Trailing-Vergleich erst ab n≥5 "ready"
 SLOT_MIN_DELTA_PP       = 5.0   # Mindest-Delta in Prozentpunkten für Empfehlung
 SLOT_MIN_N_STRATEGY     = 10    # Guardrail: Spread-vs.-Long erst ab n≥10 je Gruppe
-SLOT_MIN_GAP_PP         = 10.0  # Mindest-Ø-Return-Rückstand der Spreads in pp
 SLOT_MIN_N_SECTOR_TOTAL = 20    # Guardrail: Sektor-Analyse erst ab n≥20 gesamt
 SLOT_MIN_N_SECTOR_GROUP = 3     # ein Sektor zählt erst ab n≥3 mit
 
@@ -323,13 +322,7 @@ def _spreads_vs_long_calls(history: dict) -> dict:
     )
     ready = ss["n"] >= SLOT_MIN_N_STRATEGY and ls["n"] >= SLOT_MIN_N_STRATEGY
     recommendation = None
-    gap_pp = (ls["mean"] - ss["mean"]) * 100
-    if ready and gap_pp >= SLOT_MIN_GAP_PP:
-        recommendation = (
-            "IV_SPREAD_GATE anheben prüfen "
-            f"(Spreads liegen {gap_pp:.0f}pp unter Long Calls im Ø-Return)."
-        )
-    elif not ready:
+    if not ready:
         recommendation = (
             f"Weiter Daten sammeln (Spreads n={ss['n']}, Long Calls n={ls['n']}, "
             f"Ziel je ≥{SLOT_MIN_N_STRATEGY})."

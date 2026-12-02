@@ -206,3 +206,24 @@ def test_analyze_external_buckets_tolerates_missing_external_key():
     rows = [{"date": "2026-01-01", "outcomes": {"ret_45d": 0.1}}]  # no "external"
     buckets = research.analyze_external_buckets(rows)
     assert all(v == {} for v in buckets.values())
+
+
+def test_bucket_counts_exclude_missing_outcomes_and_group_overlapping_windows():
+    start = date(2026, 1, 1)
+    rows = [_row(start + timedelta(days=50 * i), 0.1) for i in range(5)]
+    overlapping = _row(start + timedelta(days=2), -0.1)
+    missing = _row(start + timedelta(days=300), None)
+    invalid_date = _row(start, 0.5)
+    invalid_date["date"] = "invalid"
+    rows.extend([overlapping, missing, invalid_date, _row(start, float("nan"))])
+
+    result = research.analyze_external_buckets(rows)["freight_state"]["EXPANSION"]
+    assert result["n"] == result["independent_date_count"] == 6
+    assert 0 < result["effective_n"] <= result["n"]
+    assert result["holding_windows"] == 5
+    assert result["ci_lower"] is not None
+
+    overlapping["outcomes"]["real_strat_mark_date_45d"] = "2026-03-01"
+    result = research.analyze_external_buckets(rows)["freight_state"]["EXPANSION"]
+    assert result["holding_windows"] == 4
+    assert result["ci_lower"] is None

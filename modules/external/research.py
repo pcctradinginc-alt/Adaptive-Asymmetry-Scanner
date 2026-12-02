@@ -31,6 +31,7 @@ HARTE GARANTIEN:
 
 from __future__ import annotations
 
+import math
 import random
 import statistics
 from datetime import date, timedelta
@@ -231,14 +232,43 @@ GROUP_DIMENSIONS = {
 }
 
 
-def analyze_group(rows: list[dict], metric: str) -> dict:
+def _signal_date(row: dict) -> date | None:
+    try:
+        return date.fromisoformat(str(row.get("date")))
+    except ValueError:
+        return None
+
+
+def _holding_window_ci(rows: list[dict], values: list[float], horizon: int) -> tuple:
+    """Resample entire connected components of overlapping label windows."""
+    from modules.evidence_core import group_bootstrap_ci, holding_window_groups
+
+    windows = []
+    for row in rows:
+        start = _signal_date(row)
+        end = start + timedelta(days=horizon)
+        mark = _signal_date({"date": (row.get("outcomes") or {}).get(f"real_strat_mark_date_{horizon}d")})
+        windows.append((start, max(end, mark) if mark else end))
+
+    groups = holding_window_groups(windows)
+    block_count = len(set(groups))
+    if block_count < 5:
+        return None, block_count
+    return group_bootstrap_ci(values, groups, alpha=0.10), block_count
+
+
+def analyze_group(rows: list[dict], metric: str, *, holding_days: int | None = None) -> dict:
     """n, independent_date_count, effective_n, calendar span, Sektor-Anzahl,
     mean/median/win_rate/std, geclustertes 90%-Bootstrap-KI des Mittelwerts."""
-    values = [v for r in rows if isinstance((v := metric_value(r, metric)), (int, float))]
+    eligible = [(r, v) for r in rows if _signal_date(r) is not None
+                and isinstance((v := metric_value(r, metric)), (int, float))
+                and not isinstance(v, bool) and math.isfinite(v)]
+    rows = [r for r, _ in eligible]
+    values = [v for _, v in eligible]
     if not values:
         return {
             "n": 0, "independent_date_count": 0, "effective_n": 0.0, "rho": 0.0,
-            "span_days": None, "sector_count": 0, "mean": None, "median": None,
+            "span_days": None, "holding_windows": 0, "sector_count": 0, "mean": None, "median": None,
             "std": None, "win_rate": None, "ci_lower": None, "ci_upper": None,
         }
     n = len(values)
@@ -251,7 +281,10 @@ def analyze_group(rows: list[dict], metric: str) -> dict:
         except Exception:
             span_days = None
     eff = effective_n(rows, metric)
-    ci = cluster_bootstrap_ci(rows, metric)
+    if holding_days is None:
+        ci, holding_windows = cluster_bootstrap_ci(rows, metric), None
+    else:
+        ci, holding_windows = _holding_window_ci(rows, values, holding_days)
     sectors = {_get_path(r, GROUP_DIMENSIONS["sector"]) for r in rows} - {None}
     return {
         "n": n,
@@ -259,6 +292,7 @@ def analyze_group(rows: list[dict], metric: str) -> dict:
         "effective_n": eff["effective_n"],
         "rho": eff["rho"],
         "span_days": span_days,
+        "holding_windows": holding_windows,
         "sector_count": len(sectors),
         "mean": statistics.fmean(values),
         "median": statistics.median(values),
@@ -294,7 +328,7 @@ def analyze_external_buckets(rows: list[dict], metric: str = "outcomes.real_stra
             if val is None:
                 continue
             groups.setdefault(str(val), []).append(r)
-        out[name] = {val: analyze_group(g, metric) for val, g in groups.items()}
+        out[name] = {val: analyze_group(g, metric, holding_days=horizon) for val, g in groups.items()}
     return out
 
 

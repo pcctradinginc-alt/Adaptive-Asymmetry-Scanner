@@ -215,3 +215,35 @@ def test_month_stats_includes_total_losses():
     stats = month_stats(trades, "2024-01")
     # -0.99 and -1.0 are <= -0.99
     assert stats["total_losses"] == 2
+
+
+def test_quote_probe_audit_uses_existing_slots_and_verified_labels(monkeypatch):
+    from datetime import date
+
+    from monthly_report import quote_probe_audit
+    from modules import option_learner, option_quotes, research_evidence_discovery
+
+    def row(reason, *, audit=False, features=None, **extra):
+        return {"date": "2026-11-10", "features": {
+            "economics_first": {"reason": reason, "audit": audit, **(features or {})},
+        }, **extra}
+
+    probe = row("haiku_budget", audit=True, features={"probe_reason": "quoted_economics"},
+                outcomes={"real_strat_mark_date_5d": "2026-11-17"})
+    probe["features"]["options_roi_fail_gates"] = {"long": "roi_initial"}
+    monkeypatch.setattr(option_learner, "expressions", lambda r: [{"row": r}] if r is probe else [])
+    monkeypatch.setattr(option_learner, "net_label", lambda r, h: 0.04)
+    monkeypatch.setattr(option_quotes, "read", lambda *args: [])
+    monkeypatch.setattr(research_evidence_discovery, "provenance", lambda r, index, horizon: "VERIFIED")
+
+    rows = [probe, row("quote_probe_budget"), row("excessive_quote_friction"),
+            row("time_budget"), row("invalid_quote", audit=True)]
+    counts = quote_probe_audit(rows, "2026-11", date(2026, 11, 30))["2026-11-10"]
+    assert counts["priority"]["candidates"] == 1
+    assert counts["priority"]["valid_quote"] == 1
+    assert counts["audit"]["candidates"] == 2
+    assert counts["audit"]["valid_quote"] == counts["audit"]["quoted_economics"] == 1
+    assert counts["audit"]["invalid_quote"] == counts["audit"]["roi_rejected"] == counts["audit"]["verified"] == 1
+    assert counts["deferred"] == {"quote_probe_budget": 1, "time_budget": 1}
+    before_mark = quote_probe_audit(rows, "2026-11", date(2026, 11, 16))["2026-11-10"]
+    assert before_mark["audit"]["verified"] == 0

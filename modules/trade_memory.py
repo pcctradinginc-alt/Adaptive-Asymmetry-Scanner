@@ -40,7 +40,7 @@ import math
 import re
 import statistics
 from collections import Counter
-from datetime import date, datetime
+from datetime import date, datetime, timezone
 from pathlib import Path
 from modules.outcomes import is_reliable_outcome, reliability_stamp
 
@@ -395,7 +395,12 @@ def aggregate_failures(cases: list[dict], last_n: int = 100) -> dict:
             "diff": diff,
             "effect_size": diff / sd_all if sd_all > 0 else None,  # standardisiert (Cohen-d-artig)
         }
+    sample = rel_l + unr_l
+    dates = sorted(str(c["close_date"])[:10] for c in sample if c.get("close_date"))
     return {
+        "sample_close_date_range": [dates[0], dates[-1]] if dates else None,
+        "sample_sources": {source: sum(c.get("source") == source for c in sample)
+                           for source in ("closed_trades", "shadow_trades")},
         "last_n": last_n,
         "n_cases": len(cases),
         "n_losses_total": len(losses),
@@ -633,6 +638,7 @@ def run(history_path=HISTORY_PATH, out_dir=OUT_DIR, last_n: int = 100) -> dict:
 
     cases = build_cases(history, regimes)
     agg = aggregate_failures(cases, last_n=last_n)
+    agg["generated_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     agg.update(reliability_stamp(history.get("closed_trades") or []))
 
     out = Path(out_dir)

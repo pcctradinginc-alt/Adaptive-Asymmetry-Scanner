@@ -1840,6 +1840,8 @@ def main() -> None:
         label_dropped(final_signals, trade_proposals, "options_design_roi_or_edge")
         _spread_execution_shadow(trade_proposals, getattr(designer, "roi_reject_log", []) or [], today)
         _note_roi_audit(trade_proposals)
+        for _row in getattr(designer, "roi_reject_log", []) or []:
+            candidate_ledger.note(_row.get("ticker"), options_roi_fail_gates=_row.get("fail_gates"))
     except Exception as e:
         log.error(f"Options Design Fehler: {e} → Email wird trotzdem gesendet")
         stats["stop_reason"] = f"Options Design Fehler: {type(e).__name__}: {e}"

@@ -100,14 +100,14 @@ class TestSpreadVsLongAnalysis:
         assert result["recommendation"] is not None
         assert "daten sammeln" in result["recommendation"].lower()
 
-    def test_spreads_clearly_worse_gives_recommendation(self):
+    def test_spreads_clearly_worse_remains_descriptive(self):
         from backtest_thresholds import slot_candidate_analysis
-        # 10 Spreads bei Ø -20%, 10 Long Calls bei Ø +20% → Gap 40pp ≥ 10pp Guardrail
+        # Eine große Differenz allein rechtfertigt keine Gate-Empfehlung.
         history = self._closed([-0.20] * 10, [0.20] * 10)
         result = _by_name(slot_candidate_analysis(history), STRATEGY_NAME)
         assert result["ready"] is True
-        assert result["recommendation"] is not None
-        assert "IV_SPREAD_GATE" in result["recommendation"]
+        assert result["recommendation"] is None
+        assert "Ø -20.0%" in result["finding"]
 
     def test_similar_performance_no_recommendation(self):
         from backtest_thresholds import slot_candidate_analysis
