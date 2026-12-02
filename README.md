@@ -103,6 +103,31 @@ Lokal: `pip install -r requirements.txt`, dann `python pipeline.py` bzw. `python
 
 Begründung und Belege: `docs/ACTION_PLAN_2026-11-09.md`.
 
+### Offline-Alpha-Audit
+
+```bash
+python -m scripts.offline_alpha_audit --as-of 2026-12-02
+```
+
+Der Befehl erzeugt exploratives JSON aus dem lokalen Kandidaten-Ledger und Quote-Archiv.
+Er vergleicht die registrierten Mismatch-Regeln auf derselben Signalmenge. Aktienrenditen werden
+gegen bis zu drei andere Aktien desselben Scan-Tags, Sektors und derselben Einstiegsbasis
+gestellt. Gematcht wird nach Dollarvolumen und Bewegung bis zum Scan. Wenn auf beiden Seiten
+eine 30-Tage-Volatilität vorliegt, fließt auch diese ein. Die streng volatilitätsgematchte
+Teilmenge wird separat ausgewiesen. Diese Vergleichsaktien stammen aus dem News-Scanner-Universum.
+
+Der Prescreen- und MC-Vergleich vergibt je Tag genauso viele Plätze wie die Baseline.
+Er nutzt die archivierte Economics-first-Priorität, beim Prescreen-Vergleich gelten für
+beide Seiten nur Optionslabels aus der Research-Stichprobe. Ein Tagesdelta wird nur bei
+vollständigen Labels für die ausgetauschten Kandidaten ausgewiesen. Der Spread-Vergleich
+erfordert denselben Long-Kontrakt und identische Ein- und Ausstiegstage. Mid-to-Mid stammt aus
+dem Ledger. Die ausführbare Seite wird gegen archivierte Quotes geprüft und enthält Kommission.
+
+`--start` begrenzt die Kohorte. `--as-of` grenzt die bewertbaren Horizont- und Quote-Tage ein.
+Für einen historischen Wissensstand muss der Checkout den damaligen Ledger-Stand enthalten.
+Der Befehl kostet keine Markt-API- oder LLM-Aufrufe. Die registrierten Challenger und das
+Alpha-Ledger bleiben die Quelle für prospektive Entscheidungen.
+
 ---
 
 ## Risk-Gates
