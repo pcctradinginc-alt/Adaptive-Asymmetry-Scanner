@@ -1,4 +1,4 @@
-# Gate- und Optionsökonomie – 2026-12-01
+# Gate- und Optionsökonomie – 2026-12-02
 
 **READ-ONLY SHADOW – keine Handels- oder Gate-Freigabe.**
 
@@ -6,6 +6,7 @@
 
 | Datum | Sektor | Quote-Probes | Budget-untersucht: nein | Earnings-Reject | Haiku | Sonnet | Quick-MC | ROI OK | Trades |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2026-12-01 | 281 | 8 | 273 | 0 | 7 | 3 | 0 | 0 | 0 |
 | 2026-11-30 | 36 | 8 | 28 | 0 | 6 | 1 | 1 | 0 | 0 |
 | 2026-11-27 | 85 | 8 | 77 | 0 | 6 | 1 | 0 | 0 | 0 |
 | 2026-11-23 | 218 | 8 | 210 | 2 | 5 | 1 | 0 | 0 | 0 |
@@ -15,7 +16,6 @@
 | 2026-11-17 | 95 | 8 | 87 | 2 | 5 | 1 | 0 | 0 | 0 |
 | 2026-11-16 | 43 | 8 | 35 | 1 | 6 | 1 | 1 | 0 | 0 |
 | 2026-11-13 | 80 | 8 | 72 | 0 | 8 | 2 | 0 | 0 | 0 |
-| 2026-11-12 | 208 | 8 | 200 | 0 | 8 | 3 | 1 | 0 | 0 |
 
 Budget-bedingt nicht untersuchte Kandidaten sind **keine** nachgewiesenen
 ökonomischen Rejects. Für unbepreiste Aktien existieren keine realen Options-Outcomes.
@@ -47,20 +47,20 @@ Es erfolgt keine Änderung an Champion, Gates, Sizing, PPO oder Promotion.
 
 | Ablehnungsgrund | Signale | Richtung bekannt | Aktienmark 5d | Ø 5d* | Aktienmark 20d | Ø 20d* |
 |---|---:|---:|---:|---:|---:|---:|
-| prescreen_no | 3978 | 0 | 3949 | 0.5% | 3915 | 2.0% |
-| economics_first_quote_probe_budget | 3704 | 0 | 3599 | -0.2% | 2403 | -2.6% |
-| sector_momentum_weak | 1245 | 1 | 1169 | -0.4% | 895 | -0.4% |
+| prescreen_no | 3982 | 0 | 3949 | 0.5% | 3918 | 2.0% |
+| economics_first_quote_probe_budget | 3977 | 0 | 3599 | -0.2% | 2568 | -2.6% |
+| sector_momentum_weak | 1280 | 1 | 1169 | -0.4% | 923 | -0.6% |
 | earnings_gate | 440 | 43 | 439 | -0.3% | 439 | -0.1% |
-| mismatch_below_min | 351 | 351 | 350 | 0.3% | 344 | -0.5% |
-| bearish_disabled | 317 | 317 | 312 | -0.1% | 308 | 0.4% |
+| mismatch_below_min | 353 | 353 | 350 | 0.3% | 345 | -0.5% |
+| bearish_disabled | 318 | 318 | 312 | -0.1% | 309 | 0.4% |
 | time_budget_exceeded | 253 | 0 | 251 | n/v | 251 | n/v |
 | pre_mc_sigma_too_low | 204 | 0 | 204 | 1.0% | 204 | 6.9% |
-| options_design_roi_or_edge | 171 | 171 | 170 | 0.1% | 166 | -2.2% |
+| options_design_roi_or_edge | 171 | 171 | 170 | 0.1% | 167 | -2.3% |
 | deep_analysis_veto_or_invalid | 165 | 0 | 164 | -0.5% | 161 | -3.4% |
 | mc_below_threshold | 101 | 101 | 101 | 0.9% | 100 | 4.8% |
 | prescreen_bearish_prefilter | 39 | 0 | 39 | n/v | 39 | n/v |
 | impact_x_surprise_below_floor | 36 | 36 | 36 | 0.1% | 36 | 2.2% |
-| economics_first_earnings_gate | 30 | 0 | 30 | -3.9% | 21 | n/v |
+| economics_first_earnings_gate | 30 | 0 | 30 | -3.9% | 22 | -9.2% |
 | unlabeled_after_options_design | 20 | 20 | 20 | n/v | 20 | n/v |
 
 *Mittelwerte erst ab 20 Marks an 10 unabhängigen Signaltagen; nicht kausal.

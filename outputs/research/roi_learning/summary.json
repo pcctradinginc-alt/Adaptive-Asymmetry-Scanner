@@ -1,16 +1,16 @@
 {
   "actual_production_roi_gate_changed": false,
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "candidate_underlying_by_gate": {
     "by_reject_reason": {
       "bearish_disabled": {
-        "direction_known": 317,
-        "registered": 317,
+        "direction_known": 318,
+        "registered": 318,
         "underlying": {
           "20": {
-            "independent_days": 24,
-            "mean_stock_return": 0.004061,
-            "observed": 308,
+            "independent_days": 25,
+            "mean_stock_return": 0.003856,
+            "observed": 309,
             "status": "DESCRIPTIVE_ONLY"
           },
           "45": {
@@ -80,10 +80,10 @@
         "registered": 30,
         "underlying": {
           "20": {
-            "independent_days": 9,
-            "mean_stock_return": null,
-            "observed": 21,
-            "status": "NEED_MORE_DATA"
+            "independent_days": 10,
+            "mean_stock_return": -0.091927,
+            "observed": 22,
+            "status": "DESCRIPTIVE_ONLY"
           },
           "45": {
             "independent_days": 0,
@@ -101,7 +101,7 @@
       },
       "economics_first_excessive_quote_friction": {
         "direction_known": 0,
-        "registered": 14,
+        "registered": 15,
         "underlying": {
           "20": {
             "independent_days": 3,
@@ -125,12 +125,12 @@
       },
       "economics_first_quote_probe_budget": {
         "direction_known": 0,
-        "registered": 3704,
+        "registered": 3977,
         "underlying": {
           "20": {
-            "independent_days": 10,
-            "mean_stock_return": -0.02582,
-            "observed": 2403,
+            "independent_days": 11,
+            "mean_stock_return": -0.025743,
+            "observed": 2568,
             "status": "DESCRIPTIVE_ONLY"
           },
           "45": {
@@ -152,9 +152,9 @@
         "registered": 2,
         "underlying": {
           "20": {
-            "independent_days": 0,
+            "independent_days": 1,
             "mean_stock_return": null,
-            "observed": 0,
+            "observed": 1,
             "status": "NEED_MORE_DATA"
           },
           "45": {
@@ -244,13 +244,13 @@
         }
       },
       "mismatch_below_min": {
-        "direction_known": 351,
-        "registered": 351,
+        "direction_known": 353,
+        "registered": 353,
         "underlying": {
           "20": {
-            "independent_days": 24,
-            "mean_stock_return": -0.004799,
-            "observed": 344,
+            "independent_days": 25,
+            "mean_stock_return": -0.005284,
+            "observed": 345,
             "status": "DESCRIPTIVE_ONLY"
           },
           "45": {
@@ -272,9 +272,9 @@
         "registered": 171,
         "underlying": {
           "20": {
-            "independent_days": 19,
-            "mean_stock_return": -0.022049,
-            "observed": 166,
+            "independent_days": 20,
+            "mean_stock_return": -0.022589,
+            "observed": 167,
             "status": "DESCRIPTIVE_ONLY"
           },
           "45": {
@@ -365,12 +365,12 @@
       },
       "prescreen_no": {
         "direction_known": 0,
-        "registered": 3978,
+        "registered": 3982,
         "underlying": {
           "20": {
-            "independent_days": 29,
-            "mean_stock_return": 0.019689,
-            "observed": 3915,
+            "independent_days": 30,
+            "mean_stock_return": 0.019665,
+            "observed": 3918,
             "status": "DESCRIPTIVE_ONLY"
           },
           "45": {
@@ -413,12 +413,12 @@
       },
       "sector_momentum_weak": {
         "direction_known": 1,
-        "registered": 1245,
+        "registered": 1280,
         "underlying": {
           "20": {
-            "independent_days": 29,
-            "mean_stock_return": -0.00396,
-            "observed": 895,
+            "independent_days": 30,
+            "mean_stock_return": -0.005625,
+            "observed": 923,
             "status": "DESCRIPTIVE_ONLY"
           },
           "45": {
@@ -535,13 +535,28 @@
     "direction_mixed_or_unknown": true,
     "interpretation": "Direction unknown for early deferrals, so their stock returns are not comparable to long-call option outcomes. No causal inference.",
     "lookback_days": 100,
-    "signals_read": 11104,
+    "signals_read": 11420,
     "stocks_are_not_option_returns": true,
     "unreadable_rows": 0
   },
   "economics_first_acquisition": {
     "budget_not_probed_is_unprofitable": false,
     "days": [
+      {
+        "budget_not_probed": 273,
+        "date": "2026-12-01",
+        "earnings_rejected": 0,
+        "haiku_audit_inputs": 2,
+        "haiku_inputs": 7,
+        "mismatch_rejected": 2,
+        "mode": "active",
+        "quick_mc_survivors": 0,
+        "quote_probes": 8,
+        "roi_approved": 0,
+        "sector_survivors": 281,
+        "sonnet_analyzed": 3,
+        "trades": 0
+      },
       {
         "budget_not_probed": 28,
         "date": "2026-11-30",
@@ -676,36 +691,21 @@
         "sector_survivors": 80,
         "sonnet_analyzed": 2,
         "trades": 0
-      },
-      {
-        "budget_not_probed": 200,
-        "date": "2026-11-12",
-        "earnings_rejected": 0,
-        "haiku_audit_inputs": 2,
-        "haiku_inputs": 8,
-        "mismatch_rejected": 1,
-        "mode": "active",
-        "quick_mc_survivors": 1,
-        "quote_probes": 8,
-        "roi_approved": 0,
-        "sector_survivors": 208,
-        "sonnet_analyzed": 3,
-        "trades": 0
       }
     ],
     "interpretation": "Quote-probe budget deferrals are unpriced, not economic rejects.",
     "options_outcomes_for_unprobed_candidates": "UNKNOWN",
     "status": "OBSERVED_DESCRIPTIVE_ONLY",
     "totals": {
-      "budget_not_probed": 1136,
+      "budget_not_probed": 1209,
       "earnings_rejected": 8,
       "haiku_audit_inputs": 18,
-      "haiku_inputs": 62,
-      "mismatch_rejected": 5,
-      "quick_mc_survivors": 4,
+      "haiku_inputs": 61,
+      "mismatch_rejected": 6,
+      "quick_mc_survivors": 3,
       "quote_probes": 80,
       "roi_approved": 0,
-      "sector_survivors": 1216,
+      "sector_survivors": 1289,
       "sonnet_analyzed": 14,
       "trades": 0
     }
