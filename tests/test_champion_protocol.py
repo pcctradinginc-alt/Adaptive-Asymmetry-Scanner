@@ -251,3 +251,31 @@ def test_concurrent_freeze_publishes_one_complete_report(tmp_path):
     assert all(record == saved[0] for record in saved)
     assert saved[0]["verdict"] == "CONTINUE"
     assert 0 <= saved[0]["writer"] < 8
+
+
+def test_manifest_detects_code_drift_and_excludes_reports(tmp_path, monkeypatch):
+    monkeypatch.setattr(cp, "DECISION_FILES", ("pipeline.py", "config/timing_policy.yaml"))
+    (tmp_path / "config").mkdir()
+    tracked = ("pipeline.py", "config/timing_policy.yaml", "config.yaml", "config/economics_first.yaml")
+    for path in tracked:
+        (tmp_path / path).write_text("initial")
+    first = cp.decision_manifest(tmp_path)
+    assert first["sha256"]
+    (tmp_path / "monthly_report.py").write_text("report change")
+    assert cp.decision_manifest(tmp_path) == first
+    (tmp_path / "pipeline.py").write_text("gate change")
+    assert cp.decision_manifest(tmp_path)["sha256"] != first["sha256"]
+    (tmp_path / "config/timing_policy.yaml").unlink()
+    broken = cp.decision_manifest(tmp_path)
+    assert broken["sha256"] is None
+    assert broken["missing_or_unreadable"] == ["config/timing_policy.yaml"]
+
+
+def test_pinned_manifest_mismatch_blocks_confirmation(tmp_path):
+    p = _proto(tmp_path, cp.decision_config_sha())
+    protocol = cp.load_protocol(p)
+    p.write_text(yaml.safe_dump({**protocol, "decision_manifest_sha256": "incorrect"}))
+    result = cp.evaluate(date(2026, 12, 2), protocol_path=p,
+                         history_path=tmp_path / "none.json", persist=False)
+    assert result["status"] == "PROTOCOL_BROKEN"
+    assert result["decision_manifest"]["status"] == "MISMATCH"

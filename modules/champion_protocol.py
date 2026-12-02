@@ -40,6 +40,28 @@ OUT = Path("outputs/research/champion_protocol")
 DECISION_SECTIONS = ("gates", "filters", "risk", "options", "pipeline", "models", "costs", "learning")
 
 
+REPO_ROOT = Path(__file__).resolve().parents[1]
+# Static inputs on the proposal and outcome paths. This inventory does not
+# cover external provider responses, environment overrides or mutable state.
+DECISION_FILES = (
+    "pipeline.py", "feedback.py", "requirements.txt",
+    ".github/workflows/scanner.yml", ".github/workflows/feedback.yml",
+    "config/data_freshness.yaml", "config/drift_policy.yaml", "config/market_calendar.yaml",
+    "config/production_kill_switch.yaml", "config/promotion_approvals.yaml",
+    "config/promotion_hypotheses.yaml", "config/promotion_policy.yaml",
+    "config/source_health.yaml", "config/timing_policy.yaml", "config/workflow_schedule.yaml",
+    "modules/alpha_sources.py", "modules/analysis_cache.py", "modules/champion_protocol.py", "modules/config.py",
+    "modules/data_ingestion.py", "modules/data_validator.py", "modules/deep_analysis.py",
+    "modules/economics_first.py", "modules/finbert_sentiment.py", "modules/intraday_delta.py",
+    "modules/macro_context.py", "modules/market_snapshot.py", "modules/mirofish_simulation.py",
+    "modules/mismatch_scorer.py", "modules/option_quotes.py", "modules/options_designer.py",
+    "modules/outcomes.py", "modules/position_sizing.py", "modules/prescreener.py",
+    "modules/production_intelligence_adapter.py", "modules/promotion_controller.py",
+    "modules/risk_gates.py", "modules/sentiment_tracker.py", "modules/source_health.py",
+    "modules/system_state.py", "modules/timing_policy.py", "modules/trade_scorer.py",
+)
+
+
 def _sha(obj) -> str:
     return hashlib.sha256(json.dumps(obj, sort_keys=True, ensure_ascii=False, default=str).encode()).hexdigest()
 
@@ -60,6 +82,26 @@ def decision_config(config: Path = CONFIG, economics_first: Path = ECONOMICS_FIR
 
 def decision_config_sha(config: Path = CONFIG, economics_first: Path = ECONOMICS_FIRST) -> str:
     return _sha(decision_config(config, economics_first))
+
+
+def decision_manifest(root: Path = REPO_ROOT, *, config: Path = CONFIG,
+                      economics_first: Path = ECONOMICS_FIRST) -> dict:
+    """Fingerprint a documented subset of static decision inputs."""
+    paths = {name: root / name for name in DECISION_FILES}
+    paths.update({"config.yaml": root / config,
+                  "config/economics_first.yaml": root / economics_first})
+    hashes, missing = {}, []
+    for name, path in sorted(paths.items()):
+        try:
+            hashes[name] = hashlib.sha256(path.read_bytes()).hexdigest()
+        except OSError:
+            missing.append(name)
+    return {
+        "schema": "champion-static-inputs-v1",
+        "sha256": _sha(hashes) if not missing else None,
+        "files": hashes,
+        "missing_or_unreadable": missing,
+    }
 
 
 def load_protocol(path: Path = PROTOCOL) -> dict:
@@ -243,6 +285,15 @@ def evaluate(today: date | None = None, *, protocol_path: Path = PROTOCOL, histo
     start = date.fromisoformat(str(proto["start_date"]))
     looks = [int(n) for n in proto["looks_at_n"]]
     current_sha = decision_config_sha(config, economics_first)
+    manifest = decision_manifest(config=config, economics_first=economics_first)
+    pinned_manifest = proto.get("decision_manifest_sha256")
+    manifest["pinned_sha256"] = pinned_manifest
+    if manifest["sha256"] is None:
+        manifest["status"] = "INCOMPLETE"
+    elif pinned_manifest is None:
+        manifest["status"] = "UNPINNED_DIAGNOSTIC"
+    else:
+        manifest["status"] = "MATCH" if manifest["sha256"] == pinned_manifest else "MISMATCH"
     alloc = lr.ledger_alpha(lr.champion_test_id(proto), alpha_ledger_path)
     look_alpha = lr.per_look_alpha(alloc, len(looks))
     try:
@@ -254,6 +305,7 @@ def evaluate(today: date | None = None, *, protocol_path: Path = PROTOCOL, histo
     res = {"protocol": proto.get("version"), "as_of": today.isoformat(), "start_date": start.isoformat(),
            "primary_metric": proto.get("primary_metric"), "decision_config_sha256": current_sha,
            "decision_config_pinned": proto.get("decision_config_sha256"),
+           "decision_manifest": manifest,
            "ledger_alpha": (alloc or {}).get("alpha"), "look_alpha": look_alpha, "looks_at_n": looks,
            "reliable_trades": len(trades), "looks": [], "production_influence": "NONE"}
     try:
@@ -269,6 +321,14 @@ def evaluate(today: date | None = None, *, protocol_path: Path = PROTOCOL, histo
         res["status"] = "PROTOCOL_BROKEN"
         res["reason"] = ("Entscheidungs-Konfiguration weicht vom registrierten Stand ab – neue Protokollversion "
                          "registrieren (neuer Start, neue Ledger-Zuteilung); bisherige Trades zählen nicht weiter.")
+        return res
+    if pinned_manifest is not None and manifest["status"] != "MATCH":
+        res["status"] = "PROTOCOL_BROKEN"
+        res["reason"] = "Das statische Entscheidungsmanifest fehlt oder weicht von der Registrierung ab."
+        return res
+    if pinned_manifest is not None and alloc and alloc.get("spec_hash") != lr.spec_hash(proto):
+        res["status"] = "PROTOCOL_BROKEN"
+        res["reason"] = "Das registrierte Protokoll passt nicht zur Alpha-Ledger-Zuteilung."
         return res
     if look_alpha is None:
         res["status"] = "AWAITING_ALLOCATION"
@@ -311,6 +371,15 @@ def evaluate(today: date | None = None, *, protocol_path: Path = PROTOCOL, histo
 
 
 def main() -> int:
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--decision-manifest", action="store_true", help="print the static input manifest")
+    if parser.parse_args().decision_manifest:
+        manifest = decision_manifest()
+        print(json.dumps(manifest, indent=2, sort_keys=True))
+        return 0 if manifest["sha256"] else 1
+
     logging.basicConfig(level=logging.INFO, format="%(message)s")
     res = evaluate()
     OUT.mkdir(parents=True, exist_ok=True)
