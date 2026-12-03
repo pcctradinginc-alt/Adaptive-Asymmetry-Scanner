@@ -68,3 +68,16 @@ def test_paired_capital_comparison_keeps_contract_and_debit_views_separate():
     assert result["long"]["observed_to_mid_gap_fraction_required_to_break_even"] > 1
     assert 0 < result["spread"]["observed_to_mid_gap_fraction_required_to_break_even"] < 1
     assert audit._capital_comparison([])["long"]["net_pnl_per_dollar_of_debit"] is None
+
+
+def test_mismatch_ranks_same_pool_without_using_outcome_availability():
+    a = _row("A", mismatch_raw=8, mismatch_dir_news=4)
+    b = _row("B", mismatch_raw=7, mismatch_dir_news=9)
+    c = _row("C", mismatch_raw=7, mismatch_dir_news=9)
+    b["outcomes"].clear()
+    another_day = {**c, "date": "2026-11-11"}
+    ranked = audit._mismatch_ranked_days([c, another_day, b, a])
+    assert ranked == {"2026-11-10": ([a], [b]), "2026-11-11": ([another_day], [another_day])}
+    result = audit._daily_replay(ranked, lambda row: row["outcomes"].get("ret_5d"), 5)
+    assert result["changed_days"] == 1
+    assert result["paired_delta"]["n"] == 0

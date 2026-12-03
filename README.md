@@ -115,6 +115,10 @@ gegen bis zu drei andere Aktien desselben Scan-Tags, Sektors und derselben Einst
 gestellt. Gematcht wird nach Dollarvolumen und Bewegung bis zum Scan. Wenn auf beiden Seiten
 eine 30-Tage-Volatilität vorliegt, fließt auch diese ein. Die streng volatilitätsgematchte
 Teilmenge wird separat ausgewiesen. Diese Vergleichsaktien stammen aus dem News-Scanner-Universum.
+Unter `equal_slots_ranking` wählt jede Mismatch-Variante pro Tag genau einen Kandidaten
+aus demselben Pool mit beiden gespeicherten Scores. Dieser Offline-Vergleich isoliert die
+Rangfolge bei gleicher Kapazität. Die bestehenden Gate-Schwellen gelten im separaten
+Kohortenvergleich. Geänderte Picks werden nur bei vollständigen Labels gepaart ausgewertet.
 
 Der Prescreen- und MC-Vergleich vergibt je Tag genauso viele Plätze wie die Baseline.
 Er nutzt die archivierte Economics-first-Priorität, beim Prescreen-Vergleich gelten für

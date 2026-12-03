@@ -135,15 +135,30 @@ def _blocks(data, horizon):
     return len(set(holding_window_groups(windows)))
 
 
+def _mismatch_ranked_days(signals):
+    """Take one candidate per day from the common scored pool, with no outcome use."""
+    by_day = defaultdict(list)
+    for row in signals:
+        by_day[row["date"]].append(row)
+    result = {}
+    for day, rows in by_day.items():
+        picks = [min(rows, key=lambda row: (-_number(_features(row)[field]), _key(row)))
+                 for field in ("mismatch_raw", "mismatch_dir_news")]
+        result[day] = ([picks[0]], [picks[1]])
+    return result
+
+
 def _mismatch(rows_by_day, signals, definition, quotes, as_of):
     baseline = {_key(r) for r in challenger.select(signals, definition["baseline_rule"])}
     alternative = {_key(r) for r in challenger.select(signals, definition["rule"])}
     signal_keys = {_key(r) for r in signals}
     matches = {_key(r): _match_peers(r, [peer for peer in rows_by_day[r["date"]]
                                          if _key(peer) not in signal_keys]) for r in signals}
+    ranked_days = _mismatch_ranked_days(signals)
+    unchanged_days = sum(_key(base[0]) == _key(alt[0]) for base, alt in ranked_days.values())
     result = {}
     for horizon in HORIZONS:
-        detail, groups = [], defaultdict(list)
+        detail, by_key, groups = [], {}, defaultdict(list)
         for row in signals:
             key = _key(row)
             base, alt = key in baseline, key in alternative
@@ -160,6 +175,12 @@ def _mismatch(rows_by_day, signals, definition, quotes, as_of):
                     "option": option, "option_status": status}
             groups[group].append(item)
             detail.append(item)
+            by_key[key] = item
+
+        def option_net(row):
+            option = by_key[_key(row)]["option"]
+            return option["net"] if option else None
+
         result[horizon] = {
             "cohorts": {
                 name: {"signals": len(items),
@@ -176,6 +197,16 @@ def _mismatch(rows_by_day, signals, definition, quotes, as_of):
                 for name, items in sorted(groups.items())
             },
             "signals": detail,
+            "equal_slots_ranking": {
+                "policy": "one_top_scored_candidate_per_day_on_common_pool",
+                "eligible_days": len(ranked_days),
+                "unchanged_days": unchanged_days,
+                "sector_matched_stock": _daily_replay(
+                    ranked_days, lambda r: by_key[_key(r)]["stock_excess"], horizon),
+                "directional_stock": _daily_replay(
+                    ranked_days, lambda r: by_key[_key(r)]["stock_directional"], horizon),
+                "verified_option_net": _daily_replay(ranked_days, option_net, horizon),
+            },
         }
     return result
 
