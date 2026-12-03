@@ -217,6 +217,60 @@ def _prescreen_pool(rows):
             and (r.get("reject_reason") == "prescreen_no" or _features(r).get("prescreen_category"))]
 
 
+def _contract_economics(row, label):
+    strategy = row["real_strategy"]
+    debit = _number(strategy.get("net_debit_entry"))
+    if debit is None or debit <= 0:
+        return None
+    capital = 100 * debit
+    net_pnl = capital * label["net"]
+    mid_entry = _number(strategy.get("net_mid_entry"))
+    mid_pnl = None
+    if mid_entry is not None and mid_entry > 0 and label["mid"] is not None:
+        commission = 2 * len(strategy["legs"]) * option_learner.COMMISSION_PER_LEG_SIDE
+        mid_pnl = 100 * mid_entry * label["mid"] - commission
+    return {"debit_usd": capital, "net_pnl_usd": net_pnl, "mid_pnl_after_commission_usd": mid_pnl}
+
+
+def _capital_comparison(pairs):
+    """Describe verified matched opportunities at fixed contract count and per dollar of debit."""
+    result = {}
+    mid_pairs = [pair for pair in pairs if all(
+        pair[kind]["contract_economics"]["mid_pnl_after_commission_usd"] is not None
+        for kind in ("long", "spread")
+    )]
+    for kind in ("long", "spread"):
+        rows = [pair[kind]["contract_economics"] for pair in pairs]
+        capital = sum(row["debit_usd"] for row in rows)
+        pnl = sum(row["net_pnl_usd"] for row in rows)
+        with_mid = [pair[kind]["contract_economics"] for pair in mid_pairs]
+        current = sum(row["net_pnl_usd"] for row in with_mid)
+        mid = sum(row["mid_pnl_after_commission_usd"] for row in with_mid)
+        gap = mid - current
+        # A value greater than one means that even full mid pricing would not
+        # cover costs on this common subset. This is not a limit-fill model.
+        recovery = None
+        if with_mid:
+            if current >= 0:
+                recovery = 0.0
+            elif gap > 0:
+                recovery = -current / gap
+        result[kind] = {
+            "mean_debit_usd": _stats([row["debit_usd"] for row in rows]),
+            "mean_net_pnl_usd": _stats([row["net_pnl_usd"] for row in rows]),
+            "net_pnl_per_dollar_of_debit": pnl / capital if capital > 0 else None,
+            "mid_comparable_n": len(with_mid),
+            "observed_net_pnl_usd_mid_subset": current if with_mid else None,
+            "mid_pnl_after_commission_usd_mid_subset": mid if with_mid else None,
+            "observed_to_mid_gap_fraction_required_to_break_even": recovery,
+        }
+    result["spread_minus_long_net_pnl_usd"] = _stats([
+        pair["spread"]["contract_economics"]["net_pnl_usd"] - pair["long"]["contract_economics"]["net_pnl_usd"]
+        for pair in pairs
+    ])
+    return result
+
+
 def _spread_pairs(rows, quotes, horizon, as_of):
     pairs = []
     for row in rows:
@@ -241,10 +295,17 @@ def _spread_pairs(rows, quotes, horizon, as_of):
                 continue
             a, _ = _option(single, quotes, horizon, as_of)
             b, _ = _option(spread, quotes, horizon, as_of)
-            if a and b and a["mark"] == b["mark"]:
-                pairs.append({"date": row["date"], "ticker": row["ticker"], "long": a, "spread": b})
+            if not (a and b and a["mark"] == b["mark"]):
+                continue
+            long_economics = _contract_economics(single, a)
+            spread_economics = _contract_economics(spread, b)
+            if long_economics is not None and spread_economics is not None:
+                pairs.append({"date": row["date"], "ticker": row["ticker"],
+                              "long": {**a, "contract_economics": long_economics},
+                              "spread": {**b, "contract_economics": spread_economics}})
                 break
     return {"pairs": pairs,
+            "capital_comparison": _capital_comparison(pairs),
             "spread_minus_long_mid": _stats([r["spread"]["mid"] - r["long"]["mid"] for r in pairs
                                              if r["spread"]["mid"] is not None and r["long"]["mid"] is not None]),
             "spread_minus_long_net": _stats([r["spread"]["net"] - r["long"]["net"] for r in pairs]),

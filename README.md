@@ -122,6 +122,11 @@ beide Seiten nur Optionslabels aus der Research-Stichprobe. Ein Tagesdelta wird 
 vollständigen Labels für die ausgetauschten Kandidaten ausgewiesen. Der Spread-Vergleich
 erfordert denselben Long-Kontrakt und identische Ein- und Ausstiegstage. Mid-to-Mid stammt aus
 dem Ledger. Die ausführbare Seite wird gegen archivierte Quotes geprüft und enthält Kommission.
+Unter `capital_comparison` stehen zusätzlich Netto-Dollar je Kontrakt und Netto-P&L je Dollar
+Einstiegsdebit. Die Break-even-Kennzahl misst auf der gemeinsamen Mid-Teilstichprobe, welcher
+Anteil der Differenz zwischen beobachteten Quotes und Mid nötig wäre, um netto null zu erreichen.
+Ein Wert über 1 bedeutet, dass selbst Mid nach Kommission unter null liegt. Diese Rechnung
+modelliert keine Fill-Wahrscheinlichkeit. Die Summen sind keine Portfoliorendite.
 
 `--start` begrenzt die Kohorte. `--as-of` grenzt die bewertbaren Horizont- und Quote-Tage ein.
 Für einen historischen Wissensstand muss der Checkout den damaligen Ledger-Stand enthalten.
