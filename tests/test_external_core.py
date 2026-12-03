@@ -902,3 +902,8 @@ def test_static_source_parser_from_manifest_for_legacy_health(tmp_path):
     assert orch._last_manifest_parser_version(tmp_path, "noaa_storm_events") == "1"
     assert orch._last_manifest_parser_version(tmp_path, "missing") is None
     assert orch._last_manifest_parser_version(tmp_path / "nope", "noaa_storm_events") is None
+
+
+def test_failed_schema_check_degrades_readiness_despite_successful_fetch():
+    assert reg.compute_readiness(dict(VALID_SOURCE), {"status": "PASS"},
+                                 {"observation_count": 2, "schema_ok": False}) == reg.DataReadiness.DEGRADED

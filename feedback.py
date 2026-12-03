@@ -883,6 +883,9 @@ def advance_counterfactual_trades(history: dict, today: datetime, price_fn=None,
                 continue
             t.update(outcome=round(outcome, 4), close_date=today.strftime("%Y-%m-%d"), close_price=current,
                      close_reason=reason or "max_holding_period", outcome_method=meta.get("method", "unknown"))
+            if t.get("intelligence_decision_id"):
+                record_trade_outcome(t, outcome, meta, now=now, archive=False)
+                t["outcome_reliable"] = learnable_on_close(t, meta)
             history.setdefault("counterfactual_closed", []).append(t)
             closed += 1
         else:
@@ -1147,7 +1150,7 @@ COST_MODEL_VERSION = "cost-v1-commission-per-contract-side"
 
 def record_trade_outcome(trade: dict, outcome: float, meta: dict, now: datetime | None = None,
                          path: Path | None = None, *, entry_quotes: list | None = None,
-                         exit_quotes: list | None = None) -> dict | None:
+                         exit_quotes: list | None = None, archive: bool = True) -> dict | None:
     """Reproduzierbarer Options-Outcome je geschlossenem Trade (Evidence Engine, append-only, je trade_id einmal):
     Kontrakt-Identität, Entry-Quote-IDs (beim Booking archiviert), Exit-Quote-IDs (jüngste archivierte Quote zum
     Schlusszeitpunkt, PIT), Methode/Preistyp, explizites Kostenmodell (Kommission je Kontrakt und Seite, wie im
@@ -1207,6 +1210,11 @@ def record_trade_outcome(trade: dict, outcome: float, meta: dict, now: datetime 
                       if cost_ret is not None else None,
                       "note": "Bid/Ask-Kreuzung bereits im Brutto-Outcome (Entry Ask, Exit Bid); keine OCC-/Börsengebühren"}
         trade["outcome_net"], trade["cost_model"] = net, cost_model
+        trade["outcome_recorded_at"] = now.isoformat(timespec="seconds")
+        trade["outcome_entry_quote_record_ids"] = [q.get("record_id") if q else None for q in entry_q[:len(legs)]]
+        trade["outcome_exit_quote_record_ids"] = exit_ids
+        if not archive:
+            return None
         tid = _ll.trade_id(trade)
         if any(r.get("trade_id") == tid for r in read_jsonl(path)):
             return None
@@ -1303,13 +1311,14 @@ def _finalize_v2(history: dict, trade: dict, block: dict, e_recs: list, x_recs: 
     trade["outcome"] = round(outcome, 4)
     trade["outcome_method"], trade["outcome_price_type"] = block["method"], block["price_type"]
     trade["exit_fill_time"] = (block.get("exit") or {}).get("time")
-    if kind == "champion":
+    if kind == "champion" or trade.get("intelligence_decision_id"):
         meta = {"method": block["method"], "price_type": block["price_type"]}
         # Listen immer übergeben (auch leer): Settlement hat KEINE Exit-Quote -> nie die jüngste Archiv-Quote eintragen
-        record_trade_outcome(trade, outcome, meta, entry_quotes=list(e_recs), exit_quotes=list(x_recs))
+        record_trade_outcome(trade, outcome, meta, entry_quotes=list(e_recs), exit_quotes=list(x_recs), archive=kind == "champion")
         reliable = learnable_on_close(trade, meta)
         trade["outcome_reliable"] = reliable
-        learn_on_close(history, trade, outcome, reliable)        # je Trade genau einmal (learning_ledger)
+        if kind == "champion":
+            learn_on_close(history, trade, outcome, reliable)    # je Trade genau einmal (learning_ledger)
     history.setdefault(closed_key, []).append(trade)
     log.info(f"  [{trade.get('ticker')}] timing-v2 ausgeführt: Outcome={outcome:+.2%} ({block['method']}, "
              f"Exit {trade['exit_fill_time']})")

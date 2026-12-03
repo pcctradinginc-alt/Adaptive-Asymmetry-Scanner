@@ -25,7 +25,7 @@ from pathlib import Path
 log = logging.getLogger(__name__)
 
 
-def atomic_write_text(path: Path | str, text: str, encoding: str = "utf-8") -> None:
+def atomic_write_text(path: Path | str, text: str, encoding: str = "utf-8", *, exclusive: bool = False) -> None:
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=str(path.parent))
@@ -34,7 +34,11 @@ def atomic_write_text(path: Path | str, text: str, encoding: str = "utf-8") -> N
             fh.write(text)
             fh.flush()
             os.fsync(fh.fileno())
-        os.replace(tmp, path)
+        if exclusive:
+            os.link(tmp, path)
+            os.unlink(tmp)
+        else:
+            os.replace(tmp, path)
     except BaseException:
         try:
             os.unlink(tmp)

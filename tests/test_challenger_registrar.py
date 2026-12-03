@@ -72,15 +72,20 @@ def test_changed_spec_is_refused(tmp_path):
     assert "Hash" in out["skipped"]["ext_joint_freight_contraction"]
 
 
-def test_only_post_registration_rows_enter_confirmation(tmp_path):
+def test_only_post_registration_rows_enter_confirmation(tmp_path, monkeypatch):
     """Zeilen vor start_date (auch die 10 Reife-Wochen) werden nie ausgewertet."""
     paths = _setup(tmp_path, date(2026, 9, 28))
     reg.run(today=date(2026, 12, 7), now=datetime(2026, 12, 7, 6, tzinfo=timezone.utc), **paths)
     c = next(x for x in challenger.load_registry(paths["registry_path"])
              if x["id"] == "ext_joint_freight_contraction")
-    pre = {"date": "2026-12-01", "status": "proposed", "outcomes": {"real_strat_ret_45d": 5.0}}
-    post = {"date": "2026-12-09", "status": "proposed", "outcomes": {"real_strat_ret_45d": -0.5}}
-    res = challenger.evaluate(c, [pre, post], date(2027, 3, 1), n_active=6)
+    from modules import research_evidence_discovery
+
+    monkeypatch.setattr(research_evidence_discovery, "provenance", lambda *args: "VERIFIED")
+    pre = {"date": "2026-12-01", "status": "proposed",
+           "outcomes": {"real_strat_ret_45d": 5.0, "real_strat_mark_date_45d": "2027-01-15"}}
+    post = {"date": "2026-12-09", "status": "proposed",
+            "outcomes": {"real_strat_ret_45d": -0.5, "real_strat_mark_date_45d": "2027-01-25"}}
+    res = challenger.evaluate(c, [pre, post], date(2027, 3, 1), n_active=6, quote_index={})
     assert res["n_baseline"] == 1 and res["mean_baseline"] == -0.5
 
 
