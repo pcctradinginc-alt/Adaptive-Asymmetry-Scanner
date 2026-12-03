@@ -1,21 +1,33 @@
 {
-  "checked_at": "2026-11-26T02:26:28.497688+00:00",
+  "checked_at": "2026-12-03T20:18:08.823854+00:00",
   "mode": "SHADOW_ONLY",
   "ports_global_coverage": false,
   "production_fallback_enabled": false,
   "resources": {
     "chokepoints": {
-      "error": "HDX_RESOURCE_SHOW_INVALID_JSON",
+      "bytes": 10088566,
+      "data_age_days": 4,
       "family": "chokepoints",
+      "latest_observation_date": "2026-11-29",
+      "metric": "n_total",
+      "provenance": {
+        "name": "daily-chokepoint-transit-calls-and-shipment-volume-estimates.csv",
+        "package_id": "91d28bb8-986d-430c-961c-6a24ecbd66ee",
+        "publisher": "HDX/PortWatch",
+        "resource_id": "cbd17f06-8ab2-4ba4-a666-f7a4bcc9ea3f"
+      },
       "resource_id": "cbd17f06-8ab2-4ba4-a666-f7a4bcc9ea3f",
+      "rows": 80920,
       "scope": "GLOBAL_CHOKEPOINTS",
-      "status": "FAIL"
+      "sha256": "26de0023e3eb61b167e5e3cb71810d7dfccb3b41669805b205ecd49f05b80436",
+      "status": "PASS",
+      "unique_days": 2890
     },
     "djibouti": {
-      "bytes": 377822,
+      "bytes": 378736,
       "data_age_days": 6,
       "family": "ports",
-      "latest_observation_date": "2026-11-20",
+      "latest_observation_date": "2026-11-27",
       "metric": "portcalls",
       "provenance": {
         "name": "djibouti-daily-port-activity-data-and-shipment-estimates.csv",
@@ -24,17 +36,17 @@
         "resource_id": "96a7bdea-8297-49b7-ad6c-adb1d1f48e6d"
       },
       "resource_id": "96a7bdea-8297-49b7-ad6c-adb1d1f48e6d",
-      "rows": 2881,
+      "rows": 2888,
       "scope": "COUNTRY_ONLY",
-      "sha256": "9ab21186c25832f5c48c3652e54b804a54502ca432e21ee13f23b3ea5b4b3cae",
+      "sha256": "ae8c318d0ceadb8b825805021f032d9f9bc0a5374051b1f2de06498cb8c2ff69",
       "status": "PASS",
-      "unique_days": 2881
+      "unique_days": 2888
     },
     "kenya": {
-      "bytes": 661226,
+      "bytes": 662887,
       "data_age_days": 6,
       "family": "ports",
-      "latest_observation_date": "2026-11-20",
+      "latest_observation_date": "2026-11-27",
       "metric": "portcalls",
       "provenance": {
         "name": "kenya-daily-port-activity-data-and-shipment-estimates.csv",
@@ -43,17 +55,17 @@
         "resource_id": "e0bde7c9-2cb7-4eab-ae71-3e2c2e225207"
       },
       "resource_id": "e0bde7c9-2cb7-4eab-ae71-3e2c2e225207",
-      "rows": 5762,
+      "rows": 5776,
       "scope": "COUNTRY_ONLY",
-      "sha256": "4edd55de83380e593ba12038b0e855378a70798d4b8de0a16fb06a3001e33fab",
+      "sha256": "57a5af94e4f20a6184d8ad8623ee66732cfaaaeb8d19315e82ca0d3a8b87e664",
       "status": "PASS",
-      "unique_days": 2881
+      "unique_days": 2888
     },
     "lebanon": {
-      "bytes": 1642074,
+      "bytes": 1646190,
       "data_age_days": 6,
       "family": "ports",
-      "latest_observation_date": "2026-11-20",
+      "latest_observation_date": "2026-11-27",
       "metric": "portcalls",
       "provenance": {
         "name": "lebanon-daily-port-activity-data-and-shipment-estimates.csv",
@@ -62,49 +74,109 @@
         "resource_id": "8d1d8984-fd6d-4f8e-af84-32b0ab8bacd3"
       },
       "resource_id": "8d1d8984-fd6d-4f8e-af84-32b0ab8bacd3",
-      "rows": 14405,
+      "rows": 14440,
       "scope": "COUNTRY_ONLY",
-      "sha256": "fb88855db49c1697646d5f9dc1184e9182776b1b556d08eadcf20693246b5b4a",
+      "sha256": "874036e789867870ff73836a3757910a78ee1437675c3b5a44d6fe11077ba5a8",
       "status": "PASS",
-      "unique_days": 2881
+      "unique_days": 2888
     },
     "mozambique": {
-      "error": "HDX_RESOURCE_SHOW_INVALID_JSON",
+      "bytes": 1769535,
+      "data_age_days": 6,
       "family": "ports",
+      "latest_observation_date": "2026-11-27",
+      "metric": "portcalls",
+      "provenance": {
+        "name": "mozambique-daily-port-activity-data-and-shipment-estimates.csv",
+        "package_id": "c2652dde-c666-45d9-b1f2-6f39b2ffcbb9",
+        "publisher": "HDX/PortWatch",
+        "resource_id": "9c88af9b-9868-44a6-af3b-2df6db2e8c58"
+      },
       "resource_id": "9c88af9b-9868-44a6-af3b-2df6db2e8c58",
+      "rows": 14440,
       "scope": "COUNTRY_ONLY",
-      "status": "FAIL"
+      "sha256": "a688a9b943b4a69ade1e2de886aa7fc6695429d75b604de020db937a0baf6975",
+      "status": "PASS",
+      "unique_days": 2888
     },
     "oman": {
-      "error": "HDX_RESOURCE_SHOW_INVALID_JSON",
+      "bytes": 2150260,
+      "data_age_days": 6,
       "family": "ports",
+      "latest_observation_date": "2026-11-27",
+      "metric": "portcalls",
+      "provenance": {
+        "name": "oman-daily-port-activity-data-and-shipment-estimates.csv",
+        "package_id": "d9991e83-f865-40ad-9b52-6272967881fc",
+        "publisher": "HDX/PortWatch",
+        "resource_id": "381b41b9-12c8-4bb3-b056-65ef6ddf1c6b"
+      },
       "resource_id": "381b41b9-12c8-4bb3-b056-65ef6ddf1c6b",
+      "rows": 17328,
       "scope": "COUNTRY_ONLY",
-      "status": "FAIL"
+      "sha256": "cb78d931ac63f61cf0a740a62379a01784ccbb4d5b09b9bdd4471ac0db7fcb97",
+      "status": "PASS",
+      "unique_days": 2888
     },
     "somalia": {
-      "error": "HDX_RESOURCE_SHOW_INVALID_JSON",
+      "bytes": 1603643,
+      "data_age_days": 6,
       "family": "ports",
+      "latest_observation_date": "2026-11-27",
+      "metric": "portcalls",
+      "provenance": {
+        "name": "somalia-daily-port-activity-data-and-shipment-estimates.csv",
+        "package_id": "e10b9923-74e6-4105-b61c-1c3a4802cbd0",
+        "publisher": "HDX/PortWatch",
+        "resource_id": "8bf8a420-56b3-492a-96b0-e8acb7f14c04"
+      },
       "resource_id": "8bf8a420-56b3-492a-96b0-e8acb7f14c04",
+      "rows": 14440,
       "scope": "COUNTRY_ONLY",
-      "status": "FAIL"
+      "sha256": "98c83de5848298ffb3ff9a08b374c4cb68feef36416c646a650c170bd45445e4",
+      "status": "PASS",
+      "unique_days": 2888
     },
     "sudan": {
-      "error": "HDX_RESOURCE_SHOW_INVALID_JSON",
+      "bytes": 981869,
+      "data_age_days": 6,
       "family": "ports",
+      "latest_observation_date": "2026-11-27",
+      "metric": "portcalls",
+      "provenance": {
+        "name": "sudan-daily-port-activity-data-and-shipment-estimates.csv",
+        "package_id": "e9a64d76-fd52-42a1-bdce-ed8a427c3202",
+        "publisher": "HDX/PortWatch",
+        "resource_id": "6ce7a041-ce33-4e83-bc66-7fd1d1fa4af8"
+      },
       "resource_id": "6ce7a041-ce33-4e83-bc66-7fd1d1fa4af8",
+      "rows": 8664,
       "scope": "COUNTRY_ONLY",
-      "status": "FAIL"
+      "sha256": "a9ef798aa9f4fc53b0e24d0282a6bfb454062dc502fc95fcbe9be7d23a993c3d",
+      "status": "PASS",
+      "unique_days": 2888
     },
     "yemen": {
-      "error": "HDX_RESOURCE_SHOW_INVALID_JSON",
+      "bytes": 2897672,
+      "data_age_days": 6,
       "family": "ports",
+      "latest_observation_date": "2026-11-27",
+      "metric": "portcalls",
+      "provenance": {
+        "name": "yemen-daily-port-activity-data-and-shipment-estimates.csv",
+        "package_id": "a05e0d19-956f-441c-a5da-fd0cd8b73c94",
+        "publisher": "HDX/PortWatch",
+        "resource_id": "5b130c44-8c57-485c-b1bf-6ab07aa12ce9"
+      },
       "resource_id": "5b130c44-8c57-485c-b1bf-6ab07aa12ce9",
+      "rows": 25992,
       "scope": "COUNTRY_ONLY",
-      "status": "FAIL"
+      "sha256": "863d07e2dcde529048dd17559c86d9d39ff81363b91d3e33804316e189e754cb",
+      "status": "PASS",
+      "unique_days": 2888
     }
   },
   "safe_mode_override": false,
   "source": "OCHA/HDX IMF PortWatch",
-  "status": "FAIL_SHADOW"
+  "status": "PASS_SHADOW"
 }
