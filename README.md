@@ -115,6 +115,10 @@ gegen bis zu drei andere Aktien desselben Scan-Tags, Sektors und derselben Einst
 gestellt. Gematcht wird nach Dollarvolumen und Bewegung bis zum Scan. Wenn auf beiden Seiten
 eine 30-Tage-Volatilität vorliegt, fließt auch diese ein. Die streng volatilitätsgematchte
 Teilmenge wird separat ausgewiesen. Diese Vergleichsaktien stammen aus dem News-Scanner-Universum.
+Unter `equal_slots_ranking` wählt jede Mismatch-Variante pro Tag genau einen Kandidaten
+aus demselben Pool mit beiden gespeicherten Scores. Dieser Offline-Vergleich isoliert die
+Rangfolge bei gleicher Kapazität. Die bestehenden Gate-Schwellen gelten im separaten
+Kohortenvergleich. Geänderte Picks werden nur bei vollständigen Labels gepaart ausgewertet.
 
 Der Prescreen- und MC-Vergleich vergibt je Tag genauso viele Plätze wie die Baseline.
 Er nutzt die archivierte Economics-first-Priorität, beim Prescreen-Vergleich gelten für
@@ -122,6 +126,11 @@ beide Seiten nur Optionslabels aus der Research-Stichprobe. Ein Tagesdelta wird 
 vollständigen Labels für die ausgetauschten Kandidaten ausgewiesen. Der Spread-Vergleich
 erfordert denselben Long-Kontrakt und identische Ein- und Ausstiegstage. Mid-to-Mid stammt aus
 dem Ledger. Die ausführbare Seite wird gegen archivierte Quotes geprüft und enthält Kommission.
+Unter `capital_comparison` stehen zusätzlich Netto-Dollar je Kontrakt und Netto-P&L je Dollar
+Einstiegsdebit. Die Break-even-Kennzahl misst auf der gemeinsamen Mid-Teilstichprobe, welcher
+Anteil der Differenz zwischen beobachteten Quotes und Mid nötig wäre, um netto null zu erreichen.
+Ein Wert über 1 bedeutet, dass selbst Mid nach Kommission unter null liegt. Diese Rechnung
+modelliert keine Fill-Wahrscheinlichkeit. Die Summen sind keine Portfoliorendite.
 
 `--start` begrenzt die Kohorte. `--as-of` grenzt die bewertbaren Horizont- und Quote-Tage ein.
 Für einen historischen Wissensstand muss der Checkout den damaligen Ledger-Stand enthalten.
