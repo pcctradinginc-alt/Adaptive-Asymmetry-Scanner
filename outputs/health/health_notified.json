@@ -1,19 +1,12 @@
 {
- "at": "2026-12-02T11:16:16+00:00",
+ "at": "2026-12-03T15:17:03+00:00",
  "changes": [
-  {
-   "source_id": "entsoe_power",
-   "type": "degradation",
-   "from": "HEALTHY",
-   "to": "BROKEN",
-   "error": "PIT-Verletzung: 1 Beobachtungen mit available_at > retrieved_at"
-  },
   {
    "source_id": "nws_forecast",
    "type": "degradation",
-   "from": "HEALTHY",
-   "to": "DEGRADED",
-   "error": "Ingest WARN: DQ: SCALE_SHIFT; Data-Quality-Befund schwerwiegend"
+   "from": "DEGRADED",
+   "to": "STALE",
+   "error": "Ingest WARN: DQ: SCALE_SHIFT; Data-Quality-Befund schwerwiegend; letzte erfolgreiche Aktualisierung 2.83 T > 2 T"
   }
  ],
  "mail": "sent"

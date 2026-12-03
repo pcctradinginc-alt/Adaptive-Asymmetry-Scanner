@@ -6,18 +6,18 @@
  "safe_mode_effect": "Wirkt nur auf den Research-Einfluss: keine positiven Boosts/Gewichte des Production Intelligence Adapters (validierte Abstinenz bleibt erlaubt), Promotionen pausiert, Meta-Learning nicht aktiv. Champion-Entscheidungen (Gates, Filter, Optionsauswahl) unverändert.",
  "data_health": {
   "status": "OK",
-  "data_quality": 0.941,
+  "data_quality": 0.937,
   "blocked_decisions": [],
   "disabled_signals": [],
   "unavailable_features": [],
   "stale_features": [],
   "global_reasons": [],
-  "generated": "2026-12-02T11:16:16+00:00",
+  "generated": "2026-12-03T15:17:03+00:00",
   "counts": {
    "HEALTHY": 46,
    "DEGRADED": 3,
-   "STALE": 1,
-   "BROKEN": 1,
+   "STALE": 2,
+   "BROKEN": 0,
    "UNVALIDATED": 13
   },
   "fallbacks": []
@@ -91,7 +91,7 @@
    },
    "data": {
     "level": "NORMAL",
-    "data_quality": 0.941
+    "data_quality": 0.937
    }
   },
   "reasons": [
@@ -106,7 +106,7 @@
    "safe_mode": false
   },
   "drift_input_timestamp": "2026-11-28T17:10:17+00:00",
-  "drift_input_age_days": 3.9,
+  "drift_input_age_days": 4.9,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -116,7 +116,7 @@
   "version": "scanner_rules@9aaf7a892de0"
  },
  "promotion_state": {
-  "generated": "2026-12-02T13:12:45+00:00",
+  "generated": "2026-12-02T15:46:15+00:00",
   "policy_version": "promo-v1",
   "counts": {
    "PROSPECTIVE_CHALLENGER": 22
@@ -180,15 +180,15 @@
  "inputs": {
   "model_health": "d45406176a84",
   "meta_learning": "e1b1486784aa",
-  "data_health": "d9301429a00c",
-  "promotion": "8a6392e35a9b",
+  "data_health": "e21046dce086",
+  "promotion": "49be93c58f0e",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
   "commodity_status": "43e268c160db"
  },
- "state_version": 173,
- "fingerprint": "d65f99ff946d3922",
- "updated_at": "2026-12-02T15:46:15+00:00",
- "code_version": "14f3340d7dbb"
+ "state_version": 174,
+ "fingerprint": "33a06aaf2f35a961",
+ "updated_at": "2026-12-03T15:17:03+00:00",
+ "code_version": "bf12ca6e906b"
 }
