@@ -1,0 +1,66 @@
+{
+  "policy": "no-llm-acquisition-ridge-v1",
+  "day": "2026-12-03",
+  "mode": "research_only",
+  "production_influence": "NONE",
+  "orders": 0,
+  "model_id": "457b0a8e5de8",
+  "action": "ABSTAIN",
+  "candidates_seen": 37,
+  "eligible_contracts": 33,
+  "watchlist": [
+    {
+      "ticker": "ASML",
+      "signal_id": "451fc2eaa6174e178ac0ca940f2bf478",
+      "contract": "ASML270416C01360000",
+      "model_net_estimate": -0.057965,
+      "entry_ask_debit": 60.5,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "PG",
+      "signal_id": "9e87aca2008e41d2bed0a8833831cea4",
+      "contract": "PG270416C00175000",
+      "model_net_estimate": -0.058312,
+      "entry_ask_debit": 9.25,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "SNDK",
+      "signal_id": "454c6a4cd89b45d690846c110c985a90",
+      "contract": "SNDK270416C00097500",
+      "model_net_estimate": -0.078861,
+      "entry_ask_debit": 6.1,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "MCD",
+      "signal_id": "d060566733bf414ca9add4f628331c50",
+      "contract": "MCD270617C00280000",
+      "model_net_estimate": -0.081091,
+      "entry_ask_debit": 12.0,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "NEM",
+      "signal_id": "88f006a774c24bdda291c7eb6f5a288e",
+      "contract": "NEM270617C00115000",
+      "model_net_estimate": -0.087435,
+      "entry_ask_debit": 4.35,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    }
+  ],
+  "reason": "research_only_unvalidated",
+  "prediction_id": "2d58667ec5f930ac",
+  "recorded_at": "2026-12-03T15:30:58.190973+00:00"
+}
