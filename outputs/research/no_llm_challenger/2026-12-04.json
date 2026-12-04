@@ -1,0 +1,66 @@
+{
+  "policy": "no-llm-acquisition-ridge-v1",
+  "day": "2026-12-04",
+  "mode": "research_only",
+  "production_influence": "NONE",
+  "orders": 0,
+  "model_id": "58ffc7e2702f",
+  "action": "ABSTAIN",
+  "candidates_seen": 117,
+  "eligible_contracts": 37,
+  "watchlist": [
+    {
+      "ticker": "AAPL",
+      "signal_id": "bfd8641ea2f246fdbdd006bb4e4277fd",
+      "contract": "AAPL270416C00350000",
+      "model_net_estimate": -0.028904,
+      "entry_ask_debit": 23.2,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "JNJ",
+      "signal_id": "d8bc3098361a44efb5d39b475f3713e6",
+      "contract": "JNJ270416C00270000",
+      "model_net_estimate": -0.032403,
+      "entry_ask_debit": 19.25,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "KO",
+      "signal_id": "968b7364d3ac4c9e96c7160ae5450d53",
+      "contract": "KO270521C00095000",
+      "model_net_estimate": -0.03548,
+      "entry_ask_debit": 6.55,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "META",
+      "signal_id": "625c6b19baa24d47b0cac537f24d6689",
+      "contract": "META270416C00640000",
+      "model_net_estimate": -0.040833,
+      "entry_ask_debit": 26.3,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "ASML",
+      "signal_id": "db7a7d444437484a866478c77d676b13",
+      "contract": "ASML270416C01340000",
+      "model_net_estimate": -0.046557,
+      "entry_ask_debit": 61.4,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    }
+  ],
+  "reason": "research_only_unvalidated",
+  "prediction_id": "3789270e50a74212",
+  "recorded_at": "2026-12-04T16:45:06.435500+00:00"
+}

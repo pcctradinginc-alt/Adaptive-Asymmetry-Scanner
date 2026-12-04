@@ -1,0 +1,898 @@
+{
+ "date": "2026-12-04",
+ "horizon": 5,
+ "model_available": true,
+ "experiment_id": "4a0f886d1979",
+ "model_id": "b202258d6efb19b8",
+ "reference_model_id": "519261c95a8a6da7",
+ "verified_labels": 2196,
+ "walk_forward": {
+  "n": 557,
+  "dates": 15,
+  "independent_periods": 4,
+  "mean_all": -0.200795,
+  "ic_mean": 0.315171,
+  "ic_t": 6.427,
+  "n_selected": 253,
+  "selected_dates": 12,
+  "mean_selected": -0.127494,
+  "selected_ci95": [
+   -0.20332,
+   -0.039354
+  ],
+  "trades": 253,
+  "abstained": 304,
+  "unevaluable": {},
+  "coverage": 1.0,
+  "mean_selected_unevaluable_as_loss": -0.127494,
+  "chosen_forms": {
+   "single": 118,
+   "single_alt": 135
+  },
+  "by_expression": {
+   "single": {
+    "n": 554,
+    "mean_all": -0.121531,
+    "n_selected": 207,
+    "mean_selected": -0.119556
+   },
+   "single_alt": {
+    "n": 496,
+    "mean_all": -0.179762,
+    "n_selected": 215,
+    "mean_selected": -0.148794
+   },
+   "spread": {
+    "n": 303,
+    "mean_all": -0.380151,
+    "n_selected": 0,
+    "mean_selected": null
+   }
+  },
+  "vs_default": {
+   "n": 253,
+   "dates": 12,
+   "independent_periods": 4,
+   "mean_diff": 0.128615,
+   "ci95": [
+    0.09845,
+    0.172134
+   ]
+  },
+  "representativeness": {
+   "by_sample": {
+    "directional": {
+     "n": 7,
+     "mean": -0.16259
+    },
+    "research_census": {
+     "n": 246,
+     "mean": -0.126495
+    }
+   },
+   "by_direction": {
+    "bullish": {
+     "n": 253,
+     "mean": -0.127494
+    }
+   },
+   "span_days": 20,
+   "warnings": [
+    "\u00fcberwiegend bullische Call-Strukturen: keine Aussage f\u00fcr bearishe Signale",
+    "\u00fcberwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale \u00fcbertragbar",
+    "nur 20 Kalendertage: h\u00f6chstens eine Marktphase"
+   ]
+  },
+  "mean_selected_adverse_entry": -0.145179,
+  "segments": {
+   "overall_mean": -0.127494,
+   "by": {
+    "expression": {
+     "single": {
+      "n": 118,
+      "dates": 10,
+      "mean": -0.118786,
+      "win_rate": 0.2712
+     },
+     "single_alt": {
+      "n": 135,
+      "dates": 11,
+      "mean": -0.135105,
+      "win_rate": 0.3259
+     }
+    },
+    "sample": {
+     "directional": {
+      "n": 7,
+      "dates": 4,
+      "mean": -0.16259,
+      "win_rate": 0.2857
+     },
+     "research_census": {
+      "n": 246,
+      "dates": 12,
+      "mean": -0.126495,
+      "win_rate": 0.3008
+     }
+    },
+    "gate": {
+     "deep_analysis_veto_or_invalid": {
+      "n": 2,
+      "dates": 2,
+      "mean": -0.370348,
+      "win_rate": 0.0
+     },
+     "economics_first_earnings_gate": {
+      "n": 6,
+      "dates": 5,
+      "mean": -0.39111,
+      "win_rate": 0.0
+     },
+     "economics_first_excessive_quote_friction": {
+      "n": 1,
+      "dates": 1,
+      "mean": -0.341848,
+      "win_rate": 0.0
+     },
+     "economics_first_quote_probe_budget": {
+      "n": 185,
+      "dates": 12,
+      "mean": -0.118859,
+      "win_rate": 0.3243
+     },
+     "mc_below_threshold": {
+      "n": 1,
+      "dates": 1,
+      "mean": -0.402957,
+      "win_rate": 0.0
+     },
+     "mismatch_below_min": {
+      "n": 5,
+      "dates": 4,
+      "mean": -0.11813,
+      "win_rate": 0.4
+     },
+     "options_design_roi_or_edge": {
+      "n": 1,
+      "dates": 1,
+      "mean": -0.144524,
+      "win_rate": 0.0
+     },
+     "prescreen_no": {
+      "n": 8,
+      "dates": 6,
+      "mean": -0.120871,
+      "win_rate": 0.125
+     },
+     "sector_momentum_weak": {
+      "n": 44,
+      "dates": 11,
+      "mean": -0.10756,
+      "win_rate": 0.2955
+     }
+    },
+    "sector": {
+     "Basic Materials": {
+      "n": 7,
+      "dates": 5,
+      "mean": -0.096737,
+      "win_rate": 0.2857
+     },
+     "Communication Services": {
+      "n": 16,
+      "dates": 9,
+      "mean": -0.067389,
+      "win_rate": 0.3125
+     },
+     "Consumer Cyclical": {
+      "n": 31,
+      "dates": 10,
+      "mean": -0.003326,
+      "win_rate": 0.4194
+     },
+     "Consumer Defensive": {
+      "n": 19,
+      "dates": 8,
+      "mean": -0.107219,
+      "win_rate": 0.3684
+     },
+     "Energy": {
+      "n": 13,
+      "dates": 7,
+      "mean": -0.232172,
+      "win_rate": 0.2308
+     },
+     "Financial Services": {
+      "n": 31,
+      "dates": 11,
+      "mean": -0.164083,
+      "win_rate": 0.2903
+     },
+     "Healthcare": {
+      "n": 20,
+      "dates": 10,
+      "mean": -0.10456,
+      "win_rate": 0.4
+     },
+     "Industrials": {
+      "n": 31,
+      "dates": 11,
+      "mean": -0.184121,
+      "win_rate": 0.2581
+     },
+     "Real Estate": {
+      "n": 4,
+      "dates": 4,
+      "mean": 0.07452,
+      "win_rate": 0.5
+     },
+     "Technology": {
+      "n": 75,
+      "dates": 12,
+      "mean": -0.16484,
+      "win_rate": 0.24
+     },
+     "Utilities": {
+      "n": 5,
+      "dates": 3,
+      "mean": -0.297667,
+      "win_rate": 0.0
+     },
+     "unknown": {
+      "n": 1,
+      "dates": 1,
+      "mean": 1.096769,
+      "win_rate": 1.0
+     }
+    },
+    "regime": {
+     "vol_high|risk_low": {
+      "n": 69,
+      "dates": 3,
+      "mean": -0.231008,
+      "win_rate": 0.1449
+     },
+     "vol_high|risk_neutral": {
+      "n": 67,
+      "dates": 3,
+      "mean": -0.174805,
+      "win_rate": 0.194
+     },
+     "vol_neutral|risk_low": {
+      "n": 117,
+      "dates": 6,
+      "mean": -0.039354,
+      "win_rate": 0.453
+     }
+    }
+   },
+   "weak": [
+    {
+     "dimension": "sector",
+     "level": "Industrials",
+     "n": 31,
+     "dates": 11,
+     "mean": -0.184121,
+     "win_rate": 0.2581
+    },
+    {
+     "dimension": "sector",
+     "level": "Technology",
+     "n": 75,
+     "dates": 12,
+     "mean": -0.16484,
+     "win_rate": 0.24
+    },
+    {
+     "dimension": "sector",
+     "level": "Financial Services",
+     "n": 31,
+     "dates": 11,
+     "mean": -0.164083,
+     "win_rate": 0.2903
+    },
+    {
+     "dimension": "expression",
+     "level": "single_alt",
+     "n": 135,
+     "dates": 11,
+     "mean": -0.135105,
+     "win_rate": 0.3259
+    }
+   ]
+  },
+  "verdict": "NEED_MORE_DATA",
+  "vs_reference": {
+   "candidates": 554,
+   "due_candidates": 557,
+   "coverage": 0.9946,
+   "days": 15,
+   "independent_periods": 5,
+   "ci_level": 0.95,
+   "decisions_differ": 298,
+   "excluded": {
+    "EXIT_NOT_ARCHIVED": 1,
+    "NO_LABEL": 2
+   },
+   "daily_mean": {
+    "learning": -0.054527,
+    "reference": -0.040493,
+    "trade_all": -0.244001,
+    "no_trade": 0.0
+   },
+   "learning_minus_reference": {
+    "mean": -0.014034,
+    "ci95": [
+     -0.055348,
+     0.028194
+    ],
+    "independent_periods": 5
+   },
+   "learning_minus_trade_all": {
+    "mean": 0.189475,
+    "ci95": [
+     0.121002,
+     0.226242
+    ],
+    "independent_periods": 5
+   },
+   "learning_minus_no_trade": {
+    "mean": -0.054527,
+    "ci95": [
+     -0.085311,
+     -0.021165
+    ],
+    "independent_periods": 5
+   },
+   "verdict": "NEED_MORE_DATA",
+   "mode": "retrospective",
+   "reference_cutoff": "2026-10-29"
+  }
+ },
+ "forward": {
+  "n": 514,
+  "dates": 13,
+  "independent_periods": 4,
+  "mean_all": -0.208767,
+  "ic_mean": 0.282544,
+  "ic_t": 6.038,
+  "n_selected": 242,
+  "selected_dates": 11,
+  "mean_selected": -0.138427,
+  "selected_ci95": [
+   -0.224733,
+   -0.071954
+  ],
+  "trades": 242,
+  "abstained": 272,
+  "unevaluable": {},
+  "coverage": 1.0,
+  "mean_selected_unevaluable_as_loss": -0.138427,
+  "chosen_forms": {
+   "single": 107,
+   "single_alt": 135
+  },
+  "by_expression": {
+   "single": {
+    "n": 511,
+    "mean_all": -0.137572,
+    "n_selected": 195,
+    "mean_selected": -0.134353
+   },
+   "single_alt": {
+    "n": 496,
+    "mean_all": -0.179762,
+    "n_selected": 215,
+    "mean_selected": -0.148794
+   },
+   "spread": {
+    "n": 292,
+    "mean_all": -0.382628,
+    "n_selected": 0,
+    "mean_selected": null
+   }
+  },
+  "vs_default": {
+   "n": 242,
+   "dates": 11,
+   "independent_periods": 4,
+   "mean_diff": 0.130888,
+   "ci95": [
+    0.100233,
+    0.156723
+   ]
+  },
+  "representativeness": {
+   "by_sample": {
+    "directional": {
+     "n": 7,
+     "mean": -0.16259
+    },
+    "research_census": {
+     "n": 235,
+     "mean": -0.137707
+    }
+   },
+   "by_direction": {
+    "bullish": {
+     "n": 242,
+     "mean": -0.138427
+    }
+   },
+   "span_days": 17,
+   "warnings": [
+    "\u00fcberwiegend bullische Call-Strukturen: keine Aussage f\u00fcr bearishe Signale",
+    "\u00fcberwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale \u00fcbertragbar",
+    "nur 17 Kalendertage: h\u00f6chstens eine Marktphase"
+   ]
+  },
+  "mean_selected_adverse_entry": -0.156345,
+  "segments": {
+   "overall_mean": -0.138427,
+   "by": {
+    "expression": {
+     "single": {
+      "n": 107,
+      "dates": 9,
+      "mean": -0.142619,
+      "win_rate": 0.2336
+     },
+     "single_alt": {
+      "n": 135,
+      "dates": 11,
+      "mean": -0.135105,
+      "win_rate": 0.3259
+     }
+    },
+    "sample": {
+     "directional": {
+      "n": 7,
+      "dates": 4,
+      "mean": -0.16259,
+      "win_rate": 0.2857
+     },
+     "research_census": {
+      "n": 235,
+      "dates": 11,
+      "mean": -0.137707,
+      "win_rate": 0.2851
+     }
+    },
+    "gate": {
+     "deep_analysis_veto_or_invalid": {
+      "n": 2,
+      "dates": 2,
+      "mean": -0.370348,
+      "win_rate": 0.0
+     },
+     "economics_first_earnings_gate": {
+      "n": 6,
+      "dates": 5,
+      "mean": -0.39111,
+      "win_rate": 0.0
+     },
+     "economics_first_excessive_quote_friction": {
+      "n": 1,
+      "dates": 1,
+      "mean": -0.341848,
+      "win_rate": 0.0
+     },
+     "economics_first_quote_probe_budget": {
+      "n": 175,
+      "dates": 11,
+      "mean": -0.127365,
+      "win_rate": 0.3086
+     },
+     "mc_below_threshold": {
+      "n": 1,
+      "dates": 1,
+      "mean": -0.402957,
+      "win_rate": 0.0
+     },
+     "mismatch_below_min": {
+      "n": 5,
+      "dates": 4,
+      "mean": -0.11813,
+      "win_rate": 0.4
+     },
+     "options_design_roi_or_edge": {
+      "n": 1,
+      "dates": 1,
+      "mean": -0.144524,
+      "win_rate": 0.0
+     },
+     "prescreen_no": {
+      "n": 7,
+      "dates": 5,
+      "mean": -0.272921,
+      "win_rate": 0.0
+     },
+     "sector_momentum_weak": {
+      "n": 44,
+      "dates": 11,
+      "mean": -0.10756,
+      "win_rate": 0.2955
+     }
+    },
+    "sector": {
+     "Basic Materials": {
+      "n": 7,
+      "dates": 5,
+      "mean": -0.096737,
+      "win_rate": 0.2857
+     },
+     "Communication Services": {
+      "n": 15,
+      "dates": 8,
+      "mean": -0.081182,
+      "win_rate": 0.2667
+     },
+     "Consumer Cyclical": {
+      "n": 30,
+      "dates": 9,
+      "mean": -0.017204,
+      "win_rate": 0.4
+     },
+     "Consumer Defensive": {
+      "n": 19,
+      "dates": 8,
+      "mean": -0.107219,
+      "win_rate": 0.3684
+     },
+     "Energy": {
+      "n": 12,
+      "dates": 6,
+      "mean": -0.205914,
+      "win_rate": 0.25
+     },
+     "Financial Services": {
+      "n": 29,
+      "dates": 10,
+      "mean": -0.197027,
+      "win_rate": 0.2414
+     },
+     "Healthcare": {
+      "n": 19,
+      "dates": 9,
+      "mean": -0.15972,
+      "win_rate": 0.3684
+     },
+     "Industrials": {
+      "n": 31,
+      "dates": 11,
+      "mean": -0.184121,
+      "win_rate": 0.2581
+     },
+     "Real Estate": {
+      "n": 3,
+      "dates": 3,
+      "mean": 0.019228,
+      "win_rate": 0.3333
+     },
+     "Technology": {
+      "n": 71,
+      "dates": 11,
+      "mean": -0.166058,
+      "win_rate": 0.2394
+     },
+     "Utilities": {
+      "n": 5,
+      "dates": 3,
+      "mean": -0.297667,
+      "win_rate": 0.0
+     },
+     "unknown": {
+      "n": 1,
+      "dates": 1,
+      "mean": 1.096769,
+      "win_rate": 1.0
+     }
+    },
+    "regime": {
+     "vol_high|risk_low": {
+      "n": 69,
+      "dates": 3,
+      "mean": -0.231008,
+      "win_rate": 0.1449
+     },
+     "vol_high|risk_neutral": {
+      "n": 67,
+      "dates": 3,
+      "mean": -0.174805,
+      "win_rate": 0.194
+     },
+     "vol_neutral|risk_low": {
+      "n": 106,
+      "dates": 5,
+      "mean": -0.055169,
+      "win_rate": 0.434
+     }
+    }
+   },
+   "weak": [
+    {
+     "dimension": "sector",
+     "level": "Financial Services",
+     "n": 29,
+     "dates": 10,
+     "mean": -0.197027,
+     "win_rate": 0.2414
+    },
+    {
+     "dimension": "sector",
+     "level": "Industrials",
+     "n": 31,
+     "dates": 11,
+     "mean": -0.184121,
+     "win_rate": 0.2581
+    },
+    {
+     "dimension": "sector",
+     "level": "Technology",
+     "n": 71,
+     "dates": 11,
+     "mean": -0.166058,
+     "win_rate": 0.2394
+    },
+    {
+     "dimension": "expression",
+     "level": "single",
+     "n": 107,
+     "dates": 9,
+     "mean": -0.142619,
+     "win_rate": 0.2336
+    }
+   ]
+  },
+  "verdict": "NEED_MORE_DATA",
+  "experiment_id": "4a0f886d1979",
+  "valid_decisions": 787,
+  "valid_predictions": 2007,
+  "pending_decisions": 273,
+  "model_instances": 9,
+  "excluded": {
+   "OTHER_EXPERIMENT": 40
+  },
+  "journal_by_experiment": {
+   "298be00d41bc": 40,
+   "4a0f886d1979": 3581
+  },
+  "vs_reference": {
+   "candidates": 511,
+   "due_candidates": 514,
+   "coverage": 0.9942,
+   "days": 13,
+   "independent_periods": 4,
+   "ci_level": 0.95,
+   "decisions_differ": 298,
+   "excluded": {
+    "EXIT_NOT_ARCHIVED": 1,
+    "NO_LABEL": 2
+   },
+   "daily_mean": {
+    "learning": -0.065307,
+    "reference": -0.049114,
+    "trade_all": -0.280781,
+    "no_trade": 0.0
+   },
+   "learning_minus_reference": {
+    "mean": -0.016193,
+    "ci95": [
+     -0.049864,
+     0.031137
+    ],
+    "independent_periods": 4
+   },
+   "learning_minus_trade_all": {
+    "mean": 0.215474,
+    "ci95": [
+     0.194282,
+     0.233494
+    ],
+    "independent_periods": 4
+   },
+   "learning_minus_no_trade": {
+    "mean": -0.065307,
+    "ci95": [
+     -0.118424,
+     -0.032108
+    ],
+    "independent_periods": 4
+   },
+   "verdict": "NEED_MORE_DATA",
+   "mode": "forward",
+   "reference_models": [
+    "519261c95a8a6da7"
+   ]
+  }
+ },
+ "forward_sequential": {
+  "experiment_id": "4a0f886d1979",
+  "horizon": 5,
+  "evaluated_as_of": "2026-12-04",
+  "looks_evaluated": [],
+  "binding": null,
+  "status": "AWAITING_LOOK",
+  "plan_id": "FWD-5d-4a0f886d1979",
+  "plan_sha256": "c3b5ce3b8ffba824d13707bc1dce492ba1980cd540a7602f085b1d4d44ef0089",
+  "start_date": "2026-11-02",
+  "look_cutoffs": [
+   "2026-12-12",
+   "2027-01-21",
+   "2027-03-02"
+  ],
+  "looks": 3,
+  "alpha": 0.05,
+  "look_alpha": [
+   0.0006868948682239306,
+   0.01568777158182444,
+   0.033625333549951675
+  ],
+  "look": 0,
+  "valid_decisions": 787,
+  "next_look": {
+   "look": 1,
+   "cutoff": "2026-12-12",
+   "ready_after": "2026-12-27"
+  }
+ },
+ "release": {
+  "allowed": false,
+  "reasons": [
+   "walk_forward: NEED_MORE_DATA (verlangt VALIDATED)",
+   "walk_forward: Testtage 15 < 20",
+   "walk_forward: unabh\u00e4ngige Perioden 4 < 5",
+   "walk_forward: 95-%-KI [-0.20332, -0.039354] nicht \u00fcber 0",
+   "walk_forward: \u00d8 netto der Auswahl nicht > 0",
+   "forward: NEED_MORE_DATA (verlangt FORWARD_POSITIVE)",
+   "forward: Testtage 13 < 20",
+   "forward: unabh\u00e4ngige Perioden 4 < 5",
+   "forward: 95-%-KI [-0.224733, -0.071954] nicht \u00fcber 0",
+   "forward: \u00d8 netto der Auswahl nicht > 0",
+   "forward_sequential: AWAITING_LOOK (verlangt CONFIRMED an einem vorab festgelegten Pr\u00fcfzeitpunkt)"
+  ]
+ },
+ "mail_eligible": false,
+ "recommendations": [],
+ "watchlist": [
+  {
+   "date": "2026-12-04",
+   "signal_id": "abd2f4db506f4cfbb32939ae6e8dda4a",
+   "ticker": "MDLZ",
+   "option_sample": "research_census",
+   "horizon": 5,
+   "experiment_id": "4a0f886d1979",
+   "created_at": "2026-12-04T16:45:13+00:00",
+   "walk_forward_verdict": "NEED_MORE_DATA",
+   "forward_verdict": "NEED_MORE_DATA",
+   "model_id": "b202258d6efb19b8",
+   "train_cutoff": "2026-12-04",
+   "kind": "decision",
+   "role": "learning",
+   "action": "ABSTAIN",
+   "reason": "PRED_NOT_POSITIVE",
+   "expression": "single",
+   "contract": [
+    "MDLZ270617C00067500"
+   ],
+   "strategy": "LONG_CALL",
+   "direction": "bullish",
+   "entry_ask_net": 4.9,
+   "entry_mid_net": 4.5,
+   "pred_net": -0.003288
+  },
+  {
+   "date": "2026-12-04",
+   "signal_id": "a9d884f4c9e34a60bdf23202d1beba75",
+   "ticker": "COST",
+   "option_sample": "research_census",
+   "horizon": 5,
+   "experiment_id": "4a0f886d1979",
+   "created_at": "2026-12-04T16:45:13+00:00",
+   "walk_forward_verdict": "NEED_MORE_DATA",
+   "forward_verdict": "NEED_MORE_DATA",
+   "model_id": "b202258d6efb19b8",
+   "train_cutoff": "2026-12-04",
+   "kind": "decision",
+   "role": "learning",
+   "action": "ABSTAIN",
+   "reason": "PRED_NOT_POSITIVE",
+   "expression": "single",
+   "contract": [
+    "COST270416C01110000"
+   ],
+   "strategy": "LONG_CALL",
+   "direction": "bullish",
+   "entry_ask_net": 73.55,
+   "entry_mid_net": 71.8,
+   "pred_net": -0.003426
+  },
+  {
+   "date": "2026-12-04",
+   "signal_id": "bfd8641ea2f246fdbdd006bb4e4277fd",
+   "ticker": "AAPL",
+   "option_sample": "research_census",
+   "horizon": 5,
+   "experiment_id": "4a0f886d1979",
+   "created_at": "2026-12-04T16:45:13+00:00",
+   "walk_forward_verdict": "NEED_MORE_DATA",
+   "forward_verdict": "NEED_MORE_DATA",
+   "model_id": "b202258d6efb19b8",
+   "train_cutoff": "2026-12-04",
+   "kind": "decision",
+   "role": "learning",
+   "action": "ABSTAIN",
+   "reason": "PRED_NOT_POSITIVE",
+   "expression": "single",
+   "contract": [
+    "AAPL270416C00350000"
+   ],
+   "strategy": "LONG_CALL",
+   "direction": "bullish",
+   "entry_ask_net": 23.2,
+   "entry_mid_net": 22.95,
+   "pred_net": -0.004352
+  },
+  {
+   "date": "2026-12-04",
+   "signal_id": "968b7364d3ac4c9e96c7160ae5450d53",
+   "ticker": "KO",
+   "option_sample": "research_census",
+   "horizon": 5,
+   "experiment_id": "4a0f886d1979",
+   "created_at": "2026-12-04T16:45:13+00:00",
+   "walk_forward_verdict": "NEED_MORE_DATA",
+   "forward_verdict": "NEED_MORE_DATA",
+   "model_id": "b202258d6efb19b8",
+   "train_cutoff": "2026-12-04",
+   "kind": "decision",
+   "role": "learning",
+   "action": "ABSTAIN",
+   "reason": "PRED_NOT_POSITIVE",
+   "expression": "single",
+   "contract": [
+    "KO270521C00095000"
+   ],
+   "strategy": "LONG_CALL",
+   "direction": "bullish",
+   "entry_ask_net": 6.55,
+   "entry_mid_net": 6.4,
+   "pred_net": -0.004728
+  },
+  {
+   "date": "2026-12-04",
+   "signal_id": "625c6b19baa24d47b0cac537f24d6689",
+   "ticker": "META",
+   "option_sample": "research_census",
+   "horizon": 5,
+   "experiment_id": "4a0f886d1979",
+   "created_at": "2026-12-04T16:45:13+00:00",
+   "walk_forward_verdict": "NEED_MORE_DATA",
+   "forward_verdict": "NEED_MORE_DATA",
+   "model_id": "b202258d6efb19b8",
+   "train_cutoff": "2026-12-04",
+   "kind": "decision",
+   "role": "learning",
+   "action": "ABSTAIN",
+   "reason": "PRED_NOT_POSITIVE",
+   "expression": "single",
+   "contract": [
+    "META270416C00640000"
+   ],
+   "strategy": "LONG_CALL",
+   "direction": "bullish",
+   "entry_ask_net": 69.1,
+   "entry_mid_net": 68.375,
+   "pred_net": -0.020028
+  }
+ ],
+ "journaled": 157,
+ "decisions": 38,
+ "variant_runs": {
+  "OLV-17f09b47ea": 38,
+  "OLV-946176e202": 38,
+  "OLV-2d61b8616c": 38
+ },
+ "production_influence": "NONE",
+ "orders_created": 0
+}
