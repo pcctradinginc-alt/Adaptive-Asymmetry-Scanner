@@ -1,6 +1,6 @@
 {
  "protocol": "champion-v3-2026-11-11",
- "as_of": "2026-11-28",
+ "as_of": "2026-12-04",
  "start_date": "2026-11-12",
  "primary_metric": "outcome_net (RELIABLE, Entry Ask / Exit Bid, abzüglich Kommission) je geschlossenem Champion-Trade",
  "decision_config_sha256": "b39afb81728d61bfa8e0dcfd4b3edb3a0571f7cfcee080b629feec6d64880607",
@@ -16,12 +16,12 @@
  "looks": [],
  "production_influence": "NONE",
  "feasibility": {
-  "trading_days_elapsed": 11,
-  "trading_days_remaining": 241,
+  "trading_days_elapsed": 16,
+  "trading_days_remaining": 236,
   "reliable_trades_per_trading_day": 0.0,
   "sd_basis": {
-   "n_prior_reliable_outcomes": 5,
-   "sd": 0.376
+   "n_prior_reliable_outcomes": 7,
+   "sd": 0.3077
   },
   "power": 0.8,
   "looks": [
@@ -30,25 +30,34 @@
     "missing_trades": 30,
     "projected_trading_days": null,
     "reachable_before_end": false,
-    "mde_mean_return_per_trade": 0.2469
+    "mde_mean_return_per_trade": 0.202
    },
    {
     "n_trades": 60,
     "missing_trades": 60,
     "projected_trading_days": null,
     "reachable_before_end": false,
-    "mde_mean_return_per_trade": 0.1746
+    "mde_mean_return_per_trade": 0.1429
    },
    {
     "n_trades": 90,
     "missing_trades": 90,
     "projected_trading_days": null,
     "reachable_before_end": false,
-    "mde_mean_return_per_trade": 0.1425
+    "mde_mean_return_per_trade": 0.1166
    }
   ],
   "verdict": "TOO_EARLY_TO_ESTIMATE",
-  "note": "Nur Messung; Test, Alpha und Prüfzeitpunkte bleiben wie registriert."
+  "note": "Nur Messung; Test, Alpha und Prüfzeitpunkte bleiben wie registriert.",
+  "cohort": {
+   "opened": 0,
+   "open": 0,
+   "due_open": 0,
+   "closed": 0,
+   "verified": 0,
+   "verified_entry_days": 0,
+   "verified_holding_blocks": 0
+  }
  },
  "status": "NEED_MORE_DATA"
 }

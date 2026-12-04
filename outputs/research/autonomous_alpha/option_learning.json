@@ -49,22 +49,28 @@
     "ted_awards_z"
   ],
   "failing_feature_combinations": {},
-  "generated_at": "2026-11-28T17:10:37+00:00",
+  "generated_at": "2026-12-04T07:09:42+00:00",
   "missing_data": {
-    "ABSTAIN:CAPITAL_ABOVE_MAX": 26,
-    "ABSTAIN:IV_UNKNOWN": 4,
-    "ABSTAIN:LONG_BID_BELOW_MIN": 2,
-    "ABSTAIN:LONG_OPEN_INTEREST_BELOW_MIN": 68,
-    "ABSTAIN:LONG_SPREAD_TOO_WIDE": 16,
+    "ABSTAIN:CAPITAL_ABOVE_MAX": 28,
+    "ABSTAIN:IV_UNKNOWN": 8,
+    "ABSTAIN:LONG_BID_BELOW_MIN": 4,
+    "ABSTAIN:LONG_OPEN_INTEREST_BELOW_MIN": 78,
+    "ABSTAIN:LONG_QUOTE_NOT_USABLE_RTH": 2,
+    "ABSTAIN:LONG_SPREAD_TOO_WIDE": 28,
     "ABSTAIN:NO_EXPIRY_IN_DTE_WINDOW": 10,
-    "ABSTAIN:SHORT_BID_BELOW_MIN": 4,
-    "ABSTAIN:SHORT_OPEN_INTEREST_BELOW_MIN": 30,
-    "ABSTAIN:SHORT_QUOTE_NOT_USABLE_RTH": 4,
-    "ABSTAIN:SHORT_SPREAD_TOO_WIDE": 25,
+    "ABSTAIN:SHORT_BID_BELOW_MIN": 10,
+    "ABSTAIN:SHORT_OPEN_INTEREST_BELOW_MIN": 34,
+    "ABSTAIN:SHORT_QUOTE_NOT_USABLE_RTH": 10,
+    "ABSTAIN:SHORT_SPREAD_TOO_WIDE": 35,
     "NO_EXECUTED_TRADES_WITH_EX_ANTE_SIGNAL_ID": 1,
     "PRE_LINK_PREDICTIONS_WITHOUT_OPTION_DECISION": 48
   },
-  "problematic_regimes": {},
+  "problematic_regimes": {
+    "vix_ge_20|spy_uptrend": {
+      "mean": -0.361914,
+      "n": 23
+    }
+  },
   "promising_feature_combinations": {},
   "repeatedly_failing_feature_combinations": {},
   "schema": "alpha-option-learning-v1",

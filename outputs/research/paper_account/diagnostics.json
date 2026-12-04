@@ -1,0 +1,2453 @@
+{
+  "as_of": "2026-12-04",
+  "closed_trades": {
+    "mean_net_return": null,
+    "mean_net_return_adverse": null,
+    "n": 0,
+    "wins": 0
+  },
+  "effective_sample": {
+    "effective_issuers_by_risk": 8.59,
+    "independent_holding_windows": 1,
+    "max_issuer_risk_share": 0.2308,
+    "max_week_risk_share": 0.707,
+    "n_decision_weeks": 3,
+    "n_issuers": 13,
+    "n_positions": 17,
+    "note": "Unabhängige Marktperioden = nicht überlappende Haltefenster; Positionen im selben Fenster teilen den Marktverlauf und zählen statistisch nicht als getrennte Beobachtungen.",
+    "risk_by_week": {
+      "2026-W47": 4277.8,
+      "2026-W48": 10559.4,
+      "2026-W49": 98.6
+    }
+  },
+  "entry_quote_coverage": {
+    "opened": 17,
+    "share": 0.7391,
+    "skipped_unverified_quote": 6
+  },
+  "exit_calendar": {
+    "early_close_in_exit_window": [
+      "2026-12-23",
+      "2026-12-24"
+    ],
+    "n_in_depot": 17,
+    "n_trade_decisions": 132,
+    "next_target_day": "2026-12-02",
+    "overdue_unsettled": [],
+    "rows": [
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-3fe229e14776b58d9db4",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "AAPL",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-607ed2dffd718dd22b1b",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "AAPL",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-73cc535b30fd913d48a3",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "AMD",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-9422eb1fd3e4630e87f7",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "AMD",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-58da74a4d5e7aeb7fb91",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "AVGO",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-6e259246967f9a93f25a",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "AVGO",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-29c4c7dc628e25efba52",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "DELL",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-f85d68f97616e871ccb5",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "DELL",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-e69e1193abd10c79517c",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "GRMN",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-e22a27170f7a6a3b76f4",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "HAS",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-3fe55d29aa894c7d61c3",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "INTC",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-65b924df3aefb5eda12b",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "INTC",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-a748e8fd04e9ae4d7b7a",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "INTC",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-f377aac805496c2b102e",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "INTC",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-f7653e2be1152fdaa73a",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "DUE_PENDING",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "INTU",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-fc62d1a4f44f56ddff0b",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "DUE_PENDING",
+        "structure": "LONG_CALL",
+        "ticker": "INTU",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-73264fe921fff4e8daac",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "META",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-f4284ef9b8372a454303",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "META",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-1f2086cfb052aebb8593",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MRNA",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-4dac2562d026884adb3f",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MRNA",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-a6a78ea5d5bcb494dcbd",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "MRNA",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-b55f68739e99eeba1e46",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "MRNA",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-59200372ade9aeac29e9",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "MRVL",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-d9a9cdd5623e8593a977",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MRVL",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-90763e8990bb976d622f",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MU",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-1658bca419282882932b",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "NVDA",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-ea4d93a8f7029a3012d0",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "NVDA",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-12f2797a6666addbb49b",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "LONG_CALL",
+        "ticker": "RDDT",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-03",
+        "decision_id": "ALD-c3927e65b451ce2685e5",
+        "exit_deadline_day": "2026-12-09",
+        "exit_target_day": "2026-12-02",
+        "in_depot": false,
+        "state": "EXIT_OBSERVED",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "RDDT",
+        "trading_days_to_target": -2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-09",
+        "decision_id": "ALD-31164f197be641ef1460",
+        "exit_deadline_day": "2026-12-15",
+        "exit_target_day": "2026-12-08",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "AAPL",
+        "trading_days_to_target": 2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-09",
+        "decision_id": "ALD-671e10701129f3b9d5f0",
+        "exit_deadline_day": "2026-12-15",
+        "exit_target_day": "2026-12-08",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "AVGO",
+        "trading_days_to_target": 2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-09",
+        "decision_id": "ALD-ec5feed4181bbef0b793",
+        "exit_deadline_day": "2026-12-15",
+        "exit_target_day": "2026-12-08",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "AVGO",
+        "trading_days_to_target": 2
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-10",
+        "decision_id": "ALD-5b2b714de83d5fab2a2b",
+        "exit_deadline_day": "2026-12-16",
+        "exit_target_day": "2026-12-09",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "NVDA",
+        "trading_days_to_target": 3
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-10",
+        "decision_id": "ALD-6b82852f190247fe3976",
+        "exit_deadline_day": "2026-12-16",
+        "exit_target_day": "2026-12-09",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "NVDA",
+        "trading_days_to_target": 3
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-10",
+        "decision_id": "ALD-0a6b2bc5c8868601368e",
+        "exit_deadline_day": "2026-12-16",
+        "exit_target_day": "2026-12-09",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "SNDK",
+        "trading_days_to_target": 3
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-10",
+        "decision_id": "ALD-0f0e0f75b76f39022317",
+        "exit_deadline_day": "2026-12-16",
+        "exit_target_day": "2026-12-09",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "SNDK",
+        "trading_days_to_target": 3
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-10",
+        "decision_id": "ALD-1006e3f54350ccfb7429",
+        "exit_deadline_day": "2026-12-16",
+        "exit_target_day": "2026-12-09",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "SNDK",
+        "trading_days_to_target": 3
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-10",
+        "decision_id": "ALD-d21fa9eff538a7425b53",
+        "exit_deadline_day": "2026-12-16",
+        "exit_target_day": "2026-12-09",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "SNDK",
+        "trading_days_to_target": 3
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-10",
+        "decision_id": "ALD-dbfaac0b6883d510a7f3",
+        "exit_deadline_day": "2026-12-16",
+        "exit_target_day": "2026-12-09",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "SNDK",
+        "trading_days_to_target": 3
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-10",
+        "decision_id": "ALD-2da12bf7227a3405e5c4",
+        "exit_deadline_day": "2026-12-16",
+        "exit_target_day": "2026-12-09",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "SNPS",
+        "trading_days_to_target": 3
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-10",
+        "decision_id": "ALD-744ae2ceaf5fc1f2424a",
+        "exit_deadline_day": "2026-12-16",
+        "exit_target_day": "2026-12-09",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "SNPS",
+        "trading_days_to_target": 3
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-10",
+        "decision_id": "ALD-0f774f281722e4bf4679",
+        "exit_deadline_day": "2026-12-16",
+        "exit_target_day": "2026-12-09",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "WDC",
+        "trading_days_to_target": 3
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-10",
+        "decision_id": "ALD-79e13121d0c5d2e102d7",
+        "exit_deadline_day": "2026-12-16",
+        "exit_target_day": "2026-12-09",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "WDC",
+        "trading_days_to_target": 3
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-16",
+        "decision_id": "ALD-46342d652849deab4d34",
+        "exit_deadline_day": "2026-12-22",
+        "exit_target_day": "2026-12-15",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "FANG",
+        "trading_days_to_target": 7
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-16",
+        "decision_id": "ALD-703ff9af5c705409b426",
+        "exit_deadline_day": "2026-12-22",
+        "exit_target_day": "2026-12-15",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "FANG",
+        "trading_days_to_target": 7
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-16",
+        "decision_id": "ALD-51a894e79b8a28c97feb",
+        "exit_deadline_day": "2026-12-22",
+        "exit_target_day": "2026-12-15",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "GIS",
+        "trading_days_to_target": 7
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-16",
+        "decision_id": "ALD-d8f04017d3d1a2fc01c1",
+        "exit_deadline_day": "2026-12-22",
+        "exit_target_day": "2026-12-15",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "GIS",
+        "trading_days_to_target": 7
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-16",
+        "decision_id": "ALD-c2b103d899c8aef7509f",
+        "exit_deadline_day": "2026-12-22",
+        "exit_target_day": "2026-12-15",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "INCY",
+        "trading_days_to_target": 7
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-17",
+        "decision_id": "ALD-027e0651c036231ffa36",
+        "exit_deadline_day": "2026-12-23",
+        "exit_target_day": "2026-12-16",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "SMCI",
+        "trading_days_to_target": 8
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-17",
+        "decision_id": "ALD-b98453dca2aff4152450",
+        "exit_deadline_day": "2026-12-23",
+        "exit_target_day": "2026-12-16",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "SMCI",
+        "trading_days_to_target": 8
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-17",
+        "decision_id": "ALD-b351720de9424ab063a7",
+        "exit_deadline_day": "2026-12-23",
+        "exit_target_day": "2026-12-16",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "SNDK",
+        "trading_days_to_target": 8
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-17",
+        "decision_id": "ALD-d4c5473d4bd8da81150c",
+        "exit_deadline_day": "2026-12-23",
+        "exit_target_day": "2026-12-16",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "SNDK",
+        "trading_days_to_target": 8
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-17",
+        "decision_id": "ALD-09b4d746e5db851b875f",
+        "exit_deadline_day": "2026-12-23",
+        "exit_target_day": "2026-12-16",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "TSLA",
+        "trading_days_to_target": 8
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-17",
+        "decision_id": "ALD-22371462f0c32233dd27",
+        "exit_deadline_day": "2026-12-23",
+        "exit_target_day": "2026-12-16",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "TSLA",
+        "trading_days_to_target": 8
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-346bd573cb625dc9e72e",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "AMAT",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-e43c18fbcdc453acb2ba",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "AMAT",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-8d845b035f44fd78079f",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "AMD",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-db070495a812b102239b",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "APO",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-ed2239f00c855ac92fe4",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "APO",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-8f04ac3a7cdac3621d19",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "BA",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-becba0353dab6020721d",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "BA",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-11c5878fee60c804f2c8",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "BE",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-7c392a736799dcdca222",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "BE",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-9f865fca3dada3ec995c",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "BE",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-f3e647f7344947e2165c",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "BE",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-61f48f791eb93b717ee1",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "COHR",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-9f0f975371030609e0dd",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "COHR",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-1af6cdc58dd3f6fcae56",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "DELL",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-70a1bcacb2bc3f5fe1a6",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "DELL",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-2b251fd5349fe95926b1",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "GOOG",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-d59d1fc4792bf6077adf",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "GOOG",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-6691eee8b7a62d896c1f",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "GOOGL",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-a082fe0999cbe7385abb",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "GOOGL",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-e1237c8fac6c94f1eb93",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "KEY",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-1e380a112c34cc31df65",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "KO",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-1fc7355c4d81c76abb12",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "KO",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-24ccb8245d1a33f6ec99",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MRNA",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-415b7b9654ce56f5cb21",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MRNA",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-a19a7893b731d4e49c72",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "MRNA",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-ebce86f224b5556299ec",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "MRNA",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-24",
+        "decision_id": "ALD-a28e054f06ddb464b337",
+        "exit_deadline_day": "2026-12-31",
+        "exit_target_day": "2026-12-23",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MU",
+        "trading_days_to_target": 13
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-25",
+        "decision_id": "ALD-f6442dfac803b9248988",
+        "exit_deadline_day": "2027-01-04",
+        "exit_target_day": "2026-12-24",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "OKE",
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-25",
+        "decision_id": "ALD-361cf539ea3e7e3f479c",
+        "exit_deadline_day": "2027-01-04",
+        "exit_target_day": "2026-12-24",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "ON",
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-25",
+        "decision_id": "ALD-d410790bfe30463b5b07",
+        "exit_deadline_day": "2027-01-04",
+        "exit_target_day": "2026-12-24",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "ON",
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-25",
+        "decision_id": "ALD-120c7f55a8e6d7ae93e5",
+        "exit_deadline_day": "2027-01-04",
+        "exit_target_day": "2026-12-24",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "ORCL",
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-25",
+        "decision_id": "ALD-bcce3dc5379f7af30976",
+        "exit_deadline_day": "2027-01-04",
+        "exit_target_day": "2026-12-24",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "ORCL",
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-25",
+        "decision_id": "ALD-65d6eaf60cf7a8a7efba",
+        "exit_deadline_day": "2027-01-04",
+        "exit_target_day": "2026-12-24",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "RDDT",
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-25",
+        "decision_id": "ALD-b7632d89e59bf6e81d17",
+        "exit_deadline_day": "2027-01-04",
+        "exit_target_day": "2026-12-24",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "RDDT",
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-25",
+        "decision_id": "ALD-8c56f692a43fbe374e54",
+        "exit_deadline_day": "2027-01-04",
+        "exit_target_day": "2026-12-24",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "SMCI",
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-25",
+        "decision_id": "ALD-f8930a543f14a3313ac3",
+        "exit_deadline_day": "2027-01-04",
+        "exit_target_day": "2026-12-24",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "SMCI",
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-25",
+        "decision_id": "ALD-ffb1d987f8d1247f0870",
+        "exit_deadline_day": "2027-01-04",
+        "exit_target_day": "2026-12-24",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "TMO",
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-25",
+        "decision_id": "ALD-75e68ad16f8f3adf98c6",
+        "exit_deadline_day": "2027-01-04",
+        "exit_target_day": "2026-12-24",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "WDC",
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-25",
+        "decision_id": "ALD-df92a8c443defebaa4bb",
+        "exit_deadline_day": "2027-01-04",
+        "exit_target_day": "2026-12-24",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "WDC",
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [
+            "2026-12-24"
+          ],
+          "holidays": [
+            "2026-12-25",
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-25",
+        "decision_id": "ALD-110ef22c659a58e7854c",
+        "exit_deadline_day": "2027-01-04",
+        "exit_target_day": "2026-12-24",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "WELL",
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-1f5936ec3cc166a14c34",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "COIN",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-74ccb93b8f0c66717303",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "COIN",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-99dcb065cb147e713e63",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "CVX",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-b0b2575d46aa9be23a5d",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "CVX",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-616fa010467fafd24959",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "DELL",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-9c27eee0b7c936098378",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "DELL",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-7ca9a4bdadd967b3f993",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "EOG",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-9aa653a13e7dd0aa30e0",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "EOG",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-7c4d18fb5a0fdec85d80",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "GD",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-bbfee04dd6328fe14ee2",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "GOOG",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-d5ea67fd9f2c969f59d1",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "GOOG",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-0a128f359c69de5fb50c",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "GOOGL",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-b5e97975470ba4ec4a7a",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "GOOGL",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-596711599daaba6a4764",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "KO",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-ebc4f4e2ed429e7a4ca7",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "KO",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-05185091d2a362f3d9ba",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "META",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-bc1216f9bcbc16e9c4e0",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "META",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-43a70658beca6d14ad7e",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "MRNA",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-82798632affad05c5012",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MRNA",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-9aed15d2c50e3421a40a",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "MRNA",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-a760e9f54e4f5270d19a",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MRNA",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-18d86640ac6f6906f9ca",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MSFT",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-e5ba38a8e0c86dda1843",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "MSFT",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-484c1c1a80ad25e1c07d",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MU",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-e8a242902a52e69d7000",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MU",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-1d2a8fa2643bcf1c0cf7",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "ORCL",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-30a0d6127d952ac3a3b7",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "ORCL",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-9eea0e109bbb863aaa44",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "PLTR",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-d414a5338d9ac4b9a8dc",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "PLTR",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-a5a6f27aed89ec9694b0",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "SJM",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-142e0143cf339e62f6b4",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "SMCI",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-b608ac35261d034066ec",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "SMCI",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-28cd1ea0f5b1bdf96e93",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "TSLA",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-c8f8f07d9dd07fcc0672",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "TSLA",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-420c7183d492c1088a3e",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "WDC",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-c3cfc0cffc88ae8a034d",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "WDC",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-4b150fc0f2f424fecbad",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "XOM",
+        "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [
+            "2027-01-01"
+          ],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-11-30",
+        "decision_id": "ALD-9933ea69b6bc365573da",
+        "exit_deadline_day": "2027-01-06",
+        "exit_target_day": "2026-12-29",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "XOM",
+        "trading_days_to_target": 16
+      }
+    ],
+    "states": {
+      "DUE_PENDING": 2,
+      "EXIT_OBSERVED": 27,
+      "NOT_DUE": 103
+    },
+    "targets": [
+      {
+        "day": "2026-12-02",
+        "n": 2,
+        "n_in_depot": 0
+      },
+      {
+        "day": "2026-12-08",
+        "n": 3,
+        "n_in_depot": 0
+      },
+      {
+        "day": "2026-12-09",
+        "n": 11,
+        "n_in_depot": 0
+      },
+      {
+        "day": "2026-12-15",
+        "n": 5,
+        "n_in_depot": 3
+      },
+      {
+        "day": "2026-12-16",
+        "n": 6,
+        "n_in_depot": 2
+      },
+      {
+        "day": "2026-12-23",
+        "n": 27,
+        "n_in_depot": 9
+      },
+      {
+        "day": "2026-12-24",
+        "n": 13,
+        "n_in_depot": 2
+      },
+      {
+        "day": "2026-12-29",
+        "n": 38,
+        "n_in_depot": 1
+      }
+    ]
+  },
+  "generated_at": "2026-12-04T07:09:44+00:00",
+  "orders_created": 0,
+  "production_influence": "NONE",
+  "schema": "paper-diagnostics-v1"
+}

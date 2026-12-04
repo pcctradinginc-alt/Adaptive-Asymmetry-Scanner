@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T17:04:29+00:00",
+ "generated": "2026-12-04T06:52:18+00:00",
  "version": "commodity-intel-1",
  "feature_version": "cmd-features-1",
  "research_status": "RESEARCH_ONLY",
@@ -15,17 +15,17 @@
      "2020-04-20"
     ]
    },
-   "n_periods": 3104,
+   "n_periods": 3109,
    "first_period": "2015-01-01",
-   "last_period": "2026-11-24"
+   "last_period": "2026-12-01"
   },
   "price:brent": {
    "issues": [],
    "severe": false,
    "detail": {},
-   "n_periods": 3104,
+   "n_periods": 3109,
    "first_period": "2015-01-01",
-   "last_period": "2026-11-24"
+   "last_period": "2026-12-01"
   },
   "price:henry_hub": {
    "issues": [
@@ -42,41 +42,41 @@
     ],
     "invalid_nonpositive_vintages": 10
    },
-   "n_periods": 3104,
+   "n_periods": 3108,
    "first_period": "2015-01-01",
-   "last_period": "2026-11-24"
+   "last_period": "2026-12-01"
   },
   "price:copper": {
    "issues": [],
    "severe": false,
    "detail": {},
-   "n_periods": 141,
+   "n_periods": 142,
    "first_period": "2015-01-01",
-   "last_period": "2026-09-01"
+   "last_period": "2026-10-01"
   },
   "price:wheat": {
    "issues": [],
    "severe": false,
    "detail": {},
-   "n_periods": 141,
+   "n_periods": 142,
    "first_period": "2015-01-01",
-   "last_period": "2026-09-01"
+   "last_period": "2026-10-01"
   },
   "price:corn": {
    "issues": [],
    "severe": false,
    "detail": {},
-   "n_periods": 141,
+   "n_periods": 142,
    "first_period": "2015-01-01",
-   "last_period": "2026-09-01"
+   "last_period": "2026-10-01"
   },
   "price:soybeans": {
    "issues": [],
    "severe": false,
    "detail": {},
-   "n_periods": 141,
+   "n_periods": 142,
    "first_period": "2015-01-01",
-   "last_period": "2026-09-01"
+   "last_period": "2026-10-01"
   },
   "fund:crude_stocks": {
    "issues": [],
@@ -190,9 +190,9 @@
     ],
     "n_gaps": 1
    },
-   "n_periods": 613,
+   "n_periods": 614,
    "first_period": "2015-01-06",
-   "last_period": "2026-11-17"
+   "last_period": "2026-11-24"
   },
   "cot:natural_gas": {
    "issues": [
@@ -208,9 +208,9 @@
     ],
     "n_gaps": 1
    },
-   "n_periods": 613,
+   "n_periods": 614,
    "first_period": "2015-01-06",
-   "last_period": "2026-11-17"
+   "last_period": "2026-11-24"
   },
   "cot:gold": {
    "issues": [
@@ -226,9 +226,9 @@
     ],
     "n_gaps": 1
    },
-   "n_periods": 613,
+   "n_periods": 614,
    "first_period": "2015-01-06",
-   "last_period": "2026-11-17"
+   "last_period": "2026-11-24"
   },
   "cot:silver": {
    "issues": [
@@ -244,9 +244,9 @@
     ],
     "n_gaps": 1
    },
-   "n_periods": 613,
+   "n_periods": 614,
    "first_period": "2015-01-06",
-   "last_period": "2026-11-17"
+   "last_period": "2026-11-24"
   },
   "cot:copper": {
    "issues": [
@@ -262,9 +262,9 @@
     ],
     "n_gaps": 1
    },
-   "n_periods": 613,
+   "n_periods": 614,
    "first_period": "2015-01-06",
-   "last_period": "2026-11-17"
+   "last_period": "2026-11-24"
   },
   "cot:corn": {
    "issues": [
@@ -280,9 +280,9 @@
     ],
     "n_gaps": 1
    },
-   "n_periods": 613,
+   "n_periods": 614,
    "first_period": "2015-01-06",
-   "last_period": "2026-11-17"
+   "last_period": "2026-11-24"
   },
   "cot:wheat": {
    "issues": [
@@ -298,9 +298,9 @@
     ],
     "n_gaps": 1
    },
-   "n_periods": 613,
+   "n_periods": 614,
    "first_period": "2015-01-06",
-   "last_period": "2026-11-17"
+   "last_period": "2026-11-24"
   },
   "cot:soybeans": {
    "issues": [
@@ -316,9 +316,9 @@
     ],
     "n_gaps": 1
    },
-   "n_periods": 613,
+   "n_periods": 614,
    "first_period": "2015-01-06",
-   "last_period": "2026-11-17"
+   "last_period": "2026-11-24"
   }
  },
  "crosscheck": {
@@ -382,14 +382,14 @@
   }
  },
  "latest": {
-  "date": "2026-11-27",
-  "cmd_wti_ret_20d": -0.2044,
-  "cmd_henry_hub_ret_20d": 0.1957,
+  "date": "2026-12-04",
+  "cmd_wti_ret_20d": -0.1333,
+  "cmd_henry_hub_ret_20d": 0.2362,
   "cmd_crude_stocks_vs_5y": -0.0344,
   "cmd_natgas_storage_vs_5y": 0.0204,
-  "cmd_cot_crude_oil_mm_pctile_1y": 0.1346,
-  "cmd_cot_natural_gas_mm_pctile_1y": 0.0577,
-  "cmd_cot_gold_mm_pctile_1y": 0.2308
+  "cmd_cot_crude_oil_mm_pctile_1y": 0.0962,
+  "cmd_cot_natural_gas_mm_pctile_1y": 0.0192,
+  "cmd_cot_gold_mm_pctile_1y": 0.5192
  },
  "mapping": {
   "version": "exposure-v1",
@@ -413,19 +413,19 @@
   "fred_regime_macro": {
    "status": "PASS",
    "staleness": "FRESH",
-   "latest_observation": "2026-11-25T00:00:00+00:00",
-   "last_success": "2026-11-28T15:35:31+00:00",
+   "latest_observation": "2026-12-01T00:00:00+00:00",
+   "last_success": "2026-12-03T07:29:16+00:00",
    "consecutive_failures": 0,
-   "message": "26988 ALFRED-Vintage-Beobachtungen (CPI/NFCI/WALCL/Dollar/WTI)",
+   "message": "27196 ALFRED-Vintage-Beobachtungen (CPI/NFCI/WALCL/Dollar/WTI)",
    "health": "HEALTHY"
   },
   "fred_commodities": {
    "status": "PASS",
    "staleness": "FRESH",
-   "latest_observation": "2026-11-24T00:00:00+00:00",
-   "last_success": "2026-11-28T15:35:31+00:00",
+   "latest_observation": "2026-12-01T00:00:00+00:00",
+   "last_success": "2026-12-03T07:29:16+00:00",
    "consecutive_failures": 0,
-   "message": "7462 ALFRED-Vintage-Beobachtungen (Brent/HenryHub/Kupfer/Weizen/Mais/Soja)",
+   "message": "7476 ALFRED-Vintage-Beobachtungen (Brent/HenryHub/Kupfer/Weizen/Mais/Soja)",
    "health": "HEALTHY"
   },
   "eia_petroleum_weekly": {
@@ -449,12 +449,12 @@
   "cftc_cot": {
    "status": "PASS",
    "staleness": "FRESH",
-   "latest_observation": "2026-11-17T00:00:00+00:00",
-   "last_success": "2026-11-21T14:42:30+00:00",
+   "latest_observation": "2026-11-24T00:00:00+00:00",
+   "last_success": "2026-12-02T02:39:39+00:00",
    "consecutive_failures": 0,
-   "message": "übersprungen: Report 2026-11-17 bereits archiviert",
+   "message": "übersprungen: Report 2026-11-24 bereits archiviert",
    "health": "HEALTHY"
   }
  },
- "n_dates": 2846
+ "n_dates": 2851
 }

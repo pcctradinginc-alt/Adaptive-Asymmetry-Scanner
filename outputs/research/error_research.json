@@ -1,20 +1,20 @@
 {
- "generated": "2026-11-28T17:06:36+00:00",
- "as_of": "2026-11-28",
+ "generated": "2026-12-04T06:59:54+00:00",
+ "as_of": "2026-12-04",
  "protocol": "error-research-v3",
  "protocol_sha256": "b2a493966867763406a01525bc8c91d36544b34bf9d9dc6e792173e2e3f56823",
  "seen_until": "2026-11-06",
  "window_method": "alternierende Haltefenster mit Purging (v2)",
- "code_sha": "3eb4423e9556",
+ "code_sha": "be9463b30c19",
  "forecast_provenance": {
-  "TOO_FEW_MODELS": 504,
-  "VERIFIED": 10523
+  "TOO_FEW_MODELS": 530,
+  "VERIFIED": 10908
  },
  "horizons": {
   "5": {
-   "verified_errors": 10164,
-   "dates": 36,
-   "mean_abs_error": 0.3404,
+   "verified_errors": 10408,
+   "dates": 37,
+   "mean_abs_error": 0.3419,
    "ensemble_ic": {
     "n_periods": 4,
     "mean": -0.09258,
@@ -86,9 +86,9 @@
    "unexplained_segments": []
   },
   "20": {
-   "verified_errors": 7342,
-   "dates": 21,
-   "mean_abs_error": 0.3816,
+   "verified_errors": 8427,
+   "dates": 25,
+   "mean_abs_error": 0.382,
    "ensemble_ic": {
     "n_periods": 1,
     "mean": -0.33939,
@@ -309,7 +309,7 @@
   "problems": []
  },
  "summary": {
-  "verified_forecast_rows": 10523,
+  "verified_forecast_rows": 10908,
   "patterns_recurring": 0,
   "patterns_explained_by_known_factor": 0,
   "registered_total": 1,

@@ -1,274 +1,328 @@
 {
- "generated": "2026-11-28T17:10:57+00:00",
+ "generated": "2026-12-04T07:10:06+00:00",
  "gaps": [
   {
    "gap_id": "data:sparse_feature:news_novelty:20d",
    "kind": "data",
    "horizon": 20,
-   "finding": "Merkmal news_novelty nur in 0% der 954 geprüften Labels befüllt – vom Modell verworfen",
+   "finding": "Merkmal news_novelty nur in 0% der 1479 geprüften Labels befüllt – vom Modell verworfen",
    "metric": "feature_coverage",
    "value": 0.0,
    "threshold": 0.5,
    "severity": 1.0,
    "feature": "news_novelty",
    "variant_coverage": {
-    "news_novelty__novelty_max": 0.8931,
-    "news_novelty__novelty_mean": 0.8931
+    "news_novelty__novelty_max": 0.9304,
+    "news_novelty__novelty_mean": 0.9304
    }
   },
   {
    "gap_id": "data:sparse_feature:news_novelty:5d",
    "kind": "data",
    "horizon": 5,
-   "finding": "Merkmal news_novelty nur in 0% der 1990 geprüften Labels befüllt – vom Modell verworfen",
+   "finding": "Merkmal news_novelty nur in 0% der 2196 geprüften Labels befüllt – vom Modell verworfen",
    "metric": "feature_coverage",
    "value": 0.0,
    "threshold": 0.5,
    "severity": 1.0,
    "feature": "news_novelty",
    "variant_coverage": {
-    "news_novelty__novelty_max": 0.9447,
-    "news_novelty__novelty_mean": 0.9447
+    "news_novelty__novelty_max": 0.9476,
+    "news_novelty__novelty_mean": 0.9476
    }
   },
   {
    "gap_id": "data:sparse_feature:dealer_oi_ratio:5d",
    "kind": "data",
    "horizon": 5,
-   "finding": "Merkmal dealer_oi_ratio nur in 25% der 1990 geprüften Labels befüllt – vom Modell verworfen",
+   "finding": "Merkmal dealer_oi_ratio nur in 23% der 2196 geprüften Labels befüllt – vom Modell verworfen",
    "metric": "feature_coverage",
-   "value": 0.2487,
+   "value": 0.2281,
    "threshold": 0.5,
-   "severity": 0.751,
+   "severity": 0.772,
    "feature": "dealer_oi_ratio",
    "variant_coverage": {
-    "news_novelty__novelty_max": 0.9447,
-    "news_novelty__novelty_mean": 0.9447
+    "news_novelty__novelty_max": 0.9476,
+    "news_novelty__novelty_mean": 0.9476
    }
   },
   {
    "gap_id": "data:sparse_feature:options_skew_25d:5d",
    "kind": "data",
    "horizon": 5,
-   "finding": "Merkmal options_skew_25d nur in 26% der 1990 geprüften Labels befüllt – vom Modell verworfen",
+   "finding": "Merkmal options_skew_25d nur in 24% der 2196 geprüften Labels befüllt – vom Modell verworfen",
    "metric": "feature_coverage",
-   "value": 0.2623,
+   "value": 0.2404,
    "threshold": 0.5,
-   "severity": 0.738,
+   "severity": 0.76,
    "feature": "options_skew_25d",
    "variant_coverage": {
-    "news_novelty__novelty_max": 0.9447,
-    "news_novelty__novelty_mean": 0.9447
+    "news_novelty__novelty_max": 0.9476,
+    "news_novelty__novelty_mean": 0.9476
    }
   },
   {
    "gap_id": "data:sparse_feature:impact:5d",
    "kind": "data",
    "horizon": 5,
-   "finding": "Merkmal impact nur in 26% der 1990 geprüften Labels befüllt – vom Modell verworfen",
+   "finding": "Merkmal impact nur in 24% der 2196 geprüften Labels befüllt – vom Modell verworfen",
    "metric": "feature_coverage",
-   "value": 0.2628,
+   "value": 0.2409,
    "threshold": 0.5,
-   "severity": 0.737,
+   "severity": 0.759,
    "feature": "impact",
    "variant_coverage": {
-    "news_novelty__novelty_max": 0.9447,
-    "news_novelty__novelty_mean": 0.9447
+    "news_novelty__novelty_max": 0.9476,
+    "news_novelty__novelty_mean": 0.9476
    }
   },
   {
    "gap_id": "data:sparse_feature:surprise:5d",
    "kind": "data",
    "horizon": 5,
-   "finding": "Merkmal surprise nur in 26% der 1990 geprüften Labels befüllt – vom Modell verworfen",
+   "finding": "Merkmal surprise nur in 24% der 2196 geprüften Labels befüllt – vom Modell verworfen",
    "metric": "feature_coverage",
-   "value": 0.2628,
+   "value": 0.2409,
    "threshold": 0.5,
-   "severity": 0.737,
+   "severity": 0.759,
    "feature": "surprise",
    "variant_coverage": {
-    "news_novelty__novelty_max": 0.9447,
-    "news_novelty__novelty_mean": 0.9447
+    "news_novelty__novelty_max": 0.9476,
+    "news_novelty__novelty_mean": 0.9476
    }
   },
   {
    "gap_id": "data:sparse_feature:options_skew_ratio:5d",
    "kind": "data",
    "horizon": 5,
-   "finding": "Merkmal options_skew_ratio nur in 26% der 1990 geprüften Labels befüllt – vom Modell verworfen",
+   "finding": "Merkmal options_skew_ratio nur in 24% der 2196 geprüften Labels befüllt – vom Modell verworfen",
    "metric": "feature_coverage",
-   "value": 0.2648,
+   "value": 0.2427,
    "threshold": 0.5,
-   "severity": 0.735,
+   "severity": 0.757,
    "feature": "options_skew_ratio",
    "variant_coverage": {
-    "news_novelty__novelty_max": 0.9447,
-    "news_novelty__novelty_mean": 0.9447
+    "news_novelty__novelty_max": 0.9476,
+    "news_novelty__novelty_mean": 0.9476
    }
   },
   {
    "gap_id": "data:sparse_feature:dealer_oi_ratio:20d",
    "kind": "data",
    "horizon": 20,
-   "finding": "Merkmal dealer_oi_ratio nur in 46% der 954 geprüften Labels befüllt – vom Modell verworfen",
+   "finding": "Merkmal dealer_oi_ratio nur in 32% der 1479 geprüften Labels befüllt – vom Modell verworfen",
    "metric": "feature_coverage",
-   "value": 0.4602,
+   "value": 0.3225,
    "threshold": 0.5,
-   "severity": 0.54,
+   "severity": 0.677,
    "feature": "dealer_oi_ratio",
    "variant_coverage": {
-    "news_novelty__novelty_max": 0.8931,
-    "news_novelty__novelty_mean": 0.8931
-   }
-  },
-  {
-   "gap_id": "data:sparse_feature:impact:20d",
-   "kind": "data",
-   "horizon": 20,
-   "finding": "Merkmal impact nur in 49% der 954 geprüften Labels befüllt – vom Modell verworfen",
-   "metric": "feature_coverage",
-   "value": 0.4885,
-   "threshold": 0.5,
-   "severity": 0.512,
-   "feature": "impact",
-   "variant_coverage": {
-    "news_novelty__novelty_max": 0.8931,
-    "news_novelty__novelty_mean": 0.8931
+    "news_novelty__novelty_max": 0.9304,
+    "news_novelty__novelty_mean": 0.9304
    }
   },
   {
    "gap_id": "data:sparse_feature:options_skew_25d:20d",
    "kind": "data",
    "horizon": 20,
-   "finding": "Merkmal options_skew_25d nur in 49% der 954 geprüften Labels befüllt – vom Modell verworfen",
+   "finding": "Merkmal options_skew_25d nur in 34% der 1479 geprüften Labels befüllt – vom Modell verworfen",
    "metric": "feature_coverage",
-   "value": 0.4885,
+   "value": 0.3387,
    "threshold": 0.5,
-   "severity": 0.512,
+   "severity": 0.661,
    "feature": "options_skew_25d",
    "variant_coverage": {
-    "news_novelty__novelty_max": 0.8931,
-    "news_novelty__novelty_mean": 0.8931
+    "news_novelty__novelty_max": 0.9304,
+    "news_novelty__novelty_mean": 0.9304
+   }
+  },
+  {
+   "gap_id": "data:sparse_feature:impact:20d",
+   "kind": "data",
+   "horizon": 20,
+   "finding": "Merkmal impact nur in 34% der 1479 geprüften Labels befüllt – vom Modell verworfen",
+   "metric": "feature_coverage",
+   "value": 0.3408,
+   "threshold": 0.5,
+   "severity": 0.659,
+   "feature": "impact",
+   "variant_coverage": {
+    "news_novelty__novelty_max": 0.9304,
+    "news_novelty__novelty_mean": 0.9304
    }
   },
   {
    "gap_id": "data:sparse_feature:surprise:20d",
    "kind": "data",
    "horizon": 20,
-   "finding": "Merkmal surprise nur in 49% der 954 geprüften Labels befüllt – vom Modell verworfen",
+   "finding": "Merkmal surprise nur in 34% der 1479 geprüften Labels befüllt – vom Modell verworfen",
    "metric": "feature_coverage",
-   "value": 0.4885,
+   "value": 0.3408,
    "threshold": 0.5,
-   "severity": 0.512,
+   "severity": 0.659,
    "feature": "surprise",
    "variant_coverage": {
-    "news_novelty__novelty_max": 0.8931,
-    "news_novelty__novelty_mean": 0.8931
+    "news_novelty__novelty_max": 0.9304,
+    "news_novelty__novelty_mean": 0.9304
    }
   },
   {
    "gap_id": "data:sparse_feature:options_skew_ratio:20d",
    "kind": "data",
    "horizon": 20,
-   "finding": "Merkmal options_skew_ratio nur in 49% der 954 geprüften Labels befüllt – vom Modell verworfen",
+   "finding": "Merkmal options_skew_ratio nur in 34% der 1479 geprüften Labels befüllt – vom Modell verworfen",
    "metric": "feature_coverage",
-   "value": 0.4906,
+   "value": 0.3421,
    "threshold": 0.5,
-   "severity": 0.509,
+   "severity": 0.658,
    "feature": "options_skew_ratio",
    "variant_coverage": {
-    "news_novelty__novelty_max": 0.8931,
-    "news_novelty__novelty_mean": 0.8931
+    "news_novelty__novelty_max": 0.9304,
+    "news_novelty__novelty_mean": 0.9304
    }
   },
   {
    "gap_id": "model:weak_segment:forward:expression=single:5d",
    "kind": "model",
    "horizon": 5,
-   "finding": "forward: Entscheidungen im Segment expression=single netto Ø -0.154352 (n=45, 5 Tage) unter dem Gesamtmittel -0.11189",
+   "finding": "forward: Entscheidungen im Segment expression=single netto Ø -0.142619 (n=107, 9 Tage) unter dem Gesamtmittel -0.138427",
    "metric": "segment_mean",
-   "value": -0.154352,
-   "threshold": "> -0.11189 und >= 0",
+   "value": -0.142619,
+   "threshold": "> -0.138427 und >= 0",
    "severity": 0.5,
    "segment": {
     "dimension": "expression",
     "level": "single",
-    "n": 45,
-    "dates": 5,
-    "mean": -0.154352,
-    "win_rate": 0.2667
+    "n": 107,
+    "dates": 9,
+    "mean": -0.142619,
+    "win_rate": 0.2336
+   }
+  },
+  {
+   "gap_id": "model:weak_segment:forward:sector=Financial Services:5d",
+   "kind": "model",
+   "horizon": 5,
+   "finding": "forward: Entscheidungen im Segment sector=Financial Services netto Ø -0.197027 (n=29, 10 Tage) unter dem Gesamtmittel -0.138427",
+   "metric": "segment_mean",
+   "value": -0.197027,
+   "threshold": "> -0.138427 und >= 0",
+   "severity": 0.5,
+   "segment": {
+    "dimension": "sector",
+    "level": "Financial Services",
+    "n": 29,
+    "dates": 10,
+    "mean": -0.197027,
+    "win_rate": 0.2414
+   }
+  },
+  {
+   "gap_id": "model:weak_segment:forward:sector=Industrials:5d",
+   "kind": "model",
+   "horizon": 5,
+   "finding": "forward: Entscheidungen im Segment sector=Industrials netto Ø -0.184121 (n=31, 11 Tage) unter dem Gesamtmittel -0.138427",
+   "metric": "segment_mean",
+   "value": -0.184121,
+   "threshold": "> -0.138427 und >= 0",
+   "severity": 0.5,
+   "segment": {
+    "dimension": "sector",
+    "level": "Industrials",
+    "n": 31,
+    "dates": 11,
+    "mean": -0.184121,
+    "win_rate": 0.2581
    }
   },
   {
    "gap_id": "model:weak_segment:forward:sector=Technology:5d",
    "kind": "model",
    "horizon": 5,
-   "finding": "forward: Entscheidungen im Segment sector=Technology netto Ø -0.154379 (n=43, 7 Tage) unter dem Gesamtmittel -0.11189",
+   "finding": "forward: Entscheidungen im Segment sector=Technology netto Ø -0.166058 (n=71, 11 Tage) unter dem Gesamtmittel -0.138427",
    "metric": "segment_mean",
-   "value": -0.154379,
-   "threshold": "> -0.11189 und >= 0",
+   "value": -0.166058,
+   "threshold": "> -0.138427 und >= 0",
    "severity": 0.5,
    "segment": {
     "dimension": "sector",
     "level": "Technology",
-    "n": 43,
-    "dates": 7,
-    "mean": -0.154379,
-    "win_rate": 0.2791
+    "n": 71,
+    "dates": 11,
+    "mean": -0.166058,
+    "win_rate": 0.2394
    }
   },
   {
-   "gap_id": "model:weak_segment:walk_forward:expression=single:5d",
+   "gap_id": "model:weak_segment:walk_forward:expression=single_alt:5d",
    "kind": "model",
    "horizon": 5,
-   "finding": "walk_forward: Entscheidungen im Segment expression=single netto Ø -0.101828 (n=56, 6 Tage) unter dem Gesamtmittel -0.09623",
+   "finding": "walk_forward: Entscheidungen im Segment expression=single_alt netto Ø -0.135105 (n=135, 11 Tage) unter dem Gesamtmittel -0.127494",
    "metric": "segment_mean",
-   "value": -0.101828,
-   "threshold": "> -0.09623 und >= 0",
+   "value": -0.135105,
+   "threshold": "> -0.127494 und >= 0",
    "severity": 0.5,
    "segment": {
     "dimension": "expression",
-    "level": "single",
-    "n": 56,
-    "dates": 6,
-    "mean": -0.101828,
-    "win_rate": 0.3393
+    "level": "single_alt",
+    "n": 135,
+    "dates": 11,
+    "mean": -0.135105,
+    "win_rate": 0.3259
    }
   },
   {
    "gap_id": "model:weak_segment:walk_forward:sector=Financial Services:5d",
    "kind": "model",
    "horizon": 5,
-   "finding": "walk_forward: Entscheidungen im Segment sector=Financial Services netto Ø -0.106521 (n=21, 8 Tage) unter dem Gesamtmittel -0.09623",
+   "finding": "walk_forward: Entscheidungen im Segment sector=Financial Services netto Ø -0.164083 (n=31, 11 Tage) unter dem Gesamtmittel -0.127494",
    "metric": "segment_mean",
-   "value": -0.106521,
-   "threshold": "> -0.09623 und >= 0",
+   "value": -0.164083,
+   "threshold": "> -0.127494 und >= 0",
    "severity": 0.5,
    "segment": {
     "dimension": "sector",
     "level": "Financial Services",
-    "n": 21,
-    "dates": 8,
-    "mean": -0.106521,
-    "win_rate": 0.4286
+    "n": 31,
+    "dates": 11,
+    "mean": -0.164083,
+    "win_rate": 0.2903
+   }
+  },
+  {
+   "gap_id": "model:weak_segment:walk_forward:sector=Industrials:5d",
+   "kind": "model",
+   "horizon": 5,
+   "finding": "walk_forward: Entscheidungen im Segment sector=Industrials netto Ø -0.184121 (n=31, 11 Tage) unter dem Gesamtmittel -0.127494",
+   "metric": "segment_mean",
+   "value": -0.184121,
+   "threshold": "> -0.127494 und >= 0",
+   "severity": 0.5,
+   "segment": {
+    "dimension": "sector",
+    "level": "Industrials",
+    "n": 31,
+    "dates": 11,
+    "mean": -0.184121,
+    "win_rate": 0.2581
    }
   },
   {
    "gap_id": "model:weak_segment:walk_forward:sector=Technology:5d",
    "kind": "model",
    "horizon": 5,
-   "finding": "walk_forward: Entscheidungen im Segment sector=Technology netto Ø -0.153429 (n=47, 8 Tage) unter dem Gesamtmittel -0.09623",
+   "finding": "walk_forward: Entscheidungen im Segment sector=Technology netto Ø -0.16484 (n=75, 12 Tage) unter dem Gesamtmittel -0.127494",
    "metric": "segment_mean",
-   "value": -0.153429,
-   "threshold": "> -0.09623 und >= 0",
+   "value": -0.16484,
+   "threshold": "> -0.127494 und >= 0",
    "severity": 0.5,
    "segment": {
     "dimension": "sector",
     "level": "Technology",
-    "n": 47,
-    "dates": 8,
-    "mean": -0.153429,
-    "win_rate": 0.2766
+    "n": 75,
+    "dates": 12,
+    "mean": -0.16484,
+    "win_rate": 0.24
    }
   },
   {
@@ -282,20 +336,20 @@
    "severity": 0.5
   },
   {
-   "gap_id": "representativeness:representativeness:31cd33:5d",
+   "gap_id": "representativeness:representativeness:06ee7c:5d",
    "kind": "representativeness",
    "horizon": 5,
-   "finding": "Walk-Forward-Evidenz: überwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale übertragbar",
+   "finding": "Walk-Forward-Evidenz: nur 20 Kalendertage: höchstens eine Marktphase",
    "metric": "evidence_mix",
    "value": null,
    "threshold": "nicht einseitig, >= 90 Tage",
    "severity": 0.5
   },
   {
-   "gap_id": "representativeness:representativeness:a4676f:5d",
+   "gap_id": "representativeness:representativeness:31cd33:5d",
    "kind": "representativeness",
    "horizon": 5,
-   "finding": "Walk-Forward-Evidenz: nur 14 Kalendertage: höchstens eine Marktphase",
+   "finding": "Walk-Forward-Evidenz: überwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale übertragbar",
    "metric": "evidence_mix",
    "value": null,
    "threshold": "nicht einseitig, >= 90 Tage",
@@ -319,14 +373,14 @@
    "gap_id": "evidence:insufficient:5d",
    "kind": "evidence",
    "horizon": 5,
-   "finding": "NEED_MORE_DATA – walk_forward: 11/20 Testtage, 3/5 Perioden, 158/30 Fälle; forward: 9/20 Testtage, 3/5 Perioden, 147/30 Fälle",
+   "finding": "NEED_MORE_DATA – walk_forward: 15/20 Testtage, 4/5 Perioden, 253/30 Fälle; forward: 13/20 Testtage, 4/5 Perioden, 242/30 Fälle",
    "metric": "verdict",
    "value": "NEED_MORE_DATA",
    "threshold": "VALIDATED / FORWARD_POSITIVE",
    "severity": 0.3,
    "missing": [
-    "walk_forward: 11/20 Testtage, 3/5 Perioden, 158/30 Fälle",
-    "forward: 9/20 Testtage, 3/5 Perioden, 147/30 Fälle"
+    "walk_forward: 15/20 Testtage, 4/5 Perioden, 253/30 Fälle",
+    "forward: 13/20 Testtage, 4/5 Perioden, 242/30 Fälle"
    ]
   }
  ],
@@ -346,7 +400,7 @@
    "expected_benefit": {
     "target": "mittlere Tagesdifferenz netto (Variante − Basis), gleiche Kandidaten, gleiches Budget",
     "priority_basis": "Schweregrad 1.0 der Lücke data:sparse_feature:news_novelty:20d",
-    "finding": "Merkmal news_novelty nur in 0% der 954 geprüften Labels befüllt – vom Modell verworfen"
+    "finding": "Merkmal news_novelty nur in 0% der 1479 geprüften Labels befüllt – vom Modell verworfen"
    },
    "cost": {
     "api_calls": 0,
@@ -392,7 +446,7 @@
    "expected_benefit": {
     "target": "mittlere Tagesdifferenz netto (Variante − Basis), gleiche Kandidaten, gleiches Budget",
     "priority_basis": "Schweregrad 1.0 der Lücke data:sparse_feature:news_novelty:5d",
-    "finding": "Merkmal news_novelty nur in 0% der 1990 geprüften Labels befüllt – vom Modell verworfen"
+    "finding": "Merkmal news_novelty nur in 0% der 2196 geprüften Labels befüllt – vom Modell verworfen"
    },
    "cost": {
     "api_calls": 0,
@@ -424,22 +478,55 @@
    "priority": 1.0
   },
   {
-   "proposal_id": "OLP-a71b7087",
+   "proposal_id": "OLP-fccb8018",
    "kind": "segment_review",
    "horizon": 5,
    "gap_ids": [
-    "model:weak_segment:forward:expression=single:5d",
-    "model:weak_segment:walk_forward:expression=single:5d"
+    "model:weak_segment:forward:sector=Financial Services:5d",
+    "model:weak_segment:walk_forward:sector=Financial Services:5d"
    ],
-   "title": "Schwaches Segment expression=single untersuchen (5 T)",
+   "title": "Schwaches Segment sector=Financial Services untersuchen (5 T)",
    "change": {
-    "segment": "expression=single"
+    "segment": "sector=Financial Services"
    },
-   "hypothesis": "Das Modell entscheidet im Segment expression=single systematisch schlechter. Eine neue, versionierte Variante (z. B. Segment-Merkmal oder Ausschluss) könnte das beheben – das wäre eine Änderung der Merkmals- bzw. Auswahldefinition und braucht eine eigene Forschungsspezifikation.",
+   "hypothesis": "Das Modell entscheidet im Segment sector=Financial Services systematisch schlechter. Eine neue, versionierte Variante (z. B. Segment-Merkmal oder Ausschluss) könnte das beheben – das wäre eine Änderung der Merkmals- bzw. Auswahldefinition und braucht eine eigene Forschungsspezifikation.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.5 der Lücke model:weak_segment:forward:expression=single:5d",
-    "finding": "forward: Entscheidungen im Segment expression=single netto Ø -0.154352 (n=45, 5 Tage) unter dem Gesamtmittel -0.11189"
+    "priority_basis": "Schweregrad 0.5 der Lücke model:weak_segment:forward:sector=Financial Services:5d",
+    "finding": "forward: Entscheidungen im Segment sector=Financial Services netto Ø -0.197027 (n=29, 10 Tage) unter dem Gesamtmittel -0.138427"
+   },
+   "cost": {
+    "api_calls": 0,
+    "llm_calls": 0,
+    "paid_data": false,
+    "human_effort": "Spezifikation einer neuen Experimentversion (nicht in der Allowlist)"
+   },
+   "data_availability": "vorhanden: dieselben geprüften Labels und Entscheidungen",
+   "falsification": {
+    "accept_if": "neue Version schlägt die Basis im Segment prospektiv (gepaart, eigenes Fehlerbudget)",
+    "reject_if": "Segment-Schwäche verschwindet mit mehr Daten (Zufall) oder neue Version nicht besser"
+   },
+   "auto_experiment": false,
+   "approval_required": true,
+   "priority": 0.5
+  },
+  {
+   "proposal_id": "OLP-59c713f2",
+   "kind": "segment_review",
+   "horizon": 5,
+   "gap_ids": [
+    "model:weak_segment:forward:sector=Industrials:5d",
+    "model:weak_segment:walk_forward:sector=Industrials:5d"
+   ],
+   "title": "Schwaches Segment sector=Industrials untersuchen (5 T)",
+   "change": {
+    "segment": "sector=Industrials"
+   },
+   "hypothesis": "Das Modell entscheidet im Segment sector=Industrials systematisch schlechter. Eine neue, versionierte Variante (z. B. Segment-Merkmal oder Ausschluss) könnte das beheben – das wäre eine Änderung der Merkmals- bzw. Auswahldefinition und braucht eine eigene Forschungsspezifikation.",
+   "expected_benefit": {
+    "target": "Lücke geschlossen (siehe Falsifikation)",
+    "priority_basis": "Schweregrad 0.5 der Lücke model:weak_segment:forward:sector=Industrials:5d",
+    "finding": "forward: Entscheidungen im Segment sector=Industrials netto Ø -0.184121 (n=31, 11 Tage) unter dem Gesamtmittel -0.138427"
    },
    "cost": {
     "api_calls": 0,
@@ -472,7 +559,7 @@
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
     "priority_basis": "Schweregrad 0.5 der Lücke model:weak_segment:forward:sector=Technology:5d",
-    "finding": "forward: Entscheidungen im Segment sector=Technology netto Ø -0.154379 (n=43, 7 Tage) unter dem Gesamtmittel -0.11189"
+    "finding": "forward: Entscheidungen im Segment sector=Technology netto Ø -0.166058 (n=71, 11 Tage) unter dem Gesamtmittel -0.138427"
    },
    "cost": {
     "api_calls": 0,
@@ -504,7 +591,7 @@
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
     "priority_basis": "Schweregrad 1.0 der Lücke data:sparse_feature:news_novelty:20d",
-    "finding": "Merkmal news_novelty nur in 0% der 954 geprüften Labels befüllt – vom Modell verworfen"
+    "finding": "Merkmal news_novelty nur in 0% der 1479 geprüften Labels befüllt – vom Modell verworfen"
    },
    "cost": {
     "api_calls": "keine zusätzlichen erwartet",
@@ -536,7 +623,7 @@
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
     "priority_basis": "Schweregrad 1.0 der Lücke data:sparse_feature:news_novelty:5d",
-    "finding": "Merkmal news_novelty nur in 0% der 1990 geprüften Labels befüllt – vom Modell verworfen"
+    "finding": "Merkmal news_novelty nur in 0% der 2196 geprüften Labels befüllt – vom Modell verworfen"
    },
    "cost": {
     "api_calls": "keine zusätzlichen erwartet",
@@ -567,8 +654,8 @@
    "hypothesis": "Das Ledger-Feld dealer_oi_ratio fehlt in fast allen Kandidaten; befüllt könnte das Modell es nutzen, sonst gehört es nicht in die Spezifikation.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.751 der Lücke data:sparse_feature:dealer_oi_ratio:5d",
-    "finding": "Merkmal dealer_oi_ratio nur in 25% der 1990 geprüften Labels befüllt – vom Modell verworfen"
+    "priority_basis": "Schweregrad 0.772 der Lücke data:sparse_feature:dealer_oi_ratio:5d",
+    "finding": "Merkmal dealer_oi_ratio nur in 23% der 2196 geprüften Labels befüllt – vom Modell verworfen"
    },
    "cost": {
     "api_calls": "keine zusätzlichen erwartet",
@@ -583,7 +670,7 @@
    },
    "auto_experiment": false,
    "approval_required": true,
-   "priority": 0.3755
+   "priority": 0.386
   },
   {
    "proposal_id": "OLP-60a03661",
@@ -599,8 +686,8 @@
    "hypothesis": "Das Ledger-Feld options_skew_25d fehlt in fast allen Kandidaten; befüllt könnte das Modell es nutzen, sonst gehört es nicht in die Spezifikation.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.738 der Lücke data:sparse_feature:options_skew_25d:5d",
-    "finding": "Merkmal options_skew_25d nur in 26% der 1990 geprüften Labels befüllt – vom Modell verworfen"
+    "priority_basis": "Schweregrad 0.76 der Lücke data:sparse_feature:options_skew_25d:5d",
+    "finding": "Merkmal options_skew_25d nur in 24% der 2196 geprüften Labels befüllt – vom Modell verworfen"
    },
    "cost": {
     "api_calls": "keine zusätzlichen erwartet",
@@ -615,7 +702,7 @@
    },
    "auto_experiment": false,
    "approval_required": true,
-   "priority": 0.369
+   "priority": 0.38
   },
   {
    "proposal_id": "OLP-d55b68e1",
@@ -631,8 +718,8 @@
    "hypothesis": "Das Ledger-Feld impact fehlt in fast allen Kandidaten; befüllt könnte das Modell es nutzen, sonst gehört es nicht in die Spezifikation.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.737 der Lücke data:sparse_feature:impact:5d",
-    "finding": "Merkmal impact nur in 26% der 1990 geprüften Labels befüllt – vom Modell verworfen"
+    "priority_basis": "Schweregrad 0.759 der Lücke data:sparse_feature:impact:5d",
+    "finding": "Merkmal impact nur in 24% der 2196 geprüften Labels befüllt – vom Modell verworfen"
    },
    "cost": {
     "api_calls": "keine zusätzlichen erwartet",
@@ -647,7 +734,7 @@
    },
    "auto_experiment": false,
    "approval_required": true,
-   "priority": 0.3685
+   "priority": 0.3795
   },
   {
    "proposal_id": "OLP-abe010cd",
@@ -663,8 +750,8 @@
    "hypothesis": "Das Ledger-Feld surprise fehlt in fast allen Kandidaten; befüllt könnte das Modell es nutzen, sonst gehört es nicht in die Spezifikation.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.737 der Lücke data:sparse_feature:surprise:5d",
-    "finding": "Merkmal surprise nur in 26% der 1990 geprüften Labels befüllt – vom Modell verworfen"
+    "priority_basis": "Schweregrad 0.759 der Lücke data:sparse_feature:surprise:5d",
+    "finding": "Merkmal surprise nur in 24% der 2196 geprüften Labels befüllt – vom Modell verworfen"
    },
    "cost": {
     "api_calls": "keine zusätzlichen erwartet",
@@ -679,7 +766,7 @@
    },
    "auto_experiment": false,
    "approval_required": true,
-   "priority": 0.3685
+   "priority": 0.3795
   },
   {
    "proposal_id": "OLP-436e1439",
@@ -695,8 +782,8 @@
    "hypothesis": "Das Ledger-Feld options_skew_ratio fehlt in fast allen Kandidaten; befüllt könnte das Modell es nutzen, sonst gehört es nicht in die Spezifikation.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.735 der Lücke data:sparse_feature:options_skew_ratio:5d",
-    "finding": "Merkmal options_skew_ratio nur in 26% der 1990 geprüften Labels befüllt – vom Modell verworfen"
+    "priority_basis": "Schweregrad 0.757 der Lücke data:sparse_feature:options_skew_ratio:5d",
+    "finding": "Merkmal options_skew_ratio nur in 24% der 2196 geprüften Labels befüllt – vom Modell verworfen"
    },
    "cost": {
     "api_calls": "keine zusätzlichen erwartet",
@@ -711,7 +798,7 @@
    },
    "auto_experiment": false,
    "approval_required": true,
-   "priority": 0.3675
+   "priority": 0.3785
   },
   {
    "proposal_id": "OLP-ab681eec",
@@ -727,8 +814,8 @@
    "hypothesis": "Das Ledger-Feld dealer_oi_ratio fehlt in fast allen Kandidaten; befüllt könnte das Modell es nutzen, sonst gehört es nicht in die Spezifikation.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.54 der Lücke data:sparse_feature:dealer_oi_ratio:20d",
-    "finding": "Merkmal dealer_oi_ratio nur in 46% der 954 geprüften Labels befüllt – vom Modell verworfen"
+    "priority_basis": "Schweregrad 0.677 der Lücke data:sparse_feature:dealer_oi_ratio:20d",
+    "finding": "Merkmal dealer_oi_ratio nur in 32% der 1479 geprüften Labels befüllt – vom Modell verworfen"
    },
    "cost": {
     "api_calls": "keine zusätzlichen erwartet",
@@ -743,39 +830,7 @@
    },
    "auto_experiment": false,
    "approval_required": true,
-   "priority": 0.27
-  },
-  {
-   "proposal_id": "OLP-c42424cb",
-   "kind": "data_pipeline",
-   "horizon": 20,
-   "gap_ids": [
-    "data:sparse_feature:impact:20d"
-   ],
-   "title": "Merkmal impact befüllen oder streichen",
-   "change": {
-    "feature": "impact"
-   },
-   "hypothesis": "Das Ledger-Feld impact fehlt in fast allen Kandidaten; befüllt könnte das Modell es nutzen, sonst gehört es nicht in die Spezifikation.",
-   "expected_benefit": {
-    "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.512 der Lücke data:sparse_feature:impact:20d",
-    "finding": "Merkmal impact nur in 49% der 954 geprüften Labels befüllt – vom Modell verworfen"
-   },
-   "cost": {
-    "api_calls": "keine zusätzlichen erwartet",
-    "llm_calls": 0,
-    "paid_data": false,
-    "human_effort": "Code-Prüfung der Erfassung"
-   },
-   "data_availability": "Feld im Ledger leer – Erfassung prüfen",
-   "falsification": {
-    "accept_if": "Abdeckung >= 50% binnen 20 Handelstagen nach Korrektur",
-    "reject_if": "sonst Merkmal aus der Spezifikation entfernen (neue Experimentversion)"
-   },
-   "auto_experiment": false,
-   "approval_required": true,
-   "priority": 0.256
+   "priority": 0.3385
   },
   {
    "proposal_id": "OLP-371db567",
@@ -791,8 +846,8 @@
    "hypothesis": "Das Ledger-Feld options_skew_25d fehlt in fast allen Kandidaten; befüllt könnte das Modell es nutzen, sonst gehört es nicht in die Spezifikation.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.512 der Lücke data:sparse_feature:options_skew_25d:20d",
-    "finding": "Merkmal options_skew_25d nur in 49% der 954 geprüften Labels befüllt – vom Modell verworfen"
+    "priority_basis": "Schweregrad 0.661 der Lücke data:sparse_feature:options_skew_25d:20d",
+    "finding": "Merkmal options_skew_25d nur in 34% der 1479 geprüften Labels befüllt – vom Modell verworfen"
    },
    "cost": {
     "api_calls": "keine zusätzlichen erwartet",
@@ -807,7 +862,39 @@
    },
    "auto_experiment": false,
    "approval_required": true,
-   "priority": 0.256
+   "priority": 0.3305
+  },
+  {
+   "proposal_id": "OLP-c42424cb",
+   "kind": "data_pipeline",
+   "horizon": 20,
+   "gap_ids": [
+    "data:sparse_feature:impact:20d"
+   ],
+   "title": "Merkmal impact befüllen oder streichen",
+   "change": {
+    "feature": "impact"
+   },
+   "hypothesis": "Das Ledger-Feld impact fehlt in fast allen Kandidaten; befüllt könnte das Modell es nutzen, sonst gehört es nicht in die Spezifikation.",
+   "expected_benefit": {
+    "target": "Lücke geschlossen (siehe Falsifikation)",
+    "priority_basis": "Schweregrad 0.659 der Lücke data:sparse_feature:impact:20d",
+    "finding": "Merkmal impact nur in 34% der 1479 geprüften Labels befüllt – vom Modell verworfen"
+   },
+   "cost": {
+    "api_calls": "keine zusätzlichen erwartet",
+    "llm_calls": 0,
+    "paid_data": false,
+    "human_effort": "Code-Prüfung der Erfassung"
+   },
+   "data_availability": "Feld im Ledger leer – Erfassung prüfen",
+   "falsification": {
+    "accept_if": "Abdeckung >= 50% binnen 20 Handelstagen nach Korrektur",
+    "reject_if": "sonst Merkmal aus der Spezifikation entfernen (neue Experimentversion)"
+   },
+   "auto_experiment": false,
+   "approval_required": true,
+   "priority": 0.3295
   },
   {
    "proposal_id": "OLP-cb82f83c",
@@ -823,8 +910,8 @@
    "hypothesis": "Das Ledger-Feld surprise fehlt in fast allen Kandidaten; befüllt könnte das Modell es nutzen, sonst gehört es nicht in die Spezifikation.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.512 der Lücke data:sparse_feature:surprise:20d",
-    "finding": "Merkmal surprise nur in 49% der 954 geprüften Labels befüllt – vom Modell verworfen"
+    "priority_basis": "Schweregrad 0.659 der Lücke data:sparse_feature:surprise:20d",
+    "finding": "Merkmal surprise nur in 34% der 1479 geprüften Labels befüllt – vom Modell verworfen"
    },
    "cost": {
     "api_calls": "keine zusätzlichen erwartet",
@@ -839,7 +926,7 @@
    },
    "auto_experiment": false,
    "approval_required": true,
-   "priority": 0.256
+   "priority": 0.3295
   },
   {
    "proposal_id": "OLP-83035d9e",
@@ -855,8 +942,8 @@
    "hypothesis": "Das Ledger-Feld options_skew_ratio fehlt in fast allen Kandidaten; befüllt könnte das Modell es nutzen, sonst gehört es nicht in die Spezifikation.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.509 der Lücke data:sparse_feature:options_skew_ratio:20d",
-    "finding": "Merkmal options_skew_ratio nur in 49% der 954 geprüften Labels befüllt – vom Modell verworfen"
+    "priority_basis": "Schweregrad 0.658 der Lücke data:sparse_feature:options_skew_ratio:20d",
+    "finding": "Merkmal options_skew_ratio nur in 34% der 1479 geprüften Labels befüllt – vom Modell verworfen"
    },
    "cost": {
     "api_calls": "keine zusätzlichen erwartet",
@@ -871,24 +958,56 @@
    },
    "auto_experiment": false,
    "approval_required": true,
-   "priority": 0.2545
+   "priority": 0.329
   },
   {
-   "proposal_id": "OLP-fccb8018",
+   "proposal_id": "OLP-a71b7087",
    "kind": "segment_review",
    "horizon": 5,
    "gap_ids": [
-    "model:weak_segment:walk_forward:sector=Financial Services:5d"
+    "model:weak_segment:forward:expression=single:5d"
    ],
-   "title": "Schwaches Segment sector=Financial Services untersuchen (5 T)",
+   "title": "Schwaches Segment expression=single untersuchen (5 T)",
    "change": {
-    "segment": "sector=Financial Services"
+    "segment": "expression=single"
    },
-   "hypothesis": "Das Modell entscheidet im Segment sector=Financial Services systematisch schlechter. Eine neue, versionierte Variante (z. B. Segment-Merkmal oder Ausschluss) könnte das beheben – das wäre eine Änderung der Merkmals- bzw. Auswahldefinition und braucht eine eigene Forschungsspezifikation.",
+   "hypothesis": "Das Modell entscheidet im Segment expression=single systematisch schlechter. Eine neue, versionierte Variante (z. B. Segment-Merkmal oder Ausschluss) könnte das beheben – das wäre eine Änderung der Merkmals- bzw. Auswahldefinition und braucht eine eigene Forschungsspezifikation.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.5 der Lücke model:weak_segment:walk_forward:sector=Financial Services:5d",
-    "finding": "walk_forward: Entscheidungen im Segment sector=Financial Services netto Ø -0.106521 (n=21, 8 Tage) unter dem Gesamtmittel -0.09623"
+    "priority_basis": "Schweregrad 0.5 der Lücke model:weak_segment:forward:expression=single:5d",
+    "finding": "forward: Entscheidungen im Segment expression=single netto Ø -0.142619 (n=107, 9 Tage) unter dem Gesamtmittel -0.138427"
+   },
+   "cost": {
+    "api_calls": 0,
+    "llm_calls": 0,
+    "paid_data": false,
+    "human_effort": "Spezifikation einer neuen Experimentversion (nicht in der Allowlist)"
+   },
+   "data_availability": "vorhanden: dieselben geprüften Labels und Entscheidungen",
+   "falsification": {
+    "accept_if": "neue Version schlägt die Basis im Segment prospektiv (gepaart, eigenes Fehlerbudget)",
+    "reject_if": "Segment-Schwäche verschwindet mit mehr Daten (Zufall) oder neue Version nicht besser"
+   },
+   "auto_experiment": false,
+   "approval_required": true,
+   "priority": 0.25
+  },
+  {
+   "proposal_id": "OLP-7ac77e1d",
+   "kind": "segment_review",
+   "horizon": 5,
+   "gap_ids": [
+    "model:weak_segment:walk_forward:expression=single_alt:5d"
+   ],
+   "title": "Schwaches Segment expression=single_alt untersuchen (5 T)",
+   "change": {
+    "segment": "expression=single_alt"
+   },
+   "hypothesis": "Das Modell entscheidet im Segment expression=single_alt systematisch schlechter. Eine neue, versionierte Variante (z. B. Segment-Merkmal oder Ausschluss) könnte das beheben – das wäre eine Änderung der Merkmals- bzw. Auswahldefinition und braucht eine eigene Forschungsspezifikation.",
+   "expected_benefit": {
+    "target": "Lücke geschlossen (siehe Falsifikation)",
+    "priority_basis": "Schweregrad 0.5 der Lücke model:weak_segment:walk_forward:expression=single_alt:5d",
+    "finding": "walk_forward: Entscheidungen im Segment expression=single_alt netto Ø -0.135105 (n=135, 11 Tage) unter dem Gesamtmittel -0.127494"
    },
    "cost": {
     "api_calls": 0,
@@ -938,21 +1057,21 @@
    "priority": 0.1667
   },
   {
-   "proposal_id": "OLP-993f60c6",
+   "proposal_id": "OLP-055cfd6d",
    "kind": "sampling",
    "horizon": 5,
    "gap_ids": [
-    "representativeness:representativeness:31cd33:5d"
+    "representativeness:representativeness:06ee7c:5d"
    ],
    "title": "Evidenzbasis verbreitern (Richtungssignale, bearishe Fälle)",
    "change": {
-    "warning": "Walk-Forward-Evidenz: überwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale übertragbar"
+    "warning": "Walk-Forward-Evidenz: nur 20 Kalendertage: höchstens eine Marktphase"
    },
    "hypothesis": "Eine einseitige Stichprobe belegt nicht alle Marktsituationen; zusätzliche Snapshots würden das zeigen.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.5 der Lücke representativeness:representativeness:31cd33:5d",
-    "finding": "Walk-Forward-Evidenz: überwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale übertragbar"
+    "priority_basis": "Schweregrad 0.5 der Lücke representativeness:representativeness:06ee7c:5d",
+    "finding": "Walk-Forward-Evidenz: nur 20 Kalendertage: höchstens eine Marktphase"
    },
    "cost": {
     "api_calls": "zusätzliche Kontrakt-Snapshots je Scanner-Lauf",
@@ -970,21 +1089,21 @@
    "priority": 0.1667
   },
   {
-   "proposal_id": "OLP-b8d95012",
+   "proposal_id": "OLP-993f60c6",
    "kind": "sampling",
    "horizon": 5,
    "gap_ids": [
-    "representativeness:representativeness:a4676f:5d"
+    "representativeness:representativeness:31cd33:5d"
    ],
    "title": "Evidenzbasis verbreitern (Richtungssignale, bearishe Fälle)",
    "change": {
-    "warning": "Walk-Forward-Evidenz: nur 14 Kalendertage: höchstens eine Marktphase"
+    "warning": "Walk-Forward-Evidenz: überwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale übertragbar"
    },
    "hypothesis": "Eine einseitige Stichprobe belegt nicht alle Marktsituationen; zusätzliche Snapshots würden das zeigen.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.5 der Lücke representativeness:representativeness:a4676f:5d",
-    "finding": "Walk-Forward-Evidenz: nur 14 Kalendertage: höchstens eine Marktphase"
+    "priority_basis": "Schweregrad 0.5 der Lücke representativeness:representativeness:31cd33:5d",
+    "finding": "Walk-Forward-Evidenz: überwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale übertragbar"
    },
    "cost": {
     "api_calls": "zusätzliche Kontrakt-Snapshots je Scanner-Lauf",

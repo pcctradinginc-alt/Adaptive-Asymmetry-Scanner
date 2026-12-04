@@ -3,6 +3,22 @@
 Deterministisch aus trade_memory (feste Regeln, keine Signifikanzaussage). Ähnliche Fälle: nur solche,
 die vor dem Entry bereits abgeschlossen waren.
 
+## MET · 2026-10-16 → 2026-11-30 · LOSS -15 %
+- Strategie LONG_CALL, Haltedauer 45 T, Exit: max_holding_period, Outcome verlässlich: ja
+- Underlying (signiert) -0 %, Option/Underlying 40.50, Zwischenhoch 5 %
+- Vorhersage: MC-Trefferquote 0.637, Impact 4.0
+- Ursache: weak_adverse_move ['weak_adverse_move', 'regime_changed']
+- Lehre: Leichte Gegenbewegung – Signal nicht bestätigt, aber auch nicht klar widerlegt.
+- Ähnliche frühere Fälle: n=10, Gewinnanteil 10 %, Median -34 %
+
+## ABBV · 2026-10-14 → 2026-11-28 · LOSS -9 %
+- Strategie LONG_CALL, Haltedauer 45 T, Exit: max_holding_period, Outcome verlässlich: ja
+- Underlying (signiert) 2 %, Option/Underlying -3.76, Zwischenhoch 22 %
+- Vorhersage: MC-Trefferquote 0.740, Impact 4.0
+- Ursache: structure_decay ['structure_decay', 'low_data_confidence']
+- Lehre: Underlying in Signalrichtung, Option trotzdem im Verlust – Zeitwert-/IV-Verfall der Struktur.
+- Ähnliche frühere Fälle: n=10, Gewinnanteil 20 %, Median -20 %
+
 ## AAPL · 2026-09-22 → 2026-11-06 · LOSS -5 %
 - Strategie LONG_CALL, Haltedauer 45 T, Exit: max_holding_period, Outcome verlässlich: ja
 - Underlying (signiert) 1 %, Option/Underlying -5.80, Zwischenhoch 11 %
@@ -66,20 +82,4 @@ die vor dem Entry bereits abgeschlossen waren.
 - Ursache: structure_decay ['structure_decay', 'entry_cost_high']
 - Lehre: Underlying in Signalrichtung, Option trotzdem im Verlust – Zeitwert-/IV-Verfall der Struktur.
 - Ähnliche frühere Fälle: n=10, Gewinnanteil 50 %, Median 23 %
-
-## APO · 2026-08-28 → 2026-09-23 · LOSS -51 %
-- Strategie BULL_CALL_SPREAD, Haltedauer 26 T, Exit: stop_loss, Outcome verlässlich: nein
-- Underlying (signiert) -8 %, Option/Underlying 6.40, Zwischenhoch -20 %
-- Vorhersage: MC-Trefferquote 0.723, Impact 4.0
-- Ursache: unreliable_outcome ['unreliable_outcome']
-- Lehre: Outcome nicht verlässlich bewertet – keine Lernaussage möglich.
-- Ähnliche frühere Fälle: n=10, Gewinnanteil 20 %, Median -57 %
-
-## ABNB · 2026-08-07 → 2026-09-21 · LOSS -35 %
-- Strategie BULL_CALL_SPREAD, Haltedauer 45 T, Exit: max_holding_period, Outcome verlässlich: nein
-- Underlying (signiert) -5 %, Option/Underlying 7.59, Zwischenhoch 23 %
-- Vorhersage: MC-Trefferquote 0.750, Impact 5.0
-- Ursache: unreliable_outcome ['unreliable_outcome']
-- Lehre: Outcome nicht verlässlich bewertet – keine Lernaussage möglich.
-- Ähnliche frühere Fälle: n=10, Gewinnanteil 20 %, Median -65 %
 

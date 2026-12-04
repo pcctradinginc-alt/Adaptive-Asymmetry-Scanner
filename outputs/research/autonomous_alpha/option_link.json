@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "decisions_by_class": {
     "ABSTAIN": 134,
     "TRADE": 132
@@ -18,7 +18,7 @@
     "n_real_trades": 7,
     "note": "The trade outcomes are scanner paper trades valued from archived bid/ask quotes, without broker fills: they are never EXECUTED evidence. EXECUTED needs a documented broker execution AND an ex-ante alpha_signal_id (neither exists today; trading path unchanged)."
   },
-  "generated_at": "2026-12-03T18:46:32+00:00",
+  "generated_at": "2026-12-04T07:09:39+00:00",
   "hypotheses": {
     "AUTO-9F3C98A8BD0B": {
       "by_structure": {
@@ -188,12 +188,12 @@
         }
       },
       "comparison_group": "CONTROL",
-      "distinct_signal_dates": 5,
+      "distinct_signal_dates": 6,
       "excluded_by_correction": 0,
       "hypothesis_source": "control",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 25,
+      "pending_decision": 10,
+      "signals": 30,
       "status": "NEED_MORE_DATA",
       "untradable": {},
       "versions": [
@@ -241,15 +241,15 @@
         }
       },
       "comparison_group": "TREATMENT",
-      "distinct_signal_dates": 5,
+      "distinct_signal_dates": 6,
       "excluded_by_correction": 0,
       "hypothesis_source": "ml_registry",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 30,
+      "pending_decision": 6,
+      "signals": 36,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 15
+        "NO_ALLOWED_STRUCTURE": 18
       },
       "versions": [
         "8de25a33fe281eb9"
@@ -300,15 +300,15 @@
         }
       },
       "comparison_group": "TREATMENT",
-      "distinct_signal_dates": 5,
+      "distinct_signal_dates": 6,
       "excluded_by_correction": 0,
       "hypothesis_source": "ml_registry",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 30,
+      "pending_decision": 6,
+      "signals": 36,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 15
+        "NO_ALLOWED_STRUCTURE": 18
       },
       "versions": [
         "7422b09c3c93c911"
@@ -356,15 +356,15 @@
         }
       },
       "comparison_group": "TREATMENT",
-      "distinct_signal_dates": 5,
+      "distinct_signal_dates": 6,
       "excluded_by_correction": 0,
       "hypothesis_source": "ml_registry",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 30,
+      "pending_decision": 6,
+      "signals": 36,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 15
+        "NO_ALLOWED_STRUCTURE": 18
       },
       "versions": [
         "dbbebe4ad1475752"
@@ -418,15 +418,15 @@
         }
       },
       "comparison_group": "TREATMENT",
-      "distinct_signal_dates": 5,
+      "distinct_signal_dates": 6,
       "excluded_by_correction": 0,
       "hypothesis_source": "ml_registry",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 30,
+      "pending_decision": 6,
+      "signals": 36,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 15
+        "NO_ALLOWED_STRUCTURE": 18
       },
       "versions": [
         "bc68f4e5430f286f"
@@ -480,15 +480,15 @@
         }
       },
       "comparison_group": "TREATMENT",
-      "distinct_signal_dates": 5,
+      "distinct_signal_dates": 6,
       "excluded_by_correction": 0,
       "hypothesis_source": "ml_registry",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 30,
+      "pending_decision": 6,
+      "signals": 36,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 15
+        "NO_ALLOWED_STRUCTURE": 18
       },
       "versions": [
         "1d342821148821bd"
@@ -535,15 +535,15 @@
         }
       },
       "comparison_group": "REFERENCE",
-      "distinct_signal_dates": 5,
+      "distinct_signal_dates": 6,
       "excluded_by_correction": 0,
       "hypothesis_source": "ml_registry",
       "overdue_decision": 0,
-      "pending_decision": 0,
-      "signals": 30,
+      "pending_decision": 6,
+      "signals": 36,
       "status": "NEED_MORE_DATA",
       "untradable": {
-        "NO_ALLOWED_STRUCTURE": 15
+        "NO_ALLOWED_STRUCTURE": 18
       },
       "versions": [
         "60f816ac9441b233"
@@ -571,8 +571,8 @@
       },
       "signals": {
         "conflicting_duplicates": 0,
-        "rows": 241,
-        "unique": 241
+        "rows": 282,
+        "unique": 282
       }
     },
     "status": "OK"
@@ -582,7 +582,7 @@
   "llm_calls": 0,
   "n_decisions": 266,
   "n_outcomes": 27,
-  "n_signals": 241,
+  "n_signals": 282,
   "order_placed": false,
   "outcomes_by_evidence_class": {
     "EXECUTED": 0,
@@ -609,7 +609,11 @@
   "rule_version": "alpha-option-rule-v1",
   "schema": "alpha-option-link-coverage-v1",
   "source_stats": {
-    "status": "SKIPPED_CAPTURE_LIGHTWEIGHT"
+    "auto_late_or_future": 6,
+    "fd3_source_status_missing": 1,
+    "ml_broken_lines": 0,
+    "ml_late_not_registered": 30,
+    "ml_pre_link_rows": 48
   },
   "status": "NEED_MORE_DATA"
 }

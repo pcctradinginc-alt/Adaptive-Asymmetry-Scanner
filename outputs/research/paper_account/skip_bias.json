@@ -1,0 +1,522 @@
+{
+  "as_of": "2026-12-04",
+  "groups": {
+    "OPEN": {
+      "diff_vs_open": null,
+      "mean_underlying_ret": null,
+      "n": 17,
+      "n_priced": 0,
+      "states": {
+        "NOT_DUE": 17
+      }
+    },
+    "SKIP_CAPACITY": {
+      "diff_vs_open": null,
+      "mean_underlying_ret": null,
+      "n": 20,
+      "n_priced": 0,
+      "states": {
+        "NOT_DUE": 20
+      }
+    },
+    "SKIP_DATA": {
+      "diff_vs_open": null,
+      "mean_underlying_ret": null,
+      "n": 6,
+      "n_priced": 0,
+      "states": {
+        "NOT_DUE": 6
+      }
+    },
+    "SKIP_ECONOMICS": {
+      "diff_vs_open": null,
+      "mean_underlying_ret": null,
+      "n": 24,
+      "n_priced": 0,
+      "states": {
+        "NOT_DUE": 24
+      }
+    }
+  },
+  "note": "Underlying vom Entscheidungs-Spot bis Schluss am Exit-Zieltag; beschreibend, kleine und zeitlich gebündelte Stichprobe – keine Signifikanzaussage.",
+  "rows": {
+    "OPEN": [
+      {
+        "decision_day": "2026-11-16",
+        "exit_target_day": "2026-12-15",
+        "signal_id": "ALS-5811c439eb8befde8dfb",
+        "status": "NOT_DUE",
+        "ticker": "INCY"
+      },
+      {
+        "decision_day": "2026-11-16",
+        "exit_target_day": "2026-12-15",
+        "signal_id": "ALS-de13e2f8600d3ebc14b7",
+        "status": "NOT_DUE",
+        "ticker": "GIS"
+      },
+      {
+        "decision_day": "2026-11-16",
+        "exit_target_day": "2026-12-15",
+        "signal_id": "ALS-17a0880a45698390f17d",
+        "status": "NOT_DUE",
+        "ticker": "FANG"
+      },
+      {
+        "decision_day": "2026-11-17",
+        "exit_target_day": "2026-12-16",
+        "signal_id": "ALS-6655bd52332611b25a39",
+        "status": "NOT_DUE",
+        "ticker": "TSLA"
+      },
+      {
+        "decision_day": "2026-11-17",
+        "exit_target_day": "2026-12-16",
+        "signal_id": "ALS-4190f59e7a4a895b0948",
+        "status": "NOT_DUE",
+        "ticker": "SMCI"
+      },
+      {
+        "decision_day": "2026-11-24",
+        "exit_target_day": "2026-12-23",
+        "signal_id": "ALS-4e310c7772478081ae09",
+        "status": "NOT_DUE",
+        "ticker": "BE"
+      },
+      {
+        "decision_day": "2026-11-24",
+        "exit_target_day": "2026-12-23",
+        "signal_id": "ALS-a4e83d285d7723fc889f",
+        "status": "NOT_DUE",
+        "ticker": "GOOGL"
+      },
+      {
+        "decision_day": "2026-11-24",
+        "exit_target_day": "2026-12-23",
+        "signal_id": "ALS-1320e0cbe08b7717c184",
+        "status": "NOT_DUE",
+        "ticker": "BE"
+      },
+      {
+        "decision_day": "2026-11-24",
+        "exit_target_day": "2026-12-23",
+        "signal_id": "ALS-78ee46b992f7ae151ba5",
+        "status": "NOT_DUE",
+        "ticker": "AMAT"
+      },
+      {
+        "decision_day": "2026-11-24",
+        "exit_target_day": "2026-12-23",
+        "signal_id": "ALS-d88534080af03f9d25f6",
+        "status": "NOT_DUE",
+        "ticker": "KO"
+      },
+      {
+        "decision_day": "2026-11-24",
+        "exit_target_day": "2026-12-23",
+        "signal_id": "ALS-e21badf47b4a7e85e853",
+        "status": "NOT_DUE",
+        "ticker": "MRNA"
+      },
+      {
+        "decision_day": "2026-11-24",
+        "exit_target_day": "2026-12-23",
+        "signal_id": "ALS-92bedc94486ef597f7f8",
+        "status": "NOT_DUE",
+        "ticker": "GOOG"
+      },
+      {
+        "decision_day": "2026-11-24",
+        "exit_target_day": "2026-12-23",
+        "signal_id": "ALS-a34fc8747835f304e166",
+        "status": "NOT_DUE",
+        "ticker": "AMD"
+      },
+      {
+        "decision_day": "2026-11-24",
+        "exit_target_day": "2026-12-23",
+        "signal_id": "ALS-083548bce020574f49f8",
+        "status": "NOT_DUE",
+        "ticker": "COHR"
+      },
+      {
+        "decision_day": "2026-11-25",
+        "exit_target_day": "2026-12-24",
+        "signal_id": "ALS-796c636a11b42fac6baf",
+        "status": "NOT_DUE",
+        "ticker": "SMCI"
+      },
+      {
+        "decision_day": "2026-11-25",
+        "exit_target_day": "2026-12-24",
+        "signal_id": "ALS-ae81a9d7892af232bf3f",
+        "status": "NOT_DUE",
+        "ticker": "OKE"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-4b4b11614be7a87ae4b4",
+        "status": "NOT_DUE",
+        "ticker": "SMCI"
+      }
+    ],
+    "SKIP_CAPACITY": [
+      {
+        "decision_day": "2026-11-17",
+        "exit_target_day": "2026-12-16",
+        "signal_id": "ALS-e95ea0ae1e7616761f16",
+        "status": "NOT_DUE",
+        "ticker": "SNDK"
+      },
+      {
+        "decision_day": "2026-11-25",
+        "exit_target_day": "2026-12-24",
+        "signal_id": "ALS-7a33b737a89bf924aaf1",
+        "status": "NOT_DUE",
+        "ticker": "RDDT"
+      },
+      {
+        "decision_day": "2026-11-25",
+        "exit_target_day": "2026-12-24",
+        "signal_id": "ALS-838b23790318f65e925f",
+        "status": "NOT_DUE",
+        "ticker": "ON"
+      },
+      {
+        "decision_day": "2026-11-25",
+        "exit_target_day": "2026-12-24",
+        "signal_id": "ALS-90c8895fae456aeeb49e",
+        "status": "NOT_DUE",
+        "ticker": "ORCL"
+      },
+      {
+        "decision_day": "2026-11-25",
+        "exit_target_day": "2026-12-24",
+        "signal_id": "ALS-76488686efa59283dfa8",
+        "status": "NOT_DUE",
+        "ticker": "WDC"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-9afef73f8510d6c621d7",
+        "status": "NOT_DUE",
+        "ticker": "GOOG"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-72986ba33a63a8990f8d",
+        "status": "NOT_DUE",
+        "ticker": "MRNA"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-2ca2b39919f0b7187cea",
+        "status": "NOT_DUE",
+        "ticker": "EOG"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-bdfced52b685b099bc82",
+        "status": "NOT_DUE",
+        "ticker": "MU"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-213a41f08310ff3eaa30",
+        "status": "NOT_DUE",
+        "ticker": "GOOGL"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-989073139838bab8c305",
+        "status": "NOT_DUE",
+        "ticker": "MSFT"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-5316588ffbc5f1c24116",
+        "status": "NOT_DUE",
+        "ticker": "KO"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-da6841754d7785d2c179",
+        "status": "NOT_DUE",
+        "ticker": "CVX"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-eea794dc3bcd1c90d756",
+        "status": "NOT_DUE",
+        "ticker": "ORCL"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-4895c91525cbb3e27634",
+        "status": "NOT_DUE",
+        "ticker": "COIN"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-eb0b1c0ad7f2a1cd2849",
+        "status": "NOT_DUE",
+        "ticker": "META"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-beb9f49712758b35053d",
+        "status": "NOT_DUE",
+        "ticker": "TSLA"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-afe6af823f297a273b03",
+        "status": "NOT_DUE",
+        "ticker": "WDC"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-3742a51d99802f504433",
+        "status": "NOT_DUE",
+        "ticker": "PLTR"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-5ec24a03d171fdb21713",
+        "status": "NOT_DUE",
+        "ticker": "XOM"
+      }
+    ],
+    "SKIP_DATA": [
+      {
+        "decision_day": "2026-11-10",
+        "exit_target_day": "2026-12-09",
+        "signal_id": "ALS-929df631227774477b9d",
+        "status": "NOT_DUE",
+        "ticker": "NVDA"
+      },
+      {
+        "decision_day": "2026-11-10",
+        "exit_target_day": "2026-12-09",
+        "signal_id": "ALS-f5a94e12fcf931c1437b",
+        "status": "NOT_DUE",
+        "ticker": "SNDK"
+      },
+      {
+        "decision_day": "2026-11-10",
+        "exit_target_day": "2026-12-09",
+        "signal_id": "ALS-c1b035f89bbda97169c6",
+        "status": "NOT_DUE",
+        "ticker": "WDC"
+      },
+      {
+        "decision_day": "2026-11-10",
+        "exit_target_day": "2026-12-09",
+        "signal_id": "ALS-1ff0c3d2a549fbc0d81b",
+        "status": "NOT_DUE",
+        "ticker": "SNDK"
+      },
+      {
+        "decision_day": "2026-11-10",
+        "exit_target_day": "2026-12-09",
+        "signal_id": "ALS-641d899855f12a4094c7",
+        "status": "NOT_DUE",
+        "ticker": "SNDK"
+      },
+      {
+        "decision_day": "2026-11-10",
+        "exit_target_day": "2026-12-09",
+        "signal_id": "ALS-f4a06c6f0b01e0f2dc54",
+        "status": "NOT_DUE",
+        "ticker": "SNDK"
+      }
+    ],
+    "SKIP_ECONOMICS": [
+      {
+        "decision_day": "2026-11-10",
+        "exit_target_day": "2026-12-09",
+        "signal_id": "ALS-a1c4b8592e67a86486aa",
+        "status": "NOT_DUE",
+        "ticker": "NDSN"
+      },
+      {
+        "decision_day": "2026-11-10",
+        "exit_target_day": "2026-12-09",
+        "signal_id": "ALS-e17ec518ee9997600aa8",
+        "status": "NOT_DUE",
+        "ticker": "XEL"
+      },
+      {
+        "decision_day": "2026-11-10",
+        "exit_target_day": "2026-12-09",
+        "signal_id": "ALS-2ed12e2edd385b228251",
+        "status": "NOT_DUE",
+        "ticker": "PNW"
+      },
+      {
+        "decision_day": "2026-11-10",
+        "exit_target_day": "2026-12-09",
+        "signal_id": "ALS-fc06efb399d49d19ff1d",
+        "status": "NOT_DUE",
+        "ticker": "STT"
+      },
+      {
+        "decision_day": "2026-11-16",
+        "exit_target_day": "2026-12-15",
+        "signal_id": "ALS-ccc147ee7c37639d93da",
+        "status": "NOT_DUE",
+        "ticker": "INVH"
+      },
+      {
+        "decision_day": "2026-11-16",
+        "exit_target_day": "2026-12-15",
+        "signal_id": "ALS-150f06f9aae22a5124c3",
+        "status": "NOT_DUE",
+        "ticker": "LHX"
+      },
+      {
+        "decision_day": "2026-11-16",
+        "exit_target_day": "2026-12-15",
+        "signal_id": "ALS-56b6424d0e1eea95ff8e",
+        "status": "NOT_DUE",
+        "ticker": "MRNA"
+      },
+      {
+        "decision_day": "2026-11-16",
+        "exit_target_day": "2026-12-15",
+        "signal_id": "ALS-9431ca483c3fafe8be8c",
+        "status": "NOT_DUE",
+        "ticker": "HONA"
+      },
+      {
+        "decision_day": "2026-11-16",
+        "exit_target_day": "2026-12-15",
+        "signal_id": "ALS-7242dcdcda350a72c03f",
+        "status": "NOT_DUE",
+        "ticker": "HSY"
+      },
+      {
+        "decision_day": "2026-11-16",
+        "exit_target_day": "2026-12-15",
+        "signal_id": "ALS-7ec858f362ff0a01475b",
+        "status": "NOT_DUE",
+        "ticker": "DELL"
+      },
+      {
+        "decision_day": "2026-11-16",
+        "exit_target_day": "2026-12-15",
+        "signal_id": "ALS-e9a181e1c451f58c33bd",
+        "status": "NOT_DUE",
+        "ticker": "L"
+      },
+      {
+        "decision_day": "2026-11-16",
+        "exit_target_day": "2026-12-15",
+        "signal_id": "ALS-76f8a34ceb9ae88ed710",
+        "status": "NOT_DUE",
+        "ticker": "HSY"
+      },
+      {
+        "decision_day": "2026-11-17",
+        "exit_target_day": "2026-12-16",
+        "signal_id": "ALS-62d379d89c2a8994cc49",
+        "status": "NOT_DUE",
+        "ticker": "PPL"
+      },
+      {
+        "decision_day": "2026-11-24",
+        "exit_target_day": "2026-12-23",
+        "signal_id": "ALS-4f75683d40818e95fbd1",
+        "status": "NOT_DUE",
+        "ticker": "AES"
+      },
+      {
+        "decision_day": "2026-11-24",
+        "exit_target_day": "2026-12-23",
+        "signal_id": "ALS-5e377aa0afe029ec650d",
+        "status": "NOT_DUE",
+        "ticker": "LITE"
+      },
+      {
+        "decision_day": "2026-11-24",
+        "exit_target_day": "2026-12-23",
+        "signal_id": "ALS-9e1cca68807bd343d25d",
+        "status": "NOT_DUE",
+        "ticker": "LITE"
+      },
+      {
+        "decision_day": "2026-11-25",
+        "exit_target_day": "2026-12-24",
+        "signal_id": "ALS-bf33c51ff4ffb5152a03",
+        "status": "NOT_DUE",
+        "ticker": "SNA"
+      },
+      {
+        "decision_day": "2026-11-25",
+        "exit_target_day": "2026-12-24",
+        "signal_id": "ALS-256f23762ba8d77bc765",
+        "status": "NOT_DUE",
+        "ticker": "ZBRA"
+      },
+      {
+        "decision_day": "2026-11-25",
+        "exit_target_day": "2026-12-24",
+        "signal_id": "ALS-c615d5f1e7e82a1870c8",
+        "status": "NOT_DUE",
+        "ticker": "XEL"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-9f6d097412ef72fd9590",
+        "status": "NOT_DUE",
+        "ticker": "FDXF"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-2036b6ec49c0bd337f84",
+        "status": "NOT_DUE",
+        "ticker": "Q"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-f456182d4929f7d33177",
+        "status": "NOT_DUE",
+        "ticker": "TECH"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-1b47e2329e441b267ca3",
+        "status": "NOT_DUE",
+        "ticker": "REG"
+      },
+      {
+        "decision_day": "2026-11-30",
+        "exit_target_day": "2026-12-29",
+        "signal_id": "ALS-02656e9eb9948be9ea4e",
+        "status": "NOT_DUE",
+        "ticker": "Q"
+      }
+    ]
+  },
+  "status": "NOT_DUE"
+}

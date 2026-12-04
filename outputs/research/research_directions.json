@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-03T15:47:35+00:00",
+ "generated": "2026-12-04T07:00:34+00:00",
  "prior": [
   1.0,
   4.0
@@ -61,14 +61,14 @@
    "assessment": "zu wenig getestet"
   },
   "research:director": {
-   "tested": 16,
+   "tested": 6,
    "success": 0,
    "prospective": 0,
    "data_gap": 0,
-   "rejected": 16,
-   "posterior_success": 0.0476,
-   "posterior_sd": 0.0454,
-   "wasted_capacity": 16,
+   "rejected": 6,
+   "posterior_success": 0.0909,
+   "posterior_sd": 0.083,
+   "wasted_capacity": 6,
    "assessment": "verschwendet Kapazität"
   },
   "research:alt_data:sec_deep_events": {
@@ -351,10 +351,10 @@
    "success": 0,
    "prospective": 0,
    "data_gap": 0,
-   "rejected": 0,
+   "rejected": 1,
    "posterior_success": 0.1667,
    "posterior_sd": 0.1409,
-   "wasted_capacity": 0,
+   "wasted_capacity": 1,
    "assessment": "zu wenig getestet"
   },
   "family:div_fundamentals_vs_price": {
@@ -369,15 +369,15 @@
    "assessment": "zu wenig getestet"
   },
   "research:factory": {
-   "tested": 4,
+   "tested": 0,
    "success": 0,
    "prospective": 0,
    "data_gap": 0,
-   "rejected": 4,
-   "posterior_success": 0.1111,
-   "posterior_sd": 0.0994,
-   "wasted_capacity": 4,
-   "assessment": "verschwendet Kapazität"
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
   },
   "family:cond_sec_insider_net_value_90d_healthcare": {
    "tested": 2,
@@ -457,15 +457,15 @@
    "assessment": "zu wenig getestet"
   },
   "family:dev_task_empty_feature": {
-   "tested": 0,
+   "tested": 5,
    "success": 0,
    "prospective": 0,
    "data_gap": 0,
-   "rejected": 0,
-   "posterior_success": 0.2,
-   "posterior_sd": 0.1633,
-   "wasted_capacity": 0,
-   "assessment": "zu wenig getestet"
+   "rejected": 5,
+   "posterior_success": 0.1,
+   "posterior_sd": 0.0905,
+   "wasted_capacity": 5,
+   "assessment": "verschwendet Kapazität"
   },
   "family:dev_task_workflow_recovery": {
    "tested": 0,
@@ -654,7 +654,205 @@
    "wasted_capacity": 1,
    "assessment": "zu wenig getestet"
   },
-  "research:autonomous_explorer": {
+  "family:low_volx_relative_volume": {
+   "tested": 1,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 0,
+   "rejected": 1,
+   "posterior_success": 0.1667,
+   "posterior_sd": 0.1409,
+   "wasted_capacity": 1,
+   "assessment": "zu wenig getestet"
+  },
+  "alt_source:commodity_price": {
+   "tested": 1,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 0,
+   "rejected": 1,
+   "posterior_success": 0.1667,
+   "posterior_sd": 0.1409,
+   "wasted_capacity": 1,
+   "assessment": "zu wenig getestet"
+  },
+  "alt_source:commodity_fundamental": {
+   "tested": 1,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 0,
+   "rejected": 1,
+   "posterior_success": 0.1667,
+   "posterior_sd": 0.1409,
+   "wasted_capacity": 1,
+   "assessment": "zu wenig getestet"
+  },
+  "alt_source:commodity_positioning": {
+   "tested": 1,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 0,
+   "rejected": 1,
+   "posterior_success": 0.1667,
+   "posterior_sd": 0.1409,
+   "wasted_capacity": 1,
+   "assessment": "zu wenig getestet"
+  },
+  "alt_source:commodity_divergence": {
+   "tested": 1,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 0,
+   "rejected": 1,
+   "posterior_success": 0.1667,
+   "posterior_sd": 0.1409,
+   "wasted_capacity": 1,
+   "assessment": "zu wenig getestet"
+  },
+  "family:option_learner_variant": {
+   "tested": 0,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 0,
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
+  },
+  "family:alpha_option_bull_call_spread": {
+   "tested": 0,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 8,
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
+  },
+  "family:alpha_option_long_call": {
+   "tested": 0,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 8,
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
+  },
+  "family:dev_task_source_failure": {
+   "tested": 0,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 0,
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
+  },
+  "family:error:sentiment": {
+   "tested": 0,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 0,
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
+  },
+  "error_gap:forecast_error": {
+   "tested": 0,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 2,
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
+  },
+  "family:bea_release_calendar": {
+   "tested": 0,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 2,
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
+  },
+  "family:bls_release_calendar": {
+   "tested": 0,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 2,
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
+  },
+  "family:fomc_calendar": {
+   "tested": 0,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 2,
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
+  },
+  "family:fred_liquidity": {
+   "tested": 0,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 2,
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
+  },
+  "alpha_data_gap:alpha_option_data_quality": {
+   "tested": 0,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 17,
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
+  },
+  "family:option_segment_review": {
+   "tested": 0,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 0,
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
+  },
+  "family:option_sampling": {
+   "tested": 0,
+   "success": 0,
+   "prospective": 0,
+   "data_gap": 0,
+   "rejected": 0,
+   "posterior_success": 0.2,
+   "posterior_sd": 0.1633,
+   "wasted_capacity": 0,
+   "assessment": "zu wenig getestet"
+  },
+  "family:dev_task_sample_bias": {
    "tested": 1,
    "success": 0,
    "prospective": 0,
