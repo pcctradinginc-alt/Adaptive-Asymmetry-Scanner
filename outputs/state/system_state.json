@@ -2,22 +2,27 @@
  "schema": "system-state-v2",
  "safe_mode": true,
  "safe_mode_reason": [
-  "DATA HEALTH unbekannt: Health-Snapshot veraltet (2026-12-03T15:17:03+00:00)",
-  "MODEL: EXCESSIVE MODEL DISAGREEMENT",
-  "DRIFT: DATA DRIFT SEVERE: Data Quality None"
+  "MODEL: EXCESSIVE MODEL DISAGREEMENT"
  ],
  "safe_mode_scope": "research_influence_only",
  "safe_mode_effect": "Wirkt nur auf den Research-Einfluss: keine positiven Boosts/Gewichte des Production Intelligence Adapters (validierte Abstinenz bleibt erlaubt), Promotionen pausiert, Meta-Learning nicht aktiv. Champion-Entscheidungen (Gates, Filter, Optionsauswahl) unverändert.",
  "data_health": {
-  "status": "UNKNOWN",
-  "data_quality": null,
+  "status": "OK",
+  "data_quality": 0.961,
   "blocked_decisions": [],
   "disabled_signals": [],
   "unavailable_features": [],
   "stale_features": [],
   "global_reasons": [],
-  "generated": null,
-  "counts": null
+  "generated": "2026-12-04T16:28:37+00:00",
+  "counts": {
+   "HEALTHY": 47,
+   "DEGRADED": 3,
+   "STALE": 1,
+   "BROKEN": 0,
+   "UNVALIDATED": 13
+  },
+  "fallbacks": []
  },
  "model_health": {
   "status": "SAFE_MODE",
@@ -27,7 +32,7 @@
   "updated": "2026-12-04T07:09:34+00:00"
  },
  "drift_state": {
-  "level": "SEVERE",
+  "level": "MODERATE",
   "components": {
    "feature": {
     "level": "MODERATE",
@@ -90,25 +95,23 @@
     "n_models": 6
    },
    "data": {
-    "level": "SEVERE",
-    "data_quality": null,
-    "note": "Data Health unbekannt"
+    "level": "NORMAL",
+    "data_quality": 0.961
    }
   },
   "reasons": [
    "FEATURE DRIFT MODERATE: ['tnx']",
-   "MODEL DRIFT MODERATE: 0.333 der Modelle verschlechtern sich",
-   "DATA DRIFT SEVERE: Data Quality None"
+   "MODEL DRIFT MODERATE: 0.333 der Modelle verschlechtern sich"
   ],
   "policy_version": "drift-v1",
   "consequences": {
-   "confidence_multiplier": 0.5,
-   "positive_boost_cap": 0.0,
+   "confidence_multiplier": 0.75,
+   "positive_boost_cap": 0.5,
    "allow_weight_increase": false,
-   "safe_mode": true
+   "safe_mode": false
   },
   "drift_input_timestamp": "2026-12-04T07:09:19+00:00",
-  "drift_input_age_days": 0.7,
+  "drift_input_age_days": 0.4,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -126,7 +129,7 @@
   "with_influence": [],
   "max_automatic_influence": "ABSTENTION_ONLY"
  },
- "known": false,
+ "known": true,
  "allowed_influence": {
   "max_automatic_influence": "ABSTENTION_ONLY",
   "by_hypothesis": {},
@@ -147,13 +150,13 @@
   "v2_latest_snapshot": "2026-11-29"
  },
  "commodity_data_health": {
-  "overall": "UNVALIDATED",
+  "overall": "DEGRADED",
   "sources": {
-   "eia_petroleum_weekly": "UNVALIDATED",
-   "eia_natural_gas": "UNVALIDATED",
-   "fred_commodities": "UNVALIDATED",
-   "fred_regime_macro": "UNVALIDATED",
-   "cftc_cot": "UNVALIDATED"
+   "eia_petroleum_weekly": "HEALTHY",
+   "eia_natural_gas": "HEALTHY",
+   "fred_commodities": "HEALTHY",
+   "fred_regime_macro": "HEALTHY",
+   "cftc_cot": "DEGRADED"
   },
   "research_status": "RESEARCH_ONLY",
   "unavailable_series": [],
@@ -175,22 +178,22 @@
    "universe_v1": "OK",
    "universe_v2": "SHADOW",
    "commodity_intelligence": "RESEARCH",
-   "commodity_sources": "UNVALIDATED",
+   "commodity_sources": "DEGRADED",
    "research_memory": "ACTIVE"
   }
  },
  "inputs": {
   "model_health": "344229f487f1",
   "meta_learning": "179fb1253db5",
-  "data_health": "e21046dce086",
+  "data_health": "c7a2ce2c8297",
   "promotion": "629b0bf3a287",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
   "commodity_status": "a8b6f4ccd67e"
  },
- "state_version": 178,
- "fingerprint": "f0e16da9c3e0301e",
- "updated_at": "2026-12-04T23:59:00+00:00",
- "code_version": "be9463b30c19"
+ "state_version": 179,
+ "fingerprint": "87eb94ef0706b6fe",
+ "updated_at": "2026-12-04T16:28:37+00:00",
+ "code_version": "e49078359550"
 }
