@@ -1,89 +1,89 @@
 {
   "sample_close_date_range": [
-    "2026-06-11",
-    "2026-12-03"
+    "2026-09-29",
+    "2026-12-05"
   ],
   "sample_sources": {
-    "closed_trades": 27,
-    "shadow_trades": 152
+    "closed_trades": 9,
+    "shadow_trades": 172
   },
   "last_n": 100,
-  "n_cases": 334,
-  "n_losses_total": 232,
-  "n_wins_total": 99,
+  "n_cases": 361,
+  "n_losses_total": 252,
+  "n_wins_total": 106,
   "reliable": {
-    "n": 79,
-    "mean_outcome": -0.6289658227848101,
+    "n": 81,
+    "mean_outcome": -0.6301851851851851,
     "primary": {
       "underlying_unknown": {
-        "n": 70,
-        "share": 0.8860759493670886,
-        "mean_outcome": -0.66573
+        "n": 72,
+        "share": 0.8888888888888888,
+        "mean_outcome": -0.6660805555555556
       },
       "structure_decay": {
         "n": 4,
-        "share": 0.05063291139240506,
+        "share": 0.04938271604938271,
         "mean_outcome": -0.26302499999999995
       },
       "signal_wrong": {
         "n": 2,
-        "share": 0.02531645569620253,
+        "share": 0.024691358024691357,
         "mean_outcome": -0.52995
       },
       "timing_too_early": {
         "n": 2,
-        "share": 0.02531645569620253,
+        "share": 0.024691358024691357,
         "mean_outcome": -0.41165
       },
       "weak_adverse_move": {
         "n": 1,
-        "share": 0.012658227848101266,
+        "share": 0.012345679012345678,
         "mean_outcome": -0.1519
       }
     },
     "labels": {
       "underlying_unknown": {
-        "n": 70,
-        "share": 0.8860759493670886
+        "n": 72,
+        "share": 0.8888888888888888
       },
       "regime_changed": {
-        "n": 55,
-        "share": 0.6962025316455697
+        "n": 57,
+        "share": 0.7037037037037037
       },
       "entry_cost_high": {
         "n": 19,
-        "share": 0.24050632911392406
+        "share": 0.2345679012345679
       },
       "structure_decay": {
         "n": 4,
-        "share": 0.05063291139240506
+        "share": 0.04938271604938271
       },
       "low_data_confidence": {
         "n": 3,
-        "share": 0.0379746835443038
+        "share": 0.037037037037037035
       },
       "weak_adverse_move": {
         "n": 3,
-        "share": 0.0379746835443038
+        "share": 0.037037037037037035
       },
       "signal_wrong": {
         "n": 2,
-        "share": 0.02531645569620253
+        "share": 0.024691358024691357
       },
       "timing_too_early": {
         "n": 2,
-        "share": 0.02531645569620253
+        "share": 0.024691358024691357
       }
     }
   },
   "unreliable": {
     "n": 100,
-    "mean_outcome": -0.2449019999999999,
+    "mean_outcome": -0.18336199999999997,
     "primary": {
       "unreliable_outcome": {
         "n": 100,
         "share": 1.0,
-        "mean_outcome": -0.2449019999999999
+        "mean_outcome": -0.18336199999999997
       }
     },
     "labels": {
@@ -95,72 +95,72 @@
   },
   "winner_vs_loser": {
     "impact": {
-      "mean_winners": 4.555555555555555,
-      "mean_losers": 4.430379746835443,
-      "n_winners": 18,
-      "n_losers": 79,
-      "diff": 0.1251758087201127,
-      "effect_size": 0.22492999130614927
+      "mean_winners": 4.578947368421052,
+      "mean_losers": 4.432098765432099,
+      "n_winners": 19,
+      "n_losers": 81,
+      "diff": 0.1468486029889533,
+      "effect_size": 0.26443116272064565
     },
     "surprise": {
-      "mean_winners": 3.3333333333333335,
-      "mean_losers": 3.151898734177215,
-      "n_winners": 18,
-      "n_losers": 79,
-      "diff": 0.18143459915611837,
-      "effect_size": 0.4136685998916844
+      "mean_winners": 3.3157894736842106,
+      "mean_losers": 3.1481481481481484,
+      "n_winners": 19,
+      "n_losers": 81,
+      "diff": 0.16764132553606226,
+      "effect_size": 0.3870478586979185
     },
     "mismatch": {
-      "mean_winners": 2.0435,
-      "mean_losers": 2.2966835443037965,
-      "n_winners": 18,
-      "n_losers": 79,
-      "diff": -0.25318354430379664,
-      "effect_size": -0.1954290789450544
+      "mean_winners": 2.1985263157894734,
+      "mean_losers": 2.305246913580246,
+      "n_winners": 19,
+      "n_losers": 81,
+      "diff": -0.10672059779077259,
+      "effect_size": -0.08147993413268818
     },
     "z_score": {
-      "mean_winners": 0.5024444444444445,
-      "mean_losers": 0.4267594936708862,
-      "n_winners": 18,
-      "n_losers": 79,
-      "diff": 0.07568495077355825,
-      "effect_size": 0.2889949488480859
+      "mean_winners": 0.4761052631578948,
+      "mean_losers": 0.42539506172839514,
+      "n_winners": 19,
+      "n_losers": 81,
+      "diff": 0.05071020142949967,
+      "effect_size": 0.19204757683626084
     },
     "sigma_30d": {
-      "mean_winners": 0.022505555555555556,
-      "mean_losers": 0.029016455696202537,
-      "n_winners": 18,
-      "n_losers": 79,
-      "diff": -0.00651090014064698,
-      "effect_size": -0.6558512853613657
+      "mean_winners": 0.02333684210526316,
+      "mean_losers": 0.028953086419753093,
+      "n_winners": 19,
+      "n_losers": 81,
+      "diff": -0.0056162443144899335,
+      "effect_size": -0.5693610811757808
     },
     "price_move_48h": {
-      "mean_winners": 0.011483333333333335,
-      "mean_losers": 0.01244177215189873,
-      "n_winners": 18,
-      "n_losers": 79,
-      "diff": -0.000958438818565395,
-      "effect_size": -0.10600308287476284
+      "mean_winners": 0.01088421052631579,
+      "mean_losers": 0.012409876543209871,
+      "n_winners": 19,
+      "n_losers": 81,
+      "diff": -0.0015256660168940818,
+      "effect_size": -0.1682663013517715
     },
     "eps_drift": {
       "mean_winners": 0.0,
-      "mean_losers": 0.0004886075949367089,
-      "n_winners": 18,
-      "n_losers": 79,
-      "diff": -0.0004886075949367089,
-      "effect_size": -0.1253167220727681
+      "mean_losers": 0.00047654320987654324,
+      "n_winners": 19,
+      "n_losers": 81,
+      "diff": -0.00047654320987654324,
+      "effect_size": -0.12407874262459408
     },
     "quick_mc_hit_rate": {
-      "mean_winners": 0.5560333333333334,
-      "mean_losers": 0.5857873417721519,
-      "n_winners": 18,
-      "n_losers": 79,
-      "diff": -0.02975400843881848,
-      "effect_size": -0.4755064334608643
+      "mean_winners": 0.5552315789473685,
+      "mean_losers": 0.584743209876543,
+      "n_winners": 19,
+      "n_losers": 81,
+      "diff": -0.029511630929174526,
+      "effect_size": -0.47608600958803166
     }
   },
   "note": "Kleine Stichprobe: Anteile sind deskriptiv, keine Signifikanzaussage.",
-  "generated_at": "2026-12-04T07:09:38+00:00",
+  "generated_at": "2026-12-05T17:33:26+00:00",
   "reliability_definition": "outcome-classes-v3-2026-10-10",
   "outcome_classes": {
     "UNKNOWN": 70,

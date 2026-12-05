@@ -1,6 +1,6 @@
 {
   "schema": "option-feature-cohort-diagnostics-v1",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "research_only": true,
   "production_influence": "NONE",
   "real_orders": false,
@@ -20,14 +20,14 @@
       "horizon": 5,
       "verified_only": true,
       "selection": "option_learner.candidates -> VERIFIED (archived entry AND exit)",
-      "n_ledger_rows": 11457,
-      "n_unique_ledger_keys": 11457,
+      "n_ledger_rows": 11574,
+      "n_unique_ledger_keys": 11574,
       "all_ledger_numeric_feature_counts": {
-        "impact": 1062,
-        "surprise": 1062,
-        "options_skew_ratio": 2139,
-        "options_skew_25d": 2044,
-        "dealer_oi_ratio": 1983
+        "impact": 1063,
+        "surprise": 1063,
+        "options_skew_ratio": 2140,
+        "options_skew_25d": 2045,
+        "dealer_oi_ratio": 1984
       },
       "total": {
         "labels": 2196,
@@ -1482,7 +1482,7 @@
         "Missing features are not imputed, backfilled, or set to zero."
       ],
       "manifest": {
-        "cutoff": "2026-12-04",
+        "cutoff": "2026-12-05",
         "n_labels": 2196,
         "labels_sha256": "568599e3d9f1fd4d",
         "first_signal": "2026-10-14",
@@ -1506,14 +1506,14 @@
       "horizon": 20,
       "verified_only": true,
       "selection": "option_learner.candidates -> VERIFIED (archived entry AND exit)",
-      "n_ledger_rows": 11457,
-      "n_unique_ledger_keys": 11457,
+      "n_ledger_rows": 11574,
+      "n_unique_ledger_keys": 11574,
       "all_ledger_numeric_feature_counts": {
-        "impact": 1062,
-        "surprise": 1062,
-        "options_skew_ratio": 2139,
-        "options_skew_25d": 2044,
-        "dealer_oi_ratio": 1983
+        "impact": 1063,
+        "surprise": 1063,
+        "options_skew_ratio": 2140,
+        "options_skew_25d": 2045,
+        "dealer_oi_ratio": 1984
       },
       "total": {
         "labels": 1479,
@@ -2760,7 +2760,7 @@
         "Missing features are not imputed, backfilled, or set to zero."
       ],
       "manifest": {
-        "cutoff": "2026-12-04",
+        "cutoff": "2026-12-05",
         "n_labels": 1479,
         "labels_sha256": "f7f54c8828fc4ebc",
         "first_signal": "2026-10-14",

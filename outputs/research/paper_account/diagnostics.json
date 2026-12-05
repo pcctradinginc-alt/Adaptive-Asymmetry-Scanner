@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "closed_trades": {
     "mean_net_return": null,
     "mean_net_return_adverse": null,
@@ -32,8 +32,8 @@
       "2026-12-24"
     ],
     "n_in_depot": 17,
-    "n_trade_decisions": 132,
-    "next_target_day": "2026-12-02",
+    "n_trade_decisions": 134,
+    "next_target_day": "2026-12-08",
     "overdue_unsettled": [],
     "rows": [
       {
@@ -271,7 +271,7 @@
         "exit_deadline_day": "2026-12-09",
         "exit_target_day": "2026-12-02",
         "in_depot": false,
-        "state": "DUE_PENDING",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "INTU",
         "trading_days_to_target": -2
@@ -287,7 +287,7 @@
         "exit_deadline_day": "2026-12-09",
         "exit_target_day": "2026-12-02",
         "in_depot": false,
-        "state": "DUE_PENDING",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "INTU",
         "trading_days_to_target": -2
@@ -2396,19 +2396,45 @@
         "structure": "BULL_CALL_SPREAD",
         "ticker": "XOM",
         "trading_days_to_target": 16
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-04",
+        "decision_id": "ALD-25e294758fdecc57f360",
+        "exit_deadline_day": "2027-01-12",
+        "exit_target_day": "2027-01-05",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "SNDK",
+        "trading_days_to_target": 20
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-04",
+        "decision_id": "ALD-c76e485bba3b55b255a2",
+        "exit_deadline_day": "2027-01-12",
+        "exit_target_day": "2027-01-05",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "SNDK",
+        "trading_days_to_target": 20
       }
     ],
     "states": {
-      "DUE_PENDING": 2,
-      "EXIT_OBSERVED": 27,
-      "NOT_DUE": 103
+      "EXIT_OBSERVED": 29,
+      "NOT_DUE": 105
     },
     "targets": [
-      {
-        "day": "2026-12-02",
-        "n": 2,
-        "n_in_depot": 0
-      },
       {
         "day": "2026-12-08",
         "n": 3,
@@ -2443,10 +2469,15 @@
         "day": "2026-12-29",
         "n": 38,
         "n_in_depot": 1
+      },
+      {
+        "day": "2027-01-05",
+        "n": 2,
+        "n_in_depot": 0
       }
     ]
   },
-  "generated_at": "2026-12-04T07:09:44+00:00",
+  "generated_at": "2026-12-05T17:33:33+00:00",
   "orders_created": 0,
   "production_influence": "NONE",
   "schema": "paper-diagnostics-v1"

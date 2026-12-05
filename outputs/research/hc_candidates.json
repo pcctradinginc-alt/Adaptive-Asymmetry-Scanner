@@ -1,15 +1,15 @@
 {
- "date": "2026-12-04",
- "signal_date": "2026-12-03",
+ "date": "2026-12-05",
+ "signal_date": "2026-12-04",
  "active_ensemble": "static_equal",
  "rule": null,
  "enabled": false,
- "disabled_reason": "keine OOS-validierte Regel: keine Regel mit positiver unterer Schranke der Netto-Expectancy (Kalibrierjahre); Feature-Drift außerhalb des Trainingsbereichs; Wahrscheinlichkeiten nicht validiert: Kalibrierungsfehler > 0.05 in ['55–60 %', '60–65 %']; Trefferquote nicht monoton steigend [0.4723, 0.4434, 0.4157]; SAFE MODE aktiv: DATA HEALTH unbekannt: Health-Snapshot veraltet (2026-12-03T15:17:03+00:00); MODEL: EXCESSIVE MODEL DISAGREEMENT; DRIFT: DATA DRIFT SEVERE: Data Quality None",
+ "disabled_reason": "keine OOS-validierte Regel: keine Regel mit positiver unterer Schranke der Netto-Expectancy (Kalibrierjahre); Feature-Drift außerhalb des Trainingsbereichs; Wahrscheinlichkeiten nicht validiert: Kalibrierungsfehler > 0.05 in ['55–60 %', '65–70 %']; Trefferquote nicht monoton steigend [0.468, 0.4523, 0.4808]; SAFE MODE aktiv: MODEL: EXCESSIVE MODEL DISAGREEMENT",
  "candidates": [],
  "sent": [],
- "system_state_version": 178,
- "drift_level": "SEVERE",
- "confidence_multiplier": 0.5,
+ "system_state_version": 184,
+ "drift_level": "MODERATE",
+ "confidence_multiplier": 0.75,
  "memory_new": 50,
- "memory_outcomes": 101
+ "memory_outcomes": 0
 }

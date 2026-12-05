@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:10:06+00:00",
+ "generated": "2026-12-05T17:34:03+00:00",
  "gaps": [
   {
    "gap_id": "data:sparse_feature:news_novelty:20d",
@@ -185,144 +185,144 @@
    "gap_id": "model:weak_segment:forward:expression=single:5d",
    "kind": "model",
    "horizon": 5,
-   "finding": "forward: Entscheidungen im Segment expression=single netto Ø -0.142619 (n=107, 9 Tage) unter dem Gesamtmittel -0.138427",
+   "finding": "forward: Entscheidungen im Segment expression=single netto Ø -0.144802 (n=120, 10 Tage) unter dem Gesamtmittel -0.137636",
    "metric": "segment_mean",
-   "value": -0.142619,
-   "threshold": "> -0.138427 und >= 0",
+   "value": -0.144802,
+   "threshold": "> -0.137636 und >= 0",
    "severity": 0.5,
    "segment": {
     "dimension": "expression",
     "level": "single",
-    "n": 107,
-    "dates": 9,
-    "mean": -0.142619,
-    "win_rate": 0.2336
+    "n": 120,
+    "dates": 10,
+    "mean": -0.144802,
+    "win_rate": 0.2333
    }
   },
   {
    "gap_id": "model:weak_segment:forward:sector=Financial Services:5d",
    "kind": "model",
    "horizon": 5,
-   "finding": "forward: Entscheidungen im Segment sector=Financial Services netto Ø -0.197027 (n=29, 10 Tage) unter dem Gesamtmittel -0.138427",
+   "finding": "forward: Entscheidungen im Segment sector=Financial Services netto Ø -0.179193 (n=30, 11 Tage) unter dem Gesamtmittel -0.137636",
    "metric": "segment_mean",
-   "value": -0.197027,
-   "threshold": "> -0.138427 und >= 0",
+   "value": -0.179193,
+   "threshold": "> -0.137636 und >= 0",
    "severity": 0.5,
    "segment": {
     "dimension": "sector",
     "level": "Financial Services",
-    "n": 29,
-    "dates": 10,
-    "mean": -0.197027,
-    "win_rate": 0.2414
+    "n": 30,
+    "dates": 11,
+    "mean": -0.179193,
+    "win_rate": 0.2667
    }
   },
   {
    "gap_id": "model:weak_segment:forward:sector=Industrials:5d",
    "kind": "model",
    "horizon": 5,
-   "finding": "forward: Entscheidungen im Segment sector=Industrials netto Ø -0.184121 (n=31, 11 Tage) unter dem Gesamtmittel -0.138427",
+   "finding": "forward: Entscheidungen im Segment sector=Industrials netto Ø -0.185858 (n=32, 12 Tage) unter dem Gesamtmittel -0.137636",
    "metric": "segment_mean",
-   "value": -0.184121,
-   "threshold": "> -0.138427 und >= 0",
+   "value": -0.185858,
+   "threshold": "> -0.137636 und >= 0",
    "severity": 0.5,
    "segment": {
     "dimension": "sector",
     "level": "Industrials",
-    "n": 31,
-    "dates": 11,
-    "mean": -0.184121,
-    "win_rate": 0.2581
+    "n": 32,
+    "dates": 12,
+    "mean": -0.185858,
+    "win_rate": 0.25
    }
   },
   {
    "gap_id": "model:weak_segment:forward:sector=Technology:5d",
    "kind": "model",
    "horizon": 5,
-   "finding": "forward: Entscheidungen im Segment sector=Technology netto Ø -0.166058 (n=71, 11 Tage) unter dem Gesamtmittel -0.138427",
+   "finding": "forward: Entscheidungen im Segment sector=Technology netto Ø -0.169748 (n=78, 12 Tage) unter dem Gesamtmittel -0.137636",
    "metric": "segment_mean",
-   "value": -0.166058,
-   "threshold": "> -0.138427 und >= 0",
+   "value": -0.169748,
+   "threshold": "> -0.137636 und >= 0",
    "severity": 0.5,
    "segment": {
     "dimension": "sector",
     "level": "Technology",
-    "n": 71,
-    "dates": 11,
-    "mean": -0.166058,
-    "win_rate": 0.2394
+    "n": 78,
+    "dates": 12,
+    "mean": -0.169748,
+    "win_rate": 0.2436
    }
   },
   {
    "gap_id": "model:weak_segment:walk_forward:expression=single_alt:5d",
    "kind": "model",
    "horizon": 5,
-   "finding": "walk_forward: Entscheidungen im Segment expression=single_alt netto Ø -0.135105 (n=135, 11 Tage) unter dem Gesamtmittel -0.127494",
+   "finding": "walk_forward: Entscheidungen im Segment expression=single_alt netto Ø -0.131494 (n=140, 12 Tage) unter dem Gesamtmittel -0.127461",
    "metric": "segment_mean",
-   "value": -0.135105,
-   "threshold": "> -0.127494 und >= 0",
+   "value": -0.131494,
+   "threshold": "> -0.127461 und >= 0",
    "severity": 0.5,
    "segment": {
     "dimension": "expression",
     "level": "single_alt",
-    "n": 135,
-    "dates": 11,
-    "mean": -0.135105,
-    "win_rate": 0.3259
+    "n": 140,
+    "dates": 12,
+    "mean": -0.131494,
+    "win_rate": 0.3286
    }
   },
   {
    "gap_id": "model:weak_segment:walk_forward:sector=Financial Services:5d",
    "kind": "model",
    "horizon": 5,
-   "finding": "walk_forward: Entscheidungen im Segment sector=Financial Services netto Ø -0.164083 (n=31, 11 Tage) unter dem Gesamtmittel -0.127494",
+   "finding": "walk_forward: Entscheidungen im Segment sector=Financial Services netto Ø -0.148392 (n=32, 12 Tage) unter dem Gesamtmittel -0.127461",
    "metric": "segment_mean",
-   "value": -0.164083,
-   "threshold": "> -0.127494 und >= 0",
+   "value": -0.148392,
+   "threshold": "> -0.127461 und >= 0",
    "severity": 0.5,
    "segment": {
     "dimension": "sector",
     "level": "Financial Services",
-    "n": 31,
-    "dates": 11,
-    "mean": -0.164083,
-    "win_rate": 0.2903
+    "n": 32,
+    "dates": 12,
+    "mean": -0.148392,
+    "win_rate": 0.3125
    }
   },
   {
    "gap_id": "model:weak_segment:walk_forward:sector=Industrials:5d",
    "kind": "model",
    "horizon": 5,
-   "finding": "walk_forward: Entscheidungen im Segment sector=Industrials netto Ø -0.184121 (n=31, 11 Tage) unter dem Gesamtmittel -0.127494",
+   "finding": "walk_forward: Entscheidungen im Segment sector=Industrials netto Ø -0.185858 (n=32, 12 Tage) unter dem Gesamtmittel -0.127461",
    "metric": "segment_mean",
-   "value": -0.184121,
-   "threshold": "> -0.127494 und >= 0",
+   "value": -0.185858,
+   "threshold": "> -0.127461 und >= 0",
    "severity": 0.5,
    "segment": {
     "dimension": "sector",
     "level": "Industrials",
-    "n": 31,
-    "dates": 11,
-    "mean": -0.184121,
-    "win_rate": 0.2581
+    "n": 32,
+    "dates": 12,
+    "mean": -0.185858,
+    "win_rate": 0.25
    }
   },
   {
    "gap_id": "model:weak_segment:walk_forward:sector=Technology:5d",
    "kind": "model",
    "horizon": 5,
-   "finding": "walk_forward: Entscheidungen im Segment sector=Technology netto Ø -0.16484 (n=75, 12 Tage) unter dem Gesamtmittel -0.127494",
+   "finding": "walk_forward: Entscheidungen im Segment sector=Technology netto Ø -0.168454 (n=82, 13 Tage) unter dem Gesamtmittel -0.127461",
    "metric": "segment_mean",
-   "value": -0.16484,
-   "threshold": "> -0.127494 und >= 0",
+   "value": -0.168454,
+   "threshold": "> -0.127461 und >= 0",
    "severity": 0.5,
    "segment": {
     "dimension": "sector",
     "level": "Technology",
-    "n": 75,
-    "dates": 12,
-    "mean": -0.16484,
-    "win_rate": 0.24
+    "n": 82,
+    "dates": 13,
+    "mean": -0.168454,
+    "win_rate": 0.2439
    }
   },
   {
@@ -336,20 +336,20 @@
    "severity": 0.5
   },
   {
-   "gap_id": "representativeness:representativeness:06ee7c:5d",
+   "gap_id": "representativeness:representativeness:31cd33:5d",
    "kind": "representativeness",
    "horizon": 5,
-   "finding": "Walk-Forward-Evidenz: nur 20 Kalendertage: höchstens eine Marktphase",
+   "finding": "Walk-Forward-Evidenz: überwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale übertragbar",
    "metric": "evidence_mix",
    "value": null,
    "threshold": "nicht einseitig, >= 90 Tage",
    "severity": 0.5
   },
   {
-   "gap_id": "representativeness:representativeness:31cd33:5d",
+   "gap_id": "representativeness:representativeness:3993b2:5d",
    "kind": "representativeness",
    "horizon": 5,
-   "finding": "Walk-Forward-Evidenz: überwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale übertragbar",
+   "finding": "Walk-Forward-Evidenz: nur 21 Kalendertage: höchstens eine Marktphase",
    "metric": "evidence_mix",
    "value": null,
    "threshold": "nicht einseitig, >= 90 Tage",
@@ -373,14 +373,14 @@
    "gap_id": "evidence:insufficient:5d",
    "kind": "evidence",
    "horizon": 5,
-   "finding": "NEED_MORE_DATA – walk_forward: 15/20 Testtage, 4/5 Perioden, 253/30 Fälle; forward: 13/20 Testtage, 4/5 Perioden, 242/30 Fälle",
+   "finding": "NEED_MORE_DATA – walk_forward: 16/20 Testtage, 5/5 Perioden, 271/30 Fälle; forward: 14/20 Testtage, 4/5 Perioden, 260/30 Fälle",
    "metric": "verdict",
    "value": "NEED_MORE_DATA",
    "threshold": "VALIDATED / FORWARD_POSITIVE",
    "severity": 0.3,
    "missing": [
-    "walk_forward: 15/20 Testtage, 4/5 Perioden, 253/30 Fälle",
-    "forward: 13/20 Testtage, 4/5 Perioden, 242/30 Fälle"
+    "walk_forward: 16/20 Testtage, 5/5 Perioden, 271/30 Fälle",
+    "forward: 14/20 Testtage, 4/5 Perioden, 260/30 Fälle"
    ]
   }
  ],
@@ -493,7 +493,7 @@
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
     "priority_basis": "Schweregrad 0.5 der Lücke model:weak_segment:forward:sector=Financial Services:5d",
-    "finding": "forward: Entscheidungen im Segment sector=Financial Services netto Ø -0.197027 (n=29, 10 Tage) unter dem Gesamtmittel -0.138427"
+    "finding": "forward: Entscheidungen im Segment sector=Financial Services netto Ø -0.179193 (n=30, 11 Tage) unter dem Gesamtmittel -0.137636"
    },
    "cost": {
     "api_calls": 0,
@@ -526,7 +526,7 @@
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
     "priority_basis": "Schweregrad 0.5 der Lücke model:weak_segment:forward:sector=Industrials:5d",
-    "finding": "forward: Entscheidungen im Segment sector=Industrials netto Ø -0.184121 (n=31, 11 Tage) unter dem Gesamtmittel -0.138427"
+    "finding": "forward: Entscheidungen im Segment sector=Industrials netto Ø -0.185858 (n=32, 12 Tage) unter dem Gesamtmittel -0.137636"
    },
    "cost": {
     "api_calls": 0,
@@ -559,7 +559,7 @@
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
     "priority_basis": "Schweregrad 0.5 der Lücke model:weak_segment:forward:sector=Technology:5d",
-    "finding": "forward: Entscheidungen im Segment sector=Technology netto Ø -0.166058 (n=71, 11 Tage) unter dem Gesamtmittel -0.138427"
+    "finding": "forward: Entscheidungen im Segment sector=Technology netto Ø -0.169748 (n=78, 12 Tage) unter dem Gesamtmittel -0.137636"
    },
    "cost": {
     "api_calls": 0,
@@ -975,7 +975,7 @@
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
     "priority_basis": "Schweregrad 0.5 der Lücke model:weak_segment:forward:expression=single:5d",
-    "finding": "forward: Entscheidungen im Segment expression=single netto Ø -0.142619 (n=107, 9 Tage) unter dem Gesamtmittel -0.138427"
+    "finding": "forward: Entscheidungen im Segment expression=single netto Ø -0.144802 (n=120, 10 Tage) unter dem Gesamtmittel -0.137636"
    },
    "cost": {
     "api_calls": 0,
@@ -1007,7 +1007,7 @@
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
     "priority_basis": "Schweregrad 0.5 der Lücke model:weak_segment:walk_forward:expression=single_alt:5d",
-    "finding": "walk_forward: Entscheidungen im Segment expression=single_alt netto Ø -0.135105 (n=135, 11 Tage) unter dem Gesamtmittel -0.127494"
+    "finding": "walk_forward: Entscheidungen im Segment expression=single_alt netto Ø -0.131494 (n=140, 12 Tage) unter dem Gesamtmittel -0.127461"
    },
    "cost": {
     "api_calls": 0,
@@ -1057,21 +1057,21 @@
    "priority": 0.1667
   },
   {
-   "proposal_id": "OLP-055cfd6d",
+   "proposal_id": "OLP-993f60c6",
    "kind": "sampling",
    "horizon": 5,
    "gap_ids": [
-    "representativeness:representativeness:06ee7c:5d"
+    "representativeness:representativeness:31cd33:5d"
    ],
    "title": "Evidenzbasis verbreitern (Richtungssignale, bearishe Fälle)",
    "change": {
-    "warning": "Walk-Forward-Evidenz: nur 20 Kalendertage: höchstens eine Marktphase"
+    "warning": "Walk-Forward-Evidenz: überwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale übertragbar"
    },
    "hypothesis": "Eine einseitige Stichprobe belegt nicht alle Marktsituationen; zusätzliche Snapshots würden das zeigen.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.5 der Lücke representativeness:representativeness:06ee7c:5d",
-    "finding": "Walk-Forward-Evidenz: nur 20 Kalendertage: höchstens eine Marktphase"
+    "priority_basis": "Schweregrad 0.5 der Lücke representativeness:representativeness:31cd33:5d",
+    "finding": "Walk-Forward-Evidenz: überwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale übertragbar"
    },
    "cost": {
     "api_calls": "zusätzliche Kontrakt-Snapshots je Scanner-Lauf",
@@ -1089,21 +1089,21 @@
    "priority": 0.1667
   },
   {
-   "proposal_id": "OLP-993f60c6",
+   "proposal_id": "OLP-344b47ae",
    "kind": "sampling",
    "horizon": 5,
    "gap_ids": [
-    "representativeness:representativeness:31cd33:5d"
+    "representativeness:representativeness:3993b2:5d"
    ],
    "title": "Evidenzbasis verbreitern (Richtungssignale, bearishe Fälle)",
    "change": {
-    "warning": "Walk-Forward-Evidenz: überwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale übertragbar"
+    "warning": "Walk-Forward-Evidenz: nur 21 Kalendertage: höchstens eine Marktphase"
    },
    "hypothesis": "Eine einseitige Stichprobe belegt nicht alle Marktsituationen; zusätzliche Snapshots würden das zeigen.",
    "expected_benefit": {
     "target": "Lücke geschlossen (siehe Falsifikation)",
-    "priority_basis": "Schweregrad 0.5 der Lücke representativeness:representativeness:31cd33:5d",
-    "finding": "Walk-Forward-Evidenz: überwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale übertragbar"
+    "priority_basis": "Schweregrad 0.5 der Lücke representativeness:representativeness:3993b2:5d",
+    "finding": "Walk-Forward-Evidenz: nur 21 Kalendertage: höchstens eine Marktphase"
    },
    "cost": {
     "api_calls": "zusätzliche Kontrakt-Snapshots je Scanner-Lauf",

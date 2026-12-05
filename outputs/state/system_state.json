@@ -29,7 +29,7 @@
   "reasons": [
    "EXCESSIVE MODEL DISAGREEMENT"
   ],
-  "updated": "2026-12-04T07:09:34+00:00"
+  "updated": "2026-12-05T17:33:22+00:00"
  },
  "drift_state": {
   "level": "MODERATE",
@@ -44,42 +44,42 @@
      "vix": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": 18.46,
+      "value": 21.67,
       "p01": 12.2374,
       "p99": 33.3101
      },
      "vix_chg_21": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": -2.37,
+      "value": 5.06,
       "p01": -11.8762,
       "p99": 13.7307
      },
      "spy_trend_200": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": 0.0096,
+      "value": -0.0059,
       "p01": -0.1303,
       "p99": 0.1626
      },
      "spy_mom_63": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": -0.0416,
+      "value": -0.0523,
       "p01": -0.1323,
       "p99": 0.1471
      },
      "tnx": {
       "level": "MODERATE",
-      "excess": 0.0799,
-      "value": 5.076,
+      "excess": 0.0653,
+      "value": 5.022,
       "p01": 1.0993,
       "p99": 4.7817
      },
      "curve_10y_3m": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": 0.863,
+      "value": 0.804,
       "p01": -1.5086,
       "p99": 2.0797
      }
@@ -110,8 +110,8 @@
    "allow_weight_increase": false,
    "safe_mode": false
   },
-  "drift_input_timestamp": "2026-12-04T07:09:19+00:00",
-  "drift_input_age_days": 1.4,
+  "drift_input_timestamp": "2026-12-05T17:33:07+00:00",
+  "drift_input_age_days": 0.0,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -183,17 +183,17 @@
   }
  },
  "inputs": {
-  "model_health": "344229f487f1",
-  "meta_learning": "179fb1253db5",
+  "model_health": "c5f1157f0063",
+  "meta_learning": "05f044e1f48c",
   "data_health": "c4163fe4325b",
   "promotion": "6b5b62ba2a6c",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
-  "commodity_status": "a8b6f4ccd67e"
+  "commodity_status": "b5aca39e89ba"
  },
- "state_version": 182,
- "fingerprint": "4b367b6434d3045e",
- "updated_at": "2026-12-05T15:50:09+00:00",
- "code_version": "d5a3ef312427"
+ "state_version": 184,
+ "fingerprint": "7237cc8f4c98cbb7",
+ "updated_at": "2026-12-05T17:33:22+00:00",
+ "code_version": "8f688ab2a115"
 }

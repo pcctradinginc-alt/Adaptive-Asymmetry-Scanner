@@ -16,7 +16,7 @@
   "independent_significance": false,
   "production_promotion_eligible": false,
   "raw_rows": 12,
-  "raw_t_12": 0.909374,
+  "raw_t_12": -1.01932,
   "trigger_is_conservative": true
  },
  "drift": {
@@ -30,42 +30,42 @@
     "vix": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": 18.46,
+     "value": 21.67,
      "p01": 12.2374,
      "p99": 33.3101
     },
     "vix_chg_21": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": -2.37,
+     "value": 5.06,
      "p01": -11.8762,
      "p99": 13.7307
     },
     "spy_trend_200": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": 0.0096,
+     "value": -0.0059,
      "p01": -0.1303,
      "p99": 0.1626
     },
     "spy_mom_63": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": -0.0416,
+     "value": -0.0523,
      "p01": -0.1323,
      "p99": 0.1471
     },
     "tnx": {
      "level": "MODERATE",
-     "excess": 0.0799,
-     "value": 5.076,
+     "excess": 0.0653,
+     "value": 5.022,
      "p01": 1.0993,
      "p99": 4.7817
     },
     "curve_10y_3m": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": 0.863,
+     "value": 0.804,
      "p01": -1.5086,
      "p99": 2.0797
     }
@@ -84,7 +84,7 @@
  "canonical": false,
  "see": "outputs/state/system_state.json",
  "fallback": "Referenz (statisches Ensemble); keine HC-Alerts",
- "updated": "2026-12-04T07:09:34+00:00",
+ "updated": "2026-12-05T17:33:22+00:00",
  "independent_forward_audit": {
   "status": "INSUFFICIENT_EVIDENCE",
   "metric": "fwd_xs_20 (cross-sectional stock return, NOT options net P&L)",

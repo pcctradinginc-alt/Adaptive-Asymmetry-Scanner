@@ -1,4 +1,4 @@
-# Options-Feature-Diagnose – 2026-12-04
+# Options-Feature-Diagnose – 2026-12-05
 
 Research- und Observability-Bericht; **keine Modelländerung, keine Alpha-Bestätigung**.
 

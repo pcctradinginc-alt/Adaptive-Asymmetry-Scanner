@@ -1,4 +1,4 @@
-# Machine Intelligence State – 2026-12-04T07:09:34+00:00
+# Machine Intelligence State – 2026-12-05T17:33:22+00:00
 
 ## Selbsteinschätzung
 
@@ -11,8 +11,8 @@
 
 ## Was wissen wir?
 
-- Referenz (statisches Ensemble; KEIN registrierter Champion) OOS 2021–2025H1: Expectancy 0.00081 je Position, Sharpe 0.107, Trefferquote 0.4835
-- Regime-Abhängigkeit: vix_lt_20 -0.00281, vix_ge_20 0.00648, spy_uptrend -0.0014, spy_downtrend 0.00784
+- Referenz (statisches Ensemble; KEIN registrierter Champion) OOS 2021–2025H1: Expectancy 0.00171 je Position, Sharpe 0.22, Trefferquote 0.4876
+- Regime-Abhängigkeit: vix_lt_20 -0.00266, vix_ge_20 0.00855, spy_uptrend -0.00065, spy_downtrend 0.00921
 - Abstinenz-Regel historisch [2019, 2020] (Status CONTAMINATED, zählt nicht): aktiv 0.01658 vs. inaktiv 0.00311 (t=1.68)
 - Abstinenz-Regel VORWÄRTS ab 2026-09-29: 0 aktive / 2 inaktive fertige Kohorten, Status ACCUMULATING
 
@@ -34,16 +34,15 @@
 - UNKNOWN_CLUSTER_009: {'momentum': 'loser_12m', 'beta': 'high_beta'} (Fehler -0.1672, Lift 1.59, Abdeckung LOW)
 - UNKNOWN_CLUSTER_010: {'momentum': 'winner_12m', 'recent_move': 'extreme_5d_move'} (Fehler -0.1644, Lift 1.53, Abdeckung LOW)
 - UNKNOWN_CLUSTER_011: {'liquidity': 'liquid', 'recent_move': 'extreme_5d_move'} (Fehler -0.1638, Lift 1.5, Abdeckung LOW)
-- Überkonfident im Bucket 55–60 %: prognostiziert 0.5655, realisiert 0.4434 (n=221)
+- Überkonfident im Bucket 55–60 %: prognostiziert 0.5674, realisiert 0.4523 (n=734)
 
 ## Welche Annahmen sind veraltet?
 
-- tnx: Wert 5.076 außerhalb Trainingsband [1.0993, 4.7817]
+- tnx: Wert 5.022 außerhalb Trainingsband [1.0993, 4.7817]
 
 ## Welche Modelle sind redundant?
 
 - rs_63 ≡ mom_3m (identische Querschnittsränge, Audit A1)
-- hgb_asym20_v1: Leave-one-out-Beitrag -3e-05 (≤ 0 = entbehrlich)
 
 ## Welche Merkmale verlieren Kraft?
 
@@ -54,12 +53,11 @@
 
 ## Wo ist die Datenqualität niedrig?
 
-- estat_jp_truck: FAIL
-- nws_forecast: WARN
+- (keine gemessene Aussage)
 
 ## Wo ist die Uneinigkeit hoch?
 
-- aktuell HIGH (mittlere Rang-Streuung 0.2763)
+- aktuell HIGH (mittlere Rang-Streuung 0.2792)
 
 ## Research-Tracks mit echtem OOS-Wert
 
@@ -76,14 +74,14 @@
 
 ## Options-Lernmodell: erkannte Lücken (research_director --options)
 
-- [1.0] Merkmal news_novelty nur in 0% der 954 geprüften Labels befüllt – vom Modell verworfen
-- [1.0] Merkmal news_novelty nur in 0% der 1990 geprüften Labels befüllt – vom Modell verworfen
-- [0.751] Merkmal dealer_oi_ratio nur in 25% der 1990 geprüften Labels befüllt – vom Modell verworfen
-- [0.738] Merkmal options_skew_25d nur in 26% der 1990 geprüften Labels befüllt – vom Modell verworfen
-- [0.737] Merkmal impact nur in 26% der 1990 geprüften Labels befüllt – vom Modell verworfen
-- [0.737] Merkmal surprise nur in 26% der 1990 geprüften Labels befüllt – vom Modell verworfen
-- [0.735] Merkmal options_skew_ratio nur in 26% der 1990 geprüften Labels befüllt – vom Modell verworfen
-- [0.54] Merkmal dealer_oi_ratio nur in 46% der 954 geprüften Labels befüllt – vom Modell verworfen
+- [1.0] Merkmal news_novelty nur in 0% der 1479 geprüften Labels befüllt – vom Modell verworfen
+- [1.0] Merkmal news_novelty nur in 0% der 2196 geprüften Labels befüllt – vom Modell verworfen
+- [0.772] Merkmal dealer_oi_ratio nur in 23% der 2196 geprüften Labels befüllt – vom Modell verworfen
+- [0.76] Merkmal options_skew_25d nur in 24% der 2196 geprüften Labels befüllt – vom Modell verworfen
+- [0.759] Merkmal impact nur in 24% der 2196 geprüften Labels befüllt – vom Modell verworfen
+- [0.759] Merkmal surprise nur in 24% der 2196 geprüften Labels befüllt – vom Modell verworfen
+- [0.757] Merkmal options_skew_ratio nur in 24% der 2196 geprüften Labels befüllt – vom Modell verworfen
+- [0.677] Merkmal dealer_oi_ratio nur in 32% der 1479 geprüften Labels befüllt – vom Modell verworfen
 
 ## Offene technische Verbesserungsaufgaben (--notify)
 
@@ -94,16 +92,17 @@
 ## Alpha-to-Options: Prüfpläne und Lernbefunde
 
 - Status NEED_MORE_DATA · Prüfpläne 0 · Einstufungen {} · Abdeckung NEED_MORE_DATA · Ökonomie NEED_MORE_DATA
-- Fehlende Daten: {'ABSTAIN:CAPITAL_ABOVE_MAX': 26, 'ABSTAIN:IV_UNKNOWN': 4, 'ABSTAIN:LONG_BID_BELOW_MIN': 2, 'ABSTAIN:LONG_OPEN_INTEREST_BELOW_MIN': 68, 'ABSTAIN:LONG_SPREAD_TOO_WIDE': 16}
+- Fehlende Daten: {'ABSTAIN:CAPITAL_ABOVE_MAX': 28, 'ABSTAIN:IV_UNKNOWN': 8, 'ABSTAIN:LONG_BID_BELOW_MIN': 4, 'ABSTAIN:LONG_OPEN_INTEREST_BELOW_MIN': 78, 'ABSTAIN:LONG_QUOTE_NOT_USABLE_RTH': 2}
+- Problematische Regime: {'vix_ge_20|spy_uptrend': {'mean': -0.361914, 'n': 23}}
 
 ## Fehlergetriebene Forschung: Forward-Fehler, Hypothesen, Lücken
 
-- 5 T: 10408 geprüfte Forward-Fehler an 37 Stichtagen; Ensemble-IC je unabhängigem Fenster -0.09258 (t=-0.947, 4 Fenster); Muster: DATA_GAP
-- 20 T: 8427 geprüfte Forward-Fehler an 25 Stichtagen; Ensemble-IC je unabhängigem Fenster -0.33939 (t=None, 1 Fenster); Muster: DATA_GAP
+- 5 T: 10517 geprüfte Forward-Fehler an 38 Stichtagen; Ensemble-IC je unabhängigem Fenster -0.09258 (t=-0.947, 4 Fenster); Muster: DATA_GAP
+- 20 T: 8583 geprüfte Forward-Fehler an 26 Stichtagen; Ensemble-IC je unabhängigem Fenster -0.33939 (t=None, 1 Fenster); Muster: DATA_GAP
 - Testbudget: 1/24 Slots belegt, Slot-Alpha 0.00208 (familienweise <= 0.05)
 - ERR-d6695229 sentiment_score (5 T): PENDING_FORWARD – 1 unabhängige Forward-Fenster fertig; nächste Prüfung 1/1 bei 4 Fenstern
 
-Letzter Versand der Verbesserungsvorschläge: critical **nothing_to_send**, weekly **sent**
+Letzter Versand der Verbesserungsvorschläge: critical **nothing_to_send**, weekly **nothing_to_send**
 
 Höchste Research-Priorität: Warum verliert enet_xs20_v1 an Prognosekraft (t=-2.5)?
 

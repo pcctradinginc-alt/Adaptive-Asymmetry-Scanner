@@ -1,97 +1,97 @@
-# Meta-Learning-Validierung – 2026-12-04T07:09:19+00:00
+# Meta-Learning-Validierung – 2026-12-05T17:33:07+00:00
 
-Version meta-v1 · Panel-Hash f9f83a3c8092feb5 · Referenz: static_equal · Primär: meta_regime_weights · Leakage-Checks: OK
-**Entscheidung (meta_regime_weights): NEED_MORE_DATA** – nicht erfüllt: bootstrap_ci_positive, halves_positive, not_outlier_driven
+Version meta-v1 · Panel-Hash 06bf345bdce87508 · Referenz: static_equal · Primär: meta_regime_weights · Leakage-Checks: OK
+**Entscheidung (meta_regime_weights): NEED_MORE_DATA** – nicht erfüllt: delta_sharpe_positive, bootstrap_ci_positive, halves_positive, not_outlier_driven
 Aktives Ensemble für Research-Signale: static_equal
 
 ## Out-of-Sample (Meta-Testjahre vor Locked)
 
 | Variante | CAGR | Sharpe | Sortino | MaxDD | Calmar | PF | Hit | Ø Gew. | Ø Verl. | Payoff | Expectancy | Brier | ECE | Prec@K | Recall stark | Turnover | Trades |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| static_equal | 0.0057 | 0.107 | 0.114 | -0.1505 | 0.038 | 1.028 | 0.4835 | 0.06148 | -0.05598 | 1.098 | 0.00081 | 0.2502 | 0.01323 | 0.2184 | 0.1182 | 0.4747 | 10935 |
-| best_single_ex_ante | -0.0189 | -0.187 | -0.22 | -0.2583 | -0.073 | 0.956 | 0.4696 | 0.06246 | -0.05784 | 1.08 | -0.00134 | 0.25016 | 0.0109 | 0.2105 | 0.116 | 0.4774 | 10935 |
-| trailing_ic_weighted | -0.018 | -0.219 | -0.194 | -0.1646 | -0.109 | 0.953 | 0.485 | 0.05932 | -0.05864 | 1.012 | -0.00142 | 0.24993 | 0.00364 | 0.2171 | 0.1171 | 0.4343 | 10935 |
-| meta_regime_weights | 0.0155 | 0.204 | 0.253 | -0.203 | 0.076 | 1.066 | 0.4895 | 0.06855 | -0.0617 | 1.111 | 0.00206 | 0.24979 | 0.00635 | 0.2403 | 0.1442 | 0.4358 | 10935 |
-| meta_regime_weights__no_regime | -0.028 | -0.243 | -0.283 | -0.2475 | -0.113 | 0.951 | 0.4664 | 0.06687 | -0.06144 | 1.088 | -0.0016 | 0.25013 | 0.00804 | 0.2189 | 0.127 | 0.4576 | 10935 |
-| meta_regime_weights__no_failure_memory | 0.0091 | 0.14 | 0.152 | -0.1294 | 0.07 | 1.054 | 0.4917 | 0.06433 | -0.05906 | 1.089 | 0.00161 | 0.24967 | 0.0037 | 0.2322 | 0.1321 | 0.4297 | 10935 |
-| meta_regime_weights__no_disagreement | -0.003 | 0.015 | 0.017 | -0.1828 | -0.016 | 1.017 | 0.4803 | 0.06776 | -0.06159 | 1.1 | 0.00054 | 0.24986 | 0.00623 | 0.2362 | 0.1425 | 0.4335 | 10935 |
-| meta_stacking | 0.0172 | 0.245 | 0.31 | -0.1998 | 0.086 | 1.064 | 0.496 | 0.06833 | -0.06322 | 1.081 | 0.00203 | 0.24998 | 0.01436 | 0.2452 | 0.1402 | 0.4967 | 10935 |
-| meta_stacking__no_regime | 0.0118 | 0.172 | 0.196 | -0.2511 | 0.047 | 1.046 | 0.4919 | 0.06973 | -0.06451 | 1.081 | 0.00152 | 0.25007 | 0.01374 | 0.2472 | 0.1417 | 0.4635 | 10935 |
-| meta_stacking__no_disagreement | -0.0106 | -0.085 | -0.103 | -0.238 | -0.045 | 0.994 | 0.4839 | 0.06668 | -0.06292 | 1.06 | -0.00021 | 0.25013 | 0.00331 | 0.2318 | 0.1317 | 0.4684 | 10935 |
-| meta_stacking__no_failure_memory | -0.0077 | -0.043 | -0.052 | -0.178 | -0.043 | 1.011 | 0.4811 | 0.0695 | -0.06373 | 1.09 | 0.00037 | 0.2498 | 0.00101 | 0.2393 | 0.1406 | 0.557 | 10935 |
-| meta_stacking__no_sector | 0.0172 | 0.245 | 0.31 | -0.1998 | 0.086 | 1.064 | 0.496 | 0.06833 | -0.06322 | 1.081 | 0.00203 | 0.24998 | 0.01436 | 0.2452 | 0.1402 | 0.4967 | 10935 |
+| static_equal | 0.0159 | 0.22 | 0.261 | -0.1402 | 0.113 | 1.06 | 0.4876 | 0.0619 | -0.05557 | 1.114 | 0.00171 | 0.25034 | 0.016 | 0.2209 | 0.1198 | 0.4692 | 10935 |
+| best_single_ex_ante | -0.0078 | -0.052 | -0.066 | -0.215 | -0.036 | 0.986 | 0.4765 | 0.06134 | -0.05663 | 1.083 | -0.00041 | 0.25021 | 0.01392 | 0.208 | 0.113 | 0.5163 | 10935 |
+| trailing_ic_weighted | -0.0088 | -0.093 | -0.084 | -0.1633 | -0.054 | 0.977 | 0.4869 | 0.06101 | -0.05927 | 1.029 | -0.00071 | 0.24991 | 0.00241 | 0.2222 | 0.1191 | 0.4125 | 10935 |
+| meta_regime_weights | 0.0162 | 0.216 | 0.261 | -0.1682 | 0.096 | 1.068 | 0.4884 | 0.06778 | -0.06058 | 1.119 | 0.00211 | 0.24988 | 0.01096 | 0.236 | 0.1402 | 0.4573 | 10935 |
+| meta_regime_weights__no_regime | -0.0312 | -0.308 | -0.337 | -0.243 | -0.128 | 0.941 | 0.4685 | 0.06456 | -0.06046 | 1.068 | -0.00189 | 0.25031 | 0.01247 | 0.2134 | 0.1211 | 0.4503 | 10935 |
+| meta_regime_weights__no_failure_memory | 0.0141 | 0.191 | 0.195 | -0.1312 | 0.107 | 1.066 | 0.4933 | 0.06407 | -0.05853 | 1.095 | 0.00194 | 0.24974 | 0.00559 | 0.2316 | 0.1266 | 0.4229 | 10935 |
+| meta_regime_weights__no_disagreement | 0.0154 | 0.22 | 0.27 | -0.1406 | 0.109 | 1.062 | 0.4864 | 0.06729 | -0.06 | 1.121 | 0.00192 | 0.24987 | 0.01054 | 0.2351 | 0.1402 | 0.4469 | 10935 |
+| meta_stacking | 0.0153 | 0.23 | 0.284 | -0.1733 | 0.088 | 1.052 | 0.4912 | 0.06922 | -0.06349 | 1.09 | 0.00169 | 0.24992 | 0.00328 | 0.2428 | 0.1364 | 0.4805 | 10935 |
+| meta_stacking__no_regime | 0.0101 | 0.156 | 0.218 | -0.2088 | 0.048 | 1.04 | 0.4895 | 0.06878 | -0.06342 | 1.085 | 0.0013 | 0.24997 | 0.01313 | 0.2393 | 0.1357 | 0.4647 | 10935 |
+| meta_stacking__no_disagreement | 0.0156 | 0.216 | 0.284 | -0.2259 | 0.069 | 1.057 | 0.4828 | 0.0686 | -0.06057 | 1.132 | 0.00178 | 0.25001 | 0.01289 | 0.2372 | 0.1323 | 0.4304 | 10935 |
+| meta_stacking__no_failure_memory | -0.0028 | 0.003 | 0.004 | -0.1434 | -0.019 | 1.019 | 0.4851 | 0.06837 | -0.06322 | 1.081 | 0.00062 | 0.24978 | 0.00017 | 0.2363 | 0.1406 | 0.5804 | 10935 |
+| meta_stacking__no_sector | 0.0152 | 0.229 | 0.282 | -0.1736 | 0.088 | 1.052 | 0.4911 | 0.06923 | -0.06349 | 1.09 | 0.00169 | 0.24992 | 0.00328 | 0.2427 | 0.1364 | 0.4804 | 10935 |
 
 ## Deltas gegenüber Referenz (Bootstrap, Bonferroni)
 
-- **best_single_ex_ante**: Δ Sharpe -0.294, Δ Expectancy -0.00215, Δ MaxDD -0.1078, Δ PF -0.072, Δ Hit -0.0139, Δ Brier -4e-05, Δ ECE -0.00233, Δ Prec@K -0.0079 · Monats-Δ -0.002086 CI [-0.005563, 0.001406]
-- **trailing_ic_weighted**: Δ Sharpe -0.326, Δ Expectancy -0.00223, Δ MaxDD -0.0141, Δ PF -0.075, Δ Hit 0.0015, Δ Brier -0.00027, Δ ECE -0.00959, Δ Prec@K -0.0013 · Monats-Δ -0.002081 CI [-0.00578, 0.001465]
-- **meta_regime_weights**: Δ Sharpe 0.097, Δ Expectancy 0.00125, Δ MaxDD -0.0525, Δ PF 0.038, Δ Hit 0.006, Δ Brier -0.00041, Δ ECE -0.00688, Δ Prec@K 0.0219 · Monats-Δ 0.000891 CI [-0.003111, 0.00469]
-- **meta_regime_weights__no_regime**: Δ Sharpe -0.35, Δ Expectancy -0.00241, Δ MaxDD -0.097, Δ PF -0.077, Δ Hit -0.0171, Δ Brier -7e-05, Δ ECE -0.00519, Δ Prec@K 0.0005 · Monats-Δ -0.00276 CI [-0.006551, 0.000848]
-- **meta_regime_weights__no_failure_memory**: Δ Sharpe 0.033, Δ Expectancy 0.0008, Δ MaxDD 0.0211, Δ PF 0.026, Δ Hit 0.0082, Δ Brier -0.00053, Δ ECE -0.00953, Δ Prec@K 0.0138 · Monats-Δ 0.000364 CI [-0.003052, 0.003635]
-- **meta_regime_weights__no_disagreement**: Δ Sharpe -0.092, Δ Expectancy -0.00027, Δ MaxDD -0.0323, Δ PF -0.011, Δ Hit -0.0032, Δ Brier -0.00034, Δ ECE -0.007, Δ Prec@K 0.0178 · Monats-Δ -0.000656 CI [-0.00437, 0.002994]
-- **meta_stacking**: Δ Sharpe 0.138, Δ Expectancy 0.00122, Δ MaxDD -0.0493, Δ PF 0.036, Δ Hit 0.0125, Δ Brier -0.00022, Δ ECE 0.00113, Δ Prec@K 0.0268 · Monats-Δ 0.000918 CI [-0.004917, 0.006813]
-- **meta_stacking__no_regime**: Δ Sharpe 0.065, Δ Expectancy 0.00071, Δ MaxDD -0.1006, Δ PF 0.018, Δ Hit 0.0084, Δ Brier -0.00013, Δ ECE 0.00051, Δ Prec@K 0.0288 · Monats-Δ 0.000546 CI [-0.006145, 0.007393]
-- **meta_stacking__no_disagreement**: Δ Sharpe -0.192, Δ Expectancy -0.00102, Δ MaxDD -0.0875, Δ PF -0.034, Δ Hit 0.0004, Δ Brier -7e-05, Δ ECE -0.00992, Δ Prec@K 0.0134 · Monats-Δ -0.00138 CI [-0.006589, 0.004296]
-- **meta_stacking__no_failure_memory**: Δ Sharpe -0.15, Δ Expectancy -0.00044, Δ MaxDD -0.0275, Δ PF -0.017, Δ Hit -0.0024, Δ Brier -0.0004, Δ ECE -0.01222, Δ Prec@K 0.0209 · Monats-Δ -0.001099 CI [-0.005736, 0.004074]
-- **meta_stacking__no_sector**: Δ Sharpe 0.138, Δ Expectancy 0.00122, Δ MaxDD -0.0493, Δ PF 0.036, Δ Hit 0.0125, Δ Brier -0.00022, Δ ECE 0.00113, Δ Prec@K 0.0268 · Monats-Δ 0.000918 CI [-0.004917, 0.006813]
+- **best_single_ex_ante**: Δ Sharpe -0.272, Δ Expectancy -0.00212, Δ MaxDD -0.0748, Δ PF -0.074, Δ Hit -0.0111, Δ Brier -0.00013, Δ ECE -0.00208, Δ Prec@K -0.0129 · Monats-Δ -0.001995 CI [-0.005261, 0.001423]
+- **trailing_ic_weighted**: Δ Sharpe -0.313, Δ Expectancy -0.00242, Δ MaxDD -0.0231, Δ PF -0.083, Δ Hit -0.0007, Δ Brier -0.00043, Δ ECE -0.01359, Δ Prec@K 0.0013 · Monats-Δ -0.002164 CI [-0.006423, 0.001692]
+- **meta_regime_weights**: Δ Sharpe -0.004, Δ Expectancy 0.0004, Δ MaxDD -0.028, Δ PF 0.008, Δ Hit 0.0008, Δ Brier -0.00046, Δ ECE -0.00504, Δ Prec@K 0.0151 · Monats-Δ 6.8e-05 CI [-0.003506, 0.003639]
+- **meta_regime_weights__no_regime**: Δ Sharpe -0.528, Δ Expectancy -0.0036, Δ MaxDD -0.1028, Δ PF -0.119, Δ Hit -0.0191, Δ Brier -3e-05, Δ ECE -0.00353, Δ Prec@K -0.0075 · Monats-Δ -0.003936 CI [-0.007541, -0.000699]
+- **meta_regime_weights__no_failure_memory**: Δ Sharpe -0.029, Δ Expectancy 0.00023, Δ MaxDD 0.009, Δ PF 0.006, Δ Hit 0.0057, Δ Brier -0.0006, Δ ECE -0.01041, Δ Prec@K 0.0107 · Monats-Δ -8.5e-05 CI [-0.003249, 0.003331]
+- **meta_regime_weights__no_disagreement**: Δ Sharpe 0.0, Δ Expectancy 0.00021, Δ MaxDD -0.0004, Δ PF 0.002, Δ Hit -0.0012, Δ Brier -0.00047, Δ ECE -0.00546, Δ Prec@K 0.0142 · Monats-Δ -6.3e-05 CI [-0.003494, 0.003399]
+- **meta_stacking**: Δ Sharpe 0.01, Δ Expectancy -2e-05, Δ MaxDD -0.0331, Δ PF -0.008, Δ Hit 0.0036, Δ Brier -0.00042, Δ ECE -0.01272, Δ Prec@K 0.0219 · Monats-Δ -0.000106 CI [-0.00606, 0.006103]
+- **meta_stacking__no_regime**: Δ Sharpe -0.064, Δ Expectancy -0.00041, Δ MaxDD -0.0686, Δ PF -0.02, Δ Hit 0.0019, Δ Brier -0.00037, Δ ECE -0.00287, Δ Prec@K 0.0184 · Monats-Δ -0.000485 CI [-0.006637, 0.005867]
+- **meta_stacking__no_disagreement**: Δ Sharpe -0.004, Δ Expectancy 7e-05, Δ MaxDD -0.0857, Δ PF -0.003, Δ Hit -0.0048, Δ Brier -0.00033, Δ ECE -0.00311, Δ Prec@K 0.0163 · Monats-Δ -1.4e-05 CI [-0.005201, 0.005704]
+- **meta_stacking__no_failure_memory**: Δ Sharpe -0.217, Δ Expectancy -0.00109, Δ MaxDD -0.0032, Δ PF -0.041, Δ Hit -0.0025, Δ Brier -0.00056, Δ ECE -0.01583, Δ Prec@K 0.0154 · Monats-Δ -0.001605 CI [-0.006081, 0.003291]
+- **meta_stacking__no_sector**: Δ Sharpe 0.009, Δ Expectancy -2e-05, Δ MaxDD -0.0334, Δ PF -0.008, Δ Hit 0.0035, Δ Brier -0.00042, Δ ECE -0.01272, Δ Prec@K 0.0218 · Monats-Δ -0.000115 CI [-0.006076, 0.006087]
 
 ## Gate
 
 - ✅ reproducible_leakage_checks: None
 - ✅ enough_oos: [230, 53]
-- ✅ delta_sharpe_positive: 0.097
-- ❌ bootstrap_ci_positive: [-0.003111, 0.00469]
+- ❌ delta_sharpe_positive: -0.004
+- ❌ bootstrap_ci_positive: [-0.003506, 0.003639]
 - ✅ years_positive: 0.8
-- ❌ halves_positive: [-0.00461, 0.00619]
-- ✅ no_regime_collapse: {'vix_lt_20': 0.00177, 'vix_ge_20': 0.00044, 'spy_uptrend': 0.00102, 'spy_downtrend': 0.00198}
-- ✅ calibration_not_worse: {'brier': [0.24979, 0.2502], 'ece': [0.00635, 0.01323]}
-- ❌ not_outlier_driven: -0.000413
-- ✅ locked_delta_positive: 0.00992
+- ❌ halves_positive: [-0.00439, 0.00437]
+- ✅ no_regime_collapse: {'vix_lt_20': 0.00107, 'vix_ge_20': -0.00063, 'spy_uptrend': 0.00042, 'spy_downtrend': 0.00037}
+- ✅ calibration_not_worse: {'brier': [0.24988, 0.25034], 'ece': [0.01096, 0.016]}
+- ❌ not_outlier_driven: -0.001475
+- ✅ locked_delta_positive: 0.007
 
 ## Locked-Holdout
 
-- static_equal: Expectancy -0.00562, Sharpe -0.328, Trades 3677
-- best_single_ex_ante: Expectancy -0.00037, Sharpe -0.146, Trades 3677
-- trailing_ic_weighted: Expectancy -0.01332, Sharpe -0.682, Trades 3677
-- meta_regime_weights: Expectancy 0.0043, Sharpe 0.699, Trades 3677
-- meta_regime_weights__no_regime: Expectancy -0.00522, Sharpe -0.328, Trades 3677
-- meta_regime_weights__no_failure_memory: Expectancy -0.00801, Sharpe -0.311, Trades 3677
-- meta_regime_weights__no_disagreement: Expectancy 0.00088, Sharpe 0.29, Trades 3677
-- meta_stacking: Expectancy -0.00082, Sharpe 0.271, Trades 3677
-- meta_stacking__no_regime: Expectancy -0.00259, Sharpe -0.094, Trades 3677
-- meta_stacking__no_disagreement: Expectancy -0.00438, Sharpe -0.041, Trades 3677
-- meta_stacking__no_failure_memory: Expectancy 0.00444, Sharpe 0.51, Trades 3677
-- meta_stacking__no_sector: Expectancy -0.00082, Sharpe 0.271, Trades 3677
+- static_equal: Expectancy -0.00708, Sharpe -0.57, Trades 3677
+- best_single_ex_ante: Expectancy 0.00072, Sharpe -0.032, Trades 3677
+- trailing_ic_weighted: Expectancy -0.01778, Sharpe -1.054, Trades 3677
+- meta_regime_weights: Expectancy -7e-05, Sharpe 0.209, Trades 3677
+- meta_regime_weights__no_regime: Expectancy -0.00588, Sharpe -0.277, Trades 3677
+- meta_regime_weights__no_failure_memory: Expectancy -0.00272, Sharpe -0.191, Trades 3677
+- meta_regime_weights__no_disagreement: Expectancy -0.00486, Sharpe -0.18, Trades 3677
+- meta_stacking: Expectancy 0.00077, Sharpe 0.468, Trades 3677
+- meta_stacking__no_regime: Expectancy 0.00236, Sharpe 0.646, Trades 3677
+- meta_stacking__no_disagreement: Expectancy -0.00221, Sharpe 0.13, Trades 3677
+- meta_stacking__no_failure_memory: Expectancy 0.00104, Sharpe 0.196, Trades 3677
+- meta_stacking__no_sector: Expectancy 0.00077, Sharpe 0.468, Trades 3677
 
 ## Ablationen
 
-- meta_regime_weights__no_regime: {'expectancy': -0.0016, 'sharpe': -0.243, 'brier': 0.25013, 'delta_vs_full_expectancy': -0.00366}
-- meta_regime_weights__no_failure_memory: {'expectancy': 0.00161, 'sharpe': 0.14, 'brier': 0.24967, 'delta_vs_full_expectancy': -0.00045}
-- meta_regime_weights__no_disagreement: {'expectancy': 0.00054, 'sharpe': 0.015, 'brier': 0.24986, 'delta_vs_full_expectancy': -0.00152}
-- meta_stacking__no_regime: {'expectancy': 0.00152, 'sharpe': 0.172, 'brier': 0.25007, 'delta_vs_full_expectancy': -0.00051}
-- meta_stacking__no_disagreement: {'expectancy': -0.00021, 'sharpe': -0.085, 'brier': 0.25013, 'delta_vs_full_expectancy': -0.00224}
-- meta_stacking__no_failure_memory: {'expectancy': 0.00037, 'sharpe': -0.043, 'brier': 0.2498, 'delta_vs_full_expectancy': -0.00166}
-- meta_stacking__no_sector: {'expectancy': 0.00203, 'sharpe': 0.245, 'brier': 0.24998, 'delta_vs_full_expectancy': 0.0}
-- without_dynamic_weighting (= static_equal): {'expectancy': 0.00081, 'sharpe': 0.107}
+- meta_regime_weights__no_regime: {'expectancy': -0.00189, 'sharpe': -0.308, 'brier': 0.25031, 'delta_vs_full_expectancy': -0.004}
+- meta_regime_weights__no_failure_memory: {'expectancy': 0.00194, 'sharpe': 0.191, 'brier': 0.24974, 'delta_vs_full_expectancy': -0.00017}
+- meta_regime_weights__no_disagreement: {'expectancy': 0.00192, 'sharpe': 0.22, 'brier': 0.24987, 'delta_vs_full_expectancy': -0.00019}
+- meta_stacking__no_regime: {'expectancy': 0.0013, 'sharpe': 0.156, 'brier': 0.24997, 'delta_vs_full_expectancy': -0.00039}
+- meta_stacking__no_disagreement: {'expectancy': 0.00178, 'sharpe': 0.216, 'brier': 0.25001, 'delta_vs_full_expectancy': 9e-05}
+- meta_stacking__no_failure_memory: {'expectancy': 0.00062, 'sharpe': 0.003, 'brier': 0.24978, 'delta_vs_full_expectancy': -0.00107}
+- meta_stacking__no_sector: {'expectancy': 0.00169, 'sharpe': 0.229, 'brier': 0.24992, 'delta_vs_full_expectancy': 0.0}
+- without_dynamic_weighting (= static_equal): {'expectancy': 0.00171, 'sharpe': 0.22}
 - without_historical_analogies: n/a – Analogie-Engine ist nicht Teil der Basismodelle/Meta-Merkmale
 - without_alternative_data: n/a – kein Basismodell nutzt alternative Daten (PIT-Historie zu kurz)
 
 ## Robustheit (Expectancy)
 
-- meta_regime_weights: {'rebalance_4w': -0.00098, 'liquid_half': 0.00119, 'less_liquid_half': 0.00092}
-- meta_stacking: {'rebalance_4w': -0.00082, 'liquid_half': 0.00222, 'less_liquid_half': 0.00113}
-- static_equal: {'rebalance_4w': -0.0006, 'liquid_half': 0.00122, 'less_liquid_half': -0.00192}
-- best_single_ex_ante: {'rebalance_4w': -0.00177, 'liquid_half': -0.00103, 'less_liquid_half': -0.00262}
+- meta_regime_weights: {'rebalance_4w': -0.00188, 'liquid_half': 0.00254, 'less_liquid_half': 0.00119}
+- meta_stacking: {'rebalance_4w': 0.00029, 'liquid_half': 0.00261, 'less_liquid_half': -0.00068}
+- static_equal: {'rebalance_4w': -0.00082, 'liquid_half': 0.00087, 'less_liquid_half': -0.00165}
+- best_single_ex_ante: {'rebalance_4w': -0.00292, 'liquid_half': -0.00056, 'less_liquid_half': -0.00199}
 
 ## Disagreement (G)
 
-- dis_rank_sd: {'low_minus_high_mean': -0.00095, 't_months': -0.36, 'share_years_positive': 0.4, 'empirically_supported': False}
-- dis_bull_bear: {'low_minus_high_mean': -0.00134, 't_months': -0.33, 'share_years_positive': 0.4, 'empirically_supported': False}
-- dis_rank_range: {'low_minus_high_mean': -0.00059, 't_months': -0.21, 'share_years_positive': 0.4, 'empirically_supported': False}
-- dis_pred_sd: {'low_minus_high_mean': -0.00016, 't_months': 0.04, 'share_years_positive': 0.4, 'empirically_supported': False}
+- dis_rank_sd: {'low_minus_high_mean': -0.0016, 't_months': -0.55, 'share_years_positive': 0.6, 'empirically_supported': False}
+- dis_bull_bear: {'low_minus_high_mean': 0.00015, 't_months': 0.08, 'share_years_positive': 0.6, 'empirically_supported': False}
+- dis_rank_range: {'low_minus_high_mean': -0.00134, 't_months': -0.5, 'share_years_positive': 0.6, 'empirically_supported': False}
+- dis_pred_sd: {'low_minus_high_mean': 0.00108, 't_months': 0.43, 'share_years_positive': 0.6, 'empirically_supported': False}
 - use_in_score: False
 - probability_disagreement: n/a – Basismodelle liefern Renditen/Ränge, keine Wahrscheinlichkeiten
-- current_mean_rank_sd: 0.2763
+- current_mean_rank_sd: 0.2792
 - current_level: HIGH
 
 ## Failure-Profile (F, nur gemessene Segmente mit |t| >= 2)
@@ -108,10 +108,10 @@ Aktives Ensemble für Research-Signale: static_equal
 **static_equal**
 | Bucket | N | Trefferquote | Prognose | Ø Rendite | Median | Ø Drawdown | EV netto | Fehler | Flag |
 |---|---|---|---|---|---|---|---|---|---|
-| 50–55 % | 25568 | 0.4723 | 0.5095 | -0.00275 | -0.00428 | -0.06176 | -0.00275 | -0.0372 | calibrated |
-| 55–60 % | 221 | 0.4434 | 0.5655 | -0.00377 | -0.01186 | -0.10367 | -0.00377 | -0.1221 | overconfident |
-| 60–65 % | 178 | 0.4157 | 0.6409 | -0.01246 | -0.0159 | -0.0834 | -0.01246 | -0.2251 | low_n |
-| 65–70 % | 0 | None | None | None | None | None | None | None | empty |
+| 50–55 % | 26520 | 0.468 | 0.5136 | -0.00325 | -0.00497 | -0.06055 | -0.00325 | -0.0456 | calibrated |
+| 55–60 % | 734 | 0.4523 | 0.5674 | -0.00412 | -0.00902 | -0.07456 | -0.00412 | -0.1151 | overconfident |
+| 60–65 % | 0 | None | None | None | None | None | None | None | empty |
+| 65–70 % | 104 | 0.4808 | 0.6981 | -0.00536 | -0.00602 | -0.05201 | -0.00536 | -0.2173 | low_n |
 | 70–75 % | 0 | None | None | None | None | None | None | None | empty |
 | 75–80 % | 0 | None | None | None | None | None | None | None | empty |
 | 80–85 % | 0 | None | None | None | None | None | None | None | empty |
@@ -120,21 +120,21 @@ Aktives Ensemble für Research-Signale: static_equal
 **meta_regime_weights**
 | Bucket | N | Trefferquote | Prognose | Ø Rendite | Median | Ø Drawdown | EV netto | Fehler | Flag |
 |---|---|---|---|---|---|---|---|---|---|
-| 50–55 % | 15605 | 0.4898 | 0.5187 | 0.00088 | -0.00164 | -0.05952 | 0.00088 | -0.0289 | calibrated |
-| 55–60 % | 8826 | 0.4811 | 0.5535 | 0.00193 | -0.00346 | -0.06841 | 0.00193 | -0.0724 | overconfident |
-| 60–65 % | 0 | None | None | None | None | None | None | None | empty |
+| 50–55 % | 21794 | 0.4851 | 0.5261 | -0.00036 | -0.00223 | -0.05905 | -0.00036 | -0.041 | calibrated |
+| 55–60 % | 6070 | 0.4606 | 0.5548 | -0.00125 | -0.00742 | -0.07629 | -0.00125 | -0.0942 | overconfident |
+| 60–65 % | 178 | 0.5787 | 0.6276 | 0.01531 | 0.00906 | -0.05256 | 0.01531 | -0.0489 | low_n |
 | 65–70 % | 0 | None | None | None | None | None | None | None | empty |
-| 70–75 % | 0 | None | None | None | None | None | None | None | empty |
-| 75–80 % | 147 | 0.4558 | 0.7917 | -0.00285 | -0.01637 | -0.11558 | -0.00285 | -0.3359 | low_n |
+| 70–75 % | 145 | 0.4759 | 0.7083 | 0.00571 | -0.01599 | -0.10744 | 0.00571 | -0.2325 | low_n |
+| 75–80 % | 0 | None | None | None | None | None | None | None | empty |
 | 80–85 % | 0 | None | None | None | None | None | None | None | empty |
 | 85–90 % | 0 | None | None | None | None | None | None | None | empty |
 | >= 90 % | 0 | None | None | None | None | None | None | None | empty |
 **meta_stacking**
 | Bucket | N | Trefferquote | Prognose | Ø Rendite | Median | Ø Drawdown | EV netto | Fehler | Flag |
 |---|---|---|---|---|---|---|---|---|---|
-| 50–55 % | 36700 | 0.4774 | 0.5132 | -0.00134 | -0.00359 | -0.0649 | -0.00134 | -0.0359 | calibrated |
-| 55–60 % | 108 | 0.5278 | 0.588 | 0.02768 | 0.00387 | -0.10529 | 0.02768 | -0.0603 | low_n |
-| 60–65 % | 204 | 0.5245 | 0.6149 | 0.01303 | 0.00518 | -0.09917 | 0.01303 | -0.0904 | overconfident |
+| 50–55 % | 13481 | 0.4833 | 0.5088 | -0.00065 | -0.00318 | -0.07905 | -0.00065 | -0.0254 | calibrated |
+| 55–60 % | 727 | 0.5021 | 0.5619 | 0.00366 | 0.00088 | -0.10771 | 0.00366 | -0.0599 | overconfident |
+| 60–65 % | 0 | None | None | None | None | None | None | None | empty |
 | 65–70 % | 0 | None | None | None | None | None | None | None | empty |
 | 70–75 % | 0 | None | None | None | None | None | None | None | empty |
 | 75–80 % | 0 | None | None | None | None | None | None | None | empty |
@@ -144,13 +144,13 @@ Aktives Ensemble für Research-Signale: static_equal
 
 ## Modell-Intelligenz
 
-- momentum_12_1: {'oos_ic': -0.0012, 'recent_ic': -0.1717, 'prior_ic': 0.0296, 'trend': 'deteriorating', 'trend_t': -2.84, 'calibration_slope_recent': -0.07428, 'meta_weight': 0.1492, 'contribution': 0.00042}
-- enet_xs20_v1: {'oos_ic': 0.013, 'recent_ic': -0.2572, 'prior_ic': 0.0395, 'trend': 'deteriorating', 'trend_t': -3.49, 'calibration_slope_recent': -0.09564, 'meta_weight': 0.082, 'contribution': 0.00015}
-- hgb_xs20_v1: {'oos_ic': 0.0253, 'recent_ic': 0.1335, 'prior_ic': -0.0282, 'trend': 'improving', 'trend_t': 4.93, 'calibration_slope_recent': 0.05167, 'meta_weight': 0.4341, 'contribution': 0.0008}
-- hgb_asym20_v1: {'oos_ic': 0.0136, 'recent_ic': 0.0656, 'prior_ic': -0.0379, 'trend': 'improving', 'trend_t': 2.53, 'calibration_slope_recent': 0.02936, 'meta_weight': 0.1325, 'contribution': -3e-05}
-- hgb_xs20_momentum_v1: {'oos_ic': 0.0103, 'recent_ic': 0.01, 'prior_ic': 0.0033, 'trend': 'stable', 'trend_t': 0.21, 'calibration_slope_recent': 0.00366, 'meta_weight': 0.0227, 'contribution': 0.00115}
-- hgb_xs20_risk_regime_v1: {'oos_ic': 0.0204, 'recent_ic': 0.001, 'prior_ic': -0.0277, 'trend': 'stable', 'trend_t': 0.87, 'calibration_slope_recent': 0.00621, 'meta_weight': 0.1796, 'contribution': 0.00044}
+- momentum_12_1: {'oos_ic': -0.0012, 'recent_ic': -0.1717, 'prior_ic': 0.0296, 'trend': 'deteriorating', 'trend_t': -2.84, 'calibration_slope_recent': -0.07428, 'meta_weight': 0.3717, 'contribution': 0.00042}
+- enet_xs20_v1: {'oos_ic': 0.013, 'recent_ic': -0.2572, 'prior_ic': 0.0395, 'trend': 'deteriorating', 'trend_t': -3.49, 'calibration_slope_recent': -0.09564, 'meta_weight': 0.1099, 'contribution': 0.00054}
+- hgb_xs20_v1: {'oos_ic': 0.0273, 'recent_ic': 0.1727, 'prior_ic': -0.0277, 'trend': 'improving', 'trend_t': 6.14, 'calibration_slope_recent': 0.06701, 'meta_weight': 0.3513, 'contribution': 0.00145}
+- hgb_asym20_v1: {'oos_ic': 0.0133, 'recent_ic': 0.0601, 'prior_ic': -0.0264, 'trend': 'improving', 'trend_t': 2.24, 'calibration_slope_recent': 0.02864, 'meta_weight': 0.0, 'contribution': 0.0002}
+- hgb_xs20_momentum_v1: {'oos_ic': 0.011, 'recent_ic': 0.0204, 'prior_ic': 0.0024, 'trend': 'stable', 'trend_t': 0.57, 'calibration_slope_recent': 0.00692, 'meta_weight': 0.0334, 'contribution': 0.00113}
+- hgb_xs20_risk_regime_v1: {'oos_ic': 0.0169, 'recent_ic': -0.0193, 'prior_ic': -0.0397, 'trend': 'stable', 'trend_t': 0.51, 'calibration_slope_recent': 0.00416, 'meta_weight': 0.1337, 'contribution': 0.00035}
 
 ## High-Confidence-Regel (I)
 
-- {'enabled': False, 'n_rules_tested': 6, 'best': None, 'disabled_reason': 'keine Regel mit positiver unterer Schranke der Netto-Expectancy (Kalibrierjahre)'}
+- {'enabled': False, 'n_rules_tested': 6, 'best': {'prob': 0.55, 'agreement_sd': 9.0, 'lcb': -0.013279711179833648, 'n': 259, 'mean': -0.006921559379261534}, 'disabled_reason': 'keine Regel mit positiver unterer Schranke der Netto-Expectancy (Kalibrierjahre)'}
