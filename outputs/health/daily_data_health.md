@@ -4,11 +4,6 @@
 
 Status: HEALTHY 49 · DEGRADED 1 · STALE 1 · BROKEN 0 · UNVALIDATED 13
 
-## Neue Änderungen
-
-- recovery: cftc_cot DEGRADED → HEALTHY
-- recovery: nws_forecast DEGRADED → HEALTHY
-
 ## Nicht gesunde Quellen
 
 | Quelle | Status | Kritikalität | Fehler in Folge | letzter Datenstand | betroffene Features/Modelle/Entscheidungen | Grund |
@@ -27,6 +22,6 @@ Status: HEALTHY 49 · DEGRADED 1 · STALE 1 · BROKEN 0 · UNVALIDATED 13
 - nicht verfügbare Features: keine
 - Cache (stale) genutzt: keine
 
-Wiederkehrende Instabilität (30 T): ['destatis_truck_toll', 'entsoe_power', 'estat_jp_truck', 'finra_short_interest', 'imf_portwatch_chokepoints', 'imf_portwatch_disruptions', 'imf_portwatch_ports', 'nhc_storms', 'nws_forecast', 'usaspending_contracts']
+Wiederkehrende Instabilität (30 T): ['destatis_truck_toll', 'entsoe_power', 'estat_jp_truck', 'finra_short_interest', 'imf_portwatch_chokepoints', 'imf_portwatch_disruptions', 'imf_portwatch_ports', 'nhc_storms', 'nws_forecast']
 
 _Regel: Ein fehlendes Signal ist besser als ein Signal aus falschen oder unbekannt alten Daten._
