@@ -8,16 +8,16 @@
  "safe_mode_effect": "Wirkt nur auf den Research-Einfluss: keine positiven Boosts/Gewichte des Production Intelligence Adapters (validierte Abstinenz bleibt erlaubt), Promotionen pausiert, Meta-Learning nicht aktiv. Champion-Entscheidungen (Gates, Filter, Optionsauswahl) unverändert.",
  "data_health": {
   "status": "OK",
-  "data_quality": 0.961,
+  "data_quality": 0.976,
   "blocked_decisions": [],
   "disabled_signals": [],
   "unavailable_features": [],
   "stale_features": [],
   "global_reasons": [],
-  "generated": "2026-12-04T21:09:43+00:00",
+  "generated": "2026-12-05T15:50:09+00:00",
   "counts": {
-   "HEALTHY": 47,
-   "DEGRADED": 3,
+   "HEALTHY": 49,
+   "DEGRADED": 1,
    "STALE": 1,
    "BROKEN": 0,
    "UNVALIDATED": 13
@@ -96,7 +96,7 @@
    },
    "data": {
     "level": "NORMAL",
-    "data_quality": 0.961
+    "data_quality": 0.976
    }
   },
   "reasons": [
@@ -111,7 +111,7 @@
    "safe_mode": false
   },
   "drift_input_timestamp": "2026-12-04T07:09:19+00:00",
-  "drift_input_age_days": 0.8,
+  "drift_input_age_days": 1.4,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -121,7 +121,7 @@
   "version": "scanner_rules@9aaf7a892de0"
  },
  "promotion_state": {
-  "generated": "2026-12-04T22:42:11+00:00",
+  "generated": "2026-12-05T02:01:00+00:00",
   "policy_version": "promo-v1",
   "counts": {
    "PROSPECTIVE_CHALLENGER": 22
@@ -150,13 +150,13 @@
   "v2_latest_snapshot": "2026-11-29"
  },
  "commodity_data_health": {
-  "overall": "DEGRADED",
+  "overall": "HEALTHY",
   "sources": {
    "eia_petroleum_weekly": "HEALTHY",
    "eia_natural_gas": "HEALTHY",
    "fred_commodities": "HEALTHY",
    "fred_regime_macro": "HEALTHY",
-   "cftc_cot": "DEGRADED"
+   "cftc_cot": "HEALTHY"
   },
   "research_status": "RESEARCH_ONLY",
   "unavailable_series": [],
@@ -178,22 +178,22 @@
    "universe_v1": "OK",
    "universe_v2": "SHADOW",
    "commodity_intelligence": "RESEARCH",
-   "commodity_sources": "DEGRADED",
+   "commodity_sources": "HEALTHY",
    "research_memory": "ACTIVE"
   }
  },
  "inputs": {
   "model_health": "344229f487f1",
   "meta_learning": "179fb1253db5",
-  "data_health": "dd192ff3b04f",
-  "promotion": "40176dcb6016",
+  "data_health": "c4163fe4325b",
+  "promotion": "6b5b62ba2a6c",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
   "commodity_status": "a8b6f4ccd67e"
  },
- "state_version": 181,
- "fingerprint": "dd9feec7fa877a97",
- "updated_at": "2026-12-05T02:01:00+00:00",
- "code_version": "9ce287019a31"
+ "state_version": 182,
+ "fingerprint": "4b367b6434d3045e",
+ "updated_at": "2026-12-05T15:50:09+00:00",
+ "code_version": "d5a3ef312427"
 }
