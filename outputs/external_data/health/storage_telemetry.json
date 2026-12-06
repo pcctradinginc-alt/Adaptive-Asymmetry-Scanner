@@ -1,16 +1,16 @@
 {
-  "measured_at": "2026-12-06T15:51:13+00:00",
-  "total_bytes_per_day": 128564185.0,
+  "measured_at": "2026-12-06T23:40:10+00:00",
+  "total_bytes_per_day": 130058226.5,
   "one_off_backfill_bytes": 1172927917,
   "projections_bytes": {
-    "30d": 3856925550.0,
-    "1y": 46925927525.0,
-    "5y": 234629637625.0
+    "30d": 3901746795.0,
+    "1y": 47471252672.5,
+    "5y": 237356263362.5
   },
   "warn_mb_1y": 200.0,
   "flagged": true,
   "backend": "git",
-  "bytes_in_git": 159182258,
+  "bytes_in_git": 159518655,
   "bytes_offloaded": 0,
   "per_source": {
     "bea_release_calendar": {
@@ -196,18 +196,18 @@
       "normalized_bytes_per_day": 0.0
     },
     "imf_fiscal_monitor": {
-      "retrieval_days": 1,
-      "rows": 664,
+      "retrieval_days": 2,
+      "rows": 772,
       "one_off_backfill_bytes": 1910410,
-      "raw_bytes_per_day": 0.0,
-      "normalized_bytes_per_day": 0.0
+      "raw_bytes_per_day": 568628,
+      "normalized_bytes_per_day": 127241
     },
     "imf_fsi": {
-      "retrieval_days": 2,
-      "rows": 349,
+      "retrieval_days": 3,
+      "rows": 353,
       "one_off_backfill_bytes": 499004,
-      "raw_bytes_per_day": 64518,
-      "normalized_bytes_per_day": 13689
+      "raw_bytes_per_day": 64636.5,
+      "normalized_bytes_per_day": 9129.0
     },
     "imf_gdd": {
       "retrieval_days": 1,
@@ -217,11 +217,11 @@
       "normalized_bytes_per_day": 0.0
     },
     "imf_mfs": {
-      "retrieval_days": 2,
+      "retrieval_days": 3,
       "rows": 167,
       "one_off_backfill_bytes": 1516903,
-      "raw_bytes_per_day": 671944,
-      "normalized_bytes_per_day": 0
+      "raw_bytes_per_day": 671950.0,
+      "normalized_bytes_per_day": 0.0
     },
     "imf_portwatch_chokepoints": {
       "retrieval_days": 59,
@@ -245,11 +245,11 @@
       "normalized_bytes_per_day": 0.0
     },
     "imf_weo": {
-      "retrieval_days": 1,
-      "rows": 1669,
+      "retrieval_days": 2,
+      "rows": 1849,
       "one_off_backfill_bytes": 3114921,
-      "raw_bytes_per_day": 0.0,
-      "normalized_bytes_per_day": 0.0
+      "raw_bytes_per_day": 600168,
+      "normalized_bytes_per_day": 202440
     },
     "nasdaq100_members": {
       "retrieval_days": 52,
