@@ -1,0 +1,915 @@
+Adaptive Asymmetry Scanner – Monday Intelligence Report – 2026-12-07
+Research-/Paper-Signale, keine Orderausführung, keine Anlageberatung.
+
+1. SYSTEM STATUS
+=================
+  Health: OK · Data Quality 0.973
+  Research-Safe-Mode (sperrt Research-Einfluss; Champion-Gates unverändert): AKTIV: MODEL: EXCESSIVE MODEL DISAGREEMENT [State v188]
+  Drift: MODERATE – FEATURE DRIFT MODERATE: ['tnx']; MODEL DRIFT MODERATE: 0.333 der Modelle verschlechtern sich · Input-Stand 2026-12-05 (1.9 d, FRESH)
+  Datenquellen: HEALTHY 49, DEGRADED 1, STALE 0, BROKEN 1, UNVALIDATED 13
+  Champion-Version: scanner_rules@9aaf7a892de0 (ML-Champion: keiner)
+  Champion-Protokoll (vorregistriert): NEED_MORE_DATA · champion-v3-2026-11-11 ab 2026-11-12 · 0 verlässliche Netto-Trades (nächste Prüfung bei 30) · α je Prüfung 0.0029 (Alpha-Ledger) · Machbarkeit TOO_EARLY_TO_ESTIMATE (0.00 Trades/Handelstag), optimistische MDE-Näherung +20% je Trade · 0 eröffnet, 0 offen (davon 0 fällig), 0 geschlossen, 0 mit verifiziertem Netto-Outcome · 0 verifizierte Entry-Tage, 0 getrennte Halteblöcke
+  Meta-Modell: meta_regime_weights vmeta-v1, Verdikt NEED_MORE_DATA (SHADOW)
+  Aktive Hypothesen (Research): 6
+  Challenger (prospektiv): 22
+  Projected monthly API cost: $2.70 (Ziel ≤ $10.0 – im Ziel) · MTD $0.68 · je Scanner-Tag $0.1124
+  Promotete Hypothesen: 0 – kein Produktionseinfluss
+  Drift/Fehler (Warnungen): CALIBRATION FAILURE, DATA DRIFT, DATA PIPELINE FAILURE, EXCESSIVE MODEL DISAGREEMENT, LOW SAMPLE SIZE, MODEL DRIFT, REGIME UNCERTAINTY, SAFE MODE
+LEARNING_HEALTH: OK
+  Outcome ingestion: OK – 120 geschlossen, 10 RELIABLE; letzte Schließung 2026-11-30 (vor 7.7 T)
+  Shadow lifecycle: ACTIVE – 300 Shadow-Kandidaten in der Ansicht, 263 mit Outcome (vor 0.7 T); Ledger 590 Records, fällig 0, LOST_BEFORE_EVALUATION 0
+  Gate learning: ACTIVE – 197 Survivor, 197 Downstream-Gate-Befunde, 297 Outcomes
+  Research generation: FROZEN – 39 Ideen (eingefroren seit 2026-11-09 (config/research_scope.yaml), letztes Artefakt vor 34.1 T)
+  Hypothesis testing: OK – 38 getestet (vor 3.4 T)
+  Promotion pipeline: OK – {'PROSPECTIVE_CHALLENGER': 22} (vor 2.6 T)
+  Demotion pipeline: OK – läuft im selben Controller-Lauf (_monitor); 0 aktive Hypothesen überwacht
+  Forward validation: ACTIVE – 22 Challenger im Forward, 7 Decision-Ledger-Zeilen
+  Calibration: NEED_MORE_DATA – LIVE_FORWARD_CALIBRATION NEED_MORE_DATA / UNCALIBRATED: prospektive RELIABLE Paper-Trades n=0 (min 30, ECE None); HISTORICAL_WALK_FORWARD_CALIBRATION ist keine Forward-Evidenz
+  Universe V1: OK – Definition eingefroren und unverändert
+  Universe V2: SHADOW – letzter PIT-Snapshot 2026-12-06 (vor 1.7 T)
+  Commodity Intelligence: RESEARCH – Feature-Store/Status (vor 2.0 T); Einfluss NONE
+  Commodity Sources: HEALTHY – {'eia_petroleum_weekly': 'HEALTHY', 'eia_natural_gas': 'HEALTHY', 'fred_commodities': 'HEALTHY', 'fred_regime_macro': 'HEALTHY', 'cftc_cot': 'HEALTHY'}
+  Research Memory: ACTIVE – 408 Einträge (vor 2.0 T)
+  Kennzahl                                               Aktuell  Vorwoche  Trend         Ziel               Grundlage
+  -----------------------------------------------------  -------  --------  ------------  -----------------  -------------------------------------------------------
+  Bewertbarkeit offener Depot-Positionen                 100.0%   100.0%    →             100 %              17/17 mit Kurs, Bewertungstag 2026-12-07
+  Verifizierte abgeschlossene Trades (Depot + Champion)  0        0         →             steigend           Depot 0 · Champion-v3 0
+  Kursabdeckung neuer Einstiege (Depot)                  73.9%    72.7%     ↑ besser      ≥ 99 %             17 eröffnet, 6 ohne verifizierten Kurs
+  Netto-Ertrag je geschlossenem Depot-Trade              n/a      n/a       –             nachweislich > 0   noch keine geschlossenen Trades
+  Unabhängige Marktperioden (Depot-Haltefenster)         1        1         →             steigend           17 Positionen, 13 Emittenten, 8.59 effektiv nach Risiko
+  Learner gegenüber 'nicht handeln' (5d, je Tag)         -5.5%    -3.5%     ↓ schlechter  prospektiv > 0     16 Testtage, 5 Perioden, Stand 2026-12-05
+  Filter mit gemessener Wirkung (explorativ)             19       12        ↑ besser      einzeln bestätigt  Stand 2026-12-02, bestätigt 0
+  Entschiedene Hypothesen (bestätigt + widerlegt)        42       56        ↓ schlechter  regelmäßig         bestätigt 0 · widerlegt 42
+  Laufende LLM-Kosten (Monatsprognose, USD)              2.70     1.61      ↑ schlechter  ≤ Budget           Budget 10.0 USD, MTD 0.6756
+Stagnation (≥ 3 Wochen unverändert):
+  - keine
+SHADOW LIFECYCLE HEALTH
+  PENDING: 7
+  MATURED: 0
+  PARTIALLY_EVALUATED: 175
+  EVALUATED: 405
+  OUTCOME_UNAVAILABLE: 0
+  ARCHIVED: 3
+  LOST_BEFORE_EVALUATION: 0
+  ältester ungeklärter Record (Tage): 59
+  fällige / überfällige Outcomes: 0 / 0
+  Bewertungen diese Woche: 254
+  aus Archiv/Git zurückgeführt: 108
+GATE LEARNING (45 T, underlying_return (richtungsbereinigt); n < 30 -> NEED_MORE_DATA; keine Schwellenempfehlung):
+  Gruppe                n    Status          Win Rate  Expectancy  MFE     MAE
+  --------------------  ---  --------------  --------  ----------  ------  -------
+  FINAL_MC_SURVIVOR     347  OK              0.389     -0.0571     0.0859  -0.1383
+  ROI_GATE_UNSPECIFIED  108  OK              0.417     -0.0373     0.0945  -0.1324
+  ROI_ONLY              76   OK              0.289     -0.1202     0.0865  -0.1914
+  SCORE_REJECT          22   NEED_MORE_DATA  n/a       n/a         n/a     n/a
+WORKFLOW STATUS (letzte 7 Tage, 8 Tage erfasst)
+  Workflow       erwartet   letzter Lauf      Verzögerung Median/Max  recovered  verpasst (ohne Recovery)  Tage mit stale Upstream
+  -------------  ---------  ----------------  ----------------------  ---------  ------------------------  -----------------------
+  external_data  06:17 UTC  2026-12-06 15:41  9.4 / 13 h              0          0                         0
+  source_health  12:41 UTC  2026-12-06 20:52  3.1 / 3.8 h             6          0                         0
+  scanner        13:30 UTC  2026-12-04 22:05  1.8 / 3 h               0          0                         1
+  feedback       15:30 UTC  2026-12-04 22:38  1.9 / 7.1 h             0          0                         0
+Verzögerung = GitHub-Scheduler (kein Systemfehler), solange der Tag innerhalb der Frist versorgt ist. Verpasst = Frist überschritten und Tag nicht versorgt; je Workflow und Tag höchstens ein Recovery-Lauf.
+
+2. WHAT THE SYSTEM LEARNED
+===========================
+Zeitraum: letzte 7 Tage. Nur gemessene Änderungen.
+Neu bestätigte Erkenntnisse (Forward):
+  - keine
+Verworfene Hypothesen:
+  - FAC-261A6848: REJECTED (historischer Walk-Forward) – Walk-Forward netto -0.0033 mit t=-3.55; nur 0.143 der Jahre positiv; bei Stresskosten nicht positiv; instabil über Hälft
+Blind Spots (signifikante Fehlercluster):
+  - UNKNOWN_CLUSTER_001: n=277, typischer Fehler -0.1868, {'lottery': 'lottery_profile', 'vix': 'vix_lt_20'}
+  - UNKNOWN_CLUSTER_002: n=86, typischer Fehler -0.16, {'volatility': 'high_vol', 'near_high': 'near_52w_high'}
+  - UNKNOWN_CLUSTER_003: n=411, typischer Fehler -0.1802, {'lottery': 'lottery_profile'}
+  - UNKNOWN_CLUSTER_004: n=546, typischer Fehler -0.1692, {'recent_move': 'extreme_5d_move', 'beta': 'high_beta'}
+  - UNKNOWN_CLUSTER_005: n=199, typischer Fehler -0.1631, {'momentum': 'loser_12m', 'recent_move': 'extreme_5d_move'}
+Alpha Decay:
+  - log_dollar_vol: IC 0.0646 -> -0.0014 (t=-2.68)
+  - Modell momentum_12_1: 0.0296 -> -0.1717 (t=-2.84)
+  - Modell enet_xs20_v1: 0.0395 -> -0.2572 (t=-3.49)
+  - vol_60: Strukturbruch um 2019-08-02 (CUSUM 1.465)
+KERNFRAGE – Was verstehe ich nicht, welche Erklärung, welche Daten, hält sie auf neuen Daten, ändert sie mein Verhalten? Status: UNDER_TEST 11, HISTORICALLY_REJECTED 2, OPEN_QUESTION 4
+  Nicht verstanden                                                        Erklärung(en) (Status)        Daten da   Kettenstatus           Verhalten       Nächster Schritt
+  ----------------------------------------------------------------------  ----------------------------  ---------  ---------------------  --------------  -----------------------------------------------------------------------------------
+  systematischer Fehler -0.1868 bei {'lottery': 'lottery_profile', 'vix'  RD-9fe60f3f (NOT_YET_TESTED)  teilweise  UNDER_TEST             keine Änderung  historischen Walk-Forward abschließen
+  systematischer Fehler -0.16 bei {'volatility': 'high_vol', 'near_high'  RD-5635e14e (NOT_YET_TESTED)  teilweise  UNDER_TEST             keine Änderung  historischen Walk-Forward abschließen
+  systematischer Fehler -0.1802 bei {'lottery': 'lottery_profile'} (n=41  RD-627c12a9 (NOT_YET_TESTED)  teilweise  UNDER_TEST             keine Änderung  historischen Walk-Forward abschließen
+  systematischer Fehler -0.1692 bei {'recent_move': 'extreme_5d_move', '  RD-51cc35f1 (NOT_TESTED)      ja         UNDER_TEST             keine Änderung  historischen Walk-Forward abschließen
+  systematischer Fehler -0.1631 bei {'momentum': 'loser_12m', 'recent_mo  RD-3dd9b649 (NOT_YET_TESTED)  teilweise  UNDER_TEST             keine Änderung  historischen Walk-Forward abschließen
+  systematischer Fehler -0.1807 bei {'momentum': 'loser_12m', 'trend': '  RD-a2961610 (NOT_YET_TESTED)  teilweise  UNDER_TEST             keine Änderung  historischen Walk-Forward abschließen
+  systematischer Fehler -0.1636 bei {'recent_move': 'extreme_5d_move', '  RD-de4cb989 (REJECTED)        ja         HISTORICALLY_REJECTED  keine Änderung  neue, nicht ähnliche Erklärung formulieren; verworfene nicht kosmetisch wiederholen
+  systematischer Fehler -0.1655 bei {'volatility': 'high_vol'} (n=1253,   RD-917b2a64 (NOT_YET_TESTED)  teilweise  UNDER_TEST             keine Änderung  historischen Walk-Forward abschließen
+  systematischer Fehler -0.1672 bei {'momentum': 'loser_12m', 'beta': 'h  RD-c450f5af (NOT_TESTED)      ja         UNDER_TEST             keine Änderung  historischen Walk-Forward abschließen
+  systematischer Fehler -0.1644 bei {'momentum': 'winner_12m', 'recent_m  RD-2070e07f (NOT_YET_TESTED)  teilweise  UNDER_TEST             keine Änderung  historischen Walk-Forward abschließen
+  systematischer Fehler -0.1638 bei {'liquidity': 'liquid', 'recent_move  RD-d8f3a7af (REJECTED)        ja         HISTORICALLY_REJECTED  keine Änderung  neue, nicht ähnliche Erklärung formulieren; verworfene nicht kosmetisch wiederholen
+  Modell enet_xs20_v1 verliert Prognosekraft                              RD-16dc5b1e (NOT_YET_TESTED)  ja         UNDER_TEST             keine Änderung  historischen Walk-Forward abschließen
+Lernt die Forschung? Erfolgsquote je Quartal: 2026-Q4: 0.0 (n=97). Kalibrierung der Priorisierung (Spearman Priorität vs. Erfolg): n/a (n=0).
+Post-mortems der Woche (0 geschlossene Trades, deterministisch, ähnliche Fälle nur vor dem Entry):
+  - keine geschlossenen Trades in dieser Woche
+Lern-Prognose (bei unverändertem Zulauf; frühestens-Datum, keine Qualitätsaussage):
+  - Meta-Label-Training: 240/200 – voraussichtlich ab 2026-12-07
+  - Champion-Evidenz: 10/30 – voraussichtlich ab 2027-06-25
+Daten-/Research-Erkenntnisse (Änderungen seit letztem Bericht):
+  - Hypothese AUTO-9F3C98A8BD0B: blocked_similar_to_rejected -> rejected
+  - Meta-Gewicht Modell enet_xs20_v1 0.057->0.1099
+  - Meta-Gewicht Modell hgb_asym20_v1 0.2034->0
+  - Meta-Gewicht Modell hgb_xs20_momentum_v1 0.0128->0.0334
+  - Meta-Gewicht Modell hgb_xs20_risk_regime_v1 0.2322->0.1337
+  - Meta-Gewicht Modell hgb_xs20_v1 0.319->0.3513
+  - Meta-Gewicht Modell momentum_12_1 0.1756->0.3717
+  - Kalibrierung coverage 0.6691->0.6619
+  - Research-Safe-Mode: False -> True
+  - Meta-Verdikt: REJECT -> NEED_MORE_DATA
+
+3. HYPOTHESIS SCOREBOARD
+=========================
+Forward N/Tage/Effekt zählen ausschließlich prospektive Forward-Daten; historische Ergebnisse führen höchstens zu RESEARCH IDEA.
+RESEARCH IDEA (6)
+  ID               Kurzbeschreibung                                              Status                     Forward N  Unabh. Tage  Zeitraum      Effekt (Δ Exp.)  CI   Expectancy  Calibration  Produktionswirkung
+  ---------------  ------------------------------------------------------------  -------------------------  ---------  -----------  ------------  ---------------  ---  ----------  -----------  ------------------
+  PRIOR-LLM-VALUE  LLM-Richtung schlägt naive Preis-Baseline                     INCONCLUSIVE (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  HYP-0201         LKW-Maut führt europäische Industriegewinne (30–90 Tage)      RETEST_LATER (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  HYP-0202         Hafenaktivität steigt, Aktie fällt -> Aufholpotenzial (Diver  RETEST_LATER (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  HYP-ABST-001     Regime-Abstinenz – Ensemble nur bei VIX >= 20 oder SPY unter  INCONCLUSIVE (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  ALT-TED-001      Zuschlags-Momentum (EU-Vergabe)                               RETEST_LATER (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  ALT-TED-002      EU-Zuschläge bei Kursschwäche                                 RETEST_LATER (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+CHALLENGER (22)
+  ID                          Kurzbeschreibung                                              Status                  Forward N  Unabh. Tage  Zeitraum                 Effekt (Δ Exp.)  CI                  Expectancy  Calibration  Produktionswirkung
+  --------------------------  ------------------------------------------------------------  ----------------------  ---------  -----------  -----------------------  ---------------  ------------------  ----------  -----------  ------------------
+  PROM-ABST-001@v1            Safe Mode aktiv -> Champion-Trade abstinieren                 PROSPECTIVE_CHALLENGER  5          4            2026-10-06 – 2026-10-16  0                [0, 0]              -0.279      n/a          NONE
+  PROM-ABST-002@v1            Hohe Modelluneinigkeit -> abstinieren                         PROSPECTIVE_CHALLENGER  5          4            2026-10-06 – 2026-10-16  0.1393           [0, 0.3452]         -0.488      n/a          NONE
+  PROM-ABST-003@v1            Blind-Spot-Sektor -> abstinieren                              PROSPECTIVE_CHALLENGER  5          4            2026-10-06 – 2026-10-16  0                [0, 0]              -0.279      n/a          NONE
+  PROM-ABST-004@v1            Hohes erwartetes ML-Drawdown -> abstinieren                   PROSPECTIVE_CHALLENGER  5          4            2026-10-06 – 2026-10-16  0.04728          [-0.0199, 0.05717]  -0.4681     n/a          NONE
+  PROM-ABST-005@v1            VIX > 30 -> abstinieren                                       PROSPECTIVE_CHALLENGER  5          4            2026-10-06 – 2026-10-16  0                [0, 0]              -0.279      n/a          NONE
+  PROM-ABST-001@v2            Safe Mode aktiv -> Champion-Trade abstinieren (Final-MC-Surv  PROSPECTIVE_CHALLENGER  84         9            2026-10-06 – 2026-10-20  nan              [nan, 0]            nan         n/a          NONE
+  PROM-ABST-002@v2            Hohe Modelluneinigkeit -> abstinieren (Final-MC-Survivors)    PROSPECTIVE_CHALLENGER  76         9            2026-10-06 – 2026-10-20  nan              [nan, 0.03573]      -0.1981     n/a          NONE
+  PROM-ABST-003@v2            Blind-Spot-Sektor -> abstinieren (Final-MC-Survivors)         PROSPECTIVE_CHALLENGER  84         9            2026-10-06 – 2026-10-20  nan              [nan, 0.00354]      nan         n/a          NONE
+  PROM-ABST-004@v2            Hohes erwartetes ML-Drawdown -> abstinieren (Final-MC-Surviv  PROSPECTIVE_CHALLENGER  76         9            2026-10-06 – 2026-10-20  nan              [nan, 0.1114]       nan         n/a          NONE
+  PROM-ABST-005@v2            VIX > 30 -> abstinieren (Final-MC-Survivors)                  PROSPECTIVE_CHALLENGER  84         9            2026-10-06 – 2026-10-20  nan              [nan, 0]            nan         n/a          NONE
+  UNIV-V2-SEG-ULTRA_MICRO@v1  UNIVERSE_V2-Segment ULTRA_MICRO (nicht in V1): positive Nett  PROSPECTIVE_CHALLENGER  0          0            ab 2026-10-12            n/a              [n/a, n/a]          n/a         n/a          NONE
+  UNIV-V2-SEG-MICRO@v1        UNIVERSE_V2-Segment MICRO (nicht in V1): positive Netto-Perf  PROSPECTIVE_CHALLENGER  0          0            ab 2026-10-12            n/a              [n/a, n/a]          n/a         n/a          NONE
+FORWARD VALIDATED (0)
+keine
+PROMOTED (0)
+keine
+REJECTED (42)
+  ID            Kurzbeschreibung                                              Status                 Forward N  Unabh. Tage  Zeitraum      Effekt (Δ Exp.)  CI   Expectancy  Calibration  Produktionswirkung
+  ------------  ------------------------------------------------------------  ---------------------  ---------  -----------  ------------  ---------------  ---  ----------  -----------  ------------------
+  FAC-261A6848  rank(mom_12_1) * step(tnx - 4.7817)                           REJECTED (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  PRIOR-ES-H1   Drift nach Volumen-Event in Richtung des Event-Tags           REJECTED (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  PRIOR-ES-H2   Kleine Bewegung am Event-Tag (Überreaktions-Gate) ist besser  REJECTED (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  PRIOR-ES-H3   Positive relative Stärke verstärkt die Event-Drift            REJECTED (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  PRIOR-ES-H4   Hohes relatives Volumen verstärkt die Drift                   REJECTED (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  HYP-0101      Kurzfrist-Umkehr (1 Monat)                                    REJECTED (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  HYP-0102      Niedrig-Volatilitäts-Anomalie                                 REJECTED (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  HYP-0103      Lotterie-Effekt (MAX)                                         REJECTED (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  HYP-0104      Nähe zum 52-Wochen-Hoch                                       REJECTED (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  HYP-0105      Intakter Trend, kurzer Rücksetzer (Asymmetrie-Divergenz)      REJECTED (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  HYP-0106      Momentum nur im Aufwärtstrend                                 REJECTED (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+  HYP-0107      Aufmerksamkeitsschock ohne Kursreaktion                       REJECTED (historisch)  0          0            kein Forward  n/a              n/a  n/a         n/a          NONE
+
+4. RESEARCH INTELLIGENCE
+=========================
+Neue Hypothesen (zum Test ausgewählt):
+  - FAC-261A6848: Momentum außerhalb des tnx-Trainingsbereichs (openq_tnx, Priorität 0.1454)
+Unorthodoxe Cross-Domain-Ideen:
+  - FAC-1A196936: Zinsen/Zinskurve × Financial Services – Steilere Zinskurve erhöht die Zinsmarge von Banken (Fristentransformation) – Analystenschätzungen passen sich verzögert 
+  - FAC-D5870E93: Zinsen/Zinskurve × Real Estate – Steigende Langfristzinsen erhöhen Diskontrate und Finanzierungskosten von REITs.
+  - FAC-706E9DE2: Ölpreis × Energy – Ölpreisanstiege erhöhen Upstream-Cashflows; Aktien preisen Futures-Kurve nur teilweise ein.
+  - FAC-610889C8: Ölpreis × Industrials – Höhere Treibstoff- und Energiekosten belasten Margen energieintensiver Industrie/Transport.
+  - FAC-5F1C6869: US-Dollar × Technology – Starker Dollar senkt die in USD umgerechneten Auslandsumsätze multinationaler Tech-Firmen.
+  - FAC-44EA5A4F: Inflation (ALFRED-Vintages) × Consumer Defensive – Basiskonsumgüter geben Kosten mit Preissetzungsmacht weiter; bei hoher Inflation relativ robust.
+Data Gaps (nie simuliert; kostenlose Quellen):
+  - EU-Ausschreibungen × Industrials: Quellen –
+  - Wetteranomalien × Consumer Cyclical: Quellen NOAA GHCN-Daily / NCEI CDO (Token frei), Open-Meteo Archive API, DWD CDC (Deutschland)
+  - Flusspegel/Binnenschifffahrt × Basic Materials: Quellen USGS NWIS Water Services (Mississippi/Ohio, frei), PEGELONLINE WSV (Rhein Kaub, frei)
+  - Stromverbrauch × Industrials: Quellen EIA-930 Hourly Electric Grid Monitor (API-Key frei), ENTSO-E Transparency (Token frei, Archiv vorhanden)
+  - Software-Downloads × Technology: Quellen pypistats.org API (frei), npm downloads API api.npmjs.org (frei, ab 2015), GitHub API Stars/Releases (frei, Rate-Limit)
+  - Ölpreis (FRED/ALFRED) × oil-Exposure: Quellen –
+  - Öl-Fundamentaldaten (EIA WPSR) × oil-Exposure: Quellen –
+  - Öl-Fundamentaldaten (EIA WPSR) × oil-Exposure: Quellen –
+Wichtigste Forschungsfragen (Priorität = EIG × Relevanz × Neuheit × Datenqualität ÷ Kosten ÷ Overfit):
+  - Warum verliert enet_xs20_v1 an Prognosekraft (t=-2.5)? (Priorität 1.72, EIG 0.833)
+  - Warum versagt das Ensemble im Segment {'sector': 'Energy', 'liquidity': 'less_liquid'}? (Priorität 0.4745, EIG 1)
+  - Warum versagt das Ensemble im Segment {'sector': 'Energy', 'beta': 'high_beta'}? (Priorität 0.465, EIG 1)
+  - Warum versagt das Ensemble im Segment {'sector': 'Energy', 'volatility': 'high_vol'}? (Priorität 0.4548, EIG 1)
+  - Warum versagt das Ensemble im Segment {'sector': 'Energy', 'momentum': 'loser_12m'}? (Priorität 0.4523, EIG 1)
+Expectation/Surprise Engine (Fundamental vs. Marktreaktion, historischer Walk-Forward, zählt nicht als Forward-Evidenz):
+  - S1_pead: REJECT – Mittel -0.00097, t 0.4304, Placebo-p n/a
+  - S1L_pead_long: REJECT – Mittel 0.00065, t -0.09419, Placebo-p 0.2574
+  - S2_unpriced: REJECT – Mittel -0.00221, t -0.1204, Placebo-p n/a
+  - S2L_unpriced_long: REJECT – Mittel -0.00076, t 0.3032, Placebo-p n/a
+  - S3_reaction_only: REJECT – Mittel -0.00159, t -2.272, Placebo-p n/a
+  - S4_disagreement_long: REJECT – Mittel -0.00071, t 0.3726, Placebo-p n/a
+Forschungsbereiche mit höchstem nachgewiesenem Informationswert (Posterior Erfolg):
+  - research:prospective: Posterior 0.1667, getestet 1, Erfolg 0
+  - research:meta_validation: Posterior 0.1667, getestet 1, Erfolg 0
+  - alt_source:sec_deep_events: Posterior 0.1667, getestet 1, Erfolg 0
+  - alt_source:ted_procurement: Posterior 0.1667, getestet 1, Erfolg 0
+  - alt_source:sec_xbrl_fundamentals: Posterior 0.1667, getestet 1, Erfolg 0
+
+5. CURRENT MARKET / WORLD MODEL
+================================
+  Stichtag: 2026-12-04
+  Gesamt-Unsicherheit: 0.4298
+  Regime (Meta-Learning): n/a
+  Dimension             Zustand      Score    Unsicherheit  Vorwoche
+  --------------------  -----------  -------  ------------  -----------
+  growth                neutral      -0.3975  0.795         neutral
+  inflation             high         0.525    0.95          high
+  liquidity             neutral      -0.1303  0.63          neutral
+  interest_rates        high         0.7919   0.416         high
+  credit_conditions     low          -0.6542  0.846         low
+  risk_appetite         neutral      -0.4465  0.893         low
+  volatility            high         1.07     0             high
+  earnings_momentum     unavailable  n/a      n/a           unavailable
+  consumer_demand       low          -0.9232  0.154         low
+  industrial_activity   neutral      0.2889   0.578         neutral
+  freight_supply_chain  low          -0.8181  0.364         low
+  inventories           low          -0.9612  0.078         low
+  commodities           low          -0.9466  0.107         low
+  fx_usd                high         1.613    0             high
+  labour_market         neutral      0.0592   0.118         neutral
+  breadth               neutral      0.2588   0.518         neutral
+Relevante Veränderungen:
+  - risk_appetite: low -> neutral
+
+6. TOP TRADE CANDIDATES
+========================
+Nur Kandidaten, die die vollständige Produktionspipeline bestanden haben (Tagesreports der letzten 7 Tage). Research-/Backtest-Kandidaten erscheinen hier nie (siehe Anhang A6).
+Research-Safe-Mode aktiv oder unbekannt: keine positiven Intelligence-Boosts, Promotionen pausiert (Champion-Gates unverändert).
+HIGH-CONFIDENCE (Berichts-Label, kein Gate): Target-Hit-Score-Band mit gemessener Win Rate auf echten Paper-Trades mit n >= 20, Expectancy > 0, Profit Factor >= 1.2; kein Research-Safe-Mode.
+NO HIGH-CONFIDENCE TRADE THIS WEEK.
+
+7. PERFORMANCE
+===============
+A) ECHTE FORWARD-/PAPER-PERFORMANCE (Champion, nur RELIABLE-Outcomes; RELIABLE 10 · UNKNOWN 70 · RECONSTRUCTED 40 · APPROXIMATED 0)
+  Fenster           N   Expectancy  Win Rate  Profit Factor  Sharpe/Trade  Sortino/Trade  MaxDD (Einh.)  Hinweis
+  ----------------  --  ----------  --------  -------------  ------------  -------------  -------------  ----------
+  Seit Beginn       10  -25.8%      10.0%     0.17           -0.73         -0.66          -2.58          LOW SAMPLE
+  Letzte 12 Monate  10  -25.8%      10.0%     0.17           -0.73         -0.66          -2.58          LOW SAMPLE
+  Letzte 3 Monate   10  -25.8%      10.0%     0.17           -0.73         -0.66          -2.58          LOW SAMPLE
+  Letzte 4 Wochen   2   -11.9%      0.0%      0.00           -2.52         -0.96          -0.24          LOW SAMPLE
+Champion vs. Adaptive Intelligence (prospektiv, gleiche Trades):
+  Variante                N  Expectancy  Win Rate  Sharpe  Sortino  MaxDD   Brier
+  ----------------------  -  ----------  --------  ------  -------  ------  ------
+  Champion only           5  -0.279      0         -1.268  -0.826   -1.395  0.4954
+  Adaptive (tatsächlich)  5  -0.279      0         -1.268  -0.826   -1.395  0.4954
+LIVE_FORWARD_CALIBRATION: NEED_MORE_DATA / UNCALIBRATED (prospektive RELIABLE Paper-Trades n=0, min 30). Deskriptive Band-Tabelle (nur RELIABLE Paper-Trades, Target-Hit-Score (MC, unkalibriert) vs. realisierte Win Rate). Der Target-Hit Score misst die relative Wahrscheinlichkeit, dass das Underlying das simulierte Kursziel erreicht. Er ist keine kalibrierte Gewinnwahrscheinlichkeit des Options-Trades. Höherer Score = relativ attraktiver im Ranking, nicht automatisch höhere reale Gewinnchance in gleicher Prozenthöhe.
+  Band       n  Ø Target-Hit-Score (MC, unkalibriert)  realisierte Win Rate  Expectancy  PF
+  ---------  -  -------------------------------------  --------------------  ----------  ----
+  0.55-0.65  2  62.5%                                  50.0%                 +17.9%      3.36
+  0.65-0.75  7  71.7%                                  0.0%                  -31.4%      0
+  >=0.75     1  75.0%                                  0.0%                  -73.8%      0
+B) WALK-FORWARD OOS (Research-Modelle, keine Trades)
+  Modell                   WF Mean/Kohorte  t      Sharpe  MaxDD   IC       Verdikt
+  -----------------------  ---------------  -----  ------  ------  -------  ---------------
+  momentum_12_1            -0.2%            -0.49  -0.19   -22.2%  -0.0017  n/a
+  enet_xs20_v1             +0.3%            0.93   0.37    -16.1%  0.0181   rejected_so_far
+  hgb_xs20_v1              +0.4%            0.90   0.36    -18.8%  0.0308   rejected_so_far
+  hgb_asym20_v1            +0.1%            0.41   0.16    -19.6%  0.0187   rejected_so_far
+  hgb_xs20_momentum_v1     +0.3%            1.60   0.63    -6.7%   0.0119   rejected_so_far
+  hgb_xs20_risk_regime_v1  +0.3%            0.74   0.29    -27.0%  0.0299   rejected_so_far
+C) BACKTEST (Meta-Learning, historisch rekonstruiert – kein Forward, zählt nicht als Produktionsevidenz)
+  cagr: 0.0162
+  sharpe: 0.216
+  sortino: 0.261
+  max_dd: -0.1682
+  calmar: 0.096
+  profit_factor: 1.068
+  hit_rate: 0.4884
+  expectancy: 0.00211
+  brier: 0.2499
+  ece: 0.01096
+RL/PPO: entfernt (2026-11-09) – kein Lernpfad mehr
+
+8. FORWARD EVIDENCE
+====================
+Nur prospektive Daten ab forward_start. Champion- und Final-MC-Evidenz sind getrennte Populationen und werden nie zusammengerechnet. Final-MC-Verträge erhalten keinen automatischen Produktionseinfluss.
+A) Champion-Trades (v1, Baseline = alle Champion-Trades) – 6 Verträge
+  Vertrag           N  Unabh. Tage  Spanne  E getroffen  E Baseline  Δ Expectancy  Abstand zur Promotion                                                                                                                                                                                                                Status
+  ----------------  -  -----------  ------  -----------  ----------  ------------  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  ----------------------
+  PROM-ABST-001@v1  5  4            9 T     n/a          -0.279      0             NEED_MORE_DATA – n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet                                                                                            PROSPECTIVE_CHALLENGER
+  PROM-ABST-002@v1  5  4            9 T     -0.488       -0.279      0.1393        NEED_MORE_DATA – n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 2/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet                                                                                            PROSPECTIVE_CHALLENGER
+  PROM-ABST-003@v1  5  4            9 T     n/a          -0.279      0             NEED_MORE_DATA – n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet                                                                                            PROSPECTIVE_CHALLENGER
+  PROM-ABST-004@v1  5  4            9 T     -0.4681      -0.279      0.04728       NEED_MORE_DATA – n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 1/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet; Sektor Financial Services dominiert (100%) – nur sektor-gescopte neue Hypothese zulässig  PROSPECTIVE_CHALLENGER
+  PROM-ABST-005@v1  5  4            9 T     n/a          -0.279      0             NEED_MORE_DATA – n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet                                                                                            PROSPECTIVE_CHALLENGER
+  PROM-META-001@v1  0  0            0 T     n/a          n/a         n/a           NEED_MORE_DATA – n 0/60; unabhängige Tage 0/20; Kalenderspanne 0/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 0 Marktregime beobachtet                                                                                            PROSPECTIVE_CHALLENGER
+B) Final-MC-Survivors (v2, Baseline = alle Survivors, triggered vs. non-triggered) – 5 Verträge
+  Survivors gesamt: 197
+  je Monat: 65.7
+  unabhängige Ereignis-Cluster: 143
+  Signaltage: 22
+  davon Champion-Trades: 7
+  Vertrag           N   Cluster  Unabh. Tage  Spanne  E getroffen  E Baseline  Δ Expectancy  Abstand zur Promotion                                                                                                                                                                                                      Status
+  ----------------  --  -------  -----------  ------  -----------  ----------  ------------  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  ----------------------
+  PROM-ABST-001@v2  84  57       9            13 T    n/a          nan         nan           NEED_MORE_DATA – n 84/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Ereignis-Cluster 57/80; Treffer-Cluster 0/15                                                              PROSPECTIVE_CHALLENGER
+  PROM-ABST-002@v2  76  54       9            13 T    -0.1981      nan         nan           NEED_MORE_DATA – n 76/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer 21/30; Treffer-Tage 8/10; Ereignis-Cluster 54/80                                                                                   PROSPECTIVE_CHALLENGER
+  PROM-ABST-003@v2  84  57       9            13 T    nan          nan         nan           NEED_MORE_DATA – n 84/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer 9/30; Treffer-Tage 6/10; Ereignis-Cluster 57/80; Treffer-Cluster 7/15                                                              PROSPECTIVE_CHALLENGER
+  PROM-ABST-004@v2  76  54       9            13 T    nan          nan         nan           NEED_MORE_DATA – n 76/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer 29/30; Treffer-Tage 9/10; Sektor Technology dominiert (72%) – nur sektor-gescopte neue Hypothese zulässig; Ereignis-Cluster 54/80  PROSPECTIVE_CHALLENGER
+  PROM-ABST-005@v2  84  57       9            13 T    n/a          nan         nan           NEED_MORE_DATA – n 84/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Ereignis-Cluster 57/80; Treffer-Cluster 0/15                                                              PROSPECTIVE_CHALLENGER
+C) ROI-Teil-Gates (Schatten-Outcomes, Mindest-n 30 je Gate; keine Schwelle wird daraus automatisch geändert)
+  Teil-Gate    n bewertet  offen  Ø Outcome  Win Rate  Status
+  -----------  ----------  -----  ---------  --------  --------------
+  edge         34          2      -0.3905    0.206     OK
+  mc_pnl       22          0      -0.6953    0.045     NEED_MORE_DATA
+  roi_initial  20          10     -0.3788    0.25      NEED_MORE_DATA
+
+9. UNIVERSE V1 / V2
+====================
+V1 = Produktion (eingefroren). V2 = Research/Shadow; V1- und V2-Evidenz werden nie vermischt. V2-Kandidaten erscheinen in Trade-Mails erst bei TRADE_RECOMMENDATION_ENABLED ihres Segments.
+  UNIVERSE_V1: sp500_nasdaq100 · Cap ≥ 2000000000 · Definition c9ac84a41d6a
+  UNIVERSE_V2 Stand: 2026-12-06
+  optionierbar / research / tradeable: 3467 / 217 / 1
+  Bucket       optionierbar  research  tradeable
+  -----------  ------------  --------  ---------
+  ULTRA_MICRO  63            0         0
+  MICRO        177           0         0
+  SMALL        346           6         0
+  MID          353           20        0
+  LARGE        292           61        0
+  MEGA         21            8         0
+  UNKNOWN      2215          122       1
+V2-Shadow-Signale je Bucket (45 T, netto nach Spread/Slippage/Kommission; beschreibend, inkl. vor Forward-Start):
+  Bucket   Signale  tradeable  aufgelöst  Netto-Expectancy  Ø Options-Spread  Ø Slippage  Ø Ausführungskosten
+  -------  -------  ---------  ---------  ----------------  ----------------  ----------  -------------------
+  LARGE    1947     119        135        -0.4643           0.1605            0.06916     0.1686
+  MEGA     492      139        20         -0.7108           0.07652           0.03358     0.07822
+  MICRO    10       0          0          n/a               0.2563            0.09527     0.2841
+  MID      883      39         101        -0.5049           0.1772            0.08208     0.2025
+  SMALL    214      0          37         -0.7733           0.2039            0.08882     0.2399
+  UNKNOWN  476      28         0          n/a               0.1672            0.06259     0.1574
+Segment-Verträge (Promotion je Segment, über SHADOW nur per menschlicher Freigabe):
+  Vertrag                     N   Cluster  Tage  Spanne  Netto-Exp.  Precision@3  Brier   Ø Kosten  Abstand zur Promotion                                                                                                                                                              Status                  Stufe
+  --------------------------  --  -------  ----  ------  ----------  -----------  ------  --------  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  ----------------------  -----
+  UNIV-V2-SEG-MICRO@v1        0   0        0     0 T     n/a         n/a          n/a     n/a       NEED_MORE_DATA – n 0/100; unabhängige Tage 0/30; Kalenderspanne 0/90 T; Regel-Treffer 0/100; Treffer-Tage 0/30; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Clus  PROSPECTIVE_CHALLENGER  NONE
+  UNIV-V2-SEG-MID@v1          38  21       3     4 T     -0.3503     0.2222       0.2958  0.1112    NEED_MORE_DATA – n 38/100; unabhängige Tage 3/30; Kalenderspanne 4/90 T; Regel-Treffer 38/100; Treffer-Tage 3/30; nur 1 Marktregime beobachtet; Ereignis-Cluster 21/60; Treffer-C  PROSPECTIVE_CHALLENGER  NONE
+  UNIV-V2-SEG-SMALL@v1        15  10       3     4 T     -0.6325     0.1111       0.3589  0.09728   NEED_MORE_DATA – n 15/100; unabhängige Tage 3/30; Kalenderspanne 4/90 T; Regel-Treffer 15/100; Treffer-Tage 3/30; nur 1 Marktregime beobachtet; Ereignis-Cluster 10/60; Treffer-C  PROSPECTIVE_CHALLENGER  NONE
+  UNIV-V2-SEG-ULTRA_MICRO@v1  0   0        0     0 T     n/a         n/a          n/a     n/a       NEED_MORE_DATA – n 0/100; unabhängige Tage 0/30; Kalenderspanne 0/90 T; Regel-Treffer 0/100; Treffer-Tage 0/30; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Clus  PROSPECTIVE_CHALLENGER  NONE
+
+10. COMMODITY INTELLIGENCE
+==========================
+Commodity Intelligence: RESEARCH ONLY – no validated incremental alpha
+  Source Health: fred_regime_macro HEALTHY, fred_commodities HEALTHY, eia_petroleum_weekly HEALTHY, eia_natural_gas HEALTHY, cftc_cot HEALTHY
+  Aktive Features je Gruppe: price 36, fundamental 30, positioning 104, divergence 4
+  UNAVAILABLE: keine
+  Qualitätsbefunde: price:wti EXTREME_MOVE, price:henry_hub EXTREME_MOVE/INVALID_NONPOSITIVE_VINTAGES, fund:lng_exports EXTREME_MOVE, cot:crude_oil MISSING_RELEASES, cot:natural_gas MISSING_RELEASES, cot:gold MISSING_RELEASES, cot:silver MISSING_RELEASES, cot:copper MISSING_RELEASES, cot:corn MISSING_RELEASES, cot:wheat MISSING_RELEASES, cot:soybeans MISSING_RELEASES
+  Exposure-Mapping: exposure-v1 (NON_PIT, nicht point-in-time)
+  Hypothesen: neu 0 · geplant 11 · DATA_GAP 11 · getestet 0 · verworfen 0
+  Prospective Challenger: 0
+  Forward-Evidenz: keine
+  Inkrementeller Wert (BASE vs. BASE+COMMODITY): NO_RELATIONSHIP – price REJECT, fundamental REJECT, positioning REJECT, divergence REJECT, all REJECT
+
+11. AUTONOMOUS ALPHA ENGINE – WEEKLY LEARNING
+=============================================
+Automatischer Research-Überblick der letzten 7 Tage; kein weiterer Mailversand, keine LLM-Aufrufe und keine Freigabe für Echtgeldhandel.
+Datenstand: Research-Registry: Stand 2026-11-28 (9 Tage) | Exploration: Stand 2026-11-03 (34 Tage) | Aktien-Forward: Stand 2026-12-05 (2 Tage) | Options-Forward: Stand 2026-12-05 (2 Tage) | Reflection: Stand 2026-12-05 (2 Tage)
+Neu registrierte Hypothesen: 0 (Archiv: 2, monatlicher Forschungszyklus).
+  - keine neuen Registrierungen in den letzten 7 Tagen
+Forschungs-Registry: 120 Experimente, 75 historisch ausgewertet; Status: ALREADY_TESTED 18, DATA_GAP 20, FORWARD_OBSERVED_UNVALIDATED 6, INCONCLUSIVE 2, REJECTED 63, REJECTED_SO_FAR 5, RETEST_LATER 4, SELECTED 1, VALID 1. Historische Ergebnisse beweisen keine zukünftige Optionsrendite.
+Letzter Explorationslauf: registered; 2 neu registriert (Laufdatum 2026-11-03).
+Prospektive Aktienfaktoren (BRUTTO, KEINE Optionsrendite): 2 neue Prognosen, 0 neu gereifte Labels, 6 ausstehend, 0 überfällig. PIT-Daten: CURRENT. Keine automatische Validierung aus diesen Kennzahlen.
+Reale Optionsökonomie: 0 quote-verifizierte abgeschlossene Trades, 7 nicht verifizierbar/zu alt; Stichprobe zu klein für Diagnostik. Netto-Durchschnitt (nur verifizierte, NICHT zugeordnete Trades): NICHT BELASTBAR. Faktorzuordnung: NOT_ATTRIBUTABLE.
+Automatische Selbstverbesserung: 0 gereifte Aktienfaktor-Kohorten; Forschungsaufträge:
+  - PROSPECTIVE_FACTOR_LABELS: Need out-of-sample, time-stamped predictions and matured labels for every frozen AUTO-* factor.
+  - OPTIONS_ATTRIBUTION_LINK: Observed option P&L has no immutable pre-trade factor identifier; do not attribute performance.
+  - MORE_EXECUTABLE_QUOTES: Too few quote-verifiable post-registration option outcomes.
+  - DIVERSIFY_REJECTED_FAMILIES: Historical rejects are exploratory feedback, not proof of inverse alpha.
+Alpha nachgewiesen: NEIN / NICHT NACHGEWIESEN; Promotion: nicht autorisiert
+Produktiver Scanner und Risikolimits unverändert. Fehlende oder veraltete Daten werden niemals als Null-Performance oder als Erfolg interpretiert.
+
+12. OPTIONS-LERNMODELL – LEISTUNGSZEUGNIS
+=========================================
+Stand 2026-12-05. Research, keine Order; Empfehlungen nur bei Walk-Forward VALIDATED und positiv bestätigtem Forward-Test (sonst gesperrt). Lernfortschritt = gepaarter Vergleich mit der eingefrorenen Referenz auf denselben neuen Signalen.
+  Frage                                                                                                                            20 Tage                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        5 Tage
+  -------------------------------------------------------------------------------------------------------------------------------  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Werden Daten automatisch gesammelt?                                                                                              Ja – 528 Kandidaten, 154 mit Optionskontrakt (7 T)                                                                                                                                                                                                                                                                                                                                                                                                                                             Ja – 528 Kandidaten, 154 mit Optionskontrakt (7 T)
+  Sind die Options-Ergebnisse gegen das Quote-Archiv geprüft?                                                                      Teilweise – 1479/1789 fällige Labels geprüft                                                                                                                                                                                                                                                                                                                                                                                                                                                   Teilweise – 2196/2507 fällige Labels geprüft
+  Lernt das System aus geprüften Options-Ergebnissen?                                                                              Ja – 1479 geprüfte Labels, Manifest f7f54c8828fc4ebc                                                                                                                                                                                                                                                                                                                                                                                                                                           Ja – 2196 geprüfte Labels, Manifest 568599e3d9f1fd4d
+  Ist das Modell auf ungesehenen Tagen validiert?                                                                                  offen – NEED_MORE_DATA, 0 Testtage, 0 unabhängige Perioden, Abdeckung None                                                                                                                                                                                                                                                                                                                                                                                                                     offen – NEED_MORE_DATA, 16 Testtage, 5 unabhängige Perioden, Abdeckung 1.0
+  Schlägt es 'nie handeln' und 'alles handeln'?                                                                                    offen – je Kandidat und Tag (gleiches Budget, 0 Tage, retrospektiv): Modell n/a vs. alles n/a vs. nie 0 %                                                                                                                                                                                                                                                                                                                                                                                      Nein – je Kandidat und Tag (gleiches Budget, 16 Tage, retrospektiv): Modell -5.5 % vs. alles -24.4 % vs. nie 0 %
+  Bestätigt es sich auf vorab festgehaltenen Prognosen?                                                                            offen – NEED_MORE_DATA, 0 fällige vorab festgehaltene Entscheidungen, 668 noch nicht fällig                                                                                                                                                                                                                                                                                                                                                                                                    offen – NEED_MORE_DATA, 552 fällige vorab festgehaltene Entscheidungen, 273 noch nicht fällig
+  Ist das an vorab festgelegten Prüfzeitpunkten statistisch korrekt bestätigt (kein tägliches Nachprüfen bis zum Zufallstreffer)?  offen – AWAITING_LOOK, Plan FWD-20d-4a0f886d1979 ab 2026-11-02, Prüfung 0/3; nächste Prüfung nach 2027-03-12                                                                                                                                                                                                                                                                                                                                                                                   offen – AWAITING_LOOK, Plan FWD-5d-4a0f886d1979 ab 2026-11-02, Prüfung 0/3; nächste Prüfung nach 2026-12-27
+  Welche Experimentversion und Modellinstanzen stehen dahinter (ausgeschlossene Prognosen)?                                        Ja – Version 4a0f886d1979; 16 Modellinstanzen (zuletzt ff95fdaa9e87ef89, Stichtag 2026-12-04, Labels f7f54c8828fc4ebc); gültige Forward-Entscheidungen 668 (Prognosen 1713); ausgeschlossen: keine                                                                                                                                                                                                                                                                                             Ja – Version 4a0f886d1979; 14 Modellinstanzen (zuletzt b202258d6efb19b8, Stichtag 2026-12-03, Labels 568599e3d9f1fd4d); gültige Forward-Entscheidungen 825 (Prognosen 2088); ausgeschlossen: OTHER_EXPERIMENT 40
+  Entscheidet die lernende Version besser als die eingefrorene Referenz (gleiche Signale)?                                         offen – Forward gegen eingefrorene Referenz 4c1579f83fcf2141: NEED_MORE_DATA (0 Tage, 0 Kandidaten, Δ n/a/Tag, KI None); retrospektiv NEED_MORE_DATA (Δ n/a); Verlauf: 11-14 NEED_MORE_DATA n/a → 11-21 NEED_MORE_DATA n/a → 11-28 NEED_MORE_DATA n/a → 12-04 NEED_MORE_DATA n/a → 12-05 NEED_MORE_DATA n/a                                                                                                                                                                                    offen – Forward gegen eingefrorene Referenz 519261c95a8a6da7: NEED_MORE_DATA (14 Tage, 549 Kandidaten, Δ -1.2 %/Tag, KI [-0.049864, 0.032541]); retrospektiv NEED_MORE_DATA (Δ -1.1 %); Verlauf: 11-14 NEED_MORE_DATA n/a → 11-21 NEED_MORE_DATA -3.7 % → 11-28 NEED_MORE_DATA -4.2 % → 12-04 NEED_MORE_DATA -1.6 % → 12-05 NEED_MORE_DATA -1.2 %
+  Welche Optionsform schneidet ab, was bringt die Wahl des Modells (Ø netto, ungesehen)?                                           offen – noch keine Testtage                                                                                                                                                                                                                                                                                                                                                                                                                                                                    Ja – je Form: single -12.3 % (n=592); single_alt -17.5 % (n=534); spread -38.0 % (n=323); gewählt -12.7 % (n=271, {'single': 131, 'single_alt': 140}, nicht bewertbar {}); ggü. Standardform +12.9 % (n=271, KI [0.100678, 0.169466])
+  Ist die Evidenz repräsentativ (Forschung vs. Richtungssignale, Zeitraum)?                                                        offen – noch keine bewerteten Entscheidungen                                                                                                                                                                                                                                                                                                                                                                                                                                                   Teilweise – directional -16.5 % (n=8); research_census -12.6 % (n=263); 21 Tage; überwiegend bullische Call-Strukturen: keine Aussage für bearishe Signale; überwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale übertragbar; nur 21 Kalendertage: höchstens eine Marktphase
+  Was bringen die verworfenen Kandidaten je Filter (Ø netto, beschreibend)?                                                        Ja – mc_below_threshold +19.8 % (n=47); bearish_disabled -4.6 % (n=142); mismatch_below_min -11.9 % (n=195); options_design_roi_or_edge -22.1 % (n=63); sector_momentum_weak -32.4 % (n=145); economics_first_quote_probe_budget -32.8 % (n=796)                                                                                                                                                                                                                                               Ja – mc_below_threshold -5.0 % (n=48); mismatch_below_min -10.9 % (n=202); bearish_disabled -13.6 % (n=154); prescreen_no -16.5 % (n=46); economics_first_quote_probe_budget -17.1 % (n=1278); options_design_roi_or_edge -17.7 % (n=68); sector_momentum_weak -18.1 % (n=305)
+  Wie viele Labels sind geprüft, ausstehend oder fehlend (mit Ursache)?                                                            Ja – 1479 geprüft an 23 unabhängigen Signaltagen; 1095 noch nicht fällig; technisch fehlend {'EXIT_NOT_ARCHIVED': 1, 'EXIT_PRICE_MISMATCH': 1, 'NO_LABEL_AFTER_DUE': 7} (Anteil 0.006); historische Lücke vor Archivstart 2026-10-12: {'ENTRY_NOT_ARCHIVED': 308, 'NO_LABEL_AFTER_DUE': 1}                                                                                                                                                                                                     Ja – 2196 geprüft an 30 unabhängigen Signaltagen; 380 noch nicht fällig; technisch fehlend {'EXIT_NOT_ARCHIVED': 3, 'NO_LABEL_AFTER_DUE': 4} (Anteil 0.0032); historische Lücke vor Archivstart 2026-10-12: {'ENTRY_NOT_ARCHIVED': 308, 'NO_LABEL_AFTER_DUE': 1}
+  Welchen Lernstatus hat das Modell (netto, ADVERSE, schwache Segmente)?                                                           offen – NEED_MORE_DATA – 1479 geprüfte Labels an 23 Signaltagen, 1095 noch nicht fällig; Walk-Forward NEED_MORE_DATA, Forward NEED_MORE_DATA; Netto Ø gewählt (Walk-Forward) n/a, ADVERSE-Einstieg n/a; schwache Segmente: keine belegten                                                                                                                                                                                                                                                      offen – NEED_MORE_DATA – 2196 geprüfte Labels an 30 Signaltagen, 380 noch nicht fällig; Walk-Forward NEED_MORE_DATA, Forward NEED_MORE_DATA; Netto Ø gewählt (Walk-Forward) -12.7 %, ADVERSE-Einstieg -14.5 %; schwache Segmente: sector=Industrials -18.6 % (n=32), sector=Technology -16.8 % (n=82), sector=Financial Services -14.8 % (n=32), expression=single_alt -13.1 % (n=140), sector=Industrials -18.6 % (n=32), sector=Financial Services -17.9 % (n=30), sector=Technology -17.0 % (n=78), expression=single -14.5 % (n=120)
+  Ist eine profitable Optionsstrategie nachgewiesen?                                                                               Nein – nur bei VALIDATED, FORWARD_POSITIVE und sequenzieller Bestätigung samt Mindestzahlen                                                                                                                                                                                                                                                                                                                                                                                                    Nein – nur bei VALIDATED, FORWARD_POSITIVE und sequenzieller Bestätigung samt Mindestzahlen
+  Begrenzt es sich selbst?                                                                                                         Ja – Empfehlungen gesperrt (16 offene Bedingungen, z. B. walk_forward: NEED_MORE_DATA (verlangt VALIDATED))                                                                                                                                                                                                                                                                                                                                                                                    Ja – Empfehlungen gesperrt (10 offene Bedingungen, z. B. walk_forward: NEED_MORE_DATA (verlangt VALIDATED))
+  Welche Lücken erkennt es selbst (Daten, Modell, Evidenz)?                                                                        Ja – 7 Lücke(n), zuerst: Merkmal news_novelty nur in 0% der 1479 geprüften Labels befüllt – vom Modell verworfen; Vorschläge: 1 automatisch testbar, 6 zur Freigabe                                                                                                                                                                                                                                                                                                                            Ja – 18 Lücke(n), zuerst: Merkmal news_novelty nur in 0% der 2196 geprüften Labels befüllt – vom Modell verworfen; Vorschläge: 1 automatisch testbar, 14 zur Freigabe
+  Welche Verbesserungen testet es selbst – mit welchem Ergebnis?                                                                   offen – ridge_alpha=30.0: RUNNING (Slot 4, Prüfung 0/3, relativ AWAITING_LOOK, netto AWAITING_LOOK, Abdeckung None, nächste Prüfung nach 2027-02-13); drop_feature_group=ml_scores: RUNNING (Slot 5, Prüfung 0/3, relativ AWAITING_LOOK, netto AWAITING_LOOK, Abdeckung None, nächste Prüfung nach 2027-02-13); min_pred=0.02: RUNNING (Slot 6, Prüfung 0/3, relativ AWAITING_LOOK, netto AWAITING_LOOK, Abdeckung None, nächste Prüfung nach 2027-02-13); Fehlerbudget 6/20 Tests verbraucht  offen – ridge_alpha=30.0: RUNNING (Slot 1, Prüfung 0/3, relativ AWAITING_LOOK, netto AWAITING_LOOK, Abdeckung None, nächste Prüfung nach 2026-12-16); drop_feature_group=ml_scores: RUNNING (Slot 2, Prüfung 0/3, relativ AWAITING_LOOK, netto AWAITING_LOOK, Abdeckung None, nächste Prüfung nach 2026-12-16); min_pred=0.02: RUNNING (Slot 3, Prüfung 0/3, relativ AWAITING_LOOK, netto AWAITING_LOOK, Abdeckung None, nächste Prüfung nach 2026-12-16); Fehlerbudget 6/20 Tests verbraucht
+
+A1. SYSTEM STATUS
+=================
+  Current Champion: keiner
+  Current Meta Model: meta_regime_weights – Version meta-v1, Verdikt NEED_MORE_DATA
+  Last Training / Validation: ml_research 2026-12-04T06:53:51+00:00 (Modus full); meta_learning 2026-12-05T17:33:07+00:00
+  Current Regime: n/a (Confidence LOW)
+  Data pipelines: FAIL (PASS 38 / WARNING 0 / FAIL 1; DEFERRED 18)
+  Data freshness: letzter Erfolg: 2026-12-07, ältester: 2026-11-05; Staleness: FRESH 34, UNKNOWN 5
+  Model drift: GEFLAGGT
+  Feature drift: GEFLAGGT
+  HISTORICAL_WALK_FORWARD_CALIBRATION: ML-Intervall: coverage 0.662 vs Ziel 0.800, historisch kalibriert=True, Brier 0.2219 (Basis 0.2107), p_up_skill -0.053 – Walk-Forward-OOS/historisch, KEINE Forward-Evidenz
+  LIVE_FORWARD_CALIBRATION: NEED_MORE_DATA / UNCALIBRATED (prospektive RELIABLE Paper-Trades n=0, min 30)
+  Research-Safe-Mode (sperrt Research-Einfluss; Champion-Gates unverändert): AKTIV: MODEL: EXCESSIVE MODEL DISAGREEMENT [State v188] · aktives Ensemble static_equal
+  Datenstand der Artefakte: ml_research 2026-12-04T06:53:51+00:00; meta_learning 2026-12-05T17:33:07+00:00; next_validation 2026-11-03T16:04:12+00:00; system_state 2026-12-07T16:16:36+00:00 – VERALTET: next_validation
+  Tägliche Scanner-Mail: wird NICHT vom Research-/Intelligenz-Stack gesteuert (LLM-Pipeline, eigene Gates; Audit F13)
+
+A2. LIVE / FORWARD PERFORMANCE (Paper-Trades, echt – kein Backtest)
+===================================================================
+Quelle: outputs/history.json (echte Paper-Trades). Strikt getrennt vom Backtest. Outcome = Rendite je Trade als Anteil (0.10 = +10%). MaxDD: kumulierte Outcome-Kurve, additiv je Trade (Einheit = 1 Position), Reihenfolge close_date. Signals = Trades (inkl. offen) mit entry_date im Fenster.
+Geschlossen gesamt: 120, offen: 0. Outcome-Klassen: RELIABLE 10 · UNKNOWN 70 · RECONSTRUCTED 40 · APPROXIMATED 0.
+A) Nur RELIABLE-Outcomes (ohne UNKNOWN/RECONSTRUCTED/APPROXIMATED)
+  Fenster (close_date)  Signals  Closed  Win Rate  Avg Ret  Median  Avg Win  Avg Loss  Payoff  PF    Expectancy  MaxDD (Einh.)  Hinweis
+  --------------------  -------  ------  --------  -------  ------  -------  --------  ------  ----  ----------  -------------  ----------
+  Seit Beginn           120      10      10.0%     -25.8%   -24.9%  +51.0%   -34.3%    1.49    0.17  -25.8%      -2.58          LOW SAMPLE
+  Letzte 12 Monate      120      10      10.0%     -25.8%   -24.9%  +51.0%   -34.3%    1.49    0.17  -25.8%      -2.58          LOW SAMPLE
+  Letzte 3 Monate       8        10      10.0%     -25.8%   -24.9%  +51.0%   -34.3%    1.49    0.17  -25.8%      -2.58          LOW SAMPLE
+  Letzte 4 Wochen       0        2       0.0%      -11.9%   -11.9%  n/a      -11.9%    n/a     0.00  -11.9%      -0.24          LOW SAMPLE
+B) EXPLORATIV – alle Outcomes inkl. UNKNOWN/RECONSTRUCTED/APPROXIMATED (keine RELIABLE-Kennzahl)
+  Fenster (close_date)  Signals  Closed  Win Rate  Avg Ret  Median  Avg Win  Avg Loss  Payoff  PF    Expectancy  MaxDD (Einh.)  Hinweis
+  --------------------  -------  ------  --------  -------  ------  -------  --------  ------  ----  ----------  -------------  ----------
+  Seit Beginn           120      120     30.8%     +4.7%    -39.3%  +153.9%  -61.9%    2.49    1.11  +4.7%       -13.99
+  Letzte 12 Monate      120      120     30.8%     +4.7%    -39.3%  +153.9%  -61.9%    2.49    1.11  +4.7%       -13.99
+  Letzte 3 Monate       8        13      7.7%      -30.3%   -34.7%  +51.0%   -37.0%    1.38    0.11  -30.3%      -3.93          LOW SAMPLE
+  Letzte 4 Wochen       0        2       0.0%      -11.9%   -11.9%  n/a      -11.9%    n/a     0.00  -11.9%      -0.24          LOW SAMPLE
+Candidate-Ledger: 11649 Einträge, davon 40 nicht abgelehnt.
+
+A3. CONFIDENCE PERFORMANCE
+==========================
+HISTORICAL_WALK_FORWARD_CALIBRATION – Quelle: meta_learning.calibration_buckets[static_equal] – aktives Ensemble, Walk-Forward-OOS mit Vorjahres-Kalibrierung (Backtest, KEINE Forward-Evidenz). LIVE_FORWARD_CALIBRATION: NEED_MORE_DATA / UNCALIBRATED (prospektive RELIABLE Paper-Trades n=0, min 30).
+  Bucket   n      Win Rate  Avg Return  Expected  Calibration Error  Flag
+  -------  -----  --------  ----------  --------  -----------------  -------------
+  50–55 %  26520  46.8%     -0.3%       +0.3%     -0.046             calibrated
+  55–60 %  734    45.2%     -0.4%       +3.2%     -0.115             overconfident
+  60–65 %  0      n/a       n/a         n/a       n/a                empty
+  65–70 %  104    48.1%     -0.5%       +3.0%     -0.217             low_n
+  70–75 %  0      n/a       n/a         n/a       n/a                empty
+  75–80 %  0      n/a       n/a         n/a       n/a                empty
+  80–85 %  0      n/a       n/a         n/a       n/a                empty
+  85–90 %  0      n/a       n/a         n/a       n/a                empty
+  >= 90 %  0      n/a       n/a         n/a       n/a                empty
+
+A4. CURRENT MODEL INTELLIGENCE
+==============================
+Pfeile nur aus dem Feld trend (metrisch, mit trend_t): ↑ improving, → stable, ↓ deteriorating.
+  Modell                   OOS IC   Recent IC  Trend            trend_t  Calibration  Contribution  Meta-Gewicht
+  -----------------------  -------  ---------  ---------------  -------  -----------  ------------  ------------
+  momentum_12_1            -0.0012  -0.1717    ↓ deteriorating  -2.84    n/a          0.00042       0.372
+  enet_xs20_v1             0.0130   -0.2572    ↓ deteriorating  -3.49    n/a          0.00054       0.110
+  hgb_xs20_v1              0.0273   0.1727     ↑ improving      6.14     n/a          0.00145       0.351
+  hgb_asym20_v1            0.0133   0.0601     ↑ improving      2.24     n/a          0.0002        0.000
+  hgb_xs20_momentum_v1     0.0110   0.0204     → stable         0.57     n/a          0.00113       0.033
+  hgb_xs20_risk_regime_v1  0.0169   -0.0193    → stable         0.51     n/a          0.00035       0.134
+
+A5. META-LEARNING STATUS (Backtest, kein Forward)
+=================================================
+Alle Zahlen aus Backtest/Walk-Forward – kein Forward-Ergebnis.
+  Metrik         meta_regime_weights (meta)  static_equal (static/ref)  Delta [CI]
+  -------------  --------------------------  -------------------------  ----------
+  cagr           0.0162                      0.0159                     n/a
+  sharpe         0.2160                      0.2200                     n/a
+  sortino        0.2610                      0.2610                     n/a
+  max_dd         -0.1682                     -0.1402                    n/a
+  calmar         0.0960                      0.1130                     n/a
+  profit_factor  1.0680                      1.0600                     n/a
+  hit_rate       0.4884                      0.4876                     n/a
+  expectancy     0.0021                      0.0017                     n/a
+  brier          0.2499                      0.2503                     n/a
+  ece            0.0110                      0.0160                     n/a
+Verdikt: NEED_MORE_DATA
+  - delta_sharpe_positive
+  - bootstrap_ci_positive
+  - halves_positive
+  - not_outlier_driven
+ML-Modelle – BACKTEST (Walk-Forward netto, ml_research.json)
+  Modell                   Rolle       WF Mean/Kohorte  t      Sharpe  MaxDD   IC       Verdikt
+  -----------------------  ----------  ---------------  -----  ------  ------  -------  ---------------
+  momentum_12_1            benchmark   -0.2%            -0.49  -0.19   -22.2%  -0.0017  n/a
+  enet_xs20_v1             challenger  +0.3%            0.93   0.37    -16.1%  0.0181   rejected_so_far
+  hgb_xs20_v1              challenger  +0.4%            0.90   0.36    -18.8%  0.0308   rejected_so_far
+  hgb_asym20_v1            challenger  +0.1%            0.41   0.16    -19.6%  0.0187   rejected_so_far
+  hgb_xs20_momentum_v1     challenger  +0.3%            1.60   0.63    -6.7%   0.0119   rejected_so_far
+  hgb_xs20_risk_regime_v1  challenger  +0.3%            0.74   0.29    -27.0%  0.0299   rejected_so_far
+ML-Modelle – FORWARD-SHADOW (ml_forward.json, keine Trades)
+  Modell                   n Monate  Mean    t    IC
+  -----------------------  --------  ------  ---  -------
+  momentum_12_1            2         -13.0%  n/a  -0.2814
+  enet_xs20_v1             2         -13.9%  n/a  -0.3191
+  hgb_xs20_v1              2         -11.2%  n/a  -0.2376
+  hgb_asym20_v1            2         -4.6%   n/a  -0.1139
+  hgb_xs20_momentum_v1     2         -7.7%   n/a  -0.1400
+  hgb_xs20_risk_regime_v1  2         -10.5%  n/a  -0.1731
+
+A6. CURRENT HIGH-CONFIDENCE CANDIDATES
+======================================
+No high-confidence candidates this week.
+Grund: keine OOS-validierte Regel: keine Regel mit positiver unterer Schranke der Netto-Expectancy (Kalibrierjahre); Feature-Drift außerhalb des Trainingsbereichs; Wahrscheinlichkeiten nicht validiert: Kalibrierungsfehler > 0.05 in ['55–60 %', '65–70 %']; Trefferquote nicht monoton steigend [0.468, 0.4523, 0.4808]; SAFE MODE aktiv: MODEL: EXCESSIVE MODEL DISAGREEMENT
+
+A7. RECENT SIGNAL REVIEW
+========================
+Trades, die in den letzten 28 Tagen geschlossen wurden (history.json); Ursachen aus trade_memory.jsonl.
+  Ticker  Entry       Close       Outcome  Ergebnis  Primäre Ursache (Verlierer)
+  ------  ----------  ----------  -------  --------  ---------------------------
+  ABBV    2026-10-14  2026-11-28  -8.5%    nicht     structure_decay
+  MET     2026-10-16  2026-11-30  -15.2%   nicht     unreliable_outcome
+
+A8. WHAT THE SYSTEM LEARNED THIS WEEK
+=====================================
+Gemessene Änderungen seit Snapshot vom 2026-11-30:
+  - Hypothese AUTO-9F3C98A8BD0B: blocked_similar_to_rejected -> rejected
+  - Meta-Gewicht Modell enet_xs20_v1 0.057->0.1099
+  - Meta-Gewicht Modell hgb_asym20_v1 0.2034->0
+  - Meta-Gewicht Modell hgb_xs20_momentum_v1 0.0128->0.0334
+  - Meta-Gewicht Modell hgb_xs20_risk_regime_v1 0.2322->0.1337
+  - Meta-Gewicht Modell hgb_xs20_v1 0.319->0.3513
+  - Meta-Gewicht Modell momentum_12_1 0.1756->0.3717
+  - Kalibrierung coverage 0.6691->0.6619
+  - Research-Safe-Mode: False -> True
+  - Meta-Verdikt: REJECT -> NEED_MORE_DATA
+
+A9. RESEARCH PIPELINE
+=====================
+  exploratory (historisch): 0
+  forward-confirmed: 0
+  rejected: 42
+  inconclusive: 2
+  currently testing: 4
+  sonstige: 14
+  Getestet gesamt (n_tested_total): 38
+  Discovery: 117 getestet, 0 überlebt, Fenster 2015-01-01..2019-01-01
+  Angelegt                   ID            Titel                                                        Status
+  -------------------------  ------------  -----------------------------------------------------------  --------
+  2026-11-03T15:46:05+00:00  FAC-261A6848  Momentum außerhalb des tnx-Trainingsbereichs                 REJECTED
+  2026-10-03T12:59:49+00:00  FAC-D4E1EB14  Divergenz xbrl_sue vs. mom_3m                                REJECTED
+  2026-10-03T12:59:49+00:00  FAC-195425A4  sec_insider_net_value_90d wirkt bedingt (Sektor Healthcare)  REJECTED
+  2026-10-03T12:04:56+00:00  FAC-5F1C6869  US-Dollar × Technology                                       REJECTED
+  2026-10-03T12:04:56+00:00  FAC-44EA5A4F  Inflation (ALFRED-Vintages) × Consumer Defensive             REJECTED
+Failure-Analyse EXPLORATIV – Artefakt nach alter Reliability-Definition, Population n=81 inkl. UNKNOWN/RECONSTRUCTED, NICHT RELIABLE (aktuell RELIABLE 10 · UNKNOWN 70 · RECONSTRUCTED 40 · APPROXIMATED 0): underlying_unknown 88.9% (n=72), structure_decay 4.9% (n=4), signal_wrong 2.5% (n=2), timing_too_early 2.5% (n=2), weak_adverse_move 1.2% (n=1)
+
+A10. RISK / HEALTH WARNINGS
+==========================
+  Warnung                       Detail
+  ----------------------------  ---------------------------------------------------------------------------------------------------------------------------------------------------------
+  DATA PIPELINE FAILURE         1 Quelle(n) mit FAIL: estat_jp_truck
+  DATA DRIFT                    Feature-/Daten-Drift geflaggt (feature_drift_flag, model_drift_flag)
+  MODEL DRIFT                   Modell-Drift geflaggt (feature_drift_flag, model_drift_flag)
+  CALIBRATION FAILURE           HISTORICAL_WALK_FORWARD_CALIBRATION: überkonfidente Buckets: 55–60 %
+  LOW SAMPLE SIZE               Forward (nur RELIABLE): n=10 < 20
+  LOW SAMPLE SIZE               Kurze Forward-Fenster mit n<20: Letzte 12 Monate (n=10), Letzte 3 Monate (n=10), Letzte 4 Wochen (n=2)
+  LOW SAMPLE SIZE               Buckets mit zu kleinem n: 65–70 %
+  REGIME UNCERTAINTY            Regime-Confidence LOW
+  EXCESSIVE MODEL DISAGREEMENT  Modell-Disagreement-Level HIGH
+  SAFE MODE                     Research-Safe-Mode (sperrt Research-Einfluss; Champion-Gates unverändert) aktiv (keine HC-Alerts, stabiler Champion): MODEL: EXCESSIVE MODEL DISAGREEMENT
+
+A11. WORLD MODEL
+===============
+  Stichtag: 2026-12-04
+  Gesamt-Unsicherheit: 0.4298
+  Validierung gegen Regime-Engine: MODIFY (besser: ['dd60', 'ic_mom20'], schlechter: ['rv20'])
+  Dimension             Zustand      Score    Unsicherheit  Vorwoche
+  --------------------  -----------  -------  ------------  -----------
+  growth                neutral      -0.3975  0.795         neutral
+  inflation             high         0.525    0.95          high
+  liquidity             neutral      -0.1303  0.63          neutral
+  interest_rates        high         0.7919   0.416         high
+  credit_conditions     low          -0.6542  0.846         low
+  risk_appetite         neutral      -0.4465  0.893         low
+  volatility            high         1.07     0             high
+  earnings_momentum     unavailable  n/a      n/a           unavailable
+  consumer_demand       low          -0.9232  0.154         low
+  industrial_activity   neutral      0.2889   0.578         neutral
+  freight_supply_chain  low          -0.8181  0.364         low
+  inventories           low          -0.9612  0.078         low
+  commodities           low          -0.9466  0.107         low
+  fx_usd                high         1.613    0             high
+  labour_market         neutral      0.0592   0.118         neutral
+  breadth               neutral      0.2588   0.518         neutral
+  - risk_appetite: low -> neutral
+
+A12. META-COGNITION
+==================
+  overall_calibration (HISTORICAL_WALK_FORWARD_CALIBRATION): WEAK
+  world_model_uncertainty: MODERATE
+  world_model_validation: MODIFY
+  meta_learning: NEED_MORE_DATA
+  next_architecture: KEEP_CHAMPION
+  safe_mode: True
+Stärken (was wir wissen):
+  - Referenz (statisches Ensemble; KEIN registrierter Champion) OOS 2021–2025H1: Expectancy 0.00171 je Position, Sharpe 0.22, Trefferquote 0.4876
+  - Regime-Abhängigkeit: vix_lt_20 -0.00266, vix_ge_20 0.00855, spy_uptrend -0.00065, spy_downtrend 0.00921
+  - Abstinenz-Regel historisch [2019, 2020] (Status CONTAMINATED, zählt nicht): aktiv 0.01658 vs. inaktiv 0.00311 (t=1.68)
+  - Abstinenz-Regel VORWÄRTS ab 2026-09-29: 0 aktive / 2 inaktive fertige Kohorten, Status ACCUMULATING
+Schwächen (wo wir systematisch irren):
+  - UNKNOWN_CLUSTER_001: {'lottery': 'lottery_profile', 'vix': 'vix_lt_20'} (Fehler -0.1868, Lift 2.55, Abdeckung LOW)
+  - UNKNOWN_CLUSTER_002: {'volatility': 'high_vol', 'near_high': 'near_52w_high'} (Fehler -0.16, Lift 2.08, Abdeckung LOW)
+  - UNKNOWN_CLUSTER_003: {'lottery': 'lottery_profile'} (Fehler -0.1802, Lift 2.01, Abdeckung LOW)
+  - UNKNOWN_CLUSTER_004: {'recent_move': 'extreme_5d_move', 'beta': 'high_beta'} (Fehler -0.1692, Lift 1.77, Abdeckung LOW)
+  - UNKNOWN_CLUSTER_005: {'momentum': 'loser_12m', 'recent_move': 'extreme_5d_move'} (Fehler -0.1631, Lift 1.71, Abdeckung LOW)
+  - UNKNOWN_CLUSTER_006: {'momentum': 'loser_12m', 'trend': 'downtrend'} (Fehler -0.1807, Lift 1.7, Abdeckung LOW)
+Größte Unsicherheiten:
+  - 80-%-Intervalle: roh 0.6619, korrigiert 0.7818; P(>+10 %) Skill -0.1638
+  - World-Model-Unsicherheit 0.3647; nicht verfügbar: ['earnings_momentum']
+
+A13. ALPHA HEALTH
+================
+Stärkste Alpha-Quellen (jüngster 13-Wochen-IC):
+  - hgb_xs20_v1: IC 0.1727 (Trend improving, t=6.14)
+  - hgb_asym20_v1: IC 0.0601 (Trend improving, t=2.24)
+  - hgb_xs20_momentum_v1: IC 0.0204 (Trend stable, t=0.57)
+Schwächer werdend (Decay/Strukturbruch, gemessen):
+  - log_dollar_vol: IC 0.0646 -> -0.0014 (t=-2.68)
+  - Modell momentum_12_1: 0.0296 -> -0.1717 (t=-2.84)
+  - Modell enet_xs20_v1: 0.0395 -> -0.2572 (t=-3.49)
+  - vol_60: Strukturbruch um 2019-08-02 (CUSUM 1.465)
+Neue Alpha-Kandidaten (Director/Discovery):
+  - RD-5f792ced: Segment meiden: {'recent_move': 'extreme_5d_move', 'near_high': 'near_52w_high'} (REJECTED)
+  - RD-de4cb989: Segment meiden: {'lottery': 'lottery_profile'} (REJECTED)
+  - RD-38d323d8: Segment meiden: {'liquidity': 'liquid', 'recent_move': 'extreme_5d_move'} (NOT_TESTED)
+  - RD-9af21f36: Segment meiden: {'liquidity': 'liquid', 'vix': 'vix_lt_20'} (REJECTED)
+  - RD-d0093d4e: Segment meiden: {'volatility': 'high_vol', 'liquidity': 'liquid'} (NOT_TESTED)
+
+A14. RESEARCH INTELLIGENCE
+=========================
+  EXPLORATORY: 0
+  ACCEPTED: 0
+  REJECTED: 42
+  INCONCLUSIVE: 2
+  RETEST_LATER: 4
+  NOT_TESTED: 14
+  Gesamtvalidierung: KEEP_CHAMPION
+  G-Komponenten: []
+Größte Erkenntnis: Abstinenz-Regel: historisch (Status CONTAMINATED, in-sample, zählt nicht) aktiv 0.01658 vs. inaktiv 0.00311 (t=1.68); VORWÄRTS ab 2026-09-29: 0 aktive / 2 inaktive Kohorten, Status ACCUMULATING
+
+A15. MODEL BLIND SPOTS
+=====================
+  Cluster              n     typischer Fehler  Lift  Eigenschaften                                                     Abdeckung
+  -------------------  ----  ----------------  ----  ----------------------------------------------------------------  ---------
+  UNKNOWN_CLUSTER_001  277   -0.1868           2.55  {'lottery': 'lottery_profile', 'vix': 'vix_lt_20'}                LOW
+  UNKNOWN_CLUSTER_002  86    -0.16             2.08  {'volatility': 'high_vol', 'near_high': 'near_52w_high'}          LOW
+  UNKNOWN_CLUSTER_003  411   -0.1802           2.01  {'lottery': 'lottery_profile'}                                    LOW
+  UNKNOWN_CLUSTER_004  546   -0.1692           1.77  {'recent_move': 'extreme_5d_move', 'beta': 'high_beta'}           LOW
+  UNKNOWN_CLUSTER_005  199   -0.1631           1.71  {'momentum': 'loser_12m', 'recent_move': 'extreme_5d_move'}       LOW
+  UNKNOWN_CLUSTER_006  140   -0.1807           1.7   {'momentum': 'loser_12m', 'trend': 'downtrend'}                   LOW
+  UNKNOWN_CLUSTER_007  67    -0.1636           1.64  {'recent_move': 'extreme_5d_move', 'near_high': 'near_52w_high'}  LOW
+  UNKNOWN_CLUSTER_008  1253  -0.1655           1.64  {'volatility': 'high_vol'}                                        LOW
+  UNKNOWN_CLUSTER_009  346   -0.1672           1.59  {'momentum': 'loser_12m', 'beta': 'high_beta'}                    LOW
+  UNKNOWN_CLUSTER_010  379   -0.1644           1.53  {'momentum': 'winner_12m', 'recent_move': 'extreme_5d_move'}      LOW
+  UNKNOWN_CLUSTER_011  561   -0.1638           1.5   {'liquidity': 'liquid', 'recent_move': 'extreme_5d_move'}         LOW
+
+A16. ACTIVE LEARNING
+===================
+  Quelle                     Dimensionen                                      Info-Gewinn  Kosten  Priorität  Status
+  -------------------------  -----------------------------------------------  -----------  ------  ---------  ---------------------------------
+  earnings_calendar_history  ['event_risk', 'earnings_momentum']              1            3       0.3333     ungeprüft (Aufnahmeprüfung offen)
+  sec_financial_statements   ['earnings_momentum', 'fundamentals']            1            3       0.3333     ungeprüft (Aufnahmeprüfung offen)
+  portwatch_history_pit      ['freight_supply_chain']                         0.2          1       0.3        ungeprüft (Aufnahmeprüfung offen)
+  destatis_truck_toll_pit    ['freight_supply_chain', 'industrial_activity']  0.2          1       0.3        ungeprüft (Aufnahmeprüfung offen)
+  cboe_put_call              ['positioning', 'risk_appetite']                 0.644        3       0.2147     ungeprüft (Aufnahmeprüfung offen)
+  ibes_estimate_revisions    ['earnings_momentum']                            1            5       0.2        ungeprüft (Aufnahmeprüfung offen)
+
+A17. ALTERNATIVE DATA INTELLIGENCE
+=================================
+  Quelle                 Coverage  Freshness  Data Quality  Active Features                                                                                                    OOS Value  Forward Value             Source Value Score  Status
+  ---------------------  --------  ---------  ------------  -----------------------------------------------------------------------------------------------------------------  ---------  ------------------------  ------------------  --------
+  sec_deep_events        100.0%    0.95       1             sec_late_filing_365d, sec_insider_net_value_90d, sec_exec_change_90d, sec_insider_cluster_30d, sec_filing_delay_z  0.509      -0.0116                   0.729               REJECTED
+  ted_procurement        0.0%      0.95       1             –                                                                                                                  0          -0.00152                  0.326               REJECTED
+  sec_xbrl_fundamentals  98.9%     0.933      1             xbrl_rev_yoy, xbrl_asset_growth, xbrl_accruals, xbrl_share_change, xbrl_sue                                        0.39       -0.03577                  0.671               REJECTED
+  commodity_price        6.1%      0          0             –                                                                                                                  0          noch keine Forward-Daten  0.14                REJECTED
+  commodity_fundamental  5.3%      0          0             –                                                                                                                  0          noch keine Forward-Daten  0.139               REJECTED
+  commodity_positioning  6.5%      0          0             –                                                                                                                  0          noch keine Forward-Daten  0.14                REJECTED
+  commodity_divergence   5.4%      0          0             –                                                                                                                  0          noch keine Forward-Daten  0.139               REJECTED
+sec_deep_events: REJECT – kein inkrementeller Nutzen gegenüber der Baseline
+  - enet_xs20_v1: Δ Monatsrendite -0.000137 (CI [-0.001256, 0.000947]), Δ Brier -1e-05
+  - hgb_xs20_v1: Δ Monatsrendite 0.00032 (CI [-0.001832, 0.002378]), Δ Brier 0.00011
+ted_procurement: REJECT – keine nicht-redundante Feature mit ausreichender Abdeckung
+sec_xbrl_fundamentals: REJECT – kein inkrementeller Nutzen gegenüber der Baseline
+  - enet_xs20_v1: Δ Monatsrendite -0.001266 (CI [-0.00451, 0.001468]), Δ Brier -3e-05
+  - hgb_xs20_v1: Δ Monatsrendite -0.000941 (CI [-0.004011, 0.001917]), Δ Brier 0.00018
+commodity_price: REJECT – keine nicht-redundante Feature mit ausreichender Abdeckung
+commodity_fundamental: REJECT – keine nicht-redundante Feature mit ausreichender Abdeckung
+commodity_positioning: REJECT – keine nicht-redundante Feature mit ausreichender Abdeckung
+commodity_divergence: REJECT – keine nicht-redundante Feature mit ausreichender Abdeckung
+DATA SOURCE HEALTH:
+  Quelle                 letzte Beobachtung  Abdeckung  Fehlerquote  Schema-Fehler  geprüft
+  ---------------------  ------------------  ---------  -----------  -------------  ----------------
+  sec_deep_events        2026-12-04          99.0%      0            –              2026-12-04T14:09
+  ted_procurement        2026-12-05          n/a        0            –              2026-12-04T14:17
+  sec_xbrl_fundamentals  2026-12-04          100.8%     0            0              2026-12-04T14:13
+  commodity_price        n/a                 n/a        n/a          –              n/a
+  commodity_fundamental  n/a                 n/a        n/a          –              n/a
+  commodity_positioning  n/a                 n/a        n/a          –              n/a
+  commodity_divergence   n/a                 n/a        n/a          –              n/a
+Entity Resolution (GLEIF): 0 HIGH / 0 MEDIUM / 65 LOW in diesem Lauf, 0 offen, Töchter: 0
+QUELLEN MIT BESTÄTIGTEM FORWARD-MEHRWERT (>= 26 Kohorten):
+  - keine
+QUELLEN OHNE MEHRWERT:
+  - sec_deep_events: REJECT
+  - ted_procurement: REJECT
+  - sec_xbrl_fundamentals: REJECT
+  - commodity_price: REJECT
+  - commodity_fundamental: REJECT
+  - commodity_positioning: REJECT
+  - commodity_divergence: REJECT
+QUELLEN MIT ALPHA DECAY:
+  - sec_deep_events/sec_late_filing_365d: decaying
+  - sec_deep_events/sec_exec_change_90d: decaying
+  - sec_deep_events/sec_filing_delay_z: decaying
+  - sec_xbrl_fundamentals/xbrl_asset_growth: decaying
+  - sec_xbrl_fundamentals/xbrl_accruals: reversed
+BEDINGTE BEFUNDE (Quelle × Sektor/Regime × Horizont, |t| >= 2,5, beschreibend, nicht BH-korrigiert):
+  - sec_xbrl_fundamentals/xbrl_share_change × vol:vix_ge_20 × 60 T: IC -0.06908, t -4.22
+  - sec_deep_events/sec_late_filing_365d × trend:trend_up × 60 T: IC -0.02153, t -3.6
+  - sec_xbrl_fundamentals/xbrl_sue × vol:vix_lt_20 × 60 T: IC 0.03461, t 3.42
+  - sec_deep_events/sec_late_filing_365d × unknown × 60 T: IC -0.01666, t -3.19
+  - sec_deep_events/sec_late_filing_365d × vol:vix_lt_20 × 60 T: IC -0.02125, t -2.9
+Prospective Challenger (Forward-Kohorten je Vertrag): ALT-SEC-003 11, ALT-SEC-004 11, ALT-TED-001 9, ALT-TED-002 9, ALT-XBRL-001 10, ALT-XBRL-002 10, ALT-XBRL-003 10, ALT-XBRL-004 10
+Alle Quellen SHADOW/RESEARCH. Produktionseinfluss nur über PromotionController nach Forward-Validierung und menschlicher Freigabe.
+
+A18. PROMOTION STATUS (Research → Production)
+============================================
+  Automatische Obergrenze: ABSTENTION_ONLY
+  Policy: promo-v1 (3c13594cc843f89d)
+  Hypothesen getestet (gesamt): 84
+  Integrität: OK
+  ID                          Beschreibung                                      Status                  Forward N  Unabh. Tage  Spanne  Δ Effekt  CI                  Prod.-Einfluss  Nächste Anforderung
+  --------------------------  ------------------------------------------------  ----------------------  ---------  -----------  ------  --------  ------------------  --------------  ----------------------------------------------------------------------
+  PROM-ABST-001@v1            Safe Mode aktiv -> Champion-Trade abstinieren     PROSPECTIVE_CHALLENGER  5          4            9 T     0         [0, 0]              NONE            n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/
+  PROM-ABST-002@v1            Hohe Modelluneinigkeit -> abstinieren             PROSPECTIVE_CHALLENGER  5          4            9 T     0.1393    [0, 0.3452]         NONE            n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 2/
+  PROM-ABST-003@v1            Blind-Spot-Sektor -> abstinieren                  PROSPECTIVE_CHALLENGER  5          4            9 T     0         [0, 0]              NONE            n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/
+  PROM-ABST-004@v1            Hohes erwartetes ML-Drawdown -> abstinieren       PROSPECTIVE_CHALLENGER  5          4            9 T     0.04728   [-0.0199, 0.05717]  NONE            n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 1/
+  PROM-ABST-005@v1            VIX > 30 -> abstinieren                           PROSPECTIVE_CHALLENGER  5          4            9 T     0         [0, 0]              NONE            n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/
+  PROM-ABST-001@v2            Safe Mode aktiv -> Champion-Trade abstinieren (F  PROSPECTIVE_CHALLENGER  84         9            13 T    nan       [nan, 0]            NONE            n 84/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer
+  PROM-ABST-002@v2            Hohe Modelluneinigkeit -> abstinieren (Final-MC-  PROSPECTIVE_CHALLENGER  76         9            13 T    nan       [nan, 0.03573]      NONE            n 76/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer
+  PROM-ABST-003@v2            Blind-Spot-Sektor -> abstinieren (Final-MC-Survi  PROSPECTIVE_CHALLENGER  84         9            13 T    nan       [nan, 0.00354]      NONE            n 84/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer
+  PROM-ABST-004@v2            Hohes erwartetes ML-Drawdown -> abstinieren (Fin  PROSPECTIVE_CHALLENGER  76         9            13 T    nan       [nan, 0.1114]       NONE            n 76/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer
+  PROM-ABST-005@v2            VIX > 30 -> abstinieren (Final-MC-Survivors)      PROSPECTIVE_CHALLENGER  84         9            13 T    nan       [nan, 0]            NONE            n 84/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer
+  UNIV-V2-SEG-ULTRA_MICRO@v1  UNIVERSE_V2-Segment ULTRA_MICRO (nicht in V1): p  PROSPECTIVE_CHALLENGER  0          0            0 T     n/a       [n/a, n/a]          NONE            n 0/100; unabhängige Tage 0/30; Kalenderspanne 0/90 T; Regel-Treffer 0
+  UNIV-V2-SEG-MICRO@v1        UNIVERSE_V2-Segment MICRO (nicht in V1): positiv  PROSPECTIVE_CHALLENGER  0          0            0 T     n/a       [n/a, n/a]          NONE            n 0/100; unabhängige Tage 0/30; Kalenderspanne 0/90 T; Regel-Treffer 0
+  UNIV-V2-SEG-SMALL@v1        UNIVERSE_V2-Segment SMALL (nicht in V1): positiv  PROSPECTIVE_CHALLENGER  15         3            4 T     -0.6325   [-0.9228, -0.188]   NONE            n 15/100; unabhängige Tage 3/30; Kalenderspanne 4/90 T; Regel-Treffer
+  UNIV-V2-SEG-MID@v1          UNIVERSE_V2-Segment MID (nicht in V1): positive   PROSPECTIVE_CHALLENGER  38         3            4 T     -0.3503   [-0.7677, 0.1649]   NONE            n 38/100; unabhängige Tage 3/30; Kalenderspanne 4/90 T; Regel-Treffer
+  EA001_EXPECTATION_GAP@v1    Expectation Gap in Thesenrichtung                 PROSPECTIVE_CHALLENGER  0          0            0 T     n/a       [n/a, n/a]          NONE            n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer
+  EA002_CONFIRMATION@v1       Cross-Asset-Bestätigung bei großen Gaps           PROSPECTIVE_CHALLENGER  0          0            0 T     n/a       [n/a, n/a]          NONE            n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer
+  EA003_ACCELERATION@v1       Beschleunigung des Gaps in Thesenrichtung         PROSPECTIVE_CHALLENGER  0          0            0 T     n/a       [n/a, n/a]          NONE            n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer
+  EA004_WAIT@v1               Triggerbasierter Einstieg statt Sofort-Einstieg   PROSPECTIVE_CHALLENGER  0          0            0 T     n/a       [n/a, n/a]          NONE            n 0/60; unabhängige Tage 0/30; Kalenderspanne 0/180 T; Regel-Treffer 0
+  EA005_CONTEXT_FILTER@v1     Starke News mit positivem vs. negativem Kontext   PROSPECTIVE_CHALLENGER  0          0            0 T     n/a       [n/a, n/a]          NONE            n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer
+  EA006_ABSTENTION@v1         ABSTAIN-Fälle sind schlechter (Abstinenz verbess  PROSPECTIVE_CHALLENGER  0          0            0 T     n/a       [n/a, n/a]          NONE            n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer
+  EA007_EXPRESSION@v1         Regelbasierte Expression vs. Default (Underlying  PROSPECTIVE_CHALLENGER  0          0            0 T     n/a       [n/a, n/a]          NONE            n 0/60; unabhängige Tage 0/30; Kalenderspanne 0/180 T; Regel-Treffer 0
+  PROM-META-001@v1            Meta-Label sagt "nicht lohnend" -> Champion-Trad  PROSPECTIVE_CHALLENGER  0          0            0 T     n/a       [n/a, n/a]          NONE            n 0/60; unabhängige Tage 0/20; Kalenderspanne 0/90 T; Regel-Treffer 0/
+ACTIVE INTELLIGENCE EFFECT (nur prospektive Forward-Daten):
+  Champion-Trades (aufgelöst): 5
+  blockiert: 0
+  gerettet (verhinderte Verlierer): 0
+  verpasste Gewinner: 0
+  inkrementelle Expectancy: 0
+  Δ Win Rate: 0
+  Δ Max Drawdown: 0
+  Δ Brier: 0
+DEMOTIONS:
+  - keine
+PROMOTION CANDIDATES:
+  - keine
+NEED MORE DATA:
+  - PROM-ABST-001@v1: n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet
+  - PROM-ABST-002@v1: n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 2/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet
+  - PROM-ABST-003@v1: n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet
+  - PROM-ABST-004@v1: n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 1/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet; Sektor Financial Services dominiert (100%) – nur sektor-gescopte neue Hypothese zulässig
+  - PROM-ABST-005@v1: n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet
+  - PROM-ABST-001@v2: n 84/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Ereignis-Cluster 57/80; Treffer-Cluster 0/15
+  - PROM-ABST-002@v2: n 76/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer 21/30; Treffer-Tage 8/10; Ereignis-Cluster 54/80
+  - PROM-ABST-003@v2: n 84/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer 9/30; Treffer-Tage 6/10; Ereignis-Cluster 57/80; Treffer-Cluster 7/15
+  - PROM-ABST-004@v2: n 76/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer 29/30; Treffer-Tage 9/10; Sektor Technology dominiert (72%) – nur sektor-gescopte neue Hypothese zulässig; Ereignis-Cluster 54/80
+  - PROM-ABST-005@v2: n 84/150; unabhängige Tage 9/30; Kalenderspanne 13/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Ereignis-Cluster 57/80; Treffer-Cluster 0/15
+  - UNIV-V2-SEG-ULTRA_MICRO@v1: n 0/100; unabhängige Tage 0/30; Kalenderspanne 0/90 T; Regel-Treffer 0/100; Treffer-Tage 0/30; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/60
+  - UNIV-V2-SEG-MICRO@v1: n 0/100; unabhängige Tage 0/30; Kalenderspanne 0/90 T; Regel-Treffer 0/100; Treffer-Tage 0/30; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/60
+  - UNIV-V2-SEG-SMALL@v1: n 15/100; unabhängige Tage 3/30; Kalenderspanne 4/90 T; Regel-Treffer 15/100; Treffer-Tage 3/30; nur 1 Marktregime beobachtet; Ereignis-Cluster 10/60; Treffer-Cluster 10/60
+  - UNIV-V2-SEG-MID@v1: n 38/100; unabhängige Tage 3/30; Kalenderspanne 4/90 T; Regel-Treffer 38/100; Treffer-Tage 3/30; nur 1 Marktregime beobachtet; Ereignis-Cluster 21/60; Treffer-Cluster 21/60
+  - EA001_EXPECTATION_GAP@v1: n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/20
+  - EA002_CONFIRMATION@v1: n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/20
+  - EA003_ACCELERATION@v1: n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/20
+  - EA004_WAIT@v1: n 0/60; unabhängige Tage 0/30; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/40; Treffer-Cluster 0/20
+  - EA005_CONTEXT_FILTER@v1: n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/20
+  - EA006_ABSTENTION@v1: n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/20
+  - EA007_EXPRESSION@v1: n 0/60; unabhängige Tage 0/30; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/40; Treffer-Cluster 0/20
+  - PROM-META-001@v1: n 0/60; unabhängige Tage 0/20; Kalenderspanne 0/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 0 Marktregime beobachtet
+NEUE HYPOTHESEN-VORSCHLÄGE (historischer Walk-Forward, 10 RELIABLE-Trades, 0 Regeln getestet, 0 verworfen):
+  - keine – kein Muster übersteht den Walk-Forward
+
+A19. RESEARCH FACTORY (Hypothesen, Richtungen, Datenlücken)
+==========================================================
+  Ideen: 39
+  Status: ALREADY_TESTED: 18, DATA_GAP: 20, SELECTED: 1
+  Budget: {'slots': 6, 'exploratory_slots': 2}
+  ID            Familie    Herkunft       Signal                               Priorität  Ergebnis  Gründe
+  ------------  ---------  -------------  -----------------------------------  ---------  --------  --------------------------------------------------------------------------------
+  FAC-261A6848  openq_tnx  open_question  rank(mom_12_1) * step(tnx - 4.7817)  0.1454     REJECTED  Walk-Forward netto -0.0033 mit t=-3.55; nur 0.143 der Jahre positiv; bei Stressk
+DATENLÜCKEN (nie simuliert; kostenlose Quellen):
+  - procurement_x_industrials: –
+  - weather_x_consumer: NOAA GHCN-Daily / NCEI CDO (Token frei), Open-Meteo Archive API, DWD CDC (Deutschland)
+  - river_x_chemicals: USGS NWIS Water Services (Mississippi/Ohio, frei), PEGELONLINE WSV (Rhein Kaub, frei)
+  - power_x_industrials: EIA-930 Hourly Electric Grid Monitor (API-Key frei), ENTSO-E Transparency (Token frei, Archiv vorhanden)
+  - downloads_x_technology: pypistats.org API (frei), npm downloads API api.npmjs.org (frei, ab 2015), GitHub API Stars/Releases (frei, Rate-Limit)
+  - cmd_oil_price_x_exposure: –
+  - cmd_oil_inventory_x_exposure: –
+  - cmd_oil_demand_x_exposure: –
+  - cmd_gas_price_x_exposure: –
+  - cmd_gas_storage_x_exposure: –
+  - cmd_oil_crowding_x_exposure: –
+  - cmd_copper_price_x_exposure: –
+  - cmd_gold_positioning_x_exposure: –
+  - cmd_corn_price_x_exposure: –
+  - div_procurement_vs_price: –
+  - div_oil_vs_equity: –
+  - div_gas_vs_equity: –
+  - anom_gap_divergence: –
+  - anom_gap_macro_reaction: –
+  - anom_gap_option_vs_stock: outputs/options_archive (eigenes Quote-Archiv, ab 2026-10-12; Historie zu kurz)
+PROSPECTIVE CHALLENGER (nur Forward-Kohorten zählen):
+  - keine
+  Richtung                           getestet  Erfolg  prospektiv  verworfen  Posterior  Bewertung
+  ---------------------------------  --------  ------  ----------  ---------  ---------  ----------------------
+  research:director                  6         0       0           6          0.0909     verschwendet Kapazität
+  abstention:champion_trades         6         0       0           6          0.0909     verschwendet Kapazität
+  family:surprise_engine             6         0       0           6          0.0909     verschwendet Kapazität
+  research:literature                5         0       0           5          0.1        verschwendet Kapazität
+  family:dev_task_empty_feature      5         0       0           5          0.1        verschwendet Kapazität
+  research:prior_study               4         0       0           4          0.1111     verschwendet Kapazität
+  research:human                     4         0       0           2          0.1111     verschwendet Kapazität
+  research:alt_data:sec_deep_events  4         0       0           4          0.1111     verschwendet Kapazität
+Fabrik = SHADOW/RESEARCH. Produktionseinfluss nur über Champion-Vertrag (PR) -> PromotionController -> Adapter.
+
+A20. SPREAD EXECUTION / LIQUIDITY (SHADOW_ONLY)
+==============================================
+Immediate Liquidation Loss = (Entry − sofort ausführbarer Exit-Wert) / Entry. Produktion rechnet Entry Leg-by-Leg (combo_ask), Stop auf executable value; der ROI-Friktionsansatz nutzte nur die Long-Leg-Spanne. Dieses Gate ist SHADOW_ONLY (config/spread_execution.yaml).
+Analysierte Spreads: 101 – EXPLORATORY (überwiegend NON_RELIABLE Outcomes)
+  ILL-Bucket  n   mit Outcome  RELIABLE  Status          Ø Outcome (explorativ)  Stop-Quote  False-Stop-Quote
+  ----------  --  -----------  --------  --------------  ----------------------  ----------  ----------------
+  <5%         2   2            0         NEED_MORE_DATA  0.3231                  0           n/a
+  5-10%       11  11           1         NEED_MORE_DATA  -0.0509                 0.182       0
+  10-15%      10  10           0         NEED_MORE_DATA  -0.6072                 0.2         0
+  15-20%      6   6            1         NEED_MORE_DATA  -0.0457                 0.167       0
+  20-30%      19  14           6         NEED_MORE_DATA  -0.3344                 0.214       0.333
+  >=30%       53  36           20        OK              -0.624                  0.111       0.5
+
+A21. EXPECTATION ALPHA (SHADOW – Research, keine Handelsempfehlung)
+==================================================================
+SHADOW – Research, keine Handelsempfehlung. Kein Einfluss auf Champion, Scores, Gates oder Sizing. Promotion ausschließlich über die Verträge EA001–EA007 (PromotionController); der Einfluss bleibt NONE. „Shadow-TRADE“ ist ein Research-Status im EA-Ledger.
+EA-Ledger (Auswertung vom 2026-12-07T16:38:11+00:00, Primärhorizont 60 Handelstage):
+  Population n: 587
+  Signaltage: 34
+  Ereignis-Cluster: 307
+  Status-Verteilung: ABSTAIN 517, WAIT 66, Shadow-TRADE 4
+Letzter EA-Lauf (2026-12-07):
+  Kandidaten: 2
+  Angereichert: 2
+  Shadow-TRADE / WAIT / ABSTAIN / ERROR: 0 / 1 / 1 / 0
+  Fehlende Domänen: credit (UNAVAILABLE), equity_earnings (UNAVAILABLE)
+  Fehler: keine
+  Laufzeit: 28.61 s
+NEWS × CONTEXT (Underlying, netto, 60 Handelstage):
+  Gruppe  n  Status          Mittel  Median  Treffer  MAE  MFE  CI95
+  ------  -  --------------  ------  ------  -------  ---  ---  ----
+  A       0  NEED_MORE_DATA  –       –       –        –    –    –
+  B       0  NEED_MORE_DATA  –       –       –        –    –    –
+  C       0  NEED_MORE_DATA  –       –       –        –    –    –
+  D       0  NEED_MORE_DATA  –       –       –        –    –    –
+  E       0  NEED_MORE_DATA  –       –       –        –    –    –
+  X       0  NEED_MORE_DATA  –       –       –        –    –    –
+Abstention Δ (nicht ABSTAIN minus alle gültigen, netto): – (n alle 0 [NEED_MORE_DATA], n behalten 0 [NEED_MORE_DATA])
+WAIT gepaart (triggered minus immediate, netto): n 0, Status NEED_MORE_DATA, Δ –, Anteil ohne Einstieg – (aufgelöst 0)
+Expression · Thesis-Qualität (Median aller Expressions): n 0, Status NEED_MORE_DATA, Ø –
+Expression · Expression-Qualität (gewählt minus Median): n 0, Status NEED_MORE_DATA, Δ –
+Expression · Regel vs. Default (gewählt minus UNDERLYING): n 0, Status NEED_MORE_DATA, Δ –
+Kill-Management (kill_managed minus immediate, netto): n 0, Status NEED_MORE_DATA, Δ –
+  Vertrag                   Zustand                 n  Tage  Spanne  Regime (Anzahl)  Δ    CI  nächste Anforderung
+  ------------------------  ----------------------  -  ----  ------  ---------------  ---  --  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  EA001_EXPECTATION_GAP@v1  PROSPECTIVE_CHALLENGER  0  0     0 T     0                n/a  –   n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/20
+  EA002_CONFIRMATION@v1     PROSPECTIVE_CHALLENGER  0  0     0 T     0                n/a  –   n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/20
+  EA003_ACCELERATION@v1     PROSPECTIVE_CHALLENGER  0  0     0 T     0                n/a  –   n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/20
+  EA004_WAIT@v1             PROSPECTIVE_CHALLENGER  0  0     0 T     0                n/a  –   n 0/60; unabhängige Tage 0/30; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/40; Treffer-Cluster 0/20
+  EA005_CONTEXT_FILTER@v1   PROSPECTIVE_CHALLENGER  0  0     0 T     0                n/a  –   n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/20
+  EA006_ABSTENTION@v1       PROSPECTIVE_CHALLENGER  0  0     0 T     0                n/a  –   n 0/100; unabhängige Tage 0/40; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Cluster 0/20
+  EA007_EXPRESSION@v1       PROSPECTIVE_CHALLENGER  0  0     0 T     0                n/a  –   n 0/60; unabhängige Tage 0/30; Kalenderspanne 0/180 T; Regel-Treffer 0/30; Treffer-Tage 0/15; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/40; Treffer-Cluster 0/20
+Lead-Lag-Diagnostik (Research, vorab feste Horizonte [20, 60, 120, 250], keine Horizont-Auswahl, kein Gewicht): Status OK
+  Feature                        Familie            IC 20T           IC 60T   IC 120T  IC 250T
+  -----------------------------  -----------------  ---------------  -------  -------  -------
+  macro_alignment                expectation_gap    -0.2197 (n 549)  – (n 0)  – (n 0)  – (n 0)
+  gap_abs_z                      expectation_gap    0.012 (n 549)    – (n 0)  – (n 0)  – (n 0)
+  gap_aligned                    expectation_gap    -0.1906 (n 549)  – (n 0)  – (n 0)  – (n 0)
+  gap_percentile                 percentile         0.0345 (n 549)   – (n 0)  – (n 0)  – (n 0)
+  gap_acceleration_aligned       rate_of_change     0.1906 (n 549)   – (n 0)  – (n 0)  – (n 0)
+  sector_alignment               relative           -0.2137 (n 551)  – (n 0)  – (n 0)  – (n 0)
+  confirmation_ratio_raw         cross_asset        0.2637 (n 553)   – (n 0)  – (n 0)  – (n 0)
+  confirmation_ratio_effective   cross_asset        0.2628 (n 553)   – (n 0)  – (n 0)  – (n 0)
+  confirmation_family_count      cross_asset        -0.0022 (n 553)  – (n 0)  – (n 0)  – (n 0)
+  regime_uncertainty             regime             -0.0889 (n 553)  – (n 0)  – (n 0)  – (n 0)
+  regime_transition_probability  regime_transition  0.0393 (n 545)   – (n 0)  – (n 0)  – (n 0)
+  verified_claim_fraction        claims             -0.0602 (n 123)  – (n 0)  – (n 0)  – (n 0)
+  news_impact                    news               0.0086 (n 553)   – (n 0)  – (n 0)  – (n 0)
+  news_surprise                  news               0.0096 (n 553)   – (n 0)  – (n 0)  – (n 0)
+Fehlerklassen Shadow-TRADE (Primärhorizont, regelbasiert): –
+Datenstatus (letzte 20 Läufe): Fehlerläufe 0; fehlende Domänen credit 20, equity_earnings 20; veraltete Komponenten indpro_3m 1, retail_yoy 1; Median-Laufzeit 25.29 s

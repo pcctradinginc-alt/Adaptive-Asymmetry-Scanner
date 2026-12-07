@@ -1,17 +1,17 @@
 {
- "n_closed": 119,
- "n_reliable": 9,
+ "n_closed": 120,
+ "n_reliable": 10,
  "reliability_definition": "outcome-classes-v3-2026-10-10",
  "outcome_classes": {
   "UNKNOWN": 70,
   "RECONSTRUCTED": 40,
-  "RELIABLE": 9
+  "RELIABLE": 10
  },
  "overall": {
-  "n": 9,
-  "win_rate": 0.111,
-  "mean": -0.2695,
-  "median": -0.3154,
+  "n": 10,
+  "win_rate": 0.1,
+  "mean": -0.2577,
+  "median": -0.2486,
   "profit_factor": 0.17
  },
  "by_strategy": {
@@ -23,11 +23,11 @@
    "profit_factor": 0.0
   },
   "LONG_CALL": {
-   "n": 4,
-   "win_rate": 0.25,
-   "mean": -0.0225,
-   "median": -0.0661,
-   "profit_factor": 0.85
+   "n": 5,
+   "win_rate": 0.2,
+   "mean": -0.0484,
+   "median": -0.0853,
+   "profit_factor": 0.68
   }
  },
  "by_entry_month": {
@@ -46,19 +46,19 @@
    "profit_factor": 0.37
   },
   "2026-10": {
-   "n": 4,
+   "n": 5,
    "win_rate": 0.0,
-   "mean": -0.3108,
-   "median": -0.325,
+   "mean": -0.279,
+   "median": -0.1818,
    "profit_factor": 0.0
   }
  },
  "by_close_reason": {
   "max_holding_period": {
-   "n": 3,
+   "n": 4,
    "win_rate": 0.0,
-   "mean": -0.1492,
-   "median": -0.0853,
+   "mean": -0.1499,
+   "median": -0.1186,
    "profit_factor": 0.0
   },
   "stop_loss": {
@@ -78,10 +78,10 @@
  },
  "by_catalyst": {
   "EARNINGS": {
-   "n": 5,
+   "n": 6,
    "win_rate": 0.0,
-   "mean": -0.3886,
-   "median": -0.4681,
+   "mean": -0.3491,
+   "median": -0.325,
    "profit_factor": 0.0
   },
   "INSIDER": {
@@ -101,11 +101,11 @@
  },
  "by_llm_impact": {
   "4": {
-   "n": 8,
-   "win_rate": 0.125,
-   "mean": -0.2446,
-   "median": -0.2486,
-   "profit_factor": 0.21
+   "n": 9,
+   "win_rate": 0.111,
+   "mean": -0.2343,
+   "median": -0.1818,
+   "profit_factor": 0.19
   },
   "5": {
    "n": 1,
@@ -117,10 +117,10 @@
  },
  "by_llm_surprise": {
   "3": {
-   "n": 8,
+   "n": 9,
    "win_rate": 0.0,
-   "mean": -0.3669,
-   "median": -0.3918,
+   "mean": -0.343,
+   "median": -0.3154,
    "profit_factor": 0.0
   },
   "4": {
@@ -133,12 +133,12 @@
  },
  "mc_hit_rate_calibration": {
   "0.55-0.65": {
-   "n": 1,
-   "win_rate": 1.0,
-   "mean": 0.5102,
-   "median": 0.5102,
-   "profit_factor": null,
-   "predicted_hit_rate": 0.613
+   "n": 2,
+   "win_rate": 0.5,
+   "mean": 0.1791,
+   "median": 0.1791,
+   "profit_factor": 3.36,
+   "predicted_hit_rate": 0.625
   },
   "0.65-0.75": {
    "n": 7,
@@ -161,7 +161,7 @@
  "calibration_oos": {
   "method": "prequential: Band-Win-Rate nur aus vor dem Entry geschlossenen Trades (min n 10 je Band)",
   "n_evaluated": 0,
-  "n_skipped_insufficient_history": 9,
+  "n_skipped_insufficient_history": 10,
   "brier_raw": null,
   "brier_calibrated": null,
   "ece_raw": null,

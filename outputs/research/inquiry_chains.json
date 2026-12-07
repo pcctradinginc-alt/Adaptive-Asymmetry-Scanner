@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-30T17:27:11+00:00",
-  "n": 16,
+  "generated": "2026-12-07T17:34:23+00:00",
+  "n": 17,
   "status_counts": {
     "UNDER_TEST": 11,
     "HISTORICALLY_REJECTED": 2,
-    "OPEN_QUESTION": 3
+    "OPEN_QUESTION": 4
   },
   "chains": [
     {
@@ -570,6 +570,22 @@
     },
     {
       "question_1_not_understood": {
+        "id": "model_drift:momentum_12_1",
+        "kind": "model_drift",
+        "finding": "Modell momentum_12_1 verliert Prognosekraft",
+        "keys": [
+          "model_drift:momentum_12_1"
+        ]
+      },
+      "question_2_explanations": [],
+      "question_3_data": [],
+      "question_4_new_data": [],
+      "question_5_behaviour": "keine Änderung",
+      "status": "OPEN_QUESTION",
+      "next_step": "falsifizierbare Erklärung formulieren (Director/Fabrik)"
+    },
+    {
+      "question_1_not_understood": {
         "id": "feature_drift:tnx",
         "kind": "feature_drift",
         "finding": "Merkmal tnx außerhalb des Trainingsbereichs",
@@ -623,8 +639,8 @@
           "status": "REJECTED",
           "evidence": "historisch",
           "reasons": [
-            "Walk-Forward netto -0.00326 mit t=-3.53",
-            "nur 0.286 der Jahre positiv"
+            "Walk-Forward netto -0.0033 mit t=-3.55",
+            "nur 0.143 der Jahre positiv"
           ]
         }
       ],
@@ -685,7 +701,7 @@
       "question_1_not_understood": {
         "id": "failure:underlying_unknown",
         "kind": "prediction_error",
-        "finding": "Verlust-Ursache underlying_unknown: 90 % der Verlierer (Ø -0.6569828125)",
+        "finding": "Verlust-Ursache underlying_unknown: 89 % der Verlierer (Ø -0.6660805555555556)",
         "keys": [
           "champion_trades",
           "underlying_unknown"
@@ -702,7 +718,7 @@
       "question_1_not_understood": {
         "id": "failure:structure_decay",
         "kind": "prediction_error",
-        "finding": "Verlust-Ursache structure_decay: 4 % der Verlierer (Ø -0.32226666666666665)",
+        "finding": "Verlust-Ursache structure_decay: 5 % der Verlierer (Ø -0.26302499999999995)",
         "keys": [
           "champion_trades",
           "structure_decay"
@@ -719,7 +735,7 @@
       "question_1_not_understood": {
         "id": "failure:signal_wrong",
         "kind": "prediction_error",
-        "finding": "Verlust-Ursache signal_wrong: 3 % der Verlierer (Ø -0.52995)",
+        "finding": "Verlust-Ursache signal_wrong: 2 % der Verlierer (Ø -0.52995)",
         "keys": [
           "champion_trades",
           "signal_wrong"
@@ -736,7 +752,7 @@
   "research_learning": {
     "by_quarter": {
       "2026-Q4": {
-        "tested": 91,
+        "tested": 97,
         "success_rate": 0.0
       }
     },

@@ -1,7 +1,7 @@
 {
-  "calibration_coverage": 0.6691,
+  "calibration_coverage": 0.6619,
   "champion": null,
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "hypotheses": {
     "ALT-SEC-001": "rejected",
     "ALT-SEC-002": "rejected",
@@ -13,7 +13,7 @@
     "ALT-XBRL-002": "rejected",
     "ALT-XBRL-003": "rejected",
     "ALT-XBRL-004": "rejected",
-    "AUTO-9F3C98A8BD0B": "blocked_similar_to_rejected",
+    "AUTO-9F3C98A8BD0B": "rejected",
     "AUTO-F34E5C6BBF7D": "rejected",
     "FAC-01660B09": "blocked_similar_to_rejected",
     "FAC-195425A4": "rejected",
@@ -71,31 +71,31 @@
     "entry_quote_coverage": 0,
     "filters_evaluated": 0,
     "hypotheses_decided": 0,
-    "independent_periods": 0,
-    "markable_share": 0,
-    "net_expectancy": 0,
-    "verified_closed": 0,
+    "independent_periods": 1,
+    "markable_share": 1,
+    "net_expectancy": 1,
+    "verified_closed": 1,
     "vs_no_trade": 0
   },
   "kpis": {
-    "api_cost_month": 1.61,
-    "entry_quote_coverage": 0.7273,
-    "filters_evaluated": 12,
-    "hypotheses_decided": 56,
+    "api_cost_month": 2.7,
+    "entry_quote_coverage": 0.7391,
+    "filters_evaluated": 19,
+    "hypotheses_decided": 42,
     "independent_periods": 1.0,
     "markable_share": 1.0,
     "net_expectancy": null,
     "verified_closed": 0.0,
-    "vs_no_trade": -0.035017
+    "vs_no_trade": -0.054879
   },
-  "meta_verdict": "REJECT",
+  "meta_verdict": "NEED_MORE_DATA",
   "meta_weights": {
-    "enet_xs20_v1": 0.057,
-    "hgb_asym20_v1": 0.2034,
-    "hgb_xs20_momentum_v1": 0.0128,
-    "hgb_xs20_risk_regime_v1": 0.2322,
-    "hgb_xs20_v1": 0.319,
-    "momentum_12_1": 0.1756
+    "enet_xs20_v1": 0.1099,
+    "hgb_asym20_v1": 0.0,
+    "hgb_xs20_momentum_v1": 0.0334,
+    "hgb_xs20_risk_regime_v1": 0.1337,
+    "hgb_xs20_v1": 0.3513,
+    "momentum_12_1": 0.3717
   },
   "model_verdicts": {
     "enet_xs20_v1": "rejected_so_far",
@@ -104,5 +104,5 @@
     "hgb_xs20_risk_regime_v1": "rejected_so_far",
     "hgb_xs20_v1": "rejected_so_far"
   },
-  "safe_mode": false
+  "safe_mode": true
 }
