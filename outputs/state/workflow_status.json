@@ -1,72 +1,6 @@
 {
   "version": "wf-sched-v1",
   "days": {
-    "2026-11-15": {
-      "external_data": {
-        "file": "external_data.yml",
-        "expected": "2026-11-15T06:17+00:00",
-        "deadline": "2026-11-15T16:17+00:00",
-        "actual_last_run": "2026-11-15T13:57:48Z",
-        "conclusion": "success",
-        "delay_hours": 7.7,
-        "runs_today": 1,
-        "recovered": false,
-        "recoveries_today": 0,
-        "artifact_ok": true,
-        "action": null,
-        "stale_upstream": [],
-        "reason": null,
-        "state": "OK"
-      },
-      "source_health": {
-        "file": "source_health.yml",
-        "expected": "2026-11-15T12:41+00:00",
-        "deadline": "2026-11-15T15:41+00:00",
-        "actual_last_run": "2026-11-15T19:03:43Z",
-        "conclusion": "success",
-        "delay_hours": 4.6,
-        "runs_today": 2,
-        "recovered": true,
-        "recoveries_today": 1,
-        "artifact_ok": true,
-        "action": null,
-        "stale_upstream": [],
-        "reason": null,
-        "state": "OK"
-      },
-      "scanner": {
-        "file": "scanner.yml",
-        "expected": "2026-11-15T13:30+00:00",
-        "deadline": "2026-11-15T17:30+00:00",
-        "actual_last_run": "2026-11-15T19:04:59Z",
-        "conclusion": "success",
-        "delay_hours": 5.6,
-        "runs_today": 1,
-        "recovered": false,
-        "recoveries_today": 0,
-        "artifact_ok": false,
-        "action": null,
-        "stale_upstream": [],
-        "reason": null,
-        "state": "NOT_SCHEDULED"
-      },
-      "feedback": {
-        "file": "feedback.yml",
-        "expected": "2026-11-15T15:30+00:00",
-        "deadline": "2026-11-15T23:30+00:00",
-        "actual_last_run": null,
-        "conclusion": null,
-        "delay_hours": null,
-        "runs_today": 0,
-        "recovered": false,
-        "recoveries_today": 0,
-        "artifact_ok": null,
-        "action": null,
-        "stale_upstream": [],
-        "reason": null,
-        "state": "NOT_SCHEDULED"
-      }
-    },
     "2026-11-16": {
       "external_data": {
         "file": "external_data.yml",
@@ -1453,12 +1387,77 @@
         "reason": null,
         "state": "NOT_SCHEDULED"
       }
+    },
+    "2026-12-07": {
+      "external_data": {
+        "file": "external_data.yml",
+        "expected": "2026-12-07T06:17+00:00",
+        "deadline": "2026-12-07T16:17+00:00",
+        "actual_last_run": null,
+        "conclusion": null,
+        "delay_hours": null,
+        "runs_today": 0,
+        "recovered": false,
+        "recoveries_today": 0,
+        "artifact_ok": false,
+        "action": null,
+        "stale_upstream": [],
+        "reason": null,
+        "state": "PENDING"
+      },
+      "source_health": {
+        "file": "source_health.yml",
+        "expected": "2026-12-07T12:41+00:00",
+        "deadline": "2026-12-07T15:41+00:00",
+        "actual_last_run": null,
+        "conclusion": null,
+        "delay_hours": null,
+        "runs_today": 0,
+        "recovered": false,
+        "recoveries_today": 0,
+        "artifact_ok": false,
+        "action": null,
+        "stale_upstream": [],
+        "reason": null,
+        "state": "PENDING"
+      },
+      "scanner": {
+        "file": "scanner.yml",
+        "expected": "2026-12-07T13:30+00:00",
+        "deadline": "2026-12-07T17:30+00:00",
+        "actual_last_run": null,
+        "conclusion": null,
+        "delay_hours": null,
+        "runs_today": 0,
+        "recovered": false,
+        "recoveries_today": 0,
+        "artifact_ok": false,
+        "action": null,
+        "stale_upstream": [
+          "source_health"
+        ],
+        "reason": null,
+        "state": "PENDING"
+      },
+      "feedback": {
+        "file": "feedback.yml",
+        "expected": "2026-12-07T15:30+00:00",
+        "deadline": "2026-12-07T23:30+00:00",
+        "actual_last_run": null,
+        "conclusion": null,
+        "delay_hours": null,
+        "runs_today": 0,
+        "recovered": false,
+        "recoveries_today": 0,
+        "artifact_ok": null,
+        "action": null,
+        "stale_upstream": [],
+        "reason": null,
+        "state": "PENDING"
+      }
     }
   },
   "recoveries": {
-    "2026-11-15": {
-      "source_health": 1
-    },
     "2026-11-16": {
       "source_health": 1
     },
