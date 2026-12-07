@@ -1,14 +1,18 @@
-# Daily Data Health Report – 2026-12-06
+# Daily Data Health Report – 2026-12-07
 
-**Safe Mode (Daten): aus** – gewichtete Data Quality 0.976
+**Safe Mode (Daten): aus** – gewichtete Data Quality 0.973
 
-Status: HEALTHY 49 · DEGRADED 1 · STALE 1 · BROKEN 0 · UNVALIDATED 13
+Status: HEALTHY 49 · DEGRADED 1 · STALE 0 · BROKEN 1 · UNVALIDATED 13
+
+## Neue Änderungen
+
+- degradation: estat_jp_truck STALE → BROKEN (Ingest FAIL: e-Stat getStatsList fehlgeschlagen: HTTPSConnectionPool(host='api.e-stat.go.jp', port=443): Read timed out. (read timeout=30); Data-Quality-Befund )
 
 ## Nicht gesunde Quellen
 
 | Quelle | Status | Kritikalität | Fehler in Folge | letzter Datenstand | betroffene Features/Modelle/Entscheidungen | Grund |
 |---|---|---|---|---|---|---|
-| estat_jp_truck | STALE | NON_CRITICAL | 2 | 2026-04-01 | – | Ingest FAIL: e-Stat getStatsList fehlgeschlagen: HTTPSConnectionPool(host='api.e-stat.go.jp', port=443): Read timed out. (read timeout=30);  |
+| estat_jp_truck | BROKEN | NON_CRITICAL | 3 | 2026-04-01 | – | Ingest FAIL: e-Stat getStatsList fehlgeschlagen: HTTPSConnectionPool(host='api.e-stat.go.jp', port=443): Read timed out. (read timeout=30);  |
 | ncei_normals | DEGRADED | NON_CRITICAL | 0 | – | – | Missing-Rate 35% |
 
 ## Fallbacks
