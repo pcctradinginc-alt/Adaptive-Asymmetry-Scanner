@@ -77,6 +77,13 @@ jobs:
         continue-on-error: true
         run: python -m modules.roi_learning_shadow evaluate
 
+      - name: Selection-Execution-Study ses-v1 – vorregistrierte Auswertung (nur Research, kein Netz/LLM)
+        # Auswahl (Stichprobe der zurückgestellten Kandidaten vs. Champion) und Umsetzung (Aktie vs. Peers,
+        # Einzeloption vs. Debit-Spread vs. Aussetzen). Entscheidungen nur an registrierten Prüfpunkten.
+        id: selection_execution_study
+        continue-on-error: true
+        run: python -m modules.selection_execution_study evaluate
+
       - name: Commit updated history
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -110,5 +117,5 @@ jobs:
         if: always()
         env:
           CRITICAL: "promotion_controller=${{ steps.promotion.outcome }} challenger_registrar=${{ steps.registrar.outcome }}"
-          DEGRADED: "abstention_proposals=${{ steps.abstention.outcome }} meta_label=${{ steps.meta_label.outcome }} roi_research_marks=${{ steps.roi_research_marks.outcome }}"
+          DEGRADED: "abstention_proposals=${{ steps.abstention.outcome }} meta_label=${{ steps.meta_label.outcome }} roi_research_marks=${{ steps.roi_research_marks.outcome }} selection_execution_study=${{ steps.selection_execution_study.outcome }}"
         run: bash scripts/ci_stage_check.sh

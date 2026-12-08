@@ -284,6 +284,30 @@ def _research_selection(pool: list, budget: int, today: str, hash_rank, model_di
         return fallback()
 
 
+SES_CONFIG = Path(__file__).resolve().parent.parent / "config" / "selection_execution_study.yaml"
+DEFAULT_SHADOW_SNAPSHOTS = 8
+
+
+def _shadow_snapshot_cap() -> int:
+    """ses-v1: höchstens so viele Snapshots in Research-Sonnet-Richtung je Lauf (aus dem Research-Budget)."""
+    try:
+        import yaml
+        raw = yaml.safe_load(SES_CONFIG.read_text(encoding="utf-8")) or {}
+        return max(0, min(int((raw.get("sample_budget") or {}).get("option_snapshots_shadow_max",
+                                                                     DEFAULT_SHADOW_SNAPSHOTS)), 12))
+    except Exception:  # noqa: BLE001 – fehlende/kaputte Studien-Config -> keine Shadow-Snapshots
+        return 0
+
+
+def _shadow_direction(e: dict) -> str | None:
+    """Research-Sonnet-Richtung des Throughput-Shadows (nur bei analysierter Zeile ohne Produktionsrichtung)."""
+    ts = (e.get("features") or {}).get("throughput_shadow") or {}
+    if e.get("direction") in ("BULLISH", "BEARISH") or ts.get("sonnet") != "analyzed":
+        return None
+    d = ts.get("sonnet_direction")
+    return d if d in ("BULLISH", "BEARISH") else None
+
+
 def _research_contract_variant_enabled() -> bool:
     """Research-Kontraktvariante je Snapshot (ein zusätzlicher Chain-Abruf). Abschaltbar über config.yaml
     ledger.research_contract_variant: false (Default an, Schlüssel bewusst nicht in config.yaml)."""
@@ -1353,6 +1377,27 @@ def flush(reports_dir_root: Path = LEDGER_ROOT) -> dict:
         # Erfassungs-Bandit (2026-11-08, nur Research): Thompson-Sampling auf dem Erfassungsmodell des
         # Options-Lernmodells mit 50 % Gleichverteilung und exakten Einschlusswahrscheinlichkeiten, je Zeile
         # protokolliert (option_learner.acquisition_report). Jeder Fehler -> bisherige Hash-Stichprobe (B/N).
+        # ── Selection-Execution-Study ses-v1 (2026-12-08, nur Research) ─────
+        # Signale mit Research-Sonnet-Richtung aus dem Throughput-Shadow (Zufallsstichprobe der zurückgestellten
+        # Kandidaten und Ranking-Arme) bekommen ihren Snapshot in IHRER Richtung statt der pauschalen
+        # RESEARCH_DIRECTION, damit Aktie, Einzeloption und Debit-Spread mit denselben Quotes, Fenstern und Kosten
+        # wie beim Champion gemessen werden. Aus dem bestehenden Research-Budget (nie mehr Snapshots als vorher),
+        # row["direction"] bleibt None: keine Produktionsrichtung, kein Scorecard-/Meta-Label-Eingang.
+        shadow_pool = []
+        if research_budget > 0:
+            shadow_cap = min(research_budget, _shadow_snapshot_cap())
+            candidates_sd = [(t, e, sp) for (t, e, sp) in research_pool if _shadow_direction(e)]
+            # Stichprobenmitglieder zuerst, dann Ranking-Arme; je Gruppe deterministisch per Hash.
+            candidates_sd = sorted(candidates_sd, key=lambda it: (
+                0 if ((it[1].get("features") or {}).get("throughput_shadow") or {}).get("sample_origin")
+                == "random_audit" else 1,
+                hashlib.sha1(f"{today}:shadow:{it[1]['signal_id']}".encode("utf-8")).hexdigest()))
+            shadow_pool = candidates_sd[:shadow_cap]
+            shadow_ids = {sig["signal_id"] for (_, sig, _) in shadow_pool}
+            research_pool = [it for it in research_pool if it[1]["signal_id"] not in shadow_ids]
+            research_budget -= len(shadow_pool)
+        shadow_dir_by_id = {sig["signal_id"]: _shadow_direction(sig) for (_, sig, _) in shadow_pool}
+        spot_by_id.update({sig["signal_id"]: spot for (_, sig, spot) in shadow_pool})
         research_ids, research_design = _research_selection(
             research_pool, research_budget, today, _hash_rank,
             model_dir=Path(reports_dir_root).parent / "research" / "option_learner")
@@ -1369,9 +1414,11 @@ def flush(reports_dir_root: Path = LEDGER_ROOT) -> dict:
         alt_raw_by_id = {}
         for ticker, e in to_process:
             signal_id = e["signal_id"]
-            if signal_id not in spot_by_id or signal_id not in selected_ids | research_ids:
+            if signal_id not in spot_by_id or signal_id not in selected_ids | research_ids | set(shadow_dir_by_id):
                 continue
-            spec = e if signal_id in selected_ids else {**e, "direction": RESEARCH_DIRECTION}
+            spec = (e if signal_id in selected_ids else
+                    {**e, "direction": shadow_dir_by_id[signal_id]} if signal_id in shadow_dir_by_id else
+                    {**e, "direction": RESEARCH_DIRECTION})
             real_option_raw = _build_real_option(spec, spot_by_id[signal_id])
             if real_option_raw is not None:
                 real_option_raw_by_id[signal_id] = (ticker, real_option_raw, spec)
@@ -1468,11 +1515,16 @@ def flush(reports_dir_root: Path = LEDGER_ROOT) -> dict:
                 row["option_sample_propensity"] = research_design[signal_id]["pi"]
                 row["option_sample_model"]      = research_design[signal_id]["model_id"]
                 row.setdefault("snapshot_eligible_n", len(research_pool))
-            if directional or signal_id in research_ids:
-                row["snapshot_eligible_n"] = eligible_n if directional else len(research_pool)
+            shadow_dir = shadow_dir_by_id.get(signal_id)
+            if directional or signal_id in research_ids or shadow_dir:
+                row["snapshot_eligible_n"] = (eligible_n if directional else len(shadow_pool) if shadow_dir
+                                              else len(research_pool))
                 row["snapshot_budget"]     = max_snapshots if directional else research_budget
-                row["option_sample"]       = "directional" if directional else "research_census"
-                if not directional:
+                row["option_sample"]       = ("directional" if directional else "shadow_directional" if shadow_dir
+                                              else "research_census")
+                if shadow_dir and not directional:
+                    row["research_direction"] = shadow_dir
+                elif not directional:
                     row["research_direction"] = RESEARCH_DIRECTION
                 if signal_id not in spot_by_id:
                     row["snapshot_selected"]       = False

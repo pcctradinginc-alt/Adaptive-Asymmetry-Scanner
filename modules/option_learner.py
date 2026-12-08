@@ -390,6 +390,10 @@ def candidates(rows: list[dict], quotes: list[dict], as_of: date, horizon: int =
     for r in rows:
         if not isinstance(r, dict) or not r.get("date") or not r.get("ticker"):
             continue
+        # Selection-Execution-Study (ses-v1): Snapshots in Research-Sonnet-Richtung gehören zu dieser Studie, nicht
+        # zur Lernpopulation (weder Produktionsrichtung noch Research-Census-Call) -> registrierte Pläne unberührt.
+        if r.get("option_sample") == "shadow_directional":
+            continue
         key = (r["date"], r["ticker"], str(r.get("signal_id") or r.get("event_id") or ""))
         if key in seen:
             continue
