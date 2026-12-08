@@ -1,5 +1,13 @@
 {
- "at": "2026-12-08T15:56:46+00:00",
- "changes": [],
- "mail": "no_change"
+ "at": "2026-12-08T23:45:41+00:00",
+ "changes": [
+  {
+   "source_id": "destatis_truck_toll",
+   "type": "degradation",
+   "from": "HEALTHY",
+   "to": "DEGRADED",
+   "error": "Ingest FAIL: GENESIS meldet Status 7000: Für die Teiltabelle mit der Metadatenkombination:\nIndizes aus der Lkw-Mauterhebung (42191)\nLkw-Maut-Fahrleistungsindex (LST015)\nDeutschland insgesamt (DINSG)\nMonate (MONAT); Data-Quality-Befund schwerwiegend"
+  }
+ ],
+ "mail": "sent"
 }
