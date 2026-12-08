@@ -1,22 +1,23 @@
 {
- "generated": "2026-12-05T02:00:57+00:00",
- "as_of": "2026-12-05",
+ "generated": "2026-12-08T04:36:42+00:00",
+ "as_of": "2026-12-08",
  "spec_hash": "68d6d2eafa354139d66544c0f183964095f3fc25f1aa94508b297b5bd4432f6a",
- "n_labels": 239,
- "n_label_dates": 22,
+ "n_labels": 240,
+ "n_label_dates": 23,
  "required": {
   "min_labels": 200,
   "min_dates": 20
  },
- "n_labels_target_population": 239,
+ "n_labels_target_population": 240,
  "population_shift": {
   "status": "OK",
-  "n_target": 242,
+  "n_target": 244,
   "n_other": 821,
-  "n_shifted": 10,
+  "n_shifted": 11,
   "shifted": [
    "final_mc_hit_rate",
    "mismatch",
+   "ml_disagreement_sd",
    "ml_exp_dd_60",
    "ml_exp_ret_60",
    "ml_q10_ret_60",
@@ -29,57 +30,57 @@
   "top": [
    {
     "feature": "ml_q10_ret_60",
-    "smd": -1.249,
-    "missing_target": 0.12,
+    "smd": -1.25,
+    "missing_target": 0.123,
     "missing_other": 0.051
    },
    {
     "feature": "sigma_30d",
-    "smd": 1.034,
+    "smd": 1.043,
     "missing_target": 0.0,
     "missing_other": 0.873
    },
    {
     "feature": "ml_exp_ret_60",
-    "smd": 0.937,
-    "missing_target": 0.12,
+    "smd": 0.942,
+    "missing_target": 0.123,
     "missing_other": 0.051
    },
    {
     "feature": "ml_exp_dd_60",
-    "smd": -0.463,
-    "missing_target": 0.12,
+    "smd": -0.467,
+    "missing_target": 0.123,
     "missing_other": 0.051
    },
    {
     "feature": "sentiment_score",
-    "smd": 0.384,
-    "missing_target": 0.062,
+    "smd": 0.388,
+    "missing_target": 0.061,
     "missing_other": 0.024
    },
    {
     "feature": "ml_disagreement_sd",
-    "smd": 0.247,
-    "missing_target": 0.12,
+    "smd": 0.253,
+    "missing_target": 0.123,
     "missing_other": 0.051
    },
    {
     "feature": "sentiment_drift",
-    "smd": 0.209,
-    "missing_target": 0.062,
+    "smd": 0.207,
+    "missing_target": 0.061,
     "missing_other": 0.024
    },
    {
-    "feature": "impact",
-    "smd": 0.163,
-    "missing_target": 0.0,
-    "missing_other": 0.0
+    "feature": "scan_day_ret",
+    "smd": 0.169,
+    "missing_target": 0.061,
+    "missing_other": 0.024
    }
   ],
   "verdict": "SHIFT"
  },
  "status": "UNCHANGED",
  "active": "meta_label_take_v1-20261201T060046",
- "reason": "2 neue Labels < 25",
- "new_labels_since_previous": 2
+ "reason": "3 neue Labels < 25",
+ "new_labels_since_previous": 3
 }

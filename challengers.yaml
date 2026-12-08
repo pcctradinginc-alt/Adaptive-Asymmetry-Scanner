@@ -191,3 +191,122 @@ challengers:
     horizon_days: 45
     max_duration_days: 270
     status: active
+
+  # ── automatisch registriert (modules/challenger_registrar.py) ──
+  - id: ext_joint_freight_contraction
+    hypothesis: Gleichzeitige Kontraktion von Straßenfracht (global_freight_state) und Seefracht (global_maritime_state)
+      signalisiert echte Nachfrageschwäche. BULLISH-Katalysatoren bei fracht-exponierten Titeln (road oder
+      maritime relevance MEDIUM/HIGH) laufen dann schlechter. Challenger = Produktion ohne diese Kandidaten;
+      wird an der realen Produktions-Strategierendite gemessen, inkl. verlorener Gewinner (Arm-Differenz).
+    source: auto-registriert aus config/challenger_proposals.yaml (H5), eingefroren, spec_sha256 geprüft
+    proposal_sha256: 2f6ce8f5c1adaa4742a2f4c6ae29d65aff5b06d260e5e397a2ecf8719283585b
+    registered_on: '2026-12-08'
+    registered_at: '2026-12-08T04:36:45Z'
+    start_date: '2026-12-09'
+    rule:
+    - field: status
+      op: ==
+      value: proposed
+    - not:
+        all:
+        - field: direction
+          op: ==
+          value: BULLISH
+        - any:
+          - field: external.ticker_exposure.road_freight_relevance
+            op: in
+            value:
+            - MEDIUM
+            - HIGH
+          - field: external.ticker_exposure.maritime_relevance
+            op: in
+            value:
+            - MEDIUM
+            - HIGH
+        - field: external.states.global_freight_state
+          op: in
+          value:
+          - CONTRACTION
+          - STRONG_CONTRACTION
+        - field: external.states.global_maritime_state
+          op: in
+          value:
+          - CONTRACTION
+          - STRONG_CONTRACTION
+    baseline_rule:
+    - field: status
+      op: ==
+      value: proposed
+    metric: outcomes.real_strat_ret_45d
+    min_n: 40
+    min_clusters: 15
+    horizon_days: 45
+    max_duration_days: 270
+    status: active
+  - id: ext_relation_contradict
+    hypothesis: 'Widerspricht der verifizierte externe Kontext dem Katalysator (relation CONTRADICT, materiality
+      MEDIUM/HIGH), sind die Trades schlechter. Zweiseitig: ein "reject" (Challenger schlechter) zeigt,
+      dass CONTRADICT eher starke idiosynkratische Titel markiert.'
+    source: auto-registriert aus config/challenger_proposals.yaml (H12), eingefroren, spec_sha256 geprüft
+    proposal_sha256: d40daee14cc8e4e7e15c61ac4cc6a5fe3dd89ced69a9d5de8ed8cc5fcc6acbcd
+    registered_on: '2026-12-08'
+    registered_at: '2026-12-08T04:36:45Z'
+    start_date: '2026-12-09'
+    rule:
+    - field: status
+      op: ==
+      value: proposed
+    - not:
+        all:
+        - field: external.relation.relation
+          op: ==
+          value: CONTRADICT
+        - field: external.relation.materiality
+          op: in
+          value:
+          - MEDIUM
+          - HIGH
+    baseline_rule:
+    - field: status
+      op: ==
+      value: proposed
+    metric: outcomes.real_strat_ret_45d
+    min_n: 30
+    min_clusters: 12
+    horizon_days: 45
+    max_duration_days: 270
+    status: active
+  - id: ext_weather_disruption_exposed
+    hypothesis: 'Bei schwerer Wetterstörung (weather_disruption_index >= 0.5: Mehrheit der überwachten Regionen
+      mit schweren Warnungen) laufen BULLISH-Trades in stark wetterexponierten Titeln (weather_relevance
+      HIGH: Airlines, Logistik, P&C, Versorger laut Exposure-Map) schlechter.'
+    source: auto-registriert aus config/challenger_proposals.yaml (H4), eingefroren, spec_sha256 geprüft
+    proposal_sha256: 19d5ac3731232e2b8dfdabe44645dc7cd870fc36371a048e1e4ab5c8e9499ebd
+    registered_on: '2026-12-08'
+    registered_at: '2026-12-08T04:36:45Z'
+    start_date: '2026-12-09'
+    rule:
+    - field: status
+      op: ==
+      value: proposed
+    - not:
+        all:
+        - field: direction
+          op: ==
+          value: BULLISH
+        - field: external.ticker_exposure.weather_relevance
+          op: ==
+          value: HIGH
+        - field: external.primitives.weather_disruption_index
+          op: '>='
+          value: 0.5
+    baseline_rule:
+    - field: status
+      op: ==
+      value: proposed
+    metric: outcomes.real_strat_ret_45d
+    min_n: 30
+    min_clusters: 15
+    horizon_days: 45
+    max_duration_days: 365
+    status: active

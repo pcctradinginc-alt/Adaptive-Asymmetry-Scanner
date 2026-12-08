@@ -1,6 +1,6 @@
 # Expectation Alpha – SHADOW – Research, keine Handelsempfehlung
 
-Stand 2026-12-07T16:38:11+00:00 · config 9772eff4a0fef81d
+Stand 2026-12-08T04:36:21+00:00 · config 9772eff4a0fef81d
 
 Population EA_NEWS_CANDIDATE: n=587, Signaltage 34, Ereignis-Cluster 307, Status {'ABSTAIN': 517, 'WAIT': 66, 'TRADE': 4}
 
@@ -40,20 +40,20 @@ Population EA_NEWS_CANDIDATE: n=587, Signaltage 34, Ereignis-Cluster 307, Status
 
 | Feature | Familie | IC 20T (n) | IC 60T (n) | IC 120T (n) | IC 250T (n) |
 |---|---|---|---|---|---|
-| macro_alignment | expectation_gap | -0.2197 (549) | – (0) | – (0) | – (0) |
-| gap_abs_z | expectation_gap | 0.012 (549) | – (0) | – (0) | – (0) |
-| gap_aligned | expectation_gap | -0.1906 (549) | – (0) | – (0) | – (0) |
-| gap_percentile | percentile | 0.0345 (549) | – (0) | – (0) | – (0) |
-| gap_acceleration_aligned | rate_of_change | 0.1906 (549) | – (0) | – (0) | – (0) |
-| sector_alignment | relative | -0.2137 (551) | – (0) | – (0) | – (0) |
-| confirmation_ratio_raw | cross_asset | 0.2637 (553) | – (0) | – (0) | – (0) |
-| confirmation_ratio_effective | cross_asset | 0.2628 (553) | – (0) | – (0) | – (0) |
-| confirmation_family_count | cross_asset | -0.0022 (553) | – (0) | – (0) | – (0) |
-| regime_uncertainty | regime | -0.0889 (553) | – (0) | – (0) | – (0) |
-| regime_transition_probability | regime_transition | 0.0393 (545) | – (0) | – (0) | – (0) |
-| verified_claim_fraction | claims | -0.0602 (123) | – (0) | – (0) | – (0) |
-| news_impact | news | 0.0086 (553) | – (0) | – (0) | – (0) |
-| news_surprise | news | 0.0096 (553) | – (0) | – (0) | – (0) |
+| macro_alignment | expectation_gap | -0.2208 (551) | – (0) | – (0) | – (0) |
+| gap_abs_z | expectation_gap | 0.015 (551) | – (0) | – (0) | – (0) |
+| gap_aligned | expectation_gap | -0.1918 (551) | – (0) | – (0) | – (0) |
+| gap_percentile | percentile | 0.0374 (551) | – (0) | – (0) | – (0) |
+| gap_acceleration_aligned | rate_of_change | 0.1918 (551) | – (0) | – (0) | – (0) |
+| sector_alignment | relative | -0.212 (553) | – (0) | – (0) | – (0) |
+| confirmation_ratio_raw | cross_asset | 0.2649 (555) | – (0) | – (0) | – (0) |
+| confirmation_ratio_effective | cross_asset | 0.2641 (555) | – (0) | – (0) | – (0) |
+| confirmation_family_count | cross_asset | -0.0009 (555) | – (0) | – (0) | – (0) |
+| regime_uncertainty | regime | -0.0905 (555) | – (0) | – (0) | – (0) |
+| regime_transition_probability | regime_transition | 0.0392 (547) | – (0) | – (0) | – (0) |
+| verified_claim_fraction | claims | -0.0724 (125) | – (0) | – (0) | – (0) |
+| news_impact | news | 0.0067 (555) | – (0) | – (0) | – (0) |
+| news_surprise | news | 0.0058 (555) | – (0) | – (0) | – (0) |
 
 Fehlerklassen (Shadow-TRADE): – · je Status: –
 
