@@ -4,11 +4,6 @@
 
 Status: HEALTHY 48 · DEGRADED 1 · STALE 2 · BROKEN 0 · UNVALIDATED 13
 
-## Neue Änderungen
-
-- degradation: finra_short_interest HEALTHY → STALE (veraltet (Frequenz-Grenze der Registry))
-- degradation: estat_jp_truck BROKEN → STALE (veraltet (Frequenz-Grenze der Registry))
-
 ## Nicht gesunde Quellen
 
 | Quelle | Status | Kritikalität | Fehler in Folge | letzter Datenstand | betroffene Features/Modelle/Entscheidungen | Grund |
