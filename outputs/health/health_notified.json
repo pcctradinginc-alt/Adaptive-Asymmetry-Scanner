@@ -1,12 +1,19 @@
 {
- "at": "2026-12-07T16:16:36+00:00",
+ "at": "2026-12-08T02:31:42+00:00",
  "changes": [
+  {
+   "source_id": "finra_short_interest",
+   "type": "degradation",
+   "from": "HEALTHY",
+   "to": "STALE",
+   "error": "veraltet (Frequenz-Grenze der Registry)"
+  },
   {
    "source_id": "estat_jp_truck",
    "type": "degradation",
-   "from": "STALE",
-   "to": "BROKEN",
-   "error": "Ingest FAIL: e-Stat getStatsList fehlgeschlagen: HTTPSConnectionPool(host='api.e-stat.go.jp', port=443): Read timed out. (read timeout=30); Data-Quality-Befund schwerwiegend; veraltet (Frequenz-Grenze der Registry); 3 Fehlschläge in Folge"
+   "from": "BROKEN",
+   "to": "STALE",
+   "error": "veraltet (Frequenz-Grenze der Registry)"
   }
  ],
  "mail": "sent"
