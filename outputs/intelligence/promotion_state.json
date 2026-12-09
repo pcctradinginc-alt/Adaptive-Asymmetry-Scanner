@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-08T06:33:27+00:00",
+ "generated": "2026-12-09T01:25:26+00:00",
  "policy_version": "promo-v1",
  "policy_hash": "3c13594cc843f89d",
  "max_automatic_influence": "ABSTENTION_ONLY",
- "code_version": "00fa5fa453f8",
+ "code_version": "1956c774ea42",
  "data_version": "9f3cd02b7f8f9d98",
  "integrity": {
   "registry": [],
@@ -685,9 +685,9 @@
    "registered_at": "2026-10-03T20:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 140/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Treffer-Cluster 0/15"
+    "NEED_MORE_DATA: n 142/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Treffer-Cluster 0/15"
    ],
-   "next_requirement": "n 140/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Treffer-Cluster 0/15",
+   "next_requirement": "n 142/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Treffer-Cluster 0/15",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -702,9 +702,9 @@
     "stage": "FINAL_MC_SURVIVOR",
     "data_kind": "prospective_forward",
     "horizon_days": 45,
-    "n_observations": 140,
+    "n_observations": 142,
     "n_independent_dates": 12,
-    "n_event_clusters": 99,
+    "n_event_clusters": 100,
     "calendar_span_days": 16,
     "first_observation": "2026-10-06",
     "last_observation": "2026-10-23",
@@ -712,15 +712,15 @@
     "n_fired_independent_dates": 0,
     "n_fired_event_clusters": 0,
     "all": {
-     "n": 140,
-     "win_rate": 0.3214,
+     "n": 142,
+     "win_rate": 0.3239,
      "average_return": NaN,
-     "median_return": -0.06771,
+     "median_return": -0.01965,
      "expectancy": NaN,
      "profit_factor": 0.194,
-     "max_drawdown": -13.643,
-     "mfe": 0.0946,
-     "mae": -0.1807,
+     "max_drawdown": -13.6058,
+     "mfe": 0.0947,
+     "mae": -0.181,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.43648
@@ -730,29 +730,29 @@
      "downside_tail_10pct": null
     },
     "not_fired": {
-     "n": 140,
-     "win_rate": 0.3214,
+     "n": 142,
+     "win_rate": 0.3239,
      "average_return": NaN,
-     "median_return": -0.06771,
+     "median_return": -0.01965,
      "expectancy": NaN,
      "profit_factor": 0.194,
-     "max_drawdown": -13.643,
-     "mfe": 0.0946,
-     "mae": -0.1807,
+     "max_drawdown": -13.6058,
+     "mfe": 0.0947,
+     "mae": -0.181,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.43648
     },
     "policy": {
-     "n": 140,
-     "win_rate": 0.3214,
+     "n": 142,
+     "win_rate": 0.3239,
      "average_return": NaN,
-     "median_return": -0.06771,
+     "median_return": -0.01965,
      "expectancy": NaN,
      "profit_factor": 0.194,
-     "max_drawdown": -13.643,
-     "mfe": 0.0946,
-     "mae": -0.1807,
+     "max_drawdown": -13.6058,
+     "mfe": 0.0947,
+     "mae": -0.181,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.43648
@@ -801,9 +801,9 @@
       "non_fired_expectancy": NaN
      },
      "60": {
-      "n": 36,
+      "n": 59,
       "fired_expectancy": null,
-      "non_fired_expectancy": -0.06463
+      "non_fired_expectancy": NaN
      }
     }
    },
@@ -836,9 +836,9 @@
    "registered_at": "2026-10-03T20:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 129/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T"
+    "NEED_MORE_DATA: n 131/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T"
    ],
-   "next_requirement": "n 129/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T",
+   "next_requirement": "n 131/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -853,9 +853,9 @@
     "stage": "FINAL_MC_SURVIVOR",
     "data_kind": "prospective_forward",
     "horizon_days": 45,
-    "n_observations": 129,
+    "n_observations": 131,
     "n_independent_dates": 12,
-    "n_event_clusters": 95,
+    "n_event_clusters": 96,
     "calendar_span_days": 16,
     "first_observation": "2026-10-06",
     "last_observation": "2026-10-23",
@@ -863,18 +863,18 @@
     "n_fired_independent_dates": 10,
     "n_fired_event_clusters": 19,
     "all": {
-     "n": 129,
-     "win_rate": 0.3333,
+     "n": 131,
+     "win_rate": 0.3359,
      "average_return": NaN,
-     "median_return": -0.01178,
+     "median_return": -0.00273,
      "expectancy": NaN,
      "profit_factor": 0.199,
-     "max_drawdown": -11.8167,
-     "mfe": 0.094,
-     "mae": -0.1726,
+     "max_drawdown": -11.7796,
+     "mfe": 0.0941,
+     "mae": -0.173,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.44445
+     "downside_tail_10pct": -0.44075
     },
     "fired": {
      "n": 30,
@@ -891,32 +891,32 @@
      "downside_tail_10pct": -0.4676
     },
     "not_fired": {
-     "n": 99,
-     "win_rate": 0.3535,
+     "n": 101,
+     "win_rate": 0.3564,
      "average_return": NaN,
      "median_return": -0.02145,
      "expectancy": NaN,
-     "profit_factor": 0.301,
-     "max_drawdown": -6.423,
+     "profit_factor": 0.299,
+     "max_drawdown": -6.3858,
      "mfe": 0.1035,
-     "mae": -0.1526,
+     "mae": -0.1536,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.41162
+     "downside_tail_10pct": -0.40459
     },
     "policy": {
-     "n": 99,
-     "win_rate": 0.3535,
+     "n": 101,
+     "win_rate": 0.3564,
      "average_return": NaN,
      "median_return": -0.02145,
      "expectancy": NaN,
-     "profit_factor": 0.301,
-     "max_drawdown": -6.423,
+     "profit_factor": 0.299,
+     "max_drawdown": -6.3858,
      "mfe": 0.1035,
-     "mae": -0.1526,
+     "mae": -0.1536,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.41162
+     "downside_tail_10pct": -0.40459
     },
     "delta_expectancy": NaN,
     "triggered_minus_non_triggered": NaN,
@@ -939,7 +939,7 @@
     },
     "time_windows": [
      0.0426,
-     0.03049,
+     0.03135,
      NaN
     ],
     "regimes": [
@@ -952,7 +952,7 @@
      "n_blocked": 30,
      "avoided_loss_potential": 5.8985,
      "missed_gain": 0.1953,
-     "net_value_of_abstention": 0.04421,
+     "net_value_of_abstention": 0.04354,
      "precision": 0.7333
     },
     "secondary_horizons": {
@@ -962,9 +962,9 @@
       "non_fired_expectancy": NaN
      },
      "60": {
-      "n": 32,
-      "fired_expectancy": -0.39369,
-      "non_fired_expectancy": 0.01305
+      "n": 52,
+      "fired_expectancy": -0.26686,
+      "non_fired_expectancy": NaN
      }
     }
    },
@@ -997,9 +997,9 @@
    "registered_at": "2026-10-03T20:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 140/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T; Regel-Treffer 20/30; Treffer-Tage 8/10; Sektor Energy dominiert (65%) – nur sektor-gescopte neue Hypothese zulässig"
+    "NEED_MORE_DATA: n 142/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T; Regel-Treffer 20/30; Treffer-Tage 8/10; Sektor Energy dominiert (65%) – nur sektor-gescopte neue Hypothese zulässig"
    ],
-   "next_requirement": "n 140/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T; Regel-Treffer 20/30; Treffer-Tage 8/10; Sektor Energy dominiert (65%) – nur sektor-gescopte neue Hypothese zulässig",
+   "next_requirement": "n 142/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T; Regel-Treffer 20/30; Treffer-Tage 8/10; Sektor Energy dominiert (65%) – nur sektor-gescopte neue Hypothese zulässig",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -1014,9 +1014,9 @@
     "stage": "FINAL_MC_SURVIVOR",
     "data_kind": "prospective_forward",
     "horizon_days": 45,
-    "n_observations": 140,
+    "n_observations": 142,
     "n_independent_dates": 12,
-    "n_event_clusters": 99,
+    "n_event_clusters": 100,
     "calendar_span_days": 16,
     "first_observation": "2026-10-06",
     "last_observation": "2026-10-23",
@@ -1024,15 +1024,15 @@
     "n_fired_independent_dates": 8,
     "n_fired_event_clusters": 16,
     "all": {
-     "n": 140,
-     "win_rate": 0.3214,
+     "n": 142,
+     "win_rate": 0.3239,
      "average_return": NaN,
-     "median_return": -0.06771,
+     "median_return": -0.01965,
      "expectancy": NaN,
      "profit_factor": 0.194,
-     "max_drawdown": -13.643,
-     "mfe": 0.0946,
-     "mae": -0.1807,
+     "max_drawdown": -13.6058,
+     "mfe": 0.0947,
+     "mae": -0.181,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.43648
@@ -1052,29 +1052,29 @@
      "downside_tail_10pct": -0.15571
     },
     "not_fired": {
-     "n": 120,
-     "win_rate": 0.3333,
+     "n": 122,
+     "win_rate": 0.3361,
      "average_return": NaN,
      "median_return": -0.06771,
      "expectancy": NaN,
      "profit_factor": 0.197,
-     "max_drawdown": -12.9495,
-     "mfe": 0.0961,
-     "mae": -0.1877,
+     "max_drawdown": -12.9123,
+     "mfe": 0.0962,
+     "mae": -0.1879,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.44445
     },
     "policy": {
-     "n": 120,
-     "win_rate": 0.3333,
+     "n": 122,
+     "win_rate": 0.3361,
      "average_return": NaN,
      "median_return": -0.06771,
      "expectancy": NaN,
      "profit_factor": 0.197,
-     "max_drawdown": -12.9495,
-     "mfe": 0.0961,
-     "mae": -0.1877,
+     "max_drawdown": -12.9123,
+     "mfe": 0.0962,
+     "mae": -0.1879,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.44445
@@ -1123,9 +1123,9 @@
       "non_fired_expectancy": NaN
      },
      "60": {
-      "n": 36,
-      "fired_expectancy": -0.01024,
-      "non_fired_expectancy": -0.07776
+      "n": 59,
+      "fired_expectancy": -0.02442,
+      "non_fired_expectancy": NaN
      }
     }
    },
@@ -1158,9 +1158,9 @@
    "registered_at": "2026-10-03T20:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 129/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T; Sektor Technology dominiert (74%) – nur sektor-gescopte neue Hypothese zulässig"
+    "NEED_MORE_DATA: n 131/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T; Sektor Technology dominiert (74%) – nur sektor-gescopte neue Hypothese zulässig"
    ],
-   "next_requirement": "n 129/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T; Sektor Technology dominiert (74%) – nur sektor-gescopte neue Hypothese zulässig",
+   "next_requirement": "n 131/150; unabhängige Tage 12/30; Kalenderspanne 16/90 T; Sektor Technology dominiert (74%) – nur sektor-gescopte neue Hypothese zulässig",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -1175,67 +1175,67 @@
     "stage": "FINAL_MC_SURVIVOR",
     "data_kind": "prospective_forward",
     "horizon_days": 45,
-    "n_observations": 129,
+    "n_observations": 131,
     "n_independent_dates": 12,
-    "n_event_clusters": 95,
+    "n_event_clusters": 96,
     "calendar_span_days": 16,
     "first_observation": "2026-10-06",
     "last_observation": "2026-10-23",
-    "n_fired": 38,
+    "n_fired": 39,
     "n_fired_independent_dates": 11,
-    "n_fired_event_clusters": 26,
+    "n_fired_event_clusters": 27,
     "all": {
-     "n": 129,
-     "win_rate": 0.3333,
+     "n": 131,
+     "win_rate": 0.3359,
      "average_return": NaN,
-     "median_return": -0.01178,
+     "median_return": -0.00273,
      "expectancy": NaN,
      "profit_factor": 0.199,
-     "max_drawdown": -11.8167,
-     "mfe": 0.094,
-     "mae": -0.1726,
+     "max_drawdown": -11.7796,
+     "mfe": 0.0941,
+     "mae": -0.173,
      "brier": null,
      "ece": null,
-     "downside_tail_10pct": -0.44445
+     "downside_tail_10pct": -0.44075
     },
     "fired": {
-     "n": 38,
-     "win_rate": 0.0263,
+     "n": 39,
+     "win_rate": 0.0256,
      "average_return": NaN,
-     "median_return": -0.33224,
+     "median_return": -0.31214,
      "expectancy": NaN,
      "profit_factor": 0.002,
      "max_drawdown": -9.6862,
-     "mfe": 0.0613,
-     "mae": -0.3376,
+     "mfe": 0.0619,
+     "mae": -0.3392,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.49157
     },
     "not_fired": {
-     "n": 91,
-     "win_rate": 0.4615,
+     "n": 92,
+     "win_rate": 0.4674,
      "average_return": NaN,
-     "median_return": -0.0014,
+     "median_return": 0.00137,
      "expectancy": NaN,
-     "profit_factor": 0.574,
+     "profit_factor": 0.581,
      "max_drawdown": -2.4681,
-     "mfe": 0.1076,
-     "mae": -0.1037,
+     "mfe": 0.1077,
+     "mae": -0.1026,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.25844
     },
     "policy": {
-     "n": 91,
-     "win_rate": 0.4615,
+     "n": 92,
+     "win_rate": 0.4674,
      "average_return": NaN,
-     "median_return": -0.0014,
+     "median_return": 0.00137,
      "expectancy": NaN,
-     "profit_factor": 0.574,
+     "profit_factor": 0.581,
      "max_drawdown": -2.4681,
-     "mfe": 0.1076,
-     "mae": -0.1037,
+     "mfe": 0.1077,
+     "mae": -0.1026,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.25844
@@ -1261,21 +1261,21 @@
     },
     "time_windows": [
      0.08542,
-     0.09724,
+     0.09202,
      NaN
     ],
     "regimes": [
      "vix_low",
      "vix_normal"
     ],
-    "max_sector_share_fired": 0.737,
+    "max_sector_share_fired": 0.744,
     "dominant_sector_fired": "Technology",
     "abstention": {
-     "n_blocked": 38,
-     "avoided_loss_potential": 10.1852,
+     "n_blocked": 39,
+     "avoided_loss_potential": 10.3894,
      "missed_gain": 0.0213,
      "net_value_of_abstention": NaN,
-     "precision": 0.8684
+     "precision": 0.8718
     },
     "secondary_horizons": {
      "20": {
@@ -1284,9 +1284,9 @@
       "non_fired_expectancy": NaN
      },
      "60": {
-      "n": 32,
-      "fired_expectancy": -0.38739,
-      "non_fired_expectancy": 0.02694
+      "n": 52,
+      "fired_expectancy": NaN,
+      "non_fired_expectancy": NaN
      }
     }
    },
@@ -1319,9 +1319,9 @@
    "registered_at": "2026-10-03T20:00:00Z",
    "decision": "KEEP_SHADOW",
    "reasons": [
-    "NEED_MORE_DATA: n 133/150; unabhängige Tage 11/30; Kalenderspanne 16/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Treffer-Cluster 0/15"
+    "NEED_MORE_DATA: n 134/150; unabhängige Tage 11/30; Kalenderspanne 16/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Treffer-Cluster 0/15"
    ],
-   "next_requirement": "n 133/150; unabhängige Tage 11/30; Kalenderspanne 16/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Treffer-Cluster 0/15",
+   "next_requirement": "n 134/150; unabhängige Tage 11/30; Kalenderspanne 16/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Treffer-Cluster 0/15",
    "recommendation": null,
    "looks_used": 0,
    "multiple_testing": {
@@ -1336,7 +1336,7 @@
     "stage": "FINAL_MC_SURVIVOR",
     "data_kind": "prospective_forward",
     "horizon_days": 45,
-    "n_observations": 133,
+    "n_observations": 134,
     "n_independent_dates": 11,
     "n_event_clusters": 96,
     "calendar_span_days": 16,
@@ -1346,15 +1346,15 @@
     "n_fired_independent_dates": 0,
     "n_fired_event_clusters": 0,
     "all": {
-     "n": 133,
-     "win_rate": 0.3233,
+     "n": 134,
+     "win_rate": 0.3284,
      "average_return": NaN,
-     "median_return": -0.06537,
+     "median_return": -0.06493,
      "expectancy": NaN,
-     "profit_factor": 0.192,
-     "max_drawdown": -13.643,
-     "mfe": 0.0961,
-     "mae": -0.1824,
+     "profit_factor": 0.195,
+     "max_drawdown": -13.6058,
+     "mfe": 0.0962,
+     "mae": -0.1811,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.44075
@@ -1364,29 +1364,29 @@
      "downside_tail_10pct": null
     },
     "not_fired": {
-     "n": 133,
-     "win_rate": 0.3233,
+     "n": 134,
+     "win_rate": 0.3284,
      "average_return": NaN,
-     "median_return": -0.06537,
+     "median_return": -0.06493,
      "expectancy": NaN,
-     "profit_factor": 0.192,
-     "max_drawdown": -13.643,
-     "mfe": 0.0961,
-     "mae": -0.1824,
+     "profit_factor": 0.195,
+     "max_drawdown": -13.6058,
+     "mfe": 0.0962,
+     "mae": -0.1811,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.44075
     },
     "policy": {
-     "n": 133,
-     "win_rate": 0.3233,
+     "n": 134,
+     "win_rate": 0.3284,
      "average_return": NaN,
-     "median_return": -0.06537,
+     "median_return": -0.06493,
      "expectancy": NaN,
-     "profit_factor": 0.192,
-     "max_drawdown": -13.643,
-     "mfe": 0.0961,
-     "mae": -0.1824,
+     "profit_factor": 0.195,
+     "max_drawdown": -13.6058,
+     "mfe": 0.0962,
+     "mae": -0.1811,
      "brier": null,
      "ece": null,
      "downside_tail_10pct": -0.44075
@@ -1435,9 +1435,9 @@
       "non_fired_expectancy": NaN
      },
      "60": {
-      "n": 36,
+      "n": 59,
       "fired_expectancy": null,
-      "non_fired_expectancy": -0.06463
+      "non_fired_expectancy": NaN
      }
     }
    },
@@ -2321,9 +2321,9 @@
     "dominant_sector_fired": null,
     "secondary_horizons": {
      "20": {
-      "n": 551,
-      "fired_expectancy": -0.03788,
-      "non_fired_expectancy": 0.02538
+      "n": 554,
+      "fired_expectancy": -0.03767,
+      "non_fired_expectancy": 0.02583
      },
      "120": {
       "n": 0,
@@ -2429,9 +2429,9 @@
     "dominant_sector_fired": null,
     "secondary_horizons": {
      "20": {
-      "n": 507,
+      "n": 510,
       "fired_expectancy": 0.02905,
-      "non_fired_expectancy": -0.00935
+      "non_fired_expectancy": -0.00887
      },
      "120": {
       "n": 0,
@@ -2537,9 +2537,9 @@
     "dominant_sector_fired": null,
     "secondary_horizons": {
      "20": {
-      "n": 291,
+      "n": 292,
       "fired_expectancy": null,
-      "non_fired_expectancy": -0.03788
+      "non_fired_expectancy": -0.03767
      },
      "120": {
       "n": 0,
@@ -2733,9 +2733,9 @@
     "dominant_sector_fired": null,
     "secondary_horizons": {
      "20": {
-      "n": 499,
+      "n": 502,
       "fired_expectancy": -0.09538,
-      "non_fired_expectancy": 0.0231
+      "non_fired_expectancy": 0.02341
      },
      "120": {
       "n": 0,
@@ -2848,8 +2848,8 @@
     },
     "secondary_horizons": {
      "20": {
-      "n": 555,
-      "fired_expectancy": 0.00239,
+      "n": 558,
+      "fired_expectancy": 0.00276,
       "non_fired_expectancy": -0.09224
      },
      "120": {
@@ -3134,5 +3134,5 @@
   "n_resolved_decisions": 5,
   "n_excluded_approximate_outcomes": 0
  },
- "state_hash": "3979c7c2100214f5a7c99dba03ccd847a99f092654c1d102932ba36ad459debc"
+ "state_hash": "68fc11c6b38c2c11336c17e496aa05e6a54bbf63c584552f61a043d320d89601"
 }

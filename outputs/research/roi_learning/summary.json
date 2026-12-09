@@ -1,11 +1,11 @@
 {
   "actual_production_roi_gate_changed": false,
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "candidate_underlying_by_gate": {
     "by_reject_reason": {
       "bearish_disabled": {
-        "direction_known": 319,
-        "registered": 319,
+        "direction_known": 320,
+        "registered": 320,
         "underlying": {
           "20": {
             "independent_days": 26,
@@ -20,16 +20,16 @@
             "status": "DESCRIPTIVE_ONLY"
           },
           "5": {
-            "independent_days": 30,
-            "mean_stock_return": -0.001038,
-            "observed": 314,
+            "independent_days": 31,
+            "mean_stock_return": -0.001093,
+            "observed": 315,
             "status": "DESCRIPTIVE_ONLY"
           }
         }
       },
       "deep_analysis_veto_or_invalid": {
         "direction_known": 0,
-        "registered": 166,
+        "registered": 167,
         "underlying": {
           "20": {
             "independent_days": 21,
@@ -80,9 +80,9 @@
         "registered": 35,
         "underlying": {
           "20": {
-            "independent_days": 12,
-            "mean_stock_return": -0.08198,
-            "observed": 25,
+            "independent_days": 13,
+            "mean_stock_return": -0.076467,
+            "observed": 27,
             "status": "DESCRIPTIVE_ONLY"
           },
           "45": {
@@ -92,9 +92,9 @@
             "status": "NEED_MORE_DATA"
           },
           "5": {
-            "independent_days": 15,
-            "mean_stock_return": -0.03911,
-            "observed": 30,
+            "independent_days": 16,
+            "mean_stock_return": -0.035059,
+            "observed": 32,
             "status": "DESCRIPTIVE_ONLY"
           }
         }
@@ -104,9 +104,9 @@
         "registered": 18,
         "underlying": {
           "20": {
-            "independent_days": 5,
+            "independent_days": 6,
             "mean_stock_return": null,
-            "observed": 6,
+            "observed": 7,
             "status": "NEED_MORE_DATA"
           },
           "45": {
@@ -125,12 +125,12 @@
       },
       "economics_first_quote_probe_budget": {
         "direction_known": 0,
-        "registered": 4130,
+        "registered": 4170,
         "underlying": {
           "20": {
-            "independent_days": 15,
-            "mean_stock_return": -0.022997,
-            "observed": 2962,
+            "independent_days": 16,
+            "mean_stock_return": -0.022426,
+            "observed": 3006,
             "status": "DESCRIPTIVE_ONLY"
           },
           "45": {
@@ -140,16 +140,16 @@
             "status": "NEED_MORE_DATA"
           },
           "5": {
-            "independent_days": 22,
-            "mean_stock_return": -0.001677,
-            "observed": 3977,
+            "independent_days": 23,
+            "mean_stock_return": -0.001642,
+            "observed": 3995,
             "status": "DESCRIPTIVE_ONLY"
           }
         }
       },
       "economics_first_sonnet_budget": {
         "direction_known": 0,
-        "registered": 2,
+        "registered": 3,
         "underlying": {
           "20": {
             "independent_days": 2,
@@ -268,8 +268,8 @@
         }
       },
       "options_design_roi_or_edge": {
-        "direction_known": 173,
-        "registered": 173,
+        "direction_known": 174,
+        "registered": 174,
         "underlying": {
           "20": {
             "independent_days": 22,
@@ -320,9 +320,9 @@
         "registered": 12,
         "underlying": {
           "20": {
-            "independent_days": 7,
+            "independent_days": 8,
             "mean_stock_return": null,
-            "observed": 9,
+            "observed": 10,
             "status": "NEED_MORE_DATA"
           },
           "45": {
@@ -332,9 +332,9 @@
             "status": "NEED_MORE_DATA"
           },
           "5": {
-            "independent_days": 9,
+            "independent_days": 10,
             "mean_stock_return": null,
-            "observed": 11,
+            "observed": 12,
             "status": "NEED_MORE_DATA"
           }
         }
@@ -365,12 +365,12 @@
       },
       "prescreen_no": {
         "direction_known": 0,
-        "registered": 3992,
+        "registered": 3996,
         "underlying": {
           "20": {
-            "independent_days": 34,
-            "mean_stock_return": 0.019498,
-            "observed": 3935,
+            "independent_days": 35,
+            "mean_stock_return": 0.019438,
+            "observed": 3939,
             "status": "DESCRIPTIVE_ONLY"
           },
           "45": {
@@ -380,9 +380,9 @@
             "status": "DESCRIPTIVE_ONLY"
           },
           "5": {
-            "independent_days": 41,
-            "mean_stock_return": 0.004888,
-            "observed": 3962,
+            "independent_days": 42,
+            "mean_stock_return": 0.004876,
+            "observed": 3966,
             "status": "DESCRIPTIVE_ONLY"
           }
         }
@@ -413,12 +413,12 @@
       },
       "sector_momentum_weak": {
         "direction_known": 1,
-        "registered": 1332,
+        "registered": 1343,
         "underlying": {
           "20": {
-            "independent_days": 34,
-            "mean_stock_return": -0.006963,
-            "observed": 1031,
+            "independent_days": 35,
+            "mean_stock_return": -0.007845,
+            "observed": 1049,
             "status": "DESCRIPTIVE_ONLY"
           },
           "45": {
@@ -428,9 +428,9 @@
             "status": "DESCRIPTIVE_ONLY"
           },
           "5": {
-            "independent_days": 41,
-            "mean_stock_return": -0.002109,
-            "observed": 1260,
+            "independent_days": 42,
+            "mean_stock_return": -0.00251,
+            "observed": 1271,
             "status": "DESCRIPTIVE_ONLY"
           }
         }
@@ -535,13 +535,28 @@
     "direction_mixed_or_unknown": true,
     "interpretation": "Direction unknown for early deferrals, so their stock returns are not comparable to long-call option outcomes. No causal inference.",
     "lookback_days": 100,
-    "signals_read": 11649,
+    "signals_read": 11708,
     "stocks_are_not_option_returns": true,
     "unreadable_rows": 0
   },
   "economics_first_acquisition": {
     "budget_not_probed_is_unprofitable": false,
     "days": [
+      {
+        "budget_not_probed": 40,
+        "date": "2026-12-08",
+        "earnings_rejected": 0,
+        "haiku_audit_inputs": 2,
+        "haiku_inputs": 8,
+        "mismatch_rejected": 0,
+        "mode": "active",
+        "quick_mc_survivors": 1,
+        "quote_probes": 8,
+        "roi_approved": 0,
+        "sector_survivors": 48,
+        "sonnet_analyzed": 2,
+        "trades": 0
+      },
       {
         "budget_not_probed": 45,
         "date": "2026-12-07",
@@ -676,37 +691,22 @@
         "sector_survivors": 90,
         "sonnet_analyzed": 2,
         "trades": 0
-      },
-      {
-        "budget_not_probed": 44,
-        "date": "2026-11-18",
-        "earnings_rejected": 2,
-        "haiku_audit_inputs": 2,
-        "haiku_inputs": 5,
-        "mismatch_rejected": 0,
-        "mode": "active",
-        "quick_mc_survivors": 0,
-        "quote_probes": 8,
-        "roi_approved": 0,
-        "sector_survivors": 52,
-        "sonnet_analyzed": 0,
-        "trades": 0
       }
     ],
     "interpretation": "Quote-probe budget deferrals are unpriced, not economic rejects.",
     "options_outcomes_for_unprobed_candidates": "UNKNOWN",
     "status": "OBSERVED_DESCRIPTIVE_ONLY",
     "totals": {
-      "budget_not_probed": 1168,
-      "earnings_rejected": 10,
+      "budget_not_probed": 1164,
+      "earnings_rejected": 8,
       "haiku_audit_inputs": 17,
-      "haiku_inputs": 58,
+      "haiku_inputs": 61,
       "mismatch_rejected": 4,
-      "quick_mc_survivors": 4,
+      "quick_mc_survivors": 5,
       "quote_probes": 80,
       "roi_approved": 0,
-      "sector_survivors": 1248,
-      "sonnet_analyzed": 14,
+      "sector_survivors": 1244,
+      "sonnet_analyzed": 16,
       "trades": 0
     }
   },
