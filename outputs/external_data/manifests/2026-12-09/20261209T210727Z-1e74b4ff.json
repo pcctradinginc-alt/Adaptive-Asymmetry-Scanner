@@ -1,0 +1,484 @@
+{
+  "run_id": "20261209T210727Z-1e74b4ff",
+  "generated_at": "2026-12-09T21:07:27+00:00",
+  "git_sha": "b6d52b44792c7e681356d0a6eac71ea5814b0e04",
+  "config_hash": "9aaf7a892de0",
+  "entries": [
+    {
+      "source_id": "fred_commodities",
+      "dataset": "alfred_dcoilbrenteu",
+      "fingerprint": "9deffdb27beb0db8",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "ca0931003de52152b8b54140d8f279b6e2286e39c5c7874806bf695af918cece",
+      "content_type": "application/json; charset=UTF-8",
+      "bytes": 726901,
+      "bytes_written": 6666,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 10,
+        "duplicate": 7476,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "entsoe_power",
+      "dataset": "da_price_DE_LU",
+      "fingerprint": "512a08000c710b2c",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "89359cef1674d0bd39db885357dcb35901bb6c19ba598cd96d6c35edcb0204e1",
+      "content_type": "text/xml",
+      "bytes": 49054082,
+      "bytes_written": 5804,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 6,
+        "duplicate": 2388,
+        "revision": 2
+      }
+    },
+    {
+      "source_id": "imf_portwatch_chokepoints",
+      "dataset": "daily_chokepoints",
+      "fingerprint": "5f91af36a87355fb",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "",
+      "content_type": "application/json",
+      "bytes": 0,
+      "bytes_written": 0,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 7448,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "imf_portwatch_disruptions",
+      "dataset": "disruptions",
+      "fingerprint": "948df0c59b0b50eb",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "",
+      "content_type": "application/json",
+      "bytes": 0,
+      "bytes_written": 0,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 944,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "imf_portwatch_ports",
+      "dataset": "daily_ports",
+      "fingerprint": "8f865368e05537a2",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "",
+      "content_type": "application/json",
+      "bytes": 0,
+      "bytes_written": 0,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 4578,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "nasdaq100_members",
+      "dataset": "nasdaq100",
+      "fingerprint": "5091cd9fb8e4d54e",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "45b074891db260c79df66acf3635fe795e38b0f212e4d89eaeb8ae219c461f8e",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 21560,
+      "bytes_written": 2230,
+      "parser_version": "market-public-1",
+      "feature_version": null,
+      "counts": {
+        "new": 2,
+        "duplicate": 0,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "finra_short_volume",
+      "dataset": "cnms_daily",
+      "fingerprint": "46c50f2e5717c7ad",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "3eec8e270805618f2ee68fd1b185b8c20132ff4c25ceeb588335e7fed86b04b8",
+      "content_type": "text/plain",
+      "bytes": 2751408,
+      "bytes_written": 466665,
+      "parser_version": "market-public-1",
+      "feature_version": null,
+      "counts": {
+        "new": 629,
+        "duplicate": 2516,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "finra_short_interest",
+      "dataset": "consolidated_short_interest",
+      "fingerprint": "8f7c73e5bad3cf97",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "fb6c6fd8550c8d3ed71af46ac76557db47f289baa13fb4ef9659be8237509319",
+      "content_type": "application/json",
+      "bytes": 25376144,
+      "bytes_written": 589485,
+      "parser_version": "market-public-1",
+      "feature_version": null,
+      "counts": {
+        "new": 868,
+        "duplicate": 2516,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "wikimedia_pageviews",
+      "dataset": "list_sp500",
+      "fingerprint": "d65366c2a1f87b9e",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "2c9c8e6f8fc5d99ca50a2406b7aa14c386936bbe7e6ed8482547adb17408f742",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 803214,
+      "bytes_written": 345446,
+      "parser_version": "market-public-1",
+      "feature_version": null,
+      "counts": {
+        "new": 502,
+        "duplicate": 1004,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "fomc_calendar",
+      "dataset": "fomc_meetings",
+      "fingerprint": "c045f5430e019b51",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "07ea15d6700d1160802aa300d872113402c97ce40fc19040e868d96691c3d054",
+      "content_type": "text/html",
+      "bytes": 169196,
+      "bytes_written": 0,
+      "parser_version": "calendars-1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 9,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "bls_release_calendar",
+      "dataset": "bls_schedule",
+      "fingerprint": "afebc3ba5a464941",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "92a350111ace106deaab5584e4084366bd367b594a0d0bad116008d82d63e501",
+      "content_type": "text/calendar",
+      "bytes": 80672,
+      "bytes_written": 0,
+      "parser_version": "calendars-1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 11,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "bea_release_calendar",
+      "dataset": "bea_schedule",
+      "fingerprint": "2223893840d651fb",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "5774525c10ec63520b36b7647a11fad4d192f5d1d609074109f692acd29ce721",
+      "content_type": "application/json",
+      "bytes": 12096,
+      "bytes_written": 0,
+      "parser_version": "calendars-1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 70,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "eurostat_sentiment",
+      "dataset": "toc",
+      "fingerprint": "1d10998517c17e15",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "7d36fab1edabe58daccda09e393ddd1c3ceb0fe57368341ddf00564d6ededea5",
+      "content_type": "text/plain;charset=UTF-8",
+      "bytes": 2280182,
+      "bytes_written": 0,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 7204,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "eurostat_industrial_production",
+      "dataset": "toc",
+      "fingerprint": "1d10998517c17e15",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "7d36fab1edabe58daccda09e393ddd1c3ceb0fe57368341ddf00564d6ededea5",
+      "content_type": "text/plain;charset=UTF-8",
+      "bytes": 2078252,
+      "bytes_written": 2364,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 2,
+        "duplicate": 2800,
+        "revision": 1
+      }
+    },
+    {
+      "source_id": "fred_us_macro",
+      "dataset": "alfred_umcsent",
+      "fingerprint": "349fc7cb02c610d2",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "754062097357ffd4b592709342f8b022a3e4b37cae3cd9c084c43903778691fd",
+      "content_type": "application/json; charset=UTF-8",
+      "bytes": 4050136,
+      "bytes_written": 0,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 41753,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "fred_regime_macro",
+      "dataset": "alfred_cpiaucsl",
+      "fingerprint": "8082b07895cab336",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "c9a615d00752bb02e2689b1530a0bf492a02116148af0042f48e0ebbc1e1ca3e",
+      "content_type": "application/json; charset=UTF-8",
+      "bytes": 2684312,
+      "bytes_written": 35383,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 7,
+        "duplicate": 27202,
+        "revision": 48
+      }
+    },
+    {
+      "source_id": "fred_world_macro",
+      "dataset": "alfred_payems",
+      "fingerprint": "18868b9497c859f1",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "100a09e9de5314599e744c49ec1454d8aba84e0e701000768b5b5d5db971e759",
+      "content_type": "application/json; charset=UTF-8",
+      "bytes": 615352,
+      "bytes_written": 0,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 6334,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "fred_liquidity",
+      "dataset": "alfred_rrpontsyd",
+      "fingerprint": "aa1b2db25a2985dc",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "0b567bd2cbde1094b5c6fe231e6c6f53a03a4b68dedb2dc0737b25b93ad5a400",
+      "content_type": "application/json; charset=UTF-8",
+      "bytes": 632997,
+      "bytes_written": 1944,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 3,
+        "duplicate": 3659,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "fred_market_expectations",
+      "dataset": "alfred_dgs2",
+      "fingerprint": "bdacb71ccea2c043",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "e63f60a2d366ded5ed8e5ad2dfcd9fcd23e71317a78b72da26de5ec5977ac65d",
+      "content_type": "application/json; charset=UTF-8",
+      "bytes": 4272270,
+      "bytes_written": 5272,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 8,
+        "duplicate": 19935,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "destatis_truck_toll",
+      "dataset": "catalogue",
+      "fingerprint": "e99228e1e7a04983",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "062688f4ed510d2d1b67030d9a7545b052ad661f6b8d14297b60ff576f0244df",
+      "content_type": "text/html",
+      "bytes": 15052,
+      "bytes_written": 22133,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 5,
+        "duplicate": 1104,
+        "revision": 26
+      }
+    },
+    {
+      "source_id": "bts_freight_tsi",
+      "dataset": "alfred_vintages",
+      "fingerprint": "90207eeef75e737d",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "55acbb742dfd4885dacfee73123d9620506d1144701fcb26711e0801fe2aecb0",
+      "content_type": "application/json; charset=UTF-8",
+      "bytes": 756148,
+      "bytes_written": 0,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 7883,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "bts_open_data_tsi",
+      "dataset": "catalog",
+      "fingerprint": "33315f01ec71439a",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "2a9caf2f5c9ff107f170fd62e068523668f7ed0544280d2b8fd2903fa484858b",
+      "content_type": "application/json;charset=utf-8",
+      "bytes": 761431,
+      "bytes_written": 141391,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 2,
+        "duplicate": 439,
+        "revision": 203
+      }
+    },
+    {
+      "source_id": "eurostat_road_freight_quarterly",
+      "dataset": "toc",
+      "fingerprint": "1d10998517c17e15",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "7d36fab1edabe58daccda09e393ddd1c3ceb0fe57368341ddf00564d6ededea5",
+      "content_type": "text/plain;charset=UTF-8",
+      "bytes": 2918658,
+      "bytes_written": 0,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 60962,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "eurostat_road_freight",
+      "dataset": "toc",
+      "fingerprint": "1d10998517c17e15",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "7d36fab1edabe58daccda09e393ddd1c3ceb0fe57368341ddf00564d6ededea5",
+      "content_type": "text/plain;charset=UTF-8",
+      "bytes": 2227828,
+      "bytes_written": 0,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 15128,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "estat_jp_truck",
+      "dataset": "stats_list",
+      "fingerprint": "5c2b781171c9a8f4",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "2f5e9f401ed4a9c07059101dc5e12f373d5b982e4208142f1c268f16c9247313",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 571831,
+      "bytes_written": 0,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 0,
+        "duplicate": 4440,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "nws_forecast",
+      "dataset": "points",
+      "fingerprint": "bb8c5744ed99e6bf",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "0e4721f4181f156e0659a7ed7aeb0bac5288bdc8c358cbde1be29a50cabe2add",
+      "content_type": "application/geo+json",
+      "bytes": 11323266,
+      "bytes_written": 1715773,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 2375,
+        "duplicate": 0,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "nws_alerts",
+      "dataset": "alerts_active",
+      "fingerprint": "1dbb2b88f029e4e5",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "307a5e3190e8472a556075dbf6bf6dc14bd5a4b4ddb91810cfbffa855c2086e7",
+      "content_type": "application/geo+json",
+      "bytes": 23772,
+      "bytes_written": 28939,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 45,
+        "duplicate": 0,
+        "revision": 0
+      }
+    },
+    {
+      "source_id": "nhc_storms",
+      "dataset": "current_storms",
+      "fingerprint": "09f9d997f0185c82",
+      "retrieved_at": "2026-12-09T21:07:27+00:00",
+      "content_hash": "faea5cf4718512d456018c5081c2b274d7709e4f7f69e4d0bb2556d0d33360d7",
+      "content_type": "application/json",
+      "bytes": 24,
+      "bytes_written": 653,
+      "parser_version": "1",
+      "feature_version": null,
+      "counts": {
+        "new": 1,
+        "duplicate": 0,
+        "revision": 0
+      }
+    }
+  ]
+}
