@@ -1,24 +1,18 @@
-# Daily Data Health Report – 2026-12-08
+# Daily Data Health Report – 2026-12-09
 
 **Safe Mode (Daten): aus** – gewichtete Data Quality 0.969
 
 Status: HEALTHY 47 · DEGRADED 3 · STALE 1 · BROKEN 0 · UNVALIDATED 13
-
-## Neue Änderungen
-
-- degradation: destatis_truck_toll HEALTHY → DEGRADED (Ingest FAIL: GENESIS meldet Status 7000: Für die Teiltabelle mit der Metadatenkombination:
-Indizes aus der Lkw-Mauterhebung (42191)
-Lkw-Maut-Fahrleistungsindex )
 
 ## Nicht gesunde Quellen
 
 | Quelle | Status | Kritikalität | Fehler in Folge | letzter Datenstand | betroffene Features/Modelle/Entscheidungen | Grund |
 |---|---|---|---|---|---|---|
 | finra_short_interest | STALE | NON_CRITICAL | 0 | 2026-11-13 | – | veraltet (Frequenz-Grenze der Registry) |
-| destatis_truck_toll | DEGRADED | IMPORTANT | 1 | 2026-10-01 | – | Ingest FAIL: GENESIS meldet Status 7000: Für die Teiltabelle mit der Metadatenkombination:
+| destatis_truck_toll | DEGRADED | IMPORTANT | 2 | 2026-10-01 | – | Ingest FAIL: GENESIS meldet Status 7000: Für die Teiltabelle mit der Metadatenkombination:
 Indizes aus der Lkw-Mauterhebung (42191)
 Lkw-Maut |
-| estat_jp_truck | DEGRADED | NON_CRITICAL | 0 | 2026-05-01 | – | RECOVERING 1/2: vollständiger Abruf ok, Bestätigung ausstehend |
+| estat_jp_truck | DEGRADED | NON_CRITICAL | 0 | 2026-05-01 | – | RECOVERING 1/2: kein neuer erfolgreicher Abruf seit der letzten Prüfung, Bestätigung ausstehend |
 | ncei_normals | DEGRADED | NON_CRITICAL | 0 | – | – | Missing-Rate 35% |
 
 ## Fallbacks
