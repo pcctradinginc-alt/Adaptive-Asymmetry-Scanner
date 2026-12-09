@@ -10,10 +10,10 @@
     "n_new_decisions": 0,
     "n_trade": 0
   },
-  "targets": 218,
-  "already_captured": 0,
-  "requested": 218,
-  "quotes": 205,
+  "targets": 36,
+  "already_captured": 23,
+  "requested": 13,
+  "quotes": 0,
   "missing": [
     "GE270521C00040000",
     "KVUE270219C00019000",
@@ -31,14 +31,14 @@
   ],
   "alpha_link_settlement": {
     "status": "OK",
-    "n_new_outcomes": 6,
+    "n_new_outcomes": 0,
     "n_pending_exit": 5,
     "n_exit_missing": 0
   },
   "alpha_link_coverage": {
     "schema": "alpha-option-link-coverage-v1",
     "as_of": "2026-12-09",
-    "generated_at": "2026-12-09T16:27:13+00:00",
+    "generated_at": "2026-12-09T18:24:36+00:00",
     "link_version": "alpha-option-link-v1",
     "link_start": "2026-11-02",
     "rule_version": "alpha-option-rule-v1",
@@ -676,23 +676,23 @@
   "paper_account": {
     "schema": "github-paper-account-report-v1",
     "status": "ACTIVE",
-    "generated_at": "2026-12-09T16:27:13+00:00",
+    "generated_at": "2026-12-09T18:24:36+00:00",
     "activated_at": "2026-11-09T20:00:47+00:00",
     "starting_cash_usd": 100000.0,
     "cash_usd": 85081.1,
     "open_risk_usd": 14935.8,
     "open_cost_basis_usd": 14918.9,
-    "open_market_value_usd": 12768.1,
+    "open_market_value_usd": 12769.1,
     "nav_at_cost_usd": 100000.0,
-    "nav_market_usd": 97849.2,
+    "nav_market_usd": 97850.2,
     "nav_market_status": "VERIFIED_MARKS",
     "valuation_day": "2026-12-09",
     "observed_mark_days": [
       "2026-12-09"
     ],
-    "nav_last_observed_usd": 97849.2,
+    "nav_last_observed_usd": 97850.2,
     "realized_pnl_usd": 0.0,
-    "unrealized_pnl_usd": -2150.8,
+    "unrealized_pnl_usd": -2149.8,
     "return_on_starting_capital_realized": 0.0,
     "return_on_starting_capital_at_cost": 0.0,
     "open_trades": 17,
@@ -827,10 +827,10 @@
       "ALD-f8930a543f14a3313ac3": {
         "status": "OBSERVED",
         "day": "2026-12-09",
-        "value_usd": 84.7,
+        "value_usd": 85.7,
         "quote_record_ids": [
           "72676c022afa6336fe15",
-          "3165f92d1e99db37974c"
+          "fda82a1b25c44613e503"
         ]
       },
       "ALD-f6442dfac803b9248988": {
@@ -861,5 +861,5 @@
     "new_open_or_skip": 0,
     "new_close": 0
   },
-  "observed_at": "2026-12-09T16:27:13.756398+00:00"
+  "observed_at": "2026-12-09T18:24:36.743351+00:00"
 }
