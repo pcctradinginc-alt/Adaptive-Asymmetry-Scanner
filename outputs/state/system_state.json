@@ -8,17 +8,17 @@
  "safe_mode_effect": "Wirkt nur auf den Research-Einfluss: keine positiven Boosts/Gewichte des Production Intelligence Adapters (validierte Abstinenz bleibt erlaubt), Promotionen pausiert, Meta-Learning nicht aktiv. Champion-Entscheidungen (Gates, Filter, Optionsauswahl) unverändert.",
  "data_health": {
   "status": "OK",
-  "data_quality": 0.969,
+  "data_quality": 0.992,
   "blocked_decisions": [],
   "disabled_signals": [],
   "unavailable_features": [],
   "stale_features": [],
   "global_reasons": [],
-  "generated": "2026-12-09T16:28:59+00:00",
+  "generated": "2026-12-10T03:33:42+00:00",
   "counts": {
-   "HEALTHY": 47,
-   "DEGRADED": 3,
-   "STALE": 1,
+   "HEALTHY": 49,
+   "DEGRADED": 2,
+   "STALE": 0,
    "BROKEN": 0,
    "UNVALIDATED": 13
   },
@@ -96,7 +96,7 @@
    },
    "data": {
     "level": "NORMAL",
-    "data_quality": 0.969
+    "data_quality": 0.992
    }
   },
   "reasons": [
@@ -111,7 +111,7 @@
    "safe_mode": false
   },
   "drift_input_timestamp": "2026-12-05T17:33:07+00:00",
-  "drift_input_age_days": 4.0,
+  "drift_input_age_days": 4.4,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -185,15 +185,15 @@
  "inputs": {
   "model_health": "c5f1157f0063",
   "meta_learning": "05f044e1f48c",
-  "data_health": "6bfd787aa1ff",
+  "data_health": "b2d9765de73b",
   "promotion": "63e14c4135fa",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
   "commodity_status": "b5aca39e89ba"
  },
- "state_version": 194,
- "fingerprint": "dd4abd6710180c65",
- "updated_at": "2026-12-09T16:28:59+00:00",
- "code_version": "40d9b279098c"
+ "state_version": 195,
+ "fingerprint": "47645687cfc5485e",
+ "updated_at": "2026-12-10T03:33:42+00:00",
+ "code_version": "2ffd547c1040"
 }
