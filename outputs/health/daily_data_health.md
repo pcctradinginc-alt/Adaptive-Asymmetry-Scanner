@@ -4,16 +4,11 @@
 
 Status: HEALTHY 49 · DEGRADED 1 · STALE 0 · BROKEN 1 · UNVALIDATED 13
 
-## Neue Änderungen
-
-- degradation: entsoe_power HEALTHY → BROKEN (PIT-Verletzung: 1 Beobachtungen mit available_at > retrieved_at)
-- recovery: finra_short_interest DEGRADED → HEALTHY
-
 ## Nicht gesunde Quellen
 
 | Quelle | Status | Kritikalität | Fehler in Folge | letzter Datenstand | betroffene Features/Modelle/Entscheidungen | Grund |
 |---|---|---|---|---|---|---|
-| entsoe_power | BROKEN | NON_CRITICAL | 1 | 2026-12-11 | – | PIT-Verletzung: 1 Beobachtungen mit available_at > retrieved_at |
+| entsoe_power | BROKEN | NON_CRITICAL | 2 | 2026-12-11 | – | PIT-Verletzung: 1 Beobachtungen mit available_at > retrieved_at |
 | ncei_normals | DEGRADED | NON_CRITICAL | 0 | – | – | Missing-Rate 35% |
 
 ## Fallbacks
