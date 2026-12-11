@@ -1,6 +1,6 @@
 # Expectation Alpha – SHADOW – Research, keine Handelsempfehlung
 
-Stand 2026-12-11T07:46:00+00:00 · config 9772eff4a0fef81d
+Stand 2026-12-11T09:51:30+00:00 · config 9772eff4a0fef81d
 
 Population EA_NEWS_CANDIDATE: n=591, Signaltage 36, Ereignis-Cluster 311, Status {'ABSTAIN': 521, 'WAIT': 66, 'TRADE': 4}
 
