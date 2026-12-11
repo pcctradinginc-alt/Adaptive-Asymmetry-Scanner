@@ -1,0 +1,66 @@
+{
+  "policy": "no-llm-acquisition-ridge-v1",
+  "day": "2026-12-11",
+  "mode": "research_only",
+  "production_influence": "NONE",
+  "orders": 0,
+  "model_id": "25f1583b99ce",
+  "action": "ABSTAIN",
+  "candidates_seen": 354,
+  "eligible_contracts": 36,
+  "watchlist": [
+    {
+      "ticker": "AAPL",
+      "signal_id": "f8a5eda54da94ab9ac5ad0fd7704ce17",
+      "contract": "AAPL270416C00340000",
+      "model_net_estimate": -0.02681,
+      "entry_ask_debit": 25.1,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "WMT",
+      "signal_id": "1774bb1b30254643834d84a65fc549d8",
+      "contract": "WMT270617C00125000",
+      "model_net_estimate": -0.02685,
+      "entry_ask_debit": 11.4,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "ALL",
+      "signal_id": "845c290ba3db4d14927b4c3866dbe31e",
+      "contract": "ALL270416C00250000",
+      "model_net_estimate": -0.030299,
+      "entry_ask_debit": 22.3,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "XOM",
+      "signal_id": "916f56876cb9406d806e125861673d71",
+      "contract": "XOM270416C00155000",
+      "model_net_estimate": -0.037488,
+      "entry_ask_debit": 10.55,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "LLY",
+      "signal_id": "bcd19e928d5b43ad9a80a51b5572c1a9",
+      "contract": "LLY270416C01380000",
+      "model_net_estimate": -0.038132,
+      "entry_ask_debit": 125.9,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    }
+  ],
+  "reason": "research_only_unvalidated",
+  "prediction_id": "091fc186104aa995",
+  "recorded_at": "2026-12-11T19:47:52.070242+00:00"
+}
