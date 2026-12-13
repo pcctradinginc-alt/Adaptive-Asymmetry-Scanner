@@ -1,5 +1,5 @@
 {
-  "measured_at": "2026-12-12T22:26:53+00:00",
+  "measured_at": "2026-12-13T15:05:19+00:00",
   "total_bytes_per_day": 130017720.5,
   "one_off_backfill_bytes": 1172927917,
   "projections_bytes": {
@@ -10,7 +10,7 @@
   "warn_mb_1y": 200.0,
   "flagged": true,
   "backend": "git",
-  "bytes_in_git": 149195881,
+  "bytes_in_git": 138558573,
   "bytes_offloaded": 0,
   "per_source": {
     "bea_release_calendar": {
@@ -224,25 +224,25 @@
       "normalized_bytes_per_day": 0.0
     },
     "imf_portwatch_chokepoints": {
-      "retrieval_days": 65,
+      "retrieval_days": 66,
       "rows": 36109,
       "one_off_backfill_bytes": 3728415,
-      "raw_bytes_per_day": 0.0,
-      "normalized_bytes_per_day": 0.0
-    },
-    "imf_portwatch_disruptions": {
-      "retrieval_days": 68,
-      "rows": 944,
-      "one_off_backfill_bytes": 747526,
       "raw_bytes_per_day": 0,
       "normalized_bytes_per_day": 0
     },
-    "imf_portwatch_ports": {
-      "retrieval_days": 63,
-      "rows": 105157,
-      "one_off_backfill_bytes": 6126087,
+    "imf_portwatch_disruptions": {
+      "retrieval_days": 69,
+      "rows": 944,
+      "one_off_backfill_bytes": 747526,
       "raw_bytes_per_day": 0.0,
       "normalized_bytes_per_day": 0.0
+    },
+    "imf_portwatch_ports": {
+      "retrieval_days": 64,
+      "rows": 105157,
+      "one_off_backfill_bytes": 6126087,
+      "raw_bytes_per_day": 0,
+      "normalized_bytes_per_day": 0
     },
     "imf_weo": {
       "retrieval_days": 2,
