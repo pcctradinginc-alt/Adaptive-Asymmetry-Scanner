@@ -3,7 +3,7 @@
   "decision_type": "RESEARCH_ONLY",
   "disclaimer": "No return promises. No automatically released trades. Human decision required.",
   "economics_status": "NEED_MORE_DATA",
-  "generated_at": "2026-12-05T17:33:32+00:00",
+  "generated_at": "2026-12-13T00:35:45+00:00",
   "learning": {
     "budget_rule": "Suggestions are never auto-registered; new hypotheses stay within the explorer budget.",
     "economically_unsuitable_structures": {},
@@ -56,24 +56,25 @@
     ],
     "failing_feature_combinations": {},
     "missing_data": {
-      "ABSTAIN:CAPITAL_ABOVE_MAX": 29,
+      "ABSTAIN:CAPITAL_ABOVE_MAX": 30,
+      "ABSTAIN:IV_ABOVE_MAX": 2,
       "ABSTAIN:IV_UNKNOWN": 8,
-      "ABSTAIN:LONG_BID_BELOW_MIN": 4,
-      "ABSTAIN:LONG_OPEN_INTEREST_BELOW_MIN": 112,
-      "ABSTAIN:LONG_QUOTE_NOT_USABLE_RTH": 2,
-      "ABSTAIN:LONG_SPREAD_TOO_WIDE": 42,
-      "ABSTAIN:NO_EXPIRY_IN_DTE_WINDOW": 20,
-      "ABSTAIN:SHORT_BID_BELOW_MIN": 13,
-      "ABSTAIN:SHORT_OPEN_INTEREST_BELOW_MIN": 47,
-      "ABSTAIN:SHORT_QUOTE_NOT_USABLE_RTH": 12,
-      "ABSTAIN:SHORT_SPREAD_TOO_WIDE": 44,
+      "ABSTAIN:LONG_BID_BELOW_MIN": 8,
+      "ABSTAIN:LONG_OPEN_INTEREST_BELOW_MIN": 142,
+      "ABSTAIN:LONG_QUOTE_NOT_USABLE_RTH": 6,
+      "ABSTAIN:LONG_SPREAD_TOO_WIDE": 52,
+      "ABSTAIN:NO_EXPIRY_IN_DTE_WINDOW": 40,
+      "ABSTAIN:SHORT_BID_BELOW_MIN": 14,
+      "ABSTAIN:SHORT_OPEN_INTEREST_BELOW_MIN": 58,
+      "ABSTAIN:SHORT_QUOTE_NOT_USABLE_RTH": 13,
+      "ABSTAIN:SHORT_SPREAD_TOO_WIDE": 55,
       "NO_EXECUTED_TRADES_WITH_EX_ANTE_SIGNAL_ID": 1,
       "PRE_LINK_PREDICTIONS_WITHOUT_OPTION_DECISION": 48
     },
     "problematic_regimes": {
       "vix_ge_20|spy_uptrend": {
-        "mean": -0.361914,
-        "n": 23
+        "mean": -0.377522,
+        "n": 28
       }
     },
     "promising_feature_combinations": {},

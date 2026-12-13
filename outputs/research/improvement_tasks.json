@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-12T11:27:22+00:00",
+ "generated": "2026-12-13T00:36:42+00:00",
  "last_runs": {
   "weekly": {
-   "generated": "2026-12-05T17:34:06+00:00",
+   "generated": "2026-12-13T00:36:42+00:00",
    "mail_status": "nothing_to_send",
    "pending": [],
    "deferred_by_weekly_limit": [],
@@ -527,26 +527,41 @@
    "last_send_error": null
   },
   "IMP-8ea10f58": {
-   "acceptance": [
-    "Abdeckung von dealer_oi_ratio in neuen geprüften Labels >= 50% binnen 20 Handelstagen nach Umsetzung (oder Merkmal entfernt)",
-    "keine Änderung an Prognosen anderer Merkmale"
-   ],
-   "benefit": "Das Merkmal wird tatsächlich nutzbar oder die Spezifikation ehrlich. Ob es die Prognose verbessert, ist offen und wird erst prospektiv gemessen – kein Renditeversprechen.",
+   "task_id": "IMP-8ea10f58",
+   "kind": "empty_feature",
+   "subject": "dealer_oi_ratio",
+   "priority": "P2",
    "category": "data",
-   "cause": "Das Merkmal wird zum Entscheidungszeitpunkt nicht oder unter anderem Namen ins Ledger geschrieben.",
-   "change": "Entweder einen numerischen Wert von dealer_oi_ratio dort ablegen bzw. auslesen, wo das Lernmodell ihn erwartet (eine klar dokumentierte Größe), oder das Merkmal bewusst aus LEDGER_FEATURES streichen.",
-   "costs": {
-    "api_calls": 0,
-    "compute": "vernachlässigbar",
-    "llm_calls": 0,
-    "paid_data": false
+   "short": "Merkmal dealer_oi_ratio im Options-Lernmodell kaum befüllt",
+   "fingerprint": "2683ba25273d",
+   "material": {
+    "priority": "P2",
+    "coverage": {
+     "5": "<25%",
+     "20": "<25%"
+    },
+    "format": [],
+    "top_level": false
    },
-   "data_as_of": "2026-11-28",
-   "effort": "klein (eine Lese- bzw. Erfassungsstelle, Tests)",
+   "scope": {
+    "feature": "dealer_oi_ratio",
+    "horizons": [
+     5,
+     20
+    ]
+   },
+   "finding": "Das Merkmal dealer_oi_ratio ist in den geprüften Options-Labels kaum befüllt: 5 T 20% von 2571 Labels, 20 T 25% von 1981 Labels.",
+   "problem": "Ein Merkmal, das das Modell mangels Werten verwirft, steht nur scheinbar in der Spezifikation: Information, die erfasst wird, geht verloren, und Varianten mit dieser Merkmalsgruppe testen etwas anderes als beabsichtigt.",
+   "severity_reason": "Merkmal überwiegend leer – betrifft jede Prognose des Options-Lernmodells.",
    "evidence": [
-    "5 T: dealer_oi_ratio in 25% der 1990 geprüften Options-Labels befüllt (Schwelle 50%) – das Modell verwirft das Merkmal",
-    "20 T: dealer_oi_ratio in 46% der 954 geprüften Options-Labels befüllt (Schwelle 50%) – das Modell verwirft das Merkmal",
-    "Kandidaten-Ledger: dealer_oi_ratio in 1976 von 11046 Zeilen unter 'features', davon 1976 als Zahl; als eigenes Feld außerhalb von 'features': 0"
+    "5 T: dealer_oi_ratio in 20% der 2571 geprüften Options-Labels befüllt (Schwelle 50%) – das Modell verwirft das Merkmal",
+    "20 T: dealer_oi_ratio in 25% der 1981 geprüften Options-Labels befüllt (Schwelle 50%) – das Modell verwirft das Merkmal",
+    "Kandidaten-Ledger: dealer_oi_ratio in 1995 von 12453 Zeilen unter 'features', davon 1995 als Zahl; als eigenes Feld außerhalb von 'features': 0"
+   ],
+   "sources": [
+    "outputs/research/option_learner/improvement.json",
+    "outputs/research/option_learner/status_<h>d.json",
+    "outputs/candidate_ledger/"
    ],
    "files": [
     "modules/option_learner.py (LEDGER_FEATURES, features)",
@@ -555,46 +570,31 @@
     "modules/option_learner.py:95",
     "pipeline.py:660"
    ],
-   "finding": "Das Merkmal dealer_oi_ratio ist in den geprüften Options-Labels kaum befüllt: 5 T 25% von 1990 Labels, 20 T 46% von 954 Labels.",
-   "fingerprint": "2d035cbdff7c",
-   "kind": "empty_feature",
-   "material": {
-    "coverage": {
-     "5": "<25%",
-     "20": "<50%"
-    },
-    "format": [],
-    "priority": "P2",
-    "top_level": false
-   },
-   "priority": "P2",
-   "problem": "Ein Merkmal, das das Modell mangels Werten verwirft, steht nur scheinbar in der Spezifikation: Information, die erfasst wird, geht verloren, und Varianten mit dieser Merkmalsgruppe testen etwas anderes als beabsichtigt.",
+   "cause": "Das Merkmal wird zum Entscheidungszeitpunkt nicht oder unter anderem Namen ins Ledger geschrieben.",
+   "verify": "In outputs/candidate_ledger/ Format und Speicherort von dealer_oi_ratio auszählen und mit option_learner.features() vergleichen.",
+   "change": "Entweder einen numerischen Wert von dealer_oi_ratio dort ablegen bzw. auslesen, wo das Lernmodell ihn erwartet (eine klar dokumentierte Größe), oder das Merkmal bewusst aus LEDGER_FEATURES streichen.",
+   "benefit": "Das Merkmal wird tatsächlich nutzbar oder die Spezifikation ehrlich. Ob es die Prognose verbessert, ist offen und wird erst prospektiv gemessen – kein Renditeversprechen.",
    "risks": "Eine Änderung der Merkmale ergibt eine neue Experimentversion: Forward-Evidenz, Referenz und Varianten beginnen für diese Version neu.",
-   "scope": {
-    "feature": "dealer_oi_ratio",
-    "horizons": [
-     5,
-     20
-    ]
+   "effort": "klein (eine Lese- bzw. Erfassungsstelle, Tests)",
+   "costs": {
+    "api_calls": 0,
+    "llm_calls": 0,
+    "paid_data": false,
+    "compute": "vernachlässigbar"
    },
-   "severity_reason": "Merkmal überwiegend leer – betrifft jede Prognose des Options-Lernmodells.",
-   "short": "Merkmal dealer_oi_ratio im Options-Lernmodell kaum befüllt",
-   "sources": [
-    "outputs/research/option_learner/improvement.json",
-    "outputs/research/option_learner/status_<h>d.json",
-    "outputs/candidate_ledger/"
+   "acceptance": [
+    "Abdeckung von dealer_oi_ratio in neuen geprüften Labels >= 50% binnen 20 Handelstagen nach Umsetzung (oder Merkmal entfernt)",
+    "keine Änderung an Prognosen anderer Merkmale"
    ],
-   "subject": "dealer_oi_ratio",
-   "task_id": "IMP-8ea10f58",
    "tests": [
     "Test: option_learner.features() liefert für eine Ledger-Zeile im tatsächlichen Format von dealer_oi_ratio den erwarteten Zahlenwert",
     "Test: fehlender oder ungültiger Wert bleibt fehlend (keine erfundenen Werte)"
    ],
-   "verify": "In outputs/candidate_ledger/ Format und Speicherort von dealer_oi_ratio auszählen und mit option_learner.features() vergleichen.",
+   "data_as_of": "2026-12-13",
    "status": "REJECTED",
    "decision_note": "Kein Reader-Fehler: 5d directional dealer_oi_ratio 478/507, census 2/980; 20d directional 416/445, census 0/47. 0 Reader-Mismatches. Fehlende Quellwerte nicht erfinden; Audit 21.11.2026.",
    "first_detected": "2026-11-14T15:24:13+00:00",
-   "last_changed": "2026-11-28T17:11:01+00:00",
+   "last_changed": "2026-12-13T00:36:42+00:00",
    "resolved_at": null,
    "resolved_reason": null,
    "unknown_reason": null,

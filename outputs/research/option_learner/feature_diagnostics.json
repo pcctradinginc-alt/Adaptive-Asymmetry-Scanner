@@ -1,6 +1,6 @@
 {
   "schema": "option-feature-cohort-diagnostics-v1",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-13",
   "research_only": true,
   "production_influence": "NONE",
   "real_orders": false,
@@ -20,71 +20,71 @@
       "horizon": 5,
       "verified_only": true,
       "selection": "option_learner.candidates -> VERIFIED (archived entry AND exit)",
-      "n_ledger_rows": 11574,
-      "n_unique_ledger_keys": 11574,
+      "n_ledger_rows": 12453,
+      "n_unique_ledger_keys": 12453,
       "all_ledger_numeric_feature_counts": {
-        "impact": 1063,
-        "surprise": 1063,
-        "options_skew_ratio": 2140,
-        "options_skew_25d": 2045,
-        "dealer_oi_ratio": 1984
+        "impact": 1072,
+        "surprise": 1072,
+        "options_skew_ratio": 2155,
+        "options_skew_25d": 2060,
+        "dealer_oi_ratio": 1995
       },
       "total": {
-        "labels": 2196,
-        "unique_candidates": 1095,
+        "labels": 2571,
+        "unique_candidates": 1247,
         "feature_coverage": {
           "impact": {
-            "numeric": 529,
-            "fraction": 0.2409
+            "numeric": 544,
+            "fraction": 0.2116
           },
           "surprise": {
-            "numeric": 529,
-            "fraction": 0.2409
+            "numeric": 544,
+            "fraction": 0.2116
           },
           "options_skew_ratio": {
-            "numeric": 533,
-            "fraction": 0.2427
+            "numeric": 551,
+            "fraction": 0.2143
           },
           "options_skew_25d": {
-            "numeric": 528,
-            "fraction": 0.2404
+            "numeric": 546,
+            "fraction": 0.2124
           },
           "dealer_oi_ratio": {
-            "numeric": 501,
-            "fraction": 0.2281
+            "numeric": 519,
+            "fraction": 0.2019
           }
         }
       },
       "by_sample": {
         "directional": {
-          "labels": 529,
-          "unique_candidates": 418,
+          "labels": 544,
+          "unique_candidates": 424,
           "feature_coverage": {
             "impact": {
-              "numeric": 529,
+              "numeric": 544,
               "fraction": 1.0
             },
             "surprise": {
-              "numeric": 529,
+              "numeric": 544,
               "fraction": 1.0
             },
             "options_skew_ratio": {
-              "numeric": 529,
+              "numeric": 544,
               "fraction": 1.0
             },
             "options_skew_25d": {
-              "numeric": 524,
-              "fraction": 0.9905
+              "numeric": 539,
+              "fraction": 0.9908
             },
             "dealer_oi_ratio": {
-              "numeric": 497,
-              "fraction": 0.9395
+              "numeric": 512,
+              "fraction": 0.9412
             }
           }
         },
         "research_census": {
-          "labels": 1667,
-          "unique_candidates": 677,
+          "labels": 2027,
+          "unique_candidates": 823,
           "feature_coverage": {
             "impact": {
               "numeric": 0,
@@ -95,16 +95,16 @@
               "fraction": 0.0
             },
             "options_skew_ratio": {
-              "numeric": 4,
-              "fraction": 0.0024
+              "numeric": 7,
+              "fraction": 0.0035
             },
             "options_skew_25d": {
-              "numeric": 4,
-              "fraction": 0.0024
+              "numeric": 7,
+              "fraction": 0.0035
             },
             "dealer_oi_ratio": {
-              "numeric": 4,
-              "fraction": 0.0024
+              "numeric": 7,
+              "fraction": 0.0035
             }
           }
         }
@@ -137,27 +137,27 @@
           }
         },
         "from_research_census_start": {
-          "labels": 1750,
-          "unique_candidates": 708,
+          "labels": 2125,
+          "unique_candidates": 860,
           "feature_coverage": {
             "impact": {
-              "numeric": 83,
-              "fraction": 0.0474
+              "numeric": 98,
+              "fraction": 0.0461
             },
             "surprise": {
-              "numeric": 83,
-              "fraction": 0.0474
+              "numeric": 98,
+              "fraction": 0.0461
             },
             "options_skew_ratio": {
-              "numeric": 87,
-              "fraction": 0.0497
+              "numeric": 105,
+              "fraction": 0.0494
             },
             "options_skew_25d": {
-              "numeric": 84,
+              "numeric": 102,
               "fraction": 0.048
             },
             "dealer_oi_ratio": {
-              "numeric": 84,
+              "numeric": 102,
               "fraction": 0.048
             }
           }
@@ -165,108 +165,108 @@
       },
       "by_expression": {
         "single": {
-          "labels": 1094,
-          "unique_candidates": 1094,
+          "labels": 1246,
+          "unique_candidates": 1246,
           "feature_coverage": {
             "impact": {
-              "numeric": 418,
-              "fraction": 0.3821
+              "numeric": 424,
+              "fraction": 0.3403
             },
             "surprise": {
-              "numeric": 418,
-              "fraction": 0.3821
+              "numeric": 424,
+              "fraction": 0.3403
             },
             "options_skew_ratio": {
-              "numeric": 420,
-              "fraction": 0.3839
+              "numeric": 427,
+              "fraction": 0.3427
             },
             "options_skew_25d": {
-              "numeric": 417,
-              "fraction": 0.3812
+              "numeric": 424,
+              "fraction": 0.3403
             },
             "dealer_oi_ratio": {
-              "numeric": 396,
-              "fraction": 0.362
+              "numeric": 403,
+              "fraction": 0.3234
             }
           }
         },
         "single_alt": {
-          "labels": 653,
-          "unique_candidates": 653,
+          "labels": 789,
+          "unique_candidates": 789,
           "feature_coverage": {
             "impact": {
-              "numeric": 29,
-              "fraction": 0.0444
+              "numeric": 34,
+              "fraction": 0.0431
             },
             "surprise": {
-              "numeric": 29,
-              "fraction": 0.0444
+              "numeric": 34,
+              "fraction": 0.0431
             },
             "options_skew_ratio": {
-              "numeric": 31,
-              "fraction": 0.0475
+              "numeric": 37,
+              "fraction": 0.0469
             },
             "options_skew_25d": {
-              "numeric": 30,
-              "fraction": 0.0459
+              "numeric": 36,
+              "fraction": 0.0456
             },
             "dealer_oi_ratio": {
-              "numeric": 30,
-              "fraction": 0.0459
+              "numeric": 36,
+              "fraction": 0.0456
             }
           }
         },
         "spread": {
-          "labels": 449,
-          "unique_candidates": 449,
+          "labels": 536,
+          "unique_candidates": 536,
           "feature_coverage": {
             "impact": {
-              "numeric": 82,
-              "fraction": 0.1826
+              "numeric": 86,
+              "fraction": 0.1604
             },
             "surprise": {
-              "numeric": 82,
-              "fraction": 0.1826
+              "numeric": 86,
+              "fraction": 0.1604
             },
             "options_skew_ratio": {
-              "numeric": 82,
-              "fraction": 0.1826
+              "numeric": 87,
+              "fraction": 0.1623
             },
             "options_skew_25d": {
-              "numeric": 81,
-              "fraction": 0.1804
+              "numeric": 86,
+              "fraction": 0.1604
             },
             "dealer_oi_ratio": {
-              "numeric": 75,
-              "fraction": 0.167
+              "numeric": 80,
+              "fraction": 0.1493
             }
           }
         }
       },
       "by_gate": {
         "bearish_disabled": {
-          "labels": 154,
-          "unique_candidates": 121,
+          "labels": 158,
+          "unique_candidates": 123,
           "feature_coverage": {
             "impact": {
-              "numeric": 154,
+              "numeric": 158,
               "fraction": 1.0
             },
             "surprise": {
-              "numeric": 154,
+              "numeric": 158,
               "fraction": 1.0
             },
             "options_skew_ratio": {
-              "numeric": 154,
+              "numeric": 158,
               "fraction": 1.0
             },
             "options_skew_25d": {
-              "numeric": 150,
-              "fraction": 0.974
+              "numeric": 154,
+              "fraction": 0.9747
             },
             "dealer_oi_ratio": {
-              "numeric": 145,
-              "fraction": 0.9416
+              "numeric": 149,
+              "fraction": 0.943
             }
           }
         },
@@ -297,34 +297,34 @@
           }
         },
         "earnings_gate": {
-          "labels": 34,
-          "unique_candidates": 29,
+          "labels": 37,
+          "unique_candidates": 30,
           "feature_coverage": {
             "impact": {
               "numeric": 34,
-              "fraction": 1.0
+              "fraction": 0.9189
             },
             "surprise": {
               "numeric": 34,
-              "fraction": 1.0
+              "fraction": 0.9189
             },
             "options_skew_ratio": {
-              "numeric": 34,
+              "numeric": 37,
               "fraction": 1.0
             },
             "options_skew_25d": {
-              "numeric": 34,
+              "numeric": 37,
               "fraction": 1.0
             },
             "dealer_oi_ratio": {
-              "numeric": 34,
+              "numeric": 37,
               "fraction": 1.0
             }
           }
         },
         "economics_first_earnings_gate": {
-          "labels": 26,
-          "unique_candidates": 10,
+          "labels": 30,
+          "unique_candidates": 12,
           "feature_coverage": {
             "impact": {
               "numeric": 0,
@@ -349,8 +349,8 @@
           }
         },
         "economics_first_excessive_quote_friction": {
-          "labels": 8,
-          "unique_candidates": 3,
+          "labels": 11,
+          "unique_candidates": 4,
           "feature_coverage": {
             "impact": {
               "numeric": 0,
@@ -375,8 +375,8 @@
           }
         },
         "economics_first_quote_probe_budget": {
-          "labels": 1278,
-          "unique_candidates": 532,
+          "labels": 1527,
+          "unique_candidates": 636,
           "feature_coverage": {
             "impact": {
               "numeric": 0,
@@ -401,28 +401,28 @@
           }
         },
         "impact_x_surprise_below_floor": {
-          "labels": 14,
-          "unique_candidates": 12,
+          "labels": 16,
+          "unique_candidates": 13,
           "feature_coverage": {
             "impact": {
-              "numeric": 14,
+              "numeric": 16,
               "fraction": 1.0
             },
             "surprise": {
-              "numeric": 14,
+              "numeric": 16,
               "fraction": 1.0
             },
             "options_skew_ratio": {
-              "numeric": 14,
+              "numeric": 16,
               "fraction": 1.0
             },
             "options_skew_25d": {
-              "numeric": 14,
+              "numeric": 16,
               "fraction": 1.0
             },
             "dealer_oi_ratio": {
-              "numeric": 12,
-              "fraction": 0.8571
+              "numeric": 14,
+              "fraction": 0.875
             }
           }
         },
@@ -479,60 +479,60 @@
           }
         },
         "mismatch_below_min": {
-          "labels": 202,
-          "unique_candidates": 161,
+          "labels": 208,
+          "unique_candidates": 163,
           "feature_coverage": {
             "impact": {
-              "numeric": 202,
+              "numeric": 208,
               "fraction": 1.0
             },
             "surprise": {
-              "numeric": 202,
+              "numeric": 208,
               "fraction": 1.0
             },
             "options_skew_ratio": {
-              "numeric": 202,
+              "numeric": 208,
               "fraction": 1.0
             },
             "options_skew_25d": {
-              "numeric": 202,
+              "numeric": 208,
               "fraction": 1.0
             },
             "dealer_oi_ratio": {
-              "numeric": 188,
-              "fraction": 0.9307
+              "numeric": 194,
+              "fraction": 0.9327
             }
           }
         },
         "options_design_roi_or_edge": {
-          "labels": 68,
-          "unique_candidates": 47,
+          "labels": 71,
+          "unique_candidates": 48,
           "feature_coverage": {
             "impact": {
-              "numeric": 68,
+              "numeric": 71,
               "fraction": 1.0
             },
             "surprise": {
-              "numeric": 68,
+              "numeric": 71,
               "fraction": 1.0
             },
             "options_skew_ratio": {
-              "numeric": 68,
+              "numeric": 71,
               "fraction": 1.0
             },
             "options_skew_25d": {
-              "numeric": 68,
+              "numeric": 71,
               "fraction": 1.0
             },
             "dealer_oi_ratio": {
-              "numeric": 62,
-              "fraction": 0.9118
+              "numeric": 65,
+              "fraction": 0.9155
             }
           }
         },
         "prescreen_no": {
-          "labels": 46,
-          "unique_candidates": 17,
+          "labels": 67,
+          "unique_candidates": 24,
           "feature_coverage": {
             "impact": {
               "numeric": 0,
@@ -583,8 +583,8 @@
           }
         },
         "sector_momentum_weak": {
-          "labels": 305,
-          "unique_candidates": 113,
+          "labels": 385,
+          "unique_candidates": 144,
           "feature_coverage": {
             "impact": {
               "numeric": 0,
@@ -1415,13 +1415,117 @@
               "fraction": 0.0283
             }
           }
+        },
+        "2026-11-30": {
+          "labels": 110,
+          "unique_candidates": 40,
+          "feature_coverage": {
+            "impact": {
+              "numeric": 3,
+              "fraction": 0.0273
+            },
+            "surprise": {
+              "numeric": 3,
+              "fraction": 0.0273
+            },
+            "options_skew_ratio": {
+              "numeric": 6,
+              "fraction": 0.0545
+            },
+            "options_skew_25d": {
+              "numeric": 6,
+              "fraction": 0.0545
+            },
+            "dealer_oi_ratio": {
+              "numeric": 6,
+              "fraction": 0.0545
+            }
+          }
+        },
+        "2026-12-01": {
+          "labels": 100,
+          "unique_candidates": 40,
+          "feature_coverage": {
+            "impact": {
+              "numeric": 8,
+              "fraction": 0.08
+            },
+            "surprise": {
+              "numeric": 8,
+              "fraction": 0.08
+            },
+            "options_skew_ratio": {
+              "numeric": 8,
+              "fraction": 0.08
+            },
+            "options_skew_25d": {
+              "numeric": 8,
+              "fraction": 0.08
+            },
+            "dealer_oi_ratio": {
+              "numeric": 8,
+              "fraction": 0.08
+            }
+          }
+        },
+        "2026-12-03": {
+          "labels": 84,
+          "unique_candidates": 34,
+          "feature_coverage": {
+            "impact": {
+              "numeric": 2,
+              "fraction": 0.0238
+            },
+            "surprise": {
+              "numeric": 2,
+              "fraction": 0.0238
+            },
+            "options_skew_ratio": {
+              "numeric": 2,
+              "fraction": 0.0238
+            },
+            "options_skew_25d": {
+              "numeric": 2,
+              "fraction": 0.0238
+            },
+            "dealer_oi_ratio": {
+              "numeric": 2,
+              "fraction": 0.0238
+            }
+          }
+        },
+        "2026-12-04": {
+          "labels": 81,
+          "unique_candidates": 38,
+          "feature_coverage": {
+            "impact": {
+              "numeric": 2,
+              "fraction": 0.0247
+            },
+            "surprise": {
+              "numeric": 2,
+              "fraction": 0.0247
+            },
+            "options_skew_ratio": {
+              "numeric": 2,
+              "fraction": 0.0247
+            },
+            "options_skew_25d": {
+              "numeric": 2,
+              "fraction": 0.0247
+            },
+            "dealer_oi_ratio": {
+              "numeric": 2,
+              "fraction": 0.0247
+            }
+          }
         }
       },
       "source_audit": {
         "impact": {
-          "numeric_in_source": 529,
-          "valid_and_extracted": 529,
-          "missing_key": 1667,
+          "numeric_in_source": 544,
+          "valid_and_extracted": 544,
+          "missing_key": 2027,
           "null_value": 0,
           "invalid_non_numeric": 0,
           "reader_mismatch": 0,
@@ -1429,9 +1533,9 @@
           "numeric_top_level_only": 0
         },
         "surprise": {
-          "numeric_in_source": 529,
-          "valid_and_extracted": 529,
-          "missing_key": 1667,
+          "numeric_in_source": 544,
+          "valid_and_extracted": 544,
+          "missing_key": 2027,
           "null_value": 0,
           "invalid_non_numeric": 0,
           "reader_mismatch": 0,
@@ -1439,9 +1543,9 @@
           "numeric_top_level_only": 0
         },
         "options_skew_ratio": {
-          "numeric_in_source": 533,
-          "valid_and_extracted": 533,
-          "missing_key": 1663,
+          "numeric_in_source": 551,
+          "valid_and_extracted": 551,
+          "missing_key": 2020,
           "null_value": 0,
           "invalid_non_numeric": 0,
           "reader_mismatch": 0,
@@ -1449,9 +1553,9 @@
           "numeric_top_level_only": 0
         },
         "options_skew_25d": {
-          "numeric_in_source": 528,
-          "valid_and_extracted": 528,
-          "missing_key": 1663,
+          "numeric_in_source": 546,
+          "valid_and_extracted": 546,
+          "missing_key": 2020,
           "null_value": 5,
           "invalid_non_numeric": 0,
           "reader_mismatch": 0,
@@ -1459,9 +1563,9 @@
           "numeric_top_level_only": 0
         },
         "dealer_oi_ratio": {
-          "numeric_in_source": 501,
-          "valid_and_extracted": 501,
-          "missing_key": 1663,
+          "numeric_in_source": 519,
+          "valid_and_extracted": 519,
+          "missing_key": 2020,
           "null_value": 32,
           "invalid_non_numeric": 0,
           "reader_mismatch": 0,
@@ -1472,7 +1576,7 @@
       "source_rows_unmatched": 0,
       "reader_consistency": "CONSISTENT",
       "reader_mismatches": {},
-      "frozen_directional_decision_timestamp_count": 37,
+      "frozen_directional_decision_timestamp_count": 52,
       "per_feature_pit_provenance": "NOT_RECORDED",
       "interpretation_limitations": [
         "Coverage describes verified labels, not the full tradable population.",
@@ -1482,95 +1586,95 @@
         "Missing features are not imputed, backfilled, or set to zero."
       ],
       "manifest": {
-        "cutoff": "2026-12-05",
-        "n_labels": 2196,
-        "labels_sha256": "568599e3d9f1fd4d",
+        "cutoff": "2026-12-13",
+        "n_labels": 2571,
+        "labels_sha256": "586b1097305018f7",
         "first_signal": "2026-10-14",
-        "last_signal": "2026-11-27",
+        "last_signal": "2026-12-04",
         "by_expression": {
-          "single": 1094,
-          "single_alt": 653,
-          "spread": 449
+          "single": 1246,
+          "single_alt": 789,
+          "spread": 536
         },
         "all_labels_verified": true,
         "trains_model": true
       },
       "stored_status_reconciliation": {
         "status": "REPRODUCED",
-        "stored_labels": 2196,
-        "stored_manifest": "568599e3d9f1fd4d",
-        "current_manifest": "568599e3d9f1fd4d"
+        "stored_labels": 2571,
+        "stored_manifest": "586b1097305018f7",
+        "current_manifest": "586b1097305018f7"
       }
     },
     "20": {
       "horizon": 20,
       "verified_only": true,
       "selection": "option_learner.candidates -> VERIFIED (archived entry AND exit)",
-      "n_ledger_rows": 11574,
-      "n_unique_ledger_keys": 11574,
+      "n_ledger_rows": 12453,
+      "n_unique_ledger_keys": 12453,
       "all_ledger_numeric_feature_counts": {
-        "impact": 1063,
-        "surprise": 1063,
-        "options_skew_ratio": 2140,
-        "options_skew_25d": 2045,
-        "dealer_oi_ratio": 1984
+        "impact": 1072,
+        "surprise": 1072,
+        "options_skew_ratio": 2155,
+        "options_skew_25d": 2060,
+        "dealer_oi_ratio": 1995
       },
       "total": {
-        "labels": 1479,
-        "unique_candidates": 817,
+        "labels": 1981,
+        "unique_candidates": 1012,
         "feature_coverage": {
           "impact": {
-            "numeric": 504,
-            "fraction": 0.3408
+            "numeric": 520,
+            "fraction": 0.2625
           },
           "surprise": {
-            "numeric": 504,
-            "fraction": 0.3408
+            "numeric": 520,
+            "fraction": 0.2625
           },
           "options_skew_ratio": {
-            "numeric": 506,
-            "fraction": 0.3421
+            "numeric": 524,
+            "fraction": 0.2645
           },
           "options_skew_25d": {
-            "numeric": 501,
-            "fraction": 0.3387
+            "numeric": 519,
+            "fraction": 0.262
           },
           "dealer_oi_ratio": {
-            "numeric": 477,
-            "fraction": 0.3225
+            "numeric": 492,
+            "fraction": 0.2484
           }
         }
       },
       "by_sample": {
         "directional": {
-          "labels": 504,
-          "unique_candidates": 407,
+          "labels": 520,
+          "unique_candidates": 413,
           "feature_coverage": {
             "impact": {
-              "numeric": 504,
+              "numeric": 520,
               "fraction": 1.0
             },
             "surprise": {
-              "numeric": 504,
+              "numeric": 520,
               "fraction": 1.0
             },
             "options_skew_ratio": {
-              "numeric": 504,
+              "numeric": 520,
               "fraction": 1.0
             },
             "options_skew_25d": {
-              "numeric": 499,
-              "fraction": 0.9901
+              "numeric": 515,
+              "fraction": 0.9904
             },
             "dealer_oi_ratio": {
-              "numeric": 475,
-              "fraction": 0.9425
+              "numeric": 488,
+              "fraction": 0.9385
             }
           }
         },
         "research_census": {
-          "labels": 975,
-          "unique_candidates": 410,
+          "labels": 1461,
+          "unique_candidates": 599,
           "feature_coverage": {
             "impact": {
               "numeric": 0,
@@ -1581,16 +1685,16 @@
               "fraction": 0.0
             },
             "options_skew_ratio": {
-              "numeric": 2,
-              "fraction": 0.0021
+              "numeric": 4,
+              "fraction": 0.0027
             },
             "options_skew_25d": {
-              "numeric": 2,
-              "fraction": 0.0021
+              "numeric": 4,
+              "fraction": 0.0027
             },
             "dealer_oi_ratio": {
-              "numeric": 2,
-              "fraction": 0.0021
+              "numeric": 4,
+              "fraction": 0.0027
             }
           }
         }
@@ -1623,142 +1727,142 @@
           }
         },
         "from_research_census_start": {
-          "labels": 1036,
-          "unique_candidates": 433,
+          "labels": 1538,
+          "unique_candidates": 628,
           "feature_coverage": {
             "impact": {
-              "numeric": 61,
-              "fraction": 0.0589
+              "numeric": 77,
+              "fraction": 0.0501
             },
             "surprise": {
-              "numeric": 61,
-              "fraction": 0.0589
+              "numeric": 77,
+              "fraction": 0.0501
             },
             "options_skew_ratio": {
-              "numeric": 63,
-              "fraction": 0.0608
+              "numeric": 81,
+              "fraction": 0.0527
             },
             "options_skew_25d": {
-              "numeric": 60,
-              "fraction": 0.0579
+              "numeric": 78,
+              "fraction": 0.0507
             },
             "dealer_oi_ratio": {
-              "numeric": 63,
-              "fraction": 0.0608
+              "numeric": 78,
+              "fraction": 0.0507
             }
           }
         }
       },
       "by_expression": {
         "single": {
-          "labels": 816,
-          "unique_candidates": 816,
+          "labels": 1011,
+          "unique_candidates": 1011,
           "feature_coverage": {
             "impact": {
-              "numeric": 407,
-              "fraction": 0.4988
+              "numeric": 413,
+              "fraction": 0.4085
             },
             "surprise": {
-              "numeric": 407,
-              "fraction": 0.4988
+              "numeric": 413,
+              "fraction": 0.4085
             },
             "options_skew_ratio": {
-              "numeric": 408,
-              "fraction": 0.5
+              "numeric": 415,
+              "fraction": 0.4105
             },
             "options_skew_25d": {
-              "numeric": 405,
-              "fraction": 0.4963
+              "numeric": 412,
+              "fraction": 0.4075
             },
             "dealer_oi_ratio": {
-              "numeric": 385,
-              "fraction": 0.4718
+              "numeric": 391,
+              "fraction": 0.3867
             }
           }
         },
         "single_alt": {
-          "labels": 380,
-          "unique_candidates": 380,
+          "labels": 572,
+          "unique_candidates": 572,
           "feature_coverage": {
             "impact": {
-              "numeric": 21,
-              "fraction": 0.0553
+              "numeric": 27,
+              "fraction": 0.0472
             },
             "surprise": {
-              "numeric": 21,
-              "fraction": 0.0553
+              "numeric": 27,
+              "fraction": 0.0472
             },
             "options_skew_ratio": {
-              "numeric": 22,
-              "fraction": 0.0579
+              "numeric": 29,
+              "fraction": 0.0507
             },
             "options_skew_25d": {
-              "numeric": 21,
-              "fraction": 0.0553
+              "numeric": 28,
+              "fraction": 0.049
             },
             "dealer_oi_ratio": {
-              "numeric": 22,
-              "fraction": 0.0579
+              "numeric": 28,
+              "fraction": 0.049
             }
           }
         },
         "spread": {
-          "labels": 283,
-          "unique_candidates": 283,
+          "labels": 398,
+          "unique_candidates": 398,
           "feature_coverage": {
             "impact": {
-              "numeric": 76,
-              "fraction": 0.2686
+              "numeric": 80,
+              "fraction": 0.201
             },
             "surprise": {
-              "numeric": 76,
-              "fraction": 0.2686
+              "numeric": 80,
+              "fraction": 0.201
             },
             "options_skew_ratio": {
-              "numeric": 76,
-              "fraction": 0.2686
+              "numeric": 80,
+              "fraction": 0.201
             },
             "options_skew_25d": {
-              "numeric": 75,
-              "fraction": 0.265
+              "numeric": 79,
+              "fraction": 0.1985
             },
             "dealer_oi_ratio": {
-              "numeric": 70,
-              "fraction": 0.2473
+              "numeric": 73,
+              "fraction": 0.1834
             }
           }
         }
       },
       "by_gate": {
         "bearish_disabled": {
-          "labels": 142,
-          "unique_candidates": 116,
+          "labels": 150,
+          "unique_candidates": 119,
           "feature_coverage": {
             "impact": {
-              "numeric": 142,
+              "numeric": 150,
               "fraction": 1.0
             },
             "surprise": {
-              "numeric": 142,
+              "numeric": 150,
               "fraction": 1.0
             },
             "options_skew_ratio": {
-              "numeric": 142,
+              "numeric": 150,
               "fraction": 1.0
             },
             "options_skew_25d": {
-              "numeric": 138,
-              "fraction": 0.9718
+              "numeric": 146,
+              "fraction": 0.9733
             },
             "dealer_oi_ratio": {
-              "numeric": 136,
-              "fraction": 0.9577
+              "numeric": 141,
+              "fraction": 0.94
             }
           }
         },
         "deep_analysis_veto_or_invalid": {
-          "labels": 2,
-          "unique_candidates": 1,
+          "labels": 4,
+          "unique_candidates": 2,
           "feature_coverage": {
             "impact": {
               "numeric": 0,
@@ -1769,15 +1873,15 @@
               "fraction": 0.0
             },
             "options_skew_ratio": {
-              "numeric": 2,
+              "numeric": 4,
               "fraction": 1.0
             },
             "options_skew_25d": {
-              "numeric": 2,
+              "numeric": 4,
               "fraction": 1.0
             },
             "dealer_oi_ratio": {
-              "numeric": 2,
+              "numeric": 4,
               "fraction": 1.0
             }
           }
@@ -1809,8 +1913,34 @@
           }
         },
         "economics_first_earnings_gate": {
-          "labels": 12,
-          "unique_candidates": 5,
+          "labels": 26,
+          "unique_candidates": 10,
+          "feature_coverage": {
+            "impact": {
+              "numeric": 0,
+              "fraction": 0.0
+            },
+            "surprise": {
+              "numeric": 0,
+              "fraction": 0.0
+            },
+            "options_skew_ratio": {
+              "numeric": 0,
+              "fraction": 0.0
+            },
+            "options_skew_25d": {
+              "numeric": 0,
+              "fraction": 0.0
+            },
+            "dealer_oi_ratio": {
+              "numeric": 0,
+              "fraction": 0.0
+            }
+          }
+        },
+        "economics_first_excessive_quote_friction": {
+          "labels": 3,
+          "unique_candidates": 1,
           "feature_coverage": {
             "impact": {
               "numeric": 0,
@@ -1835,8 +1965,8 @@
           }
         },
         "economics_first_quote_probe_budget": {
-          "labels": 796,
-          "unique_candidates": 340,
+          "labels": 1141,
+          "unique_candidates": 478,
           "feature_coverage": {
             "impact": {
               "numeric": 0,
@@ -1939,60 +2069,60 @@
           }
         },
         "mismatch_below_min": {
-          "labels": 195,
-          "unique_candidates": 158,
+          "labels": 198,
+          "unique_candidates": 159,
           "feature_coverage": {
             "impact": {
-              "numeric": 195,
+              "numeric": 198,
               "fraction": 1.0
             },
             "surprise": {
-              "numeric": 195,
+              "numeric": 198,
               "fraction": 1.0
             },
             "options_skew_ratio": {
-              "numeric": 195,
+              "numeric": 198,
               "fraction": 1.0
             },
             "options_skew_25d": {
-              "numeric": 195,
+              "numeric": 198,
               "fraction": 1.0
             },
             "dealer_oi_ratio": {
-              "numeric": 181,
-              "fraction": 0.9282
+              "numeric": 184,
+              "fraction": 0.9293
             }
           }
         },
         "options_design_roi_or_edge": {
-          "labels": 63,
-          "unique_candidates": 45,
+          "labels": 68,
+          "unique_candidates": 47,
           "feature_coverage": {
             "impact": {
-              "numeric": 63,
+              "numeric": 68,
               "fraction": 1.0
             },
             "surprise": {
-              "numeric": 63,
+              "numeric": 68,
               "fraction": 1.0
             },
             "options_skew_ratio": {
-              "numeric": 63,
+              "numeric": 68,
               "fraction": 1.0
             },
             "options_skew_25d": {
-              "numeric": 63,
+              "numeric": 68,
               "fraction": 1.0
             },
             "dealer_oi_ratio": {
-              "numeric": 57,
-              "fraction": 0.9048
+              "numeric": 62,
+              "fraction": 0.9118
             }
           }
         },
         "prescreen_no": {
-          "labels": 20,
-          "unique_candidates": 8,
+          "labels": 38,
+          "unique_candidates": 14,
           "feature_coverage": {
             "impact": {
               "numeric": 0,
@@ -2043,8 +2173,8 @@
           }
         },
         "sector_momentum_weak": {
-          "labels": 145,
-          "unique_candidates": 56,
+          "labels": 249,
+          "unique_candidates": 94,
           "feature_coverage": {
             "impact": {
               "numeric": 0,
@@ -2693,13 +2823,143 @@
               "fraction": 0.055
             }
           }
+        },
+        "2026-11-16": {
+          "labels": 105,
+          "unique_candidates": 38,
+          "feature_coverage": {
+            "impact": {
+              "numeric": 3,
+              "fraction": 0.0286
+            },
+            "surprise": {
+              "numeric": 3,
+              "fraction": 0.0286
+            },
+            "options_skew_ratio": {
+              "numeric": 5,
+              "fraction": 0.0476
+            },
+            "options_skew_25d": {
+              "numeric": 5,
+              "fraction": 0.0476
+            },
+            "dealer_oi_ratio": {
+              "numeric": 5,
+              "fraction": 0.0476
+            }
+          }
+        },
+        "2026-11-17": {
+          "labels": 100,
+          "unique_candidates": 40,
+          "feature_coverage": {
+            "impact": {
+              "numeric": 2,
+              "fraction": 0.02
+            },
+            "surprise": {
+              "numeric": 2,
+              "fraction": 0.02
+            },
+            "options_skew_ratio": {
+              "numeric": 2,
+              "fraction": 0.02
+            },
+            "options_skew_25d": {
+              "numeric": 2,
+              "fraction": 0.02
+            },
+            "dealer_oi_ratio": {
+              "numeric": 2,
+              "fraction": 0.02
+            }
+          }
+        },
+        "2026-11-18": {
+          "labels": 101,
+          "unique_candidates": 39,
+          "feature_coverage": {
+            "impact": {
+              "numeric": 0,
+              "fraction": 0.0
+            },
+            "surprise": {
+              "numeric": 0,
+              "fraction": 0.0
+            },
+            "options_skew_ratio": {
+              "numeric": 0,
+              "fraction": 0.0
+            },
+            "options_skew_25d": {
+              "numeric": 0,
+              "fraction": 0.0
+            },
+            "dealer_oi_ratio": {
+              "numeric": 0,
+              "fraction": 0.0
+            }
+          }
+        },
+        "2026-11-19": {
+          "labels": 96,
+          "unique_candidates": 38,
+          "feature_coverage": {
+            "impact": {
+              "numeric": 6,
+              "fraction": 0.0625
+            },
+            "surprise": {
+              "numeric": 6,
+              "fraction": 0.0625
+            },
+            "options_skew_ratio": {
+              "numeric": 6,
+              "fraction": 0.0625
+            },
+            "options_skew_25d": {
+              "numeric": 6,
+              "fraction": 0.0625
+            },
+            "dealer_oi_ratio": {
+              "numeric": 6,
+              "fraction": 0.0625
+            }
+          }
+        },
+        "2026-11-20": {
+          "labels": 100,
+          "unique_candidates": 40,
+          "feature_coverage": {
+            "impact": {
+              "numeric": 5,
+              "fraction": 0.05
+            },
+            "surprise": {
+              "numeric": 5,
+              "fraction": 0.05
+            },
+            "options_skew_ratio": {
+              "numeric": 5,
+              "fraction": 0.05
+            },
+            "options_skew_25d": {
+              "numeric": 5,
+              "fraction": 0.05
+            },
+            "dealer_oi_ratio": {
+              "numeric": 2,
+              "fraction": 0.02
+            }
+          }
         }
       },
       "source_audit": {
         "impact": {
-          "numeric_in_source": 504,
-          "valid_and_extracted": 504,
-          "missing_key": 975,
+          "numeric_in_source": 520,
+          "valid_and_extracted": 520,
+          "missing_key": 1461,
           "null_value": 0,
           "invalid_non_numeric": 0,
           "reader_mismatch": 0,
@@ -2707,9 +2967,9 @@
           "numeric_top_level_only": 0
         },
         "surprise": {
-          "numeric_in_source": 504,
-          "valid_and_extracted": 504,
-          "missing_key": 975,
+          "numeric_in_source": 520,
+          "valid_and_extracted": 520,
+          "missing_key": 1461,
           "null_value": 0,
           "invalid_non_numeric": 0,
           "reader_mismatch": 0,
@@ -2717,9 +2977,9 @@
           "numeric_top_level_only": 0
         },
         "options_skew_ratio": {
-          "numeric_in_source": 506,
-          "valid_and_extracted": 506,
-          "missing_key": 973,
+          "numeric_in_source": 524,
+          "valid_and_extracted": 524,
+          "missing_key": 1457,
           "null_value": 0,
           "invalid_non_numeric": 0,
           "reader_mismatch": 0,
@@ -2727,9 +2987,9 @@
           "numeric_top_level_only": 0
         },
         "options_skew_25d": {
-          "numeric_in_source": 501,
-          "valid_and_extracted": 501,
-          "missing_key": 973,
+          "numeric_in_source": 519,
+          "valid_and_extracted": 519,
+          "missing_key": 1457,
           "null_value": 5,
           "invalid_non_numeric": 0,
           "reader_mismatch": 0,
@@ -2737,10 +2997,10 @@
           "numeric_top_level_only": 0
         },
         "dealer_oi_ratio": {
-          "numeric_in_source": 477,
-          "valid_and_extracted": 477,
-          "missing_key": 973,
-          "null_value": 29,
+          "numeric_in_source": 492,
+          "valid_and_extracted": 492,
+          "missing_key": 1457,
+          "null_value": 32,
           "invalid_non_numeric": 0,
           "reader_mismatch": 0,
           "reader_without_valid_source": 0,
@@ -2750,7 +3010,7 @@
       "source_rows_unmatched": 0,
       "reader_consistency": "CONSISTENT",
       "reader_mismatches": {},
-      "frozen_directional_decision_timestamp_count": 15,
+      "frozen_directional_decision_timestamp_count": 31,
       "per_feature_pit_provenance": "NOT_RECORDED",
       "interpretation_limitations": [
         "Coverage describes verified labels, not the full tradable population.",
@@ -2760,33 +3020,33 @@
         "Missing features are not imputed, backfilled, or set to zero."
       ],
       "manifest": {
-        "cutoff": "2026-12-05",
-        "n_labels": 1479,
-        "labels_sha256": "f7f54c8828fc4ebc",
+        "cutoff": "2026-12-13",
+        "n_labels": 1981,
+        "labels_sha256": "77e38ea4d2806267",
         "first_signal": "2026-10-14",
-        "last_signal": "2026-11-13",
+        "last_signal": "2026-11-20",
         "by_expression": {
-          "single": 816,
-          "single_alt": 380,
-          "spread": 283
+          "single": 1011,
+          "single_alt": 572,
+          "spread": 398
         },
         "all_labels_verified": true,
         "trains_model": true
       },
       "stored_status_reconciliation": {
         "status": "REPRODUCED",
-        "stored_labels": 1479,
-        "stored_manifest": "f7f54c8828fc4ebc",
-        "current_manifest": "f7f54c8828fc4ebc"
+        "stored_labels": 1981,
+        "stored_manifest": "77e38ea4d2806267",
+        "current_manifest": "77e38ea4d2806267"
       }
     }
   },
   "raw_20d_minus_5d_coverage": {
-    "impact": 0.0999,
-    "surprise": 0.0999,
-    "options_skew_ratio": 0.0994,
-    "options_skew_25d": 0.0983,
-    "dealer_oi_ratio": 0.0944
+    "impact": 0.0509,
+    "surprise": 0.0509,
+    "options_skew_ratio": 0.0502,
+    "options_skew_25d": 0.0496,
+    "dealer_oi_ratio": 0.0465
   },
   "root_cause_status": "READ_PATH_CONSISTENT__COHORT_AND_STAGE_COMPOSITION_TO_REVIEW",
   "required_next_decision": "Keep experiment frozen. Inspect by_sample/by_era/by_gate/by_signal_day and feature-specific source missingness before any feature edit or ablation.",

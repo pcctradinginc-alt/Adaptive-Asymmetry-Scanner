@@ -1,9 +1,7 @@
 {
  "schema": "system-state-v2",
- "safe_mode": true,
- "safe_mode_reason": [
-  "MODEL: EXCESSIVE MODEL DISAGREEMENT"
- ],
+ "safe_mode": false,
+ "safe_mode_reason": [],
  "safe_mode_scope": "research_influence_only",
  "safe_mode_effect": "Wirkt nur auf den Research-Einfluss: keine positiven Boosts/Gewichte des Production Intelligence Adapters (validierte Abstinenz bleibt erlaubt), Promotionen pausiert, Meta-Learning nicht aktiv. Champion-Entscheidungen (Gates, Filter, Optionsauswahl) unverändert.",
  "data_health": {
@@ -25,17 +23,15 @@
   "fallbacks": []
  },
  "model_health": {
-  "status": "SAFE_MODE",
-  "reasons": [
-   "EXCESSIVE MODEL DISAGREEMENT"
-  ],
-  "updated": "2026-12-05T17:33:22+00:00"
+  "status": "OK",
+  "reasons": [],
+  "updated": "2026-12-13T00:35:29+00:00"
  },
  "drift_state": {
   "level": "MODERATE",
   "components": {
    "feature": {
-    "level": "MODERATE",
+    "level": "MILD",
     "features_out_of_range": [
      "tnx"
     ],
@@ -44,42 +40,42 @@
      "vix": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": 21.67,
+      "value": 23.25,
       "p01": 12.2374,
       "p99": 33.3101
      },
      "vix_chg_21": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": 5.06,
+      "value": 5.76,
       "p01": -11.8762,
       "p99": 13.7307
      },
      "spy_trend_200": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": -0.0059,
+      "value": -0.0381,
       "p01": -0.1303,
       "p99": 0.1626
      },
      "spy_mom_63": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": -0.0523,
+      "value": -0.0708,
       "p01": -0.1323,
       "p99": 0.1471
      },
      "tnx": {
-      "level": "MODERATE",
-      "excess": 0.0653,
-      "value": 5.022,
+      "level": "MILD",
+      "excess": 0.0275,
+      "value": 4.883,
       "p01": 1.0993,
       "p99": 4.7817
      },
      "curve_10y_3m": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": 0.804,
+      "value": 0.638,
       "p01": -1.5086,
       "p99": 2.0797
      }
@@ -100,7 +96,7 @@
    }
   },
   "reasons": [
-   "FEATURE DRIFT MODERATE: ['tnx']",
+   "FEATURE DRIFT MILD: ['tnx']",
    "MODEL DRIFT MODERATE: 0.333 der Modelle verschlechtern sich"
   ],
   "policy_version": "drift-v1",
@@ -110,8 +106,8 @@
    "allow_weight_increase": false,
    "safe_mode": false
   },
-  "drift_input_timestamp": "2026-12-05T17:33:07+00:00",
-  "drift_input_age_days": 7.2,
+  "drift_input_timestamp": "2026-12-13T00:35:07+00:00",
+  "drift_input_age_days": 0.0,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -183,17 +179,17 @@
   }
  },
  "inputs": {
-  "model_health": "c5f1157f0063",
-  "meta_learning": "05f044e1f48c",
+  "model_health": "a28738bd2b10",
+  "meta_learning": "15453ef684c2",
   "data_health": "fba03e4e3238",
   "promotion": "19fd24f7df1b",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
-  "commodity_status": "b5aca39e89ba"
+  "commodity_status": "23816ec251c3"
  },
- "state_version": 203,
- "fingerprint": "b2168d4a0284cb85",
- "updated_at": "2026-12-12T22:28:47+00:00",
- "code_version": "859158c9fe45"
+ "state_version": 205,
+ "fingerprint": "bf053bb70306c740",
+ "updated_at": "2026-12-13T00:35:29+00:00",
+ "code_version": "4e3e334ca84d"
 }

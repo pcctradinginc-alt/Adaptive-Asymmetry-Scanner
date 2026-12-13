@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-12",
   "groups": {
     "OPEN": {
       "diff_vs_open": null,
@@ -13,28 +13,29 @@
     "SKIP_CAPACITY": {
       "diff_vs_open": null,
       "mean_underlying_ret": null,
-      "n": 20,
+      "n": 22,
       "n_priced": 0,
       "states": {
-        "NOT_DUE": 20
+        "NOT_DUE": 22
       }
     },
     "SKIP_DATA": {
       "diff_vs_open": null,
-      "mean_underlying_ret": null,
+      "mean_underlying_ret": -0.606067,
       "n": 6,
-      "n_priced": 0,
+      "n_priced": 6,
       "states": {
-        "NOT_DUE": 6
+        "PRICED": 6
       }
     },
     "SKIP_ECONOMICS": {
       "diff_vs_open": null,
-      "mean_underlying_ret": null,
-      "n": 39,
-      "n_priced": 0,
+      "mean_underlying_ret": -0.024963,
+      "n": 58,
+      "n_priced": 4,
       "states": {
-        "NOT_DUE": 39
+        "NOT_DUE": 54,
+        "PRICED": 4
       }
     }
   },
@@ -301,49 +302,69 @@
         "signal_id": "ALS-5ec24a03d171fdb21713",
         "status": "NOT_DUE",
         "ticker": "XOM"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-92a7bd3650e55fbba02f",
+        "status": "NOT_DUE",
+        "ticker": "NVDA"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-b7c5de1427fb9bb7c661",
+        "status": "NOT_DUE",
+        "ticker": "PLD"
       }
     ],
     "SKIP_DATA": [
       {
         "decision_day": "2026-11-10",
         "exit_target_day": "2026-12-09",
+        "ret": -0.205883,
         "signal_id": "ALS-929df631227774477b9d",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "NVDA"
       },
       {
         "decision_day": "2026-11-10",
         "exit_target_day": "2026-12-09",
+        "ret": -0.888841,
         "signal_id": "ALS-f5a94e12fcf931c1437b",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "SNDK"
       },
       {
         "decision_day": "2026-11-10",
         "exit_target_day": "2026-12-09",
+        "ret": 0.124846,
         "signal_id": "ALS-c1b035f89bbda97169c6",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "WDC"
       },
       {
         "decision_day": "2026-11-10",
         "exit_target_day": "2026-12-09",
+        "ret": -0.888841,
         "signal_id": "ALS-1ff0c3d2a549fbc0d81b",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "SNDK"
       },
       {
         "decision_day": "2026-11-10",
         "exit_target_day": "2026-12-09",
+        "ret": -0.888841,
         "signal_id": "ALS-641d899855f12a4094c7",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "SNDK"
       },
       {
         "decision_day": "2026-11-10",
         "exit_target_day": "2026-12-09",
+        "ret": -0.888841,
         "signal_id": "ALS-f4a06c6f0b01e0f2dc54",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "SNDK"
       }
     ],
@@ -351,29 +372,33 @@
       {
         "decision_day": "2026-11-10",
         "exit_target_day": "2026-12-09",
+        "ret": 0.02074,
         "signal_id": "ALS-a1c4b8592e67a86486aa",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "NDSN"
       },
       {
         "decision_day": "2026-11-10",
         "exit_target_day": "2026-12-09",
+        "ret": -0.011285,
         "signal_id": "ALS-e17ec518ee9997600aa8",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "XEL"
       },
       {
         "decision_day": "2026-11-10",
         "exit_target_day": "2026-12-09",
+        "ret": -0.036478,
         "signal_id": "ALS-2ed12e2edd385b228251",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "PNW"
       },
       {
         "decision_day": "2026-11-10",
         "exit_target_day": "2026-12-09",
+        "ret": -0.072831,
         "signal_id": "ALS-fc06efb399d49d19ff1d",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "STT"
       },
       {
@@ -620,8 +645,141 @@
         "signal_id": "ALS-e243558bb4cff395bffe",
         "status": "NOT_DUE",
         "ticker": "SKYD"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-70fffff28986e54dd5da",
+        "status": "NOT_DUE",
+        "ticker": "CVX"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-a173a251661fbd655e73",
+        "status": "NOT_DUE",
+        "ticker": "CRM"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-6979c706fe91b223542e",
+        "status": "NOT_DUE",
+        "ticker": "COP"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-c0e94faf1d89e56912c7",
+        "status": "NOT_DUE",
+        "ticker": "LIN"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-abd8147a73dc6ebdfa0a",
+        "status": "NOT_DUE",
+        "ticker": "COIN"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-3e849d67ea84c0a98b27",
+        "status": "NOT_DUE",
+        "ticker": "MRNA"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-013a3479bda1ae94e9c8",
+        "status": "NOT_DUE",
+        "ticker": "BXP"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-ac93d494f9cac2eb3b55",
+        "status": "NOT_DUE",
+        "ticker": "ACN"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-240bd1a11e0bdfda1c31",
+        "status": "NOT_DUE",
+        "ticker": "MAA"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-d3082b3c6b95b16e5806",
+        "status": "NOT_DUE",
+        "ticker": "COO"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-e00814792796a05a5d66",
+        "status": "NOT_DUE",
+        "ticker": "AES"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-b06609136d14de8a33e3",
+        "status": "NOT_DUE",
+        "ticker": "L"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-716e77a6c3d741d27ad9",
+        "status": "NOT_DUE",
+        "ticker": "NI"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-8ff42a6f832d22cf826f",
+        "status": "NOT_DUE",
+        "ticker": "XOM"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-a231684030985dc8387a",
+        "status": "NOT_DUE",
+        "ticker": "SKYD"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-c1a44130411054ace7a3",
+        "status": "NOT_DUE",
+        "ticker": "REG"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-03d66aa677f629839ce6",
+        "status": "NOT_DUE",
+        "ticker": "PEP"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-1f6d96df673018c6b986",
+        "status": "NOT_DUE",
+        "ticker": "ORCL"
+      },
+      {
+        "decision_day": "2026-12-07",
+        "exit_target_day": "2027-01-06",
+        "signal_id": "ALS-3cbe074caa5b77a77804",
+        "status": "NOT_DUE",
+        "ticker": "SNA"
       }
     ]
   },
-  "status": "NOT_DUE"
+  "status": "DESCRIPTIVE"
 }
