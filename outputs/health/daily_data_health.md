@@ -1,4 +1,4 @@
-# Daily Data Health Report – 2026-12-13
+# Daily Data Health Report – 2026-12-14
 
 **Safe Mode (Daten): aus** – gewichtete Data Quality 0.957
 
@@ -8,7 +8,7 @@ Status: HEALTHY 48 · DEGRADED 1 · STALE 1 · BROKEN 1 · UNVALIDATED 13
 
 | Quelle | Status | Kritikalität | Fehler in Folge | letzter Datenstand | betroffene Features/Modelle/Entscheidungen | Grund |
 |---|---|---|---|---|---|---|
-| entsoe_power | BROKEN | NON_CRITICAL | 6 | 2026-12-14 | – | PIT-Verletzung: 1 Beobachtungen mit available_at > retrieved_at; letzte erfolgreiche Aktualisierung 4.03 T > 3 T; 6 Fehlschläge in Folge |
+| entsoe_power | BROKEN | NON_CRITICAL | 7 | 2026-12-14 | – | PIT-Verletzung: 1 Beobachtungen mit available_at > retrieved_at; letzte erfolgreiche Aktualisierung 4.29 T > 3 T; 7 Fehlschläge in Folge |
 | imf_portwatch_disruptions | STALE | NON_CRITICAL | 0 | 2026-08-14 | – | veraltet (Frequenz-Grenze der Registry) |
 | ncei_normals | DEGRADED | NON_CRITICAL | 0 | – | – | Missing-Rate 35% |
 
