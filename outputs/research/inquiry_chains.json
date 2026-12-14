@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T17:34:23+00:00",
+  "generated": "2026-12-14T23:27:20+00:00",
   "n": 17,
   "status_counts": {
     "UNDER_TEST": 11,
@@ -701,7 +701,7 @@
       "question_1_not_understood": {
         "id": "failure:underlying_unknown",
         "kind": "prediction_error",
-        "finding": "Verlust-Ursache underlying_unknown: 89 % der Verlierer (Ø -0.6660805555555556)",
+        "finding": "Verlust-Ursache underlying_unknown: 89 % der Verlierer (Ø -0.6382837837837838)",
         "keys": [
           "champion_trades",
           "underlying_unknown"
@@ -752,7 +752,7 @@
   "research_learning": {
     "by_quarter": {
       "2026-Q4": {
-        "tested": 97,
+        "tested": 98,
         "success_rate": 0.0
       }
     },
@@ -762,6 +762,17 @@
     },
     "by_idea_source": {
       "open_question": {
+        "tested": 1,
+        "success": 0,
+        "prospective": 0,
+        "data_gap": 0,
+        "rejected": 1,
+        "posterior_success": 0.1667,
+        "posterior_sd": 0.1409,
+        "wasted_capacity": 1,
+        "assessment": "zu wenig getestet"
+      },
+      "forecast_error": {
         "tested": 1,
         "success": 0,
         "prospective": 0,
