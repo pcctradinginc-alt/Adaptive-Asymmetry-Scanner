@@ -107,7 +107,7 @@
    "safe_mode": false
   },
   "drift_input_timestamp": "2026-12-13T00:35:07+00:00",
-  "drift_input_age_days": 2.4,
+  "drift_input_age_days": 2.6,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -117,10 +117,11 @@
   "version": "scanner_rules@9aaf7a892de0"
  },
  "promotion_state": {
-  "generated": "2026-12-12T10:15:15+00:00",
+  "generated": "2026-12-15T12:10:07+00:00",
   "policy_version": "promo-v1",
   "counts": {
-   "PROSPECTIVE_CHALLENGER": 22
+   "PROSPECTIVE_CHALLENGER": 21,
+   "REJECTED": 1
   },
   "with_influence": [],
   "max_automatic_influence": "ABSTENTION_ONLY"
@@ -182,14 +183,14 @@
   "model_health": "a28738bd2b10",
   "meta_learning": "15453ef684c2",
   "data_health": "eaea1781cfd7",
-  "promotion": "19fd24f7df1b",
+  "promotion": "928f102b443e",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
   "commodity_status": "23816ec251c3"
  },
- "state_version": 210,
- "fingerprint": "3951980451471a94",
- "updated_at": "2026-12-15T10:17:59+00:00",
- "code_version": "edbc4bdc9072"
+ "state_version": 211,
+ "fingerprint": "d8d02e0b672fe063",
+ "updated_at": "2026-12-15T14:48:07+00:00",
+ "code_version": "4930c8d2b5db"
 }

@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-15T12:10:07+00:00",
+ "generated": "2026-12-15T14:48:07+00:00",
  "policy_version": "promo-v1",
  "policy_hash": "3c13594cc843f89d",
  "max_automatic_influence": "ABSTENTION_ONLY",
- "code_version": "044523e4a8f4",
+ "code_version": "4930c8d2b5db",
  "data_version": "9f3cd02b7f8f9d98",
  "integrity": {
   "registry": [],
@@ -254,7 +254,7 @@
      "vix_normal"
     ],
     "max_sector_share_fired": 0.5,
-    "dominant_sector_fired": "Financial Services",
+    "dominant_sector_fired": "Technology",
     "abstention": {
      "n_blocked": 2,
      "blocked_trade_win_rate": 0.0,
@@ -2061,7 +2061,7 @@
    "registered_at": "2026-10-03T21:00:00Z",
    "decision": "REJECT",
    "reasons": [
-    "Gegenrichtung (H_alt) signifikant – REJECT, kein Vorzeichenwechsel; ggf. neue Hypothese registrieren und erneut prospektiv testen"
+    "terminal: REJECTED"
    ],
    "next_requirement": null,
    "recommendation": null,
@@ -3144,5 +3144,5 @@
   "n_resolved_decisions": 5,
   "n_excluded_approximate_outcomes": 0
  },
- "state_hash": "0e31f3d36e96ccd9b6eb5324f73fd7a6f0599a7cc0da978a9841f23ab13fd0f0"
+ "state_hash": "a1e8f3434a6dc432aedc1b331ad60833d8a9ff4d4cef99323f9062ba95626807"
 }
