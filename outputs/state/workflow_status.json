@@ -1415,13 +1415,13 @@
         "conclusion": "success",
         "delay_hours": -2.4,
         "runs_today": 1,
-        "recovered": false,
-        "recoveries_today": 0,
-        "artifact_ok": true,
-        "action": null,
+        "recovered": true,
+        "recoveries_today": 1,
+        "artifact_ok": false,
+        "action": "DISPATCH",
         "stale_upstream": [],
-        "reason": null,
-        "state": "OK"
+        "reason": "Frist 2026-12-15T15:41+00:00 \u00fcberschritten, Tag nicht versorgt",
+        "state": "RECOVERY_TRIGGERED"
       },
       "scanner": {
         "file": "scanner.yml",
@@ -1435,18 +1435,21 @@
         "recoveries_today": 0,
         "artifact_ok": false,
         "action": null,
-        "stale_upstream": [],
-        "reason": null,
-        "state": "PENDING"
+        "stale_upstream": [
+          "source_health"
+        ],
+        "reason": "sp\u00e4tester Start 2026-12-15T20:00+00:00 \u00fcberschritten \u2013 kein versp\u00e4teter Lauf au\u00dferhalb der regul\u00e4ren Sitzung",
+        "state": "MISSED",
+        "window_closed": true
       },
       "feedback": {
         "file": "feedback.yml",
         "expected": "2026-12-15T15:30+00:00",
         "deadline": "2026-12-15T23:30+00:00",
-        "actual_last_run": "2026-12-15T12:05:43Z",
+        "actual_last_run": "2026-12-15T14:43:40Z",
         "conclusion": "success",
         "delay_hours": -3.4,
-        "runs_today": 1,
+        "runs_today": 2,
         "recovered": false,
         "recoveries_today": 0,
         "artifact_ok": null,
@@ -1510,6 +1513,9 @@
       "source_health": 1
     },
     "2026-12-14": {
+      "source_health": 1
+    },
+    "2026-12-15": {
       "source_health": 1
     }
   }
