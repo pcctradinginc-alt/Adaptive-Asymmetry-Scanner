@@ -1,72 +1,6 @@
 {
   "version": "wf-sched-v1",
   "days": {
-    "2026-11-24": {
-      "external_data": {
-        "file": "external_data.yml",
-        "expected": "2026-11-24T06:17+00:00",
-        "deadline": "2026-11-24T16:17+00:00",
-        "actual_last_run": "2026-11-24T17:48:44Z",
-        "conclusion": "success",
-        "delay_hours": 11.5,
-        "runs_today": 1,
-        "recovered": false,
-        "recoveries_today": 0,
-        "artifact_ok": true,
-        "action": null,
-        "stale_upstream": [],
-        "reason": null,
-        "state": "OK"
-      },
-      "source_health": {
-        "file": "source_health.yml",
-        "expected": "2026-11-24T12:41+00:00",
-        "deadline": "2026-11-24T15:41+00:00",
-        "actual_last_run": "2026-11-24T22:43:18Z",
-        "conclusion": "success",
-        "delay_hours": -12.4,
-        "runs_today": 2,
-        "recovered": false,
-        "recoveries_today": 0,
-        "artifact_ok": true,
-        "action": null,
-        "stale_upstream": [],
-        "reason": null,
-        "state": "OK"
-      },
-      "scanner": {
-        "file": "scanner.yml",
-        "expected": "2026-11-24T13:30+00:00",
-        "deadline": "2026-11-24T17:30+00:00",
-        "actual_last_run": "2026-11-24T23:07:13Z",
-        "conclusion": "success",
-        "delay_hours": -13.2,
-        "runs_today": 7,
-        "recovered": true,
-        "recoveries_today": 2,
-        "artifact_ok": false,
-        "action": null,
-        "stale_upstream": [],
-        "reason": "2 Recovery-Versuch(e) heute ohne versorgten Tag \u2013 kein weiterer Retry",
-        "state": "RECOVERY_EXHAUSTED"
-      },
-      "feedback": {
-        "file": "feedback.yml",
-        "expected": "2026-11-24T15:30+00:00",
-        "deadline": "2026-11-24T23:30+00:00",
-        "actual_last_run": "2026-11-24T04:20:28Z",
-        "conclusion": "success",
-        "delay_hours": -13.1,
-        "runs_today": 2,
-        "recovered": false,
-        "recoveries_today": 0,
-        "artifact_ok": null,
-        "action": null,
-        "stale_upstream": [],
-        "reason": null,
-        "state": "OK"
-      }
-    },
     "2026-11-25": {
       "external_data": {
         "file": "external_data.yml",
@@ -1457,6 +1391,74 @@
         "stale_upstream": [],
         "reason": null,
         "state": "OK"
+      }
+    },
+    "2026-12-16": {
+      "external_data": {
+        "file": "external_data.yml",
+        "expected": "2026-12-16T06:17+00:00",
+        "deadline": "2026-12-16T16:17+00:00",
+        "actual_last_run": null,
+        "conclusion": null,
+        "delay_hours": null,
+        "runs_today": 0,
+        "recovered": false,
+        "recoveries_today": 0,
+        "artifact_ok": false,
+        "action": null,
+        "stale_upstream": [],
+        "reason": null,
+        "state": "PENDING"
+      },
+      "source_health": {
+        "file": "source_health.yml",
+        "expected": "2026-12-16T12:41+00:00",
+        "deadline": "2026-12-16T15:41+00:00",
+        "actual_last_run": null,
+        "conclusion": null,
+        "delay_hours": null,
+        "runs_today": 0,
+        "recovered": false,
+        "recoveries_today": 0,
+        "artifact_ok": false,
+        "action": null,
+        "stale_upstream": [],
+        "reason": null,
+        "state": "PENDING"
+      },
+      "scanner": {
+        "file": "scanner.yml",
+        "expected": "2026-12-16T13:30+00:00",
+        "deadline": "2026-12-16T17:30+00:00",
+        "actual_last_run": null,
+        "conclusion": null,
+        "delay_hours": null,
+        "runs_today": 0,
+        "recovered": false,
+        "recoveries_today": 0,
+        "artifact_ok": false,
+        "action": null,
+        "stale_upstream": [
+          "source_health"
+        ],
+        "reason": null,
+        "state": "PENDING"
+      },
+      "feedback": {
+        "file": "feedback.yml",
+        "expected": "2026-12-16T15:30+00:00",
+        "deadline": "2026-12-16T23:30+00:00",
+        "actual_last_run": null,
+        "conclusion": null,
+        "delay_hours": null,
+        "runs_today": 0,
+        "recovered": false,
+        "recoveries_today": 0,
+        "artifact_ok": null,
+        "action": null,
+        "stale_upstream": [],
+        "reason": null,
+        "state": "PENDING"
       }
     }
   },
