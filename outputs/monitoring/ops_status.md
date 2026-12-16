@@ -2,25 +2,25 @@
 
 **READ-ONLY Monitoring – keine Handelsempfehlung**
 
-Stand 2026-12-14 · erzeugt 2026-12-14T19:34:41+00:00 · Schema ops-status-v1  
-Warnungen: 3 neu, 2 geändert, 3 laufend, 0 behoben; davon aktiv CRITICAL: 0  
+Stand 2026-12-16 · erzeugt 2026-12-16T18:52:31+00:00 · Schema ops-status-v1  
+Warnungen: 0 neu, 0 geändert, 4 laufend, 4 behoben; davon aktiv CRITICAL: 0  
 
 ## Lauf
 
 | Workflow (Stand Watchdog) | Status | Ergebnis | Letzter Lauf | Verzug (h) |
 |---|---|---|---|---|
-| external_data | OK | N/A | N/A | N/A |
-| feedback | PENDING | N/A | N/A | N/A |
-| scanner | MISSED | success | 2026-12-14T03:59:14Z | -9.5 |
-| source_health | RECOVERY_TRIGGERED | success | 2026-12-14T03:57:41Z | -8.7 |
+| external_data | OK | success | 2026-12-16T17:16:49Z | -3.9 |
+| feedback | OK | success | 2026-12-16T08:57:12Z | -8.1 |
+| scanner | MISSED | success | 2026-12-16T07:05:18Z | -7.4 |
+| source_health | RECOVERY_TRIGGERED | success | 2026-12-16T06:05:04Z | -6.6 |
 
 - **Dieser Lauf (Schritte)**: feedback=success, rth_marks=success, scanner=success
-- **Tagesreport**: 2026-12-14 (von heute: ja)
+- **Tagesreport**: 2026-12-16 (von heute: ja)
 - **Universum / analysiert**: 518 / 2
 - **Champion-Kandidaten (Final-MC)**: 0
 - **Kontrakte entworfen**: N/A
 - **Trades**: 0
-- **Haiku/Sonnet-Widerspruch**: 0 (Anteil 0)
+- **Haiku/Sonnet-Widerspruch**: 1 (Anteil 0.5)
 - **Session**: regular
 - **Stop-Grund**: Alle Signale bearish (Bearish-Trades deaktiviert).
 
@@ -38,14 +38,14 @@ Warnungen: 3 neu, 2 geändert, 3 laufend, 0 behoben; davon aktiv CRITICAL: 0
 
 | Kandidaten-Mark | fällig | gemarkt | offen | spät | ohne Preis (Endzustand) | ältester offener (Tage) |
 |---|---|---|---|---|---|---|
-| real_opt_ret_20d | 1329 | 1323 | 2 | 51 | 4 | 8 |
-| real_opt_ret_45d | 700 | 694 | 3 | 51 | 3 | 11 |
-| real_opt_ret_5d | 1639 | 1637 | 0 | 51 | 2 | N/A |
-| real_opt_ret_60d | 353 | 0 | 353 | 0 | 0 | 17 |
-| real_strat_ret_20d | 1329 | 1323 | 2 | 51 | 4 | 8 |
-| real_strat_ret_45d | 700 | 693 | 3 | 51 | 4 | 11 |
-| real_strat_ret_5d | 1639 | 1636 | 1 | 51 | 2 | 0 |
-| real_strat_ret_60d | 353 | 0 | 353 | 0 | 0 | 17 |
+| real_opt_ret_20d | 1329 | 1323 | 2 | 51 | 4 | 10 |
+| real_opt_ret_45d | 700 | 694 | 3 | 51 | 3 | 13 |
+| real_opt_ret_5d | 1718 | 1716 | 0 | 51 | 2 | N/A |
+| real_opt_ret_60d | 393 | 0 | 393 | 0 | 0 | 19 |
+| real_strat_ret_20d | 1329 | 1323 | 2 | 51 | 4 | 10 |
+| real_strat_ret_45d | 700 | 693 | 3 | 51 | 4 | 13 |
+| real_strat_ret_5d | 1718 | 1716 | 0 | 51 | 2 | N/A |
+| real_strat_ret_60d | 393 | 0 | 393 | 0 | 0 | 19 |
 
 ## Lebenszyklus
 
@@ -63,7 +63,7 @@ Warnungen: 3 neu, 2 geändert, 3 laufend, 0 behoben; davon aktiv CRITICAL: 0
 - **Exactly-once ok**: ja
 - **gelernt/doppelt/nicht lernbar gelernt/lernbar ungelernt**: 165/0/0/0
 - **Altbestand**: Altbestand vor Quote-Archiv/Consume-once (2026-10-10); nie lernbar bzw. ohne Schlüssel gelernt – keine Exactly-once-Verletzung
-- **Kandidaten (Real-Option)**: SIGNAL: 1074, CONTRACT_SELECTED: 708, ENTRY_OBSERVED: 708, OUTCOME_FINAL: 700, LATE_MARK: 0, PRICE_BASIS_CHANGED: 37, MARK_UNAVAILABLE: 1, EXCLUDED_BUDGET_RANDOM_EXCLUSION: 366, EXIT_PENDING: 7
+- **Kandidaten (Real-Option)**: SIGNAL: 1076, CONTRACT_SELECTED: 710, ENTRY_OBSERVED: 710, OUTCOME_FINAL: 705, LATE_MARK: 0, PRICE_BASIS_CHANGED: 37, MARK_UNAVAILABLE: 1, EXCLUDED_BUDGET_RANDOM_EXCLUSION: 366, EXIT_PENDING: 4
 
 ## Forward-Performance
 
@@ -109,30 +109,30 @@ Verdikt NEED_MORE_DATA: keine Alpha-Behauptung (n=10, unabhängige Tage=8; Minde
 | CANDIDATE_20d\|ALL | 1055 | -0.0039 | 0.5441 | INCONCLUSIVE |
 | CANDIDATE_20d\|CHAMPION | 7 | -0.036 | 0.4286 | NEED_MORE_DATA |
 | CANDIDATE_20d\|LATE_STAGE | 241 | -0.0301 | 0.4979 | INCONCLUSIVE |
-| CANDIDATE_45d\|ALL | 1021 | -0.0241 | 0.4633 | INCONCLUSIVE |
+| CANDIDATE_45d\|ALL | 1023 | -0.0241 | 0.4624 | INCONCLUSIVE |
 | CANDIDATE_45d\|CHAMPION | 7 | -0.1112 | 0.4286 | NEED_MORE_DATA |
 | CANDIDATE_45d\|LATE_STAGE | 235 | -0.0861 | 0.3702 | NEED_MORE_DATA |
-| CANDIDATE_5d\|ALL | 1066 | -0.0004 | 0.5216 | INCONCLUSIVE |
+| CANDIDATE_5d\|ALL | 1068 | -0.0003 | 0.5225 | INCONCLUSIVE |
 | CANDIDATE_5d\|CHAMPION | 7 | -0.0031 | 0.4286 | NEED_MORE_DATA |
-| CANDIDATE_5d\|LATE_STAGE | 245 | -0.001 | 0.5102 | INCONCLUSIVE |
-| CANDIDATE_OPTION_20d\|ALL | 686 | -0.0537 | 0.4242 | INCONCLUSIVE |
+| CANDIDATE_5d\|LATE_STAGE | 246 | -0.001 | 0.5122 | INCONCLUSIVE |
+| CANDIDATE_OPTION_20d\|ALL | 687 | -0.0534 | 0.425 | INCONCLUSIVE |
 | CANDIDATE_OPTION_20d\|CHAMPION | 5 | -0.138 | 0.4 | NEED_MORE_DATA |
 | CANDIDATE_OPTION_20d\|LATE_STAGE | 160 | -0.183 | 0.3187 | NEGATIVE |
-| CANDIDATE_OPTION_45d\|ALL | 649 | -0.1095 | 0.3652 | NEED_MORE_DATA |
+| CANDIDATE_OPTION_45d\|ALL | 655 | -0.1109 | 0.3634 | NEGATIVE |
 | CANDIDATE_OPTION_45d\|CHAMPION | 5 | -0.5337 | 0 | NEED_MORE_DATA |
 | CANDIDATE_OPTION_45d\|LATE_STAGE | 154 | -0.3501 | 0.2273 | NEED_MORE_DATA |
-| CANDIDATE_OPTION_5d\|ALL | 696 | -0.0974 | 0.3118 | NEGATIVE |
+| CANDIDATE_OPTION_5d\|ALL | 700 | -0.097 | 0.3114 | NEGATIVE |
 | CANDIDATE_OPTION_5d\|CHAMPION | 5 | -0.1037 | 0.2 | NEED_MORE_DATA |
-| CANDIDATE_OPTION_5d\|LATE_STAGE | 161 | -0.0986 | 0.323 | NEGATIVE |
-| CANDIDATE_STRATEGY_20d\|ALL | 686 | -0.1048 | 0.379 | NEGATIVE |
+| CANDIDATE_OPTION_5d\|LATE_STAGE | 164 | -0.0968 | 0.3232 | NEGATIVE |
+| CANDIDATE_STRATEGY_20d\|ALL | 687 | -0.1048 | 0.3785 | NEGATIVE |
 | CANDIDATE_STRATEGY_20d\|CHAMPION | 5 | -0.2819 | 0.4 | NEED_MORE_DATA |
 | CANDIDATE_STRATEGY_20d\|LATE_STAGE | 160 | -0.2627 | 0.2562 | NEGATIVE |
-| CANDIDATE_STRATEGY_45d\|ALL | 648 | -0.1377 | 0.3519 | NEED_MORE_DATA |
+| CANDIDATE_STRATEGY_45d\|ALL | 654 | -0.1401 | 0.3486 | NEGATIVE |
 | CANDIDATE_STRATEGY_45d\|CHAMPION | 5 | -0.6013 | 0 | NEED_MORE_DATA |
 | CANDIDATE_STRATEGY_45d\|LATE_STAGE | 153 | -0.3949 | 0.2092 | NEED_MORE_DATA |
-| CANDIDATE_STRATEGY_5d\|ALL | 646 | -0.1454 | 0.2724 | NEGATIVE |
+| CANDIDATE_STRATEGY_5d\|ALL | 650 | -0.1457 | 0.2708 | NEGATIVE |
 | CANDIDATE_STRATEGY_5d\|CHAMPION | 5 | -0.2422 | 0.2 | NEED_MORE_DATA |
-| CANDIDATE_STRATEGY_5d\|LATE_STAGE | 145 | -0.1928 | 0.2276 | NEGATIVE |
+| CANDIDATE_STRATEGY_5d\|LATE_STAGE | 148 | -0.193 | 0.223 | NEGATIVE |
 | CHAMPION_TRADE\|ALL | 10 | -0.2612 | 0.1 | NEED_MORE_DATA |
 
 ## Training
@@ -142,9 +142,9 @@ N/A – Abschnitt nicht berechenbar: AttributeError: Can't get attribute '_Maske
 ## Promotion
 
 - **Max. automatischer Einfluss**: ABSTENTION_ONLY
-- **Kill-Switch / Promotion pausiert**: nein / ja (MODEL: EXCESSIVE MODEL DISAGREEMENT)
+- **Kill-Switch / Promotion pausiert**: nein / ja (DRIFT MODERATE: Promotion pausiert)
 - **Champion-Version**: scanner_rules@9aaf7a892de0
-- **Zustände**: PROSPECTIVE_CHALLENGER: 22
+- **Zustände**: PROSPECTIVE_CHALLENGER: 21, REJECTED: 1
 - **Aktiver Einfluss**: keine
 - **Ungerechtfertigter Einfluss**: keine
 
@@ -160,17 +160,17 @@ N/A – Abschnitt nicht berechenbar: AttributeError: Can't get attribute '_Maske
 | PROM-ABST-001@v1 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet |
 | PROM-ABST-001@v2 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | unabhängige Tage 14/30; Kalenderspanne 20/90 T; Regel-Treffer 16/30; Treffer-Tage 2/10 |
 | PROM-ABST-002@v1 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 2/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet |
-| PROM-ABST-002@v2 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | n 148/150; unabhängige Tage 14/30; Kalenderspanne 20/90 T |
+| PROM-ABST-002@v2 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | unabhängige Tage 14/30; Kalenderspanne 20/90 T |
 | PROM-ABST-003@v1 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet |
-| PROM-ABST-003@v2 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | unabhängige Tage 14/30; Kalenderspanne 20/90 T; Regel-Treffer 21/30; Treffer-Tage 9/10; Sektor Energy dominiert (67%) – nur sektor-gescopte neue Hypothese zuläs |
+| PROM-ABST-003@v2 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | unabhängige Tage 14/30; Kalenderspanne 20/90 T; Regel-Treffer 23/30; Sektor Energy dominiert (61%) – nur sektor-gescopte neue Hypothese zulässig |
 | PROM-ABST-004@v1 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 1/15; Treffer-Tage 1/8; nur 1 Marktregime beobachtet; Sektor Financial Services dominiert (1 |
-| PROM-ABST-004@v2 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | n 148/150; unabhängige Tage 14/30; Kalenderspanne 20/90 T; Sektor Technology dominiert (73%) – nur sektor-gescopte neue Hypothese zulässig |
+| PROM-ABST-004@v2 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | unabhängige Tage 14/30; Kalenderspanne 20/90 T; Sektor Technology dominiert (74%) – nur sektor-gescopte neue Hypothese zulässig |
 | PROM-ABST-005@v1 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | n 5/60; unabhängige Tage 4/20; Kalenderspanne 9/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 1 Marktregime beobachtet |
 | PROM-ABST-005@v2 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | unabhängige Tage 13/30; Kalenderspanne 20/90 T; Regel-Treffer 0/30; Treffer-Tage 0/10; Treffer-Cluster 0/15 |
 | PROM-META-001@v1 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | n 0/60; unabhängige Tage 0/20; Kalenderspanne 0/90 T; Regel-Treffer 0/15; Treffer-Tage 0/8; nur 0 Marktregime beobachtet |
 | UNIV-V2-SEG-MICRO@v1 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | n 1/100; unabhängige Tage 1/30; Kalenderspanne 0/90 T; Regel-Treffer 1/100; Treffer-Tage 1/30; nur 1 Marktregime beobachtet; Ereignis-Cluster 1/60; Treffer-Clus |
-| UNIV-V2-SEG-MID@v1 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | n 92/100; unabhängige Tage 6/30; Kalenderspanne 11/90 T; Regel-Treffer 92/100; Treffer-Tage 6/30; nur 1 Marktregime beobachtet; Ereignis-Cluster 44/60; Treffer- |
-| UNIV-V2-SEG-SMALL@v1 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | n 29/100; unabhängige Tage 6/30; Kalenderspanne 11/90 T; Regel-Treffer 29/100; Treffer-Tage 6/30; nur 1 Marktregime beobachtet; Ereignis-Cluster 17/60; Treffer- |
+| UNIV-V2-SEG-MID@v1 | REJECTED | NONE | REJECT | terminal: REJECTED |
+| UNIV-V2-SEG-SMALL@v1 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | n 43/100; unabhängige Tage 9/30; Kalenderspanne 15/90 T; Regel-Treffer 43/100; Treffer-Tage 9/30; nur 1 Marktregime beobachtet; Ereignis-Cluster 22/60; Treffer- |
 | UNIV-V2-SEG-ULTRA_MICRO@v1 | PROSPECTIVE_CHALLENGER | NONE | KEEP_SHADOW | n 0/100; unabhängige Tage 0/30; Kalenderspanne 0/90 T; Regel-Treffer 0/100; Treffer-Tage 0/30; nur 0 Marktregime beobachtet; Ereignis-Cluster 0/60; Treffer-Clus |
 
 ## Integrität
@@ -179,20 +179,20 @@ N/A – Abschnitt nicht berechenbar: AttributeError: Can't get attribute '_Maske
 - **Promotion-Hash ok**: ja
 - **Kette/Registry**: keine / keine
 - **Duplikate Decision-Ledger / Trade-Outcomes**: 0 / 0
-- **Quote-Archiv 30 T: Records / doppelte IDs / Fremdpreise**: 10098 / 0 / 0
+- **Quote-Archiv 30 T: Records / doppelte IDs / Fremdpreise**: 10610 / 0 / 0
 - **Quote-Archiv 30 T: Mehrfachbeobachtungen (unkritisch)**: 0
 - **Quarantäne geschlossener Trades**: 7
-- **Externes Archiv**: ok: 12189, legacy: 4668
+- **Externes Archiv**: ok: 10992, legacy: 4663
 
 ## Daten
 
-- **Quellenstatus**: HEALTHY: 46, BROKEN: 1, UNVALIDATED: 13, DEGRADED: 3, STALE: 1
+- **Quellenstatus**: HEALTHY: 48, DEGRADED: 2, UNVALIDATED: 13, STALE: 1
 - **davon UNVALIDATED, weil bewusst nicht aktiv**: disabled: 2, DEFERRED: 9, REVIEW_REQUIRED: 2
-- **Stand Quellenstatus**: 2026-12-14T19:01:03+00:00
-- **Externe Daten**: FAIL: 3, PASS: 36, DEFERRED: 18
-- **Quote-Archiv heute / Median 14 T**: 1073 / 453
+- **Stand Quellenstatus**: 2026-12-16T18:26:18+00:00
+- **Externe Daten**: PASS: 39, DEFERRED: 18
+- **Quote-Archiv heute / Median 14 T**: 520 / 509
 - **Quote-Archiv-Verzeichnis vorhanden**: ja
-- **Nasdaq-100 offiziell vs. Produktionsliste**: 0 Abweichung(en) am 2026-12-13 (Quelle Produktion: nasdaq_official)
+- **Nasdaq-100 offiziell vs. Produktionsliste**: 0 Abweichung(en) am 2026-12-16 (Quelle Produktion: nasdaq_official)
 
 ## Timing-Policy
 
@@ -209,65 +209,61 @@ N/A – Abschnitt nicht berechenbar: AttributeError: Can't get attribute '_Maske
 
 | Ziel | Stand | benötigt | Zulauf/Tag | voraussichtlich ab |
 |---|---|---|---|---|
-| Meta-Label-Training | 241 · Tage 24 | 200 · Tage 20 | 0.36 | 2026-12-14 |
-| Champion-Evidenz | 10 · Tage 8 | 30 · Tage 20 | 0.067 | 2027-12-09 |
+| Meta-Label-Training | 241 · Tage 24 | 200 · Tage 20 | 0.36 | 2026-12-16 |
+| Champion-Evidenz | 10 · Tage 8 | 30 · Tage 20 | 0.067 | 2027-12-11 |
 
 Projektion bei unverändertem Zulauf; frühestens-Datum, keine Qualitätsaussage. Meta-Label: 6 offene Labels reifen noch; Zielpopulation ['CHAMPION', 'LATE'], Horizont 20 T; offene Labels reifen an label_available_at, Zulauf aus den letzten 14 T.
 
 ## Workflow-Fehler (GitHub Actions)
 
-- **Zeitraum**: seit 2026-12-11T17:34:41Z (74 h)
-- **Läufe / fehlgeschlagen**: 64 / 2
-- **Scanner-Start heute (New York)**: 2026-12-14T14:01-05:00
+- **Zeitraum**: seit 2026-12-15T16:52:31Z (26 h)
+- **Läufe / fehlgeschlagen**: 51 / 0
+- **Scanner-Start heute (New York)**: 2026-12-16T13:26-05:00
 
-| Workflow | erstellt | Ergebnis | fehlgeschlagene Schritte | letzte Fehlerzeilen |
-|---|---|---|---|---|
-| PortWatch Recovery (read-only source, fail-closed) | 2026-12-14T16:24:10Z | failure | Verify archival integrity and classify official publisher delay | ##[error]PortWatch recovery not verified: imf_portwatch_chokepoints: ingest/archival status is not PASS / ##[error]Process completed with exit code 1. |
-| Research – ML-Kreislauf (Shadow, Walk-Forward, Champion/Challenger) | 2026-12-13T00:18:15Z | failure | Stufen-Bilanz (zentrale Research-Stufe ausgefallen -> Lauf rot, nach dem Commit) | Experiment registry error: EvidenceIntegrityError: frozen experiment research_lab:AUTO-9F3C98A8BD0B changed spec (9183aaad9827 -> 7554817f04cf); register a NEW experiment ID / ##[error]Process completed with exit code 2. / ##[error]Zentrale Stufe 'autonomous_alpha_registry' ausgefallen / ##[error]Process completed with exit code 1. |
+Keine fehlgeschlagenen Läufe.
 
 Grün, aber nicht vollständig ausgeführt (jüngster Lauf je Kern-Workflow; technischer Status, kein Nachweis von Trades, Quotes oder Alpha):
 
 | Workflow | effektiver Status | GitHub-Ergebnis | ausgefallene Stufen | übersprungene Jobs |
 |---|---|---|---|---|
 | Adaptive Asymmetry Scanner (nach Source Health) | UNVERIFIED | unknown | N/A | N/A |
-| Research – ML-Kreislauf (Shadow, Walk-Forward, Champion/Challenger) | FAILED | failure | ml/Stufen-Bilanz (zentrale Research-Stufe ausgefallen -> Lauf rot, nach dem Commit) | N/A |
 
 ## Warnungen
 
 | Status | Schwere | Komponente | ID | Ursache | seit |
 |---|---|---|---|---|---|
-| NEW | WARNING | Daten | DATA_DEGRADATION:source_health | Quellen mit Status FAILED/BROKEN/STALE/DEGRADED: 5 (Vorlauf 2, +3). | 2026-12-14 |
-| NEW | WARNING | Lauf | WORKFLOW_FAILED:PortWatch Recovery (read-only source, fail-closed) | „PortWatch Recovery (read-only source, fail-closed)“: 1 fehlgeschlagene(r) Lauf/Läufe seit 2026-12-11T17:34:41Z; Schritte: Verify archival integrity and classify official publisher delay; letzte Fehlerzeile: ##[error]Process completed with exit code 1.; https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/49334241949 | 2026-12-14 |
-| NEW | WARNING | Lauf | WORKFLOW_FAILED:Research – ML-Kreislauf (Shadow, Walk-Forward, Champion/Challenger) | „Research – ML-Kreislauf (Shadow, Walk-Forward, Champion/Challenger)“: 1 fehlgeschlagene(r) Lauf/Läufe seit 2026-12-11T17:34:41Z; Schritte: Stufen-Bilanz (zentrale Research-Stufe ausgefallen -> Lauf rot, nach dem Commit); letzte Fehlerzeile: ##[error]Process completed with exit code 1.; https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/49044894379 | 2026-12-14 |
-| CHANGED | WARNING | Quote-Abdeckung | OUTCOMES_OVERDUE:marks | Fällige Marks offen: real_opt_ret_20d 2 von 1329 offen, ältester 8 Tage; real_opt_ret_45d 3 von 700 offen, ältester 11 Tage; real_opt_ret_60d 353 von 353 offen, ältester 17 Tage; real_strat_ret_20d 2 von 1329 offen, ältester 8 Tage; real_strat_ret_45d 3 von 700 offen, ältester 11 Tage; real_strat_ret_60d 353 von 353 offen, ältester 17 Tage (Schwelle > 3 Tage). | 2026-11-13 |
-| CHANGED | WARNING | Governance | UNREVIEWED_CRITICAL_MERGE | 1 PR(s) mit CODEOWNERS-Pfaden ohne freigebendes Review gemergt (letzte 14 Tage): #227 (.github/workflows/monthly_report.yml, modules/champion_protocol.py, modules/evidence_core.py) | 2026-11-10 |
+| RESOLVED | WARNING | Daten | DATA_DEGRADATION:source_health | Nicht mehr aktiv – Bedingung behoben. | 2026-12-14 |
+| RESOLVED | WARNING | Governance | UNREVIEWED_CRITICAL_MERGE | Nicht mehr aktiv – Bedingung behoben. | 2026-11-10 |
+| RESOLVED | WARNING | Lauf | WORKFLOW_FAILED:PortWatch Recovery (read-only source, fail-closed) | Nicht mehr aktiv – Bedingung behoben. | 2026-12-14 |
+| RESOLVED | WARNING | Lauf | WORKFLOW_FAILED:Research – ML-Kreislauf (Shadow, Walk-Forward, Champion/Challenger) | Nicht mehr aktiv – Bedingung behoben. | 2026-12-14 |
 | ONGOING | WARNING | Governance | BRANCH_UNPROTECTED | Branch „main“ ist nicht geschützt: CODEOWNERS-Reviews (Bewertungsprotokolle, Gates, Datenkatalog, Workflows) werden nicht erzwungen. Nur der Owner kann das ändern (Settings → Rules). | 2026-11-10 |
 | ONGOING | WARNING | Monitor | MONITOR_SECTION_ERROR:training | Abschnitt „Training“ (training) nicht berechenbar: AttributeError: Can't get attribute '_Masked' on <module 'modules.ops_report' from '/home/runner/work/Adaptive-Asymmetry-Scanner/Adaptive-Asymmetry-Scanner/modu; zugehörige Regeln übersprungen. | 2026-12-01 |
-| ONGOING | WARNING | Lauf | SCANNER_FAILED:scanner | Workflow „scanner“ heute nicht ausgeführt (verpasst): Status MISSED, Ergebnis success, letzter Lauf 2026-12-14T03:59:14Z | 2026-12-10 |
+| ONGOING | WARNING | Quote-Abdeckung | OUTCOMES_OVERDUE:marks | Fällige Marks offen: real_opt_ret_20d 2 von 1329 offen, ältester 10 Tage; real_opt_ret_45d 3 von 700 offen, ältester 13 Tage; real_opt_ret_60d 393 von 393 offen, ältester 19 Tage; real_strat_ret_20d 2 von 1329 offen, ältester 10 Tage; real_strat_ret_45d 3 von 700 offen, ältester 13 Tage; real_strat_ret_60d 393 von 393 offen, ältester 19 Tage (Schwelle > 3 Tage). | 2026-11-13 |
+| ONGOING | WARNING | Lauf | SCANNER_FAILED:scanner | Workflow „scanner“ heute nicht ausgeführt (verpasst): Status MISSED, Ergebnis success, letzter Lauf 2026-12-16T07:05:18Z | 2026-12-10 |
 
 ## Trends
 
 | Kennzahl | Wert | Vorlauf (Δ) | ≥7 T zurück (Δ) | ≥30 T zurück (Δ) |
 |---|---|---|---|---|
 | data.nasdaq100_mismatch | 0 | 0 (0) | 0 (0) | 0 (0) |
-| data.quote_archive_median_14d | 453 | 360 (+93) | 256 (+197) | 259 (+194) |
-| data.quote_archive_today | 1073 | 211 (+862) | 1380 (-307) | 168 (+905) |
-| data.source_health.BROKEN | 1 | 1 (0) | 1 (0) | N/A |
-| data.source_health.DEGRADED | 3 | 1 (+2) | 1 (+2) | 1 (+2) |
-| data.source_health.HEALTHY | 46 | 49 (-3) | 49 (-3) | 49 (-3) |
-| data.source_health.STALE | 1 | N/A | N/A | N/A |
+| data.quote_archive_median_14d | 509 | 453 (+56) | 261.5 (+247.5) | 292 (+217) |
+| data.quote_archive_today | 520 | 1073 (-553) | 526 (-6) | 714 (-194) |
+| data.source_health.BROKEN | N/A | 1 (N/A) | N/A | 3 (N/A) |
+| data.source_health.DEGRADED | 2 | 3 (-1) | 3 (-1) | 1 (+1) |
+| data.source_health.HEALTHY | 48 | 46 (+2) | 47 (+1) | 46 (+2) |
+| data.source_health.STALE | 1 | 1 (0) | 1 (0) | N/A |
 | data.source_health.UNVALIDATED | 13 | 13 (0) | 13 (0) | 13 (0) |
-| data.source_health.n_bad | 5 | 2 (+3) | 2 (+3) | 1 (+4) |
+| data.source_health.n_bad | 3 | 5 (-2) | 4 (-1) | 4 (-1) |
 | forward.champion.mean_net | -0.2612 | -0.2612 (0) | -0.2612 (0) | -0.2966 (+0.0354) |
 | forward.champion.n | 10 | 10 (0) | 10 (0) | 8 (+2) |
 | forward.champion.n_independent_days | 8 | 8 (0) | 8 (0) | 7 (+1) |
 | forward.champion.sum_net | -2.6122 | -2.6122 (0) | -2.6122 (0) | -2.3728 (-0.2394) |
 | integrity.issues | 0 | 0 (0) | 0 (0) | 0 (0) |
 | learning.champion_evidence.have | 10 | 10 (0) | 10 (0) | 8 (+2) |
-| learning.meta_label.have | 241 | 241 (0) | 240 (+1) | 219 (+22) |
+| learning.meta_label.have | 241 | 241 (0) | 240 (+1) | 223 (+18) |
 | lifecycle.candidates.EXIT_OVERDUE | 0 | 0 (0) | 0 (0) | 0 (0) |
-| lifecycle.candidates.EXIT_PENDING | 7 | 9 (-2) | 4 (+3) | 13 (-6) |
-| lifecycle.candidates.OUTCOME_FINAL | 700 | 696 (+4) | 694 (+6) | 669 (+31) |
+| lifecycle.candidates.EXIT_PENDING | 4 | 7 (-3) | 4 (0) | 6 (-2) |
+| lifecycle.candidates.OUTCOME_FINAL | 705 | 700 (+5) | 696 (+9) | 677 (+28) |
 | lifecycle.champion.issue.ELIGIBLE_NOT_LEARNED | 0 | 0 (0) | 0 (0) | 0 (0) |
 | lifecycle.champion.issue.EXIT_OVERDUE | 0 | 0 (0) | 0 (0) | 0 (0) |
 | lifecycle.champion.issue.LEARNED_NOT_ELIGIBLE | 0 | 0 (0) | 0 (0) | 0 (0) |
@@ -278,22 +274,20 @@ Grün, aber nicht vollständig ausgeführt (jüngster Lauf je Kern-Workflow; tec
 | lifecycle.champion.state.LEARNING_ELIGIBLE | 3 | 3 (0) | 3 (0) | 3 (0) |
 | lifecycle.champion.state.OUTCOME_FINAL | 110 | 110 (0) | 110 (0) | 110 (0) |
 | lifecycle.champion.state.SIGNAL | 0 | 0 (0) | 0 (0) | 0 (0) |
-| marks.real_opt_ret_5d.oldest_pending_days | N/A | 13 (N/A) | 9 (N/A) | N/A |
-| marks.real_opt_ret_5d.pending | 0 | 1 (-1) | 1 (-1) | 0 (0) |
-| marks.real_strat_ret_5d.oldest_pending_days | 0 | 13 (-13) | 9 (-9) | N/A |
-| marks.real_strat_ret_5d.pending | 1 | 1 (0) | 1 (0) | 0 (+1) |
+| marks.real_opt_ret_5d.oldest_pending_days | N/A | N/A | 11 (N/A) | N/A |
+| marks.real_opt_ret_5d.pending | 0 | 0 (0) | 1 (-1) | 0 (0) |
+| marks.real_strat_ret_5d.oldest_pending_days | N/A | 0 (N/A) | 11 (N/A) | N/A |
+| marks.real_strat_ret_5d.pending | 0 | 1 (-1) | 1 (-1) | 0 (0) |
 | promotion.active_influence | 0 | 0 (0) | 0 (0) | 0 (0) |
 | promotion.unjustified_influence | 0 | 0 (0) | 0 (0) | 0 (0) |
 | quote.complete.30d.coverage | 1 | 1 (0) | 1 (0) | 1 (0) |
-| quote.complete.30d.denominator | 2 | 2 (0) | 2 (0) | 5 (-3) |
-| quote.complete.30d.evaluable | 2 | 2 (0) | 2 (0) | 5 (-3) |
-| quote.complete.7d.coverage | N/A | N/A | 1 (N/A) | 1 (N/A) |
-| quote.complete.7d.denominator | 0 | 0 (0) | 1 (-1) | 1 (-1) |
-| quote.complete.7d.evaluable | 0 | 0 (0) | 1 (-1) | 1 (-1) |
-| quote.entry.30d.coverage | N/A | N/A | N/A | 1 (N/A) |
-| quote.entry.30d.denominator | 0 | 0 (0) | 0 (0) | 3 (-3) |
+| quote.complete.30d.denominator | 2 | 2 (0) | 2 (0) | 2 (0) |
+| quote.complete.30d.evaluable | 2 | 2 (0) | 2 (0) | 2 (0) |
+| quote.complete.7d.denominator | 0 | 0 (0) | 0 (0) | 0 (0) |
+| quote.complete.7d.evaluable | 0 | 0 (0) | 0 (0) | 0 (0) |
+| quote.entry.30d.denominator | 0 | 0 (0) | 0 (0) | 0 (0) |
 | quote.entry.30d.legacy | 0 | 0 (0) | 0 (0) | 0 (0) |
-| quote.entry.30d.observed | 0 | 0 (0) | 0 (0) | 3 (-3) |
+| quote.entry.30d.observed | 0 | 0 (0) | 0 (0) | 0 (0) |
 | quote.entry.7d.denominator | 0 | 0 (0) | 0 (0) | 0 (0) |
 | quote.entry.7d.legacy | 0 | 0 (0) | 0 (0) | 0 (0) |
 | quote.entry.7d.observed | 0 | 0 (0) | 0 (0) | 0 (0) |
@@ -301,19 +295,18 @@ Grün, aber nicht vollständig ausgeführt (jüngster Lauf je Kern-Workflow; tec
 | quote.exit_active.denominator | 0 | 0 (0) | 0 (0) | 2 (-2) |
 | quote.exit_active.mark_today | 0 | 0 (0) | 0 (0) | 2 (-2) |
 | quote.exit_closed.30d.coverage | 1 | 1 (0) | 1 (0) | 1 (0) |
-| quote.exit_closed.30d.denominator | 2 | 2 (0) | 2 (0) | 5 (-3) |
-| quote.exit_closed.30d.observed | 2 | 2 (0) | 2 (0) | 5 (-3) |
-| quote.exit_closed.7d.coverage | N/A | N/A | 1 (N/A) | 1 (N/A) |
-| quote.exit_closed.7d.denominator | 0 | 0 (0) | 1 (-1) | 1 (-1) |
-| quote.exit_closed.7d.observed | 0 | 0 (0) | 1 (-1) | 1 (-1) |
-| run.scanner.analyzed | 2 | 3 (-1) | 2 (0) | 2 (0) |
-| run.scanner.champion_candidates | 0 | 1 (-1) | 2 (-2) | 0 (0) |
-| run.scanner.contracts_designed | N/A | 1 (N/A) | 1 (N/A) | N/A |
-| run.scanner.direction_conflict_share | 0 | 0.3333 (-0.3333) | 0 (0) | 0 (0) |
-| run.scanner.direction_conflicts | 0 | 1 (-1) | 0 (0) | 0 (0) |
+| quote.exit_closed.30d.denominator | 2 | 2 (0) | 2 (0) | 2 (0) |
+| quote.exit_closed.30d.observed | 2 | 2 (0) | 2 (0) | 2 (0) |
+| quote.exit_closed.7d.denominator | 0 | 0 (0) | 0 (0) | 0 (0) |
+| quote.exit_closed.7d.observed | 0 | 0 (0) | 0 (0) | 0 (0) |
+| run.scanner.analyzed | 2 | 2 (0) | 0 (+2) | 1 (+1) |
+| run.scanner.champion_candidates | 0 | 0 (0) | 0 (0) | 1 (-1) |
+| run.scanner.contracts_designed | N/A | N/A | N/A | 1 (N/A) |
+| run.scanner.direction_conflict_share | 0.5 | 0 (+0.5) | N/A | 0 (+0.5) |
+| run.scanner.direction_conflicts | 1 | 0 (+1) | N/A | 0 (+1) |
 | run.scanner.trades | 0 | 0 (0) | 0 (0) | 0 (0) |
 | run.scanner.universe | 518 | 518 (0) | 518 (0) | 518 (0) |
 | training.n_labels | N/A | N/A | N/A | 219 (N/A) |
-| workflows.failed_runs | 2 | 0 (+2) | 1 (+1) | 0 (+2) |
+| workflows.failed_runs | 0 | 2 (-2) | 0 (0) | 0 (0) |
 
-2 Kennzahl(en) ohne Wert (N/A, nie 0): quote.entry.7d.coverage, training.status
+5 Kennzahl(en) ohne Wert (N/A, nie 0): quote.complete.7d.coverage, quote.entry.30d.coverage, quote.entry.7d.coverage, quote.exit_closed.7d.coverage, training.status
