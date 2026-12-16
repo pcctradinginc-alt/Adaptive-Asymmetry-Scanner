@@ -1,16 +1,16 @@
 {
-  "measured_at": "2026-12-16T12:56:00+00:00",
-  "total_bytes_per_day": 130021739.0,
+  "measured_at": "2026-12-16T17:26:09+00:00",
+  "total_bytes_per_day": 130031970.0,
   "one_off_backfill_bytes": 1172927917,
   "projections_bytes": {
-    "30d": 3900652170.0,
-    "1y": 47457934735.0,
-    "5y": 237289673675.0
+    "30d": 3900959100.0,
+    "1y": 47461669050.0,
+    "5y": 237308345250.0
   },
   "warn_mb_1y": 200.0,
   "flagged": true,
   "backend": "git",
-  "bytes_in_git": 152650700,
+  "bytes_in_git": 154818351,
   "bytes_offloaded": 0,
   "per_source": {
     "bea_release_calendar": {
@@ -78,9 +78,9 @@
     },
     "entsoe_power": {
       "retrieval_days": 75,
-      "rows": 3164,
+      "rows": 3171,
       "one_off_backfill_bytes": 139210600,
-      "raw_bytes_per_day": 49049083.5,
+      "raw_bytes_per_day": 49050160.0,
       "normalized_bytes_per_day": 6517.0
     },
     "estat_jp_truck": {
@@ -162,21 +162,21 @@
     },
     "fred_regime_macro": {
       "retrieval_days": 77,
-      "rows": 27264,
+      "rows": 27287,
       "one_off_backfill_bytes": 24465978,
       "raw_bytes_per_day": 2616439.5,
-      "normalized_bytes_per_day": 569.0
+      "normalized_bytes_per_day": 609.0
     },
     "fred_us_macro": {
       "retrieval_days": 79,
-      "rows": 41753,
+      "rows": 41759,
       "one_off_backfill_bytes": 53866311,
       "raw_bytes_per_day": 3922939.0,
       "normalized_bytes_per_day": 0.0
     },
     "fred_world_macro": {
       "retrieval_days": 77,
-      "rows": 6335,
+      "rows": 6341,
       "one_off_backfill_bytes": 3992679,
       "raw_bytes_per_day": 608861.0,
       "normalized_bytes_per_day": 0.0
@@ -267,7 +267,7 @@
     },
     "nhc_storms": {
       "retrieval_days": 79,
-      "rows": 2751,
+      "rows": 2752,
       "one_off_backfill_bytes": 1514550,
       "raw_bytes_per_day": 24.0,
       "normalized_bytes_per_day": 653.0
@@ -281,17 +281,17 @@
     },
     "nws_alerts": {
       "retrieval_days": 78,
-      "rows": 3919,
+      "rows": 3964,
       "one_off_backfill_bytes": 2211981,
       "raw_bytes_per_day": 55004,
       "normalized_bytes_per_day": 28939
     },
     "nws_forecast": {
       "retrieval_days": 79,
-      "rows": 205494,
+      "rows": 207856,
       "one_off_backfill_bytes": 158927790,
-      "raw_bytes_per_day": 11409484.0,
-      "normalized_bytes_per_day": 1711185.0
+      "raw_bytes_per_day": 11418353.0,
+      "normalized_bytes_per_day": 1711430.5
     },
     "sec_13f_holdings": {
       "retrieval_days": 26,
@@ -309,7 +309,7 @@
     },
     "wikimedia_pageviews": {
       "retrieval_days": 61,
-      "rows": 32185,
+      "rows": 32687,
       "one_off_backfill_bytes": 2630031,
       "raw_bytes_per_day": 801504.0,
       "normalized_bytes_per_day": 345371.5
