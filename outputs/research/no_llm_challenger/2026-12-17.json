@@ -1,0 +1,66 @@
+{
+  "policy": "no-llm-acquisition-ridge-v1",
+  "day": "2026-12-17",
+  "mode": "research_only",
+  "production_influence": "NONE",
+  "orders": 0,
+  "model_id": "848ec59ab0e9",
+  "action": "ABSTAIN",
+  "candidates_seen": 109,
+  "eligible_contracts": 37,
+  "watchlist": [
+    {
+      "ticker": "ASML",
+      "signal_id": "b75a3a960bc84f85aed7de23eaf96f07",
+      "contract": "ASML270416C01400000",
+      "model_net_estimate": -0.03602,
+      "entry_ask_debit": 61.2,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "SPGI",
+      "signal_id": "3ebee8f377b94241a8f2fe31a1e55831",
+      "contract": "SPGI270521C00450000",
+      "model_net_estimate": -0.056245,
+      "entry_ask_debit": 42.0,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "TSLA",
+      "signal_id": "928c7d625d6e4d078c350a09b005e0b5",
+      "contract": "TSLA270416C00375000",
+      "model_net_estimate": -0.058051,
+      "entry_ask_debit": 17.65,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "NVDA",
+      "signal_id": "83a830c0e0d74392999ef233f02cb349",
+      "contract": "NVDA270416C00135000",
+      "model_net_estimate": -0.058808,
+      "entry_ask_debit": 6.45,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "AAPL",
+      "signal_id": "5e8e17d91948447d8abf7495529cf51c",
+      "contract": "AAPL270416C00330000",
+      "model_net_estimate": -0.061448,
+      "entry_ask_debit": 22.2,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    }
+  ],
+  "reason": "research_only_unvalidated",
+  "prediction_id": "74e8d5016703ed45",
+  "recorded_at": "2026-12-17T16:19:23.212675+00:00"
+}

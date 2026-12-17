@@ -1,0 +1,748 @@
+{
+ "date": "2026-12-17",
+ "horizon": 20,
+ "model_available": true,
+ "experiment_id": "4a0f886d1979",
+ "model_id": "e762979199d43807",
+ "reference_model_id": "4c1579f83fcf2141",
+ "verified_labels": 2185,
+ "walk_forward": {
+  "n": 79,
+  "dates": 2,
+  "independent_periods": 1,
+  "mean_all": -0.241153,
+  "ic_mean": 0.081593,
+  "ic_t": null,
+  "n_selected": 33,
+  "selected_dates": 2,
+  "mean_selected": -0.310548,
+  "selected_ci95": null,
+  "trades": 33,
+  "abstained": 46,
+  "unevaluable": {},
+  "coverage": 1.0,
+  "mean_selected_unevaluable_as_loss": -0.310548,
+  "chosen_forms": {
+   "single": 1,
+   "single_alt": 32
+  },
+  "by_expression": {
+   "single": {
+    "n": 78,
+    "mean_all": -0.154385,
+    "n_selected": 22,
+    "mean_selected": -0.170704
+   },
+   "single_alt": {
+    "n": 76,
+    "mean_all": -0.249882,
+    "n_selected": 32,
+    "mean_selected": -0.3137
+   },
+   "spread": {
+    "n": 60,
+    "mean_all": -0.342893,
+    "n_selected": 2,
+    "mean_selected": -0.004708
+   }
+  },
+  "vs_default": {
+   "n": 33,
+   "dates": 2,
+   "independent_periods": 1,
+   "mean_diff": -0.000638,
+   "ci95": null
+  },
+  "representativeness": {
+   "by_sample": {
+    "research_census": {
+     "n": 33,
+     "mean": -0.310548
+    }
+   },
+   "by_direction": {
+    "bullish": {
+     "n": 33,
+     "mean": -0.310548
+    }
+   },
+   "span_days": 4,
+   "warnings": [
+    "\u00fcberwiegend bullische Call-Strukturen: keine Aussage f\u00fcr bearishe Signale",
+    "\u00fcberwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale \u00fcbertragbar",
+    "nur 4 Kalendertage: h\u00f6chstens eine Marktphase"
+   ]
+  },
+  "mean_selected_adverse_entry": -0.326073,
+  "segments": {
+   "overall_mean": -0.310548,
+   "by": {
+    "expression": {
+     "single": {
+      "n": 1,
+      "dates": 1,
+      "mean": -0.209706,
+      "win_rate": 0.0
+     },
+     "single_alt": {
+      "n": 32,
+      "dates": 2,
+      "mean": -0.3137,
+      "win_rate": 0.1875
+     }
+    },
+    "sample": {
+     "research_census": {
+      "n": 33,
+      "dates": 2,
+      "mean": -0.310548,
+      "win_rate": 0.1818
+     }
+    },
+    "gate": {
+     "deep_analysis_veto_or_invalid": {
+      "n": 1,
+      "dates": 1,
+      "mean": -0.581183,
+      "win_rate": 0.0
+     },
+     "economics_first_quote_probe_budget": {
+      "n": 24,
+      "dates": 2,
+      "mean": -0.270237,
+      "win_rate": 0.1667
+     },
+     "prescreen_no": {
+      "n": 3,
+      "dates": 1,
+      "mean": -0.201454,
+      "win_rate": 0.3333
+     },
+     "sector_momentum_weak": {
+      "n": 5,
+      "dates": 2,
+      "mean": -0.515372,
+      "win_rate": 0.2
+     }
+    },
+    "sector": {
+     "Communication Services": {
+      "n": 2,
+      "dates": 1,
+      "mean": 0.548933,
+      "win_rate": 0.5
+     },
+     "Consumer Cyclical": {
+      "n": 3,
+      "dates": 1,
+      "mean": -0.103712,
+      "win_rate": 0.3333
+     },
+     "Consumer Defensive": {
+      "n": 8,
+      "dates": 2,
+      "mean": -0.212755,
+      "win_rate": 0.375
+     },
+     "Energy": {
+      "n": 1,
+      "dates": 1,
+      "mean": -0.231394,
+      "win_rate": 0.0
+     },
+     "Financial Services": {
+      "n": 2,
+      "dates": 1,
+      "mean": -0.4267,
+      "win_rate": 0.0
+     },
+     "Healthcare": {
+      "n": 3,
+      "dates": 2,
+      "mean": -0.457112,
+      "win_rate": 0.3333
+     },
+     "Industrials": {
+      "n": 6,
+      "dates": 2,
+      "mean": -0.444871,
+      "win_rate": 0.0
+     },
+     "Technology": {
+      "n": 7,
+      "dates": 1,
+      "mean": -0.600689,
+      "win_rate": 0.0
+     },
+     "Utilities": {
+      "n": 1,
+      "dates": 1,
+      "mean": -0.0026,
+      "win_rate": 0.0
+     }
+    },
+    "regime": {
+     "vol_high|risk_low": {
+      "n": 4,
+      "dates": 1,
+      "mean": -0.26948,
+      "win_rate": 0.5
+     },
+     "vol_high|risk_neutral": {
+      "n": 29,
+      "dates": 1,
+      "mean": -0.316213,
+      "win_rate": 0.1379
+     }
+    }
+   },
+   "weak": []
+  },
+  "verdict": "NEED_MORE_DATA",
+  "vs_reference": {
+   "candidates": 78,
+   "due_candidates": 79,
+   "coverage": 0.9873,
+   "days": 2,
+   "independent_periods": 1,
+   "ci_level": 0.95,
+   "decisions_differ": 2,
+   "excluded": {
+    "NO_LABEL": 1
+   },
+   "daily_mean": {
+    "learning": -0.134134,
+    "reference": -0.121916,
+    "trade_all": -0.319491,
+    "no_trade": 0.0
+   },
+   "learning_minus_reference": {
+    "mean": -0.012218,
+    "ci95": null,
+    "independent_periods": 1
+   },
+   "learning_minus_trade_all": {
+    "mean": 0.185357,
+    "ci95": null,
+    "independent_periods": 1
+   },
+   "learning_minus_no_trade": {
+    "mean": -0.134134,
+    "ci95": null,
+    "independent_periods": 1
+   },
+   "verdict": "NEED_MORE_DATA",
+   "mode": "retrospective",
+   "reference_cutoff": "2026-11-13"
+  }
+ },
+ "forward": {
+  "n": 278,
+  "dates": 7,
+  "independent_periods": 1,
+  "mean_all": -0.280211,
+  "ic_mean": 0.09498,
+  "ic_t": 2.138,
+  "n_selected": 116,
+  "selected_dates": 7,
+  "mean_selected": -0.228853,
+  "selected_ci95": null,
+  "trades": 117,
+  "abstained": 161,
+  "unevaluable": {
+   "NO_LABEL": 1
+  },
+  "coverage": 0.9915,
+  "mean_selected_unevaluable_as_loss": -0.235444,
+  "chosen_forms": {
+   "single": 76,
+   "single_alt": 40
+  },
+  "by_expression": {
+   "single": {
+    "n": 275,
+    "mean_all": -0.195236,
+    "n_selected": 105,
+    "mean_selected": -0.175945
+   },
+   "single_alt": {
+    "n": 268,
+    "mean_all": -0.317073,
+    "n_selected": 107,
+    "mean_selected": -0.325678
+   },
+   "spread": {
+    "n": 179,
+    "mean_all": -0.355571,
+    "n_selected": 37,
+    "mean_selected": -0.341205
+   }
+  },
+  "vs_default": {
+   "n": 115,
+   "dates": 7,
+   "independent_periods": 1,
+   "mean_diff": 0.113311,
+   "ci95": null
+  },
+  "representativeness": {
+   "by_sample": {
+    "directional": {
+     "n": 4,
+     "mean": -0.238823
+    },
+    "research_census": {
+     "n": 112,
+     "mean": -0.228497
+    }
+   },
+   "by_direction": {
+    "bullish": {
+     "n": 116,
+     "mean": -0.228853
+    }
+   },
+   "span_days": 11,
+   "warnings": [
+    "\u00fcberwiegend bullische Call-Strukturen: keine Aussage f\u00fcr bearishe Signale",
+    "\u00fcberwiegend Forschungsstichprobe (Call ohne Richtungssignal): nicht automatisch auf produktive Richtungssignale \u00fcbertragbar",
+    "nur 11 Kalendertage: h\u00f6chstens eine Marktphase"
+   ]
+  },
+  "mean_selected_adverse_entry": -0.246904,
+  "segments": {
+   "overall_mean": -0.228853,
+   "by": {
+    "expression": {
+     "single": {
+      "n": 76,
+      "dates": 6,
+      "mean": -0.184078,
+      "win_rate": 0.25
+     },
+     "single_alt": {
+      "n": 40,
+      "dates": 5,
+      "mean": -0.313925,
+      "win_rate": 0.2
+     }
+    },
+    "sample": {
+     "directional": {
+      "n": 4,
+      "dates": 2,
+      "mean": -0.238823,
+      "win_rate": 0.25
+     },
+     "research_census": {
+      "n": 112,
+      "dates": 7,
+      "mean": -0.228497,
+      "win_rate": 0.2321
+     }
+    },
+    "gate": {
+     "deep_analysis_veto_or_invalid": {
+      "n": 1,
+      "dates": 1,
+      "mean": -0.581183,
+      "win_rate": 0.0
+     },
+     "economics_first_earnings_gate": {
+      "n": 2,
+      "dates": 1,
+      "mean": -0.377474,
+      "win_rate": 0.0
+     },
+     "economics_first_quote_probe_budget": {
+      "n": 85,
+      "dates": 7,
+      "mean": -0.198928,
+      "win_rate": 0.2471
+     },
+     "intraday_too_late": {
+      "n": 1,
+      "dates": 1,
+      "mean": 0.133805,
+      "win_rate": 1.0
+     },
+     "mismatch_below_min": {
+      "n": 2,
+      "dates": 2,
+      "mean": -0.348432,
+      "win_rate": 0.0
+     },
+     "options_design_roi_or_edge": {
+      "n": 1,
+      "dates": 1,
+      "mean": -0.392232,
+      "win_rate": 0.0
+     },
+     "prescreen_no": {
+      "n": 5,
+      "dates": 2,
+      "mean": -0.203,
+      "win_rate": 0.2
+     },
+     "sector_momentum_weak": {
+      "n": 19,
+      "dates": 4,
+      "mean": -0.333244,
+      "win_rate": 0.2105
+     }
+    },
+    "sector": {
+     "Basic Materials": {
+      "n": 3,
+      "dates": 2,
+      "mean": -0.579526,
+      "win_rate": 0.0
+     },
+     "Communication Services": {
+      "n": 7,
+      "dates": 3,
+      "mean": 0.073481,
+      "win_rate": 0.4286
+     },
+     "Consumer Cyclical": {
+      "n": 12,
+      "dates": 5,
+      "mean": 0.026958,
+      "win_rate": 0.4167
+     },
+     "Consumer Defensive": {
+      "n": 12,
+      "dates": 5,
+      "mean": -0.149728,
+      "win_rate": 0.3333
+     },
+     "Energy": {
+      "n": 5,
+      "dates": 3,
+      "mean": -0.041843,
+      "win_rate": 0.4
+     },
+     "Financial Services": {
+      "n": 12,
+      "dates": 4,
+      "mean": -0.334634,
+      "win_rate": 0.1667
+     },
+     "Healthcare": {
+      "n": 8,
+      "dates": 4,
+      "mean": -0.424087,
+      "win_rate": 0.125
+     },
+     "Industrials": {
+      "n": 19,
+      "dates": 5,
+      "mean": -0.192241,
+      "win_rate": 0.2105
+     },
+     "Real Estate": {
+      "n": 3,
+      "dates": 2,
+      "mean": -0.170304,
+      "win_rate": 0.3333
+     },
+     "Technology": {
+      "n": 31,
+      "dates": 5,
+      "mean": -0.355673,
+      "win_rate": 0.1613
+     },
+     "Utilities": {
+      "n": 3,
+      "dates": 3,
+      "mean": -0.205556,
+      "win_rate": 0.0
+     },
+     "unknown": {
+      "n": 1,
+      "dates": 1,
+      "mean": -0.425903,
+      "win_rate": 0.0
+     }
+    },
+    "regime": {
+     "vol_high|risk_low": {
+      "n": 53,
+      "dates": 5,
+      "mean": -0.225026,
+      "win_rate": 0.2264
+     },
+     "vol_high|risk_neutral": {
+      "n": 29,
+      "dates": 1,
+      "mean": -0.316213,
+      "win_rate": 0.1379
+     },
+     "vol_neutral|risk_low": {
+      "n": 34,
+      "dates": 1,
+      "mean": -0.160306,
+      "win_rate": 0.3235
+     }
+    }
+   },
+   "weak": [
+    {
+     "dimension": "sector",
+     "level": "Technology",
+     "n": 31,
+     "dates": 5,
+     "mean": -0.355673,
+     "win_rate": 0.1613
+    },
+    {
+     "dimension": "expression",
+     "level": "single_alt",
+     "n": 40,
+     "dates": 5,
+     "mean": -0.313925,
+     "win_rate": 0.2
+    }
+   ]
+  },
+  "verdict": "NEED_MORE_DATA",
+  "experiment_id": "4a0f886d1979",
+  "valid_decisions": 945,
+  "valid_predictions": 2295,
+  "pending_decisions": 667,
+  "model_instances": 6,
+  "excluded": {},
+  "journal_by_experiment": {
+   "4a0f886d1979": 4185
+  },
+  "vs_reference": {
+   "candidates": 275,
+   "due_candidates": 278,
+   "coverage": 0.9892,
+   "days": 7,
+   "independent_periods": 1,
+   "ci_level": 0.95,
+   "decisions_differ": 172,
+   "excluded": {
+    "EXIT_PRICE_MISMATCH": 1,
+    "NO_LABEL": 2
+   },
+   "daily_mean": {
+    "learning": -0.095253,
+    "reference": -0.186558,
+    "trade_all": -0.332932,
+    "no_trade": 0.0
+   },
+   "learning_minus_reference": {
+    "mean": 0.091305,
+    "ci95": null,
+    "independent_periods": 1
+   },
+   "learning_minus_trade_all": {
+    "mean": 0.237679,
+    "ci95": null,
+    "independent_periods": 1
+   },
+   "learning_minus_no_trade": {
+    "mean": -0.095253,
+    "ci95": null,
+    "independent_periods": 1
+   },
+   "verdict": "NEED_MORE_DATA",
+   "mode": "forward",
+   "reference_models": [
+    "4c1579f83fcf2141"
+   ]
+  }
+ },
+ "forward_sequential": {
+  "experiment_id": "4a0f886d1979",
+  "horizon": 20,
+  "evaluated_as_of": "2026-12-17",
+  "looks_evaluated": [],
+  "binding": null,
+  "status": "AWAITING_LOOK",
+  "plan_id": "FWD-20d-4a0f886d1979",
+  "plan_sha256": "440069c2a964bda206c5d1faa57d3d79038dc0a580b2fca337046fdb1f69d9e5",
+  "start_date": "2026-11-02",
+  "look_cutoffs": [
+   "2027-02-10",
+   "2027-05-21",
+   "2027-08-29"
+  ],
+  "looks": 3,
+  "alpha": 0.05,
+  "look_alpha": [
+   0.0006868948682239306,
+   0.01568777158182444,
+   0.033625333549951675
+  ],
+  "look": 0,
+  "valid_decisions": 945,
+  "next_look": {
+   "look": 1,
+   "cutoff": "2027-02-10",
+   "ready_after": "2027-03-12"
+  }
+ },
+ "release": {
+  "allowed": false,
+  "reasons": [
+   "walk_forward: NEED_MORE_DATA (verlangt VALIDATED)",
+   "walk_forward: Testtage 2 < 20",
+   "walk_forward: unabh\u00e4ngige Perioden 1 < 5",
+   "walk_forward: 95-%-KI None nicht \u00fcber 0",
+   "walk_forward: \u00d8 netto der Auswahl nicht > 0",
+   "walk_forward: Rang-IC t None <= 2.0",
+   "forward: NEED_MORE_DATA (verlangt FORWARD_POSITIVE)",
+   "forward: Testtage 7 < 20",
+   "forward: unabh\u00e4ngige Perioden 1 < 5",
+   "forward: 95-%-KI None nicht \u00fcber 0",
+   "forward: \u00d8 netto der Auswahl nicht > 0",
+   "forward_sequential: AWAITING_LOOK (verlangt CONFIRMED an einem vorab festgelegten Pr\u00fcfzeitpunkt)"
+  ]
+ },
+ "mail_eligible": false,
+ "recommendations": [],
+ "watchlist": [
+  {
+   "date": "2026-12-17",
+   "signal_id": "83a830c0e0d74392999ef233f02cb349",
+   "ticker": "NVDA",
+   "option_sample": "research_census",
+   "horizon": 20,
+   "experiment_id": "4a0f886d1979",
+   "created_at": "2026-12-17T16:19:26+00:00",
+   "walk_forward_verdict": "NEED_MORE_DATA",
+   "forward_verdict": "NEED_MORE_DATA",
+   "model_id": "e762979199d43807",
+   "train_cutoff": "2026-12-17",
+   "kind": "decision",
+   "role": "learning",
+   "action": "TRADE",
+   "reason": null,
+   "expression": "single",
+   "contract": [
+    "NVDA270416C00135000"
+   ],
+   "strategy": "LONG_CALL",
+   "direction": "bullish",
+   "entry_ask_net": 17.85,
+   "entry_mid_net": 17.75,
+   "pred_net": 0.031931
+  },
+  {
+   "date": "2026-12-17",
+   "signal_id": "b75a3a960bc84f85aed7de23eaf96f07",
+   "ticker": "ASML",
+   "option_sample": "research_census",
+   "horizon": 20,
+   "experiment_id": "4a0f886d1979",
+   "created_at": "2026-12-17T16:19:26+00:00",
+   "walk_forward_verdict": "NEED_MORE_DATA",
+   "forward_verdict": "NEED_MORE_DATA",
+   "model_id": "e762979199d43807",
+   "train_cutoff": "2026-12-17",
+   "kind": "decision",
+   "role": "learning",
+   "action": "TRADE",
+   "reason": null,
+   "expression": "single",
+   "contract": [
+    "ASML270416C01400000"
+   ],
+   "strategy": "LONG_CALL",
+   "direction": "bullish",
+   "entry_ask_net": 154.6,
+   "entry_mid_net": 153.1,
+   "pred_net": 0.011835
+  },
+  {
+   "date": "2026-12-17",
+   "signal_id": "fda6113935e8488782e7e051a36217f7",
+   "ticker": "MU",
+   "option_sample": "research_census",
+   "horizon": 20,
+   "experiment_id": "4a0f886d1979",
+   "created_at": "2026-12-17T16:19:26+00:00",
+   "walk_forward_verdict": "NEED_MORE_DATA",
+   "forward_verdict": "NEED_MORE_DATA",
+   "model_id": "e762979199d43807",
+   "train_cutoff": "2026-12-17",
+   "kind": "decision",
+   "role": "learning",
+   "action": "ABSTAIN",
+   "reason": "PRED_NOT_POSITIVE",
+   "expression": "single",
+   "contract": [
+    "MU270416C00830000"
+   ],
+   "strategy": "LONG_CALL",
+   "direction": "bullish",
+   "entry_ask_net": 124.9,
+   "entry_mid_net": 122.775,
+   "pred_net": -0.029623
+  },
+  {
+   "date": "2026-12-17",
+   "signal_id": "f677fecea7784ebd93ab9da80213ec37",
+   "ticker": "AMD",
+   "option_sample": "research_census",
+   "horizon": 20,
+   "experiment_id": "4a0f886d1979",
+   "created_at": "2026-12-17T16:19:26+00:00",
+   "walk_forward_verdict": "NEED_MORE_DATA",
+   "forward_verdict": "NEED_MORE_DATA",
+   "model_id": "e762979199d43807",
+   "train_cutoff": "2026-12-17",
+   "kind": "decision",
+   "role": "learning",
+   "action": "ABSTAIN",
+   "reason": "PRED_NOT_POSITIVE",
+   "expression": "single",
+   "contract": [
+    "AMD270416C00490000"
+   ],
+   "strategy": "LONG_CALL",
+   "direction": "bullish",
+   "entry_ask_net": 79.0,
+   "entry_mid_net": 78.25,
+   "pred_net": -0.044318
+  },
+  {
+   "date": "2026-12-17",
+   "signal_id": "980bf551d4a4497daedce099a4fbe4e5",
+   "ticker": "DELL",
+   "option_sample": "research_census",
+   "horizon": 20,
+   "experiment_id": "4a0f886d1979",
+   "created_at": "2026-12-17T16:19:26+00:00",
+   "walk_forward_verdict": "NEED_MORE_DATA",
+   "forward_verdict": "NEED_MORE_DATA",
+   "model_id": "e762979199d43807",
+   "train_cutoff": "2026-12-17",
+   "kind": "decision",
+   "role": "learning",
+   "action": "ABSTAIN",
+   "reason": "PRED_NOT_POSITIVE",
+   "expression": "single",
+   "contract": [
+    "DELL270416C00350000"
+   ],
+   "strategy": "LONG_CALL",
+   "direction": "bullish",
+   "entry_ask_net": 61.1,
+   "entry_mid_net": 59.8,
+   "pred_net": -0.082459
+  }
+ ],
+ "journaled": 172,
+ "decisions": 38,
+ "variant_runs": {
+  "OLV-1e2e744f73": 38,
+  "OLV-fe53357fa6": 38,
+  "OLV-51bacb5204": 38
+ },
+ "production_influence": "NONE",
+ "orders_created": 0
+}
