@@ -1,4 +1,4 @@
-# Gate- und Optionsökonomie – 2026-12-16
+# Gate- und Optionsökonomie – 2026-12-17
 
 **READ-ONLY SHADOW – keine Handels- oder Gate-Freigabe.**
 
@@ -47,18 +47,18 @@ Es erfolgt keine Änderung an Champion, Gates, Sizing, PPO oder Promotion.
 
 | Ablehnungsgrund | Signale | Richtung bekannt | Aktienmark 5d | Ø 5d* | Aktienmark 20d | Ø 20d* |
 |---|---:|---:|---:|---:|---:|---:|
-| economics_first_quote_probe_budget | 5345 | 0 | 4495 | -0.4% | 3599 | -1.8% |
-| prescreen_no | 4012 | 0 | 3983 | 0.5% | 3949 | 1.9% |
-| sector_momentum_weak | 1481 | 1 | 1373 | -0.5% | 1169 | -0.5% |
+| economics_first_quote_probe_budget | 5345 | 0 | 4808 | -0.5% | 3599 | -1.8% |
+| prescreen_no | 4012 | 0 | 3986 | 0.5% | 3949 | 1.9% |
+| sector_momentum_weak | 1481 | 1 | 1406 | -0.5% | 1169 | -0.5% |
 | earnings_gate | 441 | 43 | 441 | -0.3% | 439 | -0.1% |
 | mismatch_below_min | 354 | 354 | 353 | 0.2% | 350 | -0.5% |
-| bearish_disabled | 326 | 326 | 316 | -0.1% | 312 | 0.4% |
+| bearish_disabled | 326 | 326 | 318 | -0.1% | 312 | 0.4% |
 | time_budget_exceeded | 253 | 0 | 251 | n/v | 251 | n/v |
-| pre_mc_sigma_too_low | 206 | 0 | 205 | 1.0% | 204 | 6.9% |
-| options_design_roi_or_edge | 176 | 176 | 175 | 0.1% | 170 | -2.2% |
+| pre_mc_sigma_too_low | 206 | 0 | 206 | 1.0% | 204 | 6.9% |
+| options_design_roi_or_edge | 176 | 176 | 176 | 0.1% | 170 | -2.2% |
 | deep_analysis_veto_or_invalid | 168 | 0 | 166 | -0.5% | 164 | -3.3% |
 | mc_below_threshold | 101 | 101 | 101 | 0.9% | 101 | 4.7% |
-| economics_first_earnings_gate | 44 | 0 | 39 | -2.3% | 30 | -6.1% |
+| economics_first_earnings_gate | 44 | 0 | 40 | -2.3% | 30 | -6.1% |
 | prescreen_bearish_prefilter | 39 | 0 | 39 | n/v | 39 | n/v |
 | impact_x_surprise_below_floor | 37 | 37 | 37 | 0.1% | 36 | 2.2% |
 | economics_first_excessive_quote_friction | 20 | 0 | 19 | n/v | 10 | n/v |
