@@ -1,0 +1,124 @@
+{
+  "status": "DONE",
+  "day": "2026-12-16",
+  "policy": "uniform-without-replacement-v1",
+  "production_influence": "NONE",
+  "orders_created": 0,
+  "n": 348,
+  "k": 5,
+  "analyzed": 5,
+  "rows": [
+    {
+      "ticker": "JPM",
+      "fields": {
+        "census_impact": 3,
+        "census_surprise": 2,
+        "census_direction": "BEARISH",
+        "census_bear_case_severity": 6,
+        "census_mismatch": -9.001,
+        "census_red_team_verdict": "VETO",
+        "llm_census": {
+          "policy": "uniform-without-replacement-v1",
+          "day": "2026-12-16",
+          "n": 348,
+          "k": 5,
+          "pi": 0.014367816091954023,
+          "status": "analyzed"
+        },
+        "census_mismatch_dir_48h": -9.001,
+        "census_mismatch_dir_news": 3.0,
+        "census_move_since_news": 0.0
+      }
+    },
+    {
+      "ticker": "SKYD",
+      "fields": {
+        "census_impact": 3,
+        "census_surprise": 3,
+        "census_direction": "BEARISH",
+        "census_bear_case_severity": 7,
+        "census_mismatch": -10.697,
+        "census_red_team_verdict": "VETO",
+        "llm_census": {
+          "policy": "uniform-without-replacement-v1",
+          "day": "2026-12-16",
+          "n": 348,
+          "k": 5,
+          "pi": 0.014367816091954023,
+          "status": "analyzed"
+        },
+        "census_mismatch_dir_48h": 3.0,
+        "census_mismatch_dir_news": 3.0,
+        "census_move_since_news": 0.0026
+      }
+    },
+    {
+      "ticker": "CMCSA",
+      "fields": {
+        "census_impact": 3,
+        "census_surprise": 2,
+        "census_direction": "BEARISH",
+        "census_bear_case_severity": 7,
+        "census_mismatch": -1.769,
+        "census_red_team_verdict": "VETO",
+        "llm_census": {
+          "policy": "uniform-without-replacement-v1",
+          "day": "2026-12-16",
+          "n": 348,
+          "k": 5,
+          "pi": 0.014367816091954023,
+          "status": "analyzed"
+        },
+        "census_mismatch_dir_48h": -1.769,
+        "census_mismatch_dir_news": 0.387,
+        "census_move_since_news": -0.0123
+      }
+    },
+    {
+      "ticker": "PANW",
+      "fields": {
+        "census_impact": 4,
+        "census_surprise": 3,
+        "census_direction": "BULLISH",
+        "census_bear_case_severity": 6,
+        "census_mismatch": 3.956,
+        "census_red_team_verdict": "PASSIERT",
+        "llm_census": {
+          "policy": "uniform-without-replacement-v1",
+          "day": "2026-12-16",
+          "n": 348,
+          "k": 5,
+          "pi": 0.014367816091954023,
+          "status": "analyzed"
+        },
+        "census_mismatch_dir_48h": 4.0,
+        "census_mismatch_dir_news": 4.0,
+        "census_move_since_news": 0.0
+      }
+    },
+    {
+      "ticker": "CRH",
+      "fields": {
+        "census_impact": 4,
+        "census_surprise": 3,
+        "census_direction": "BEARISH",
+        "census_bear_case_severity": 6,
+        "census_mismatch": -7.034,
+        "census_red_team_verdict": "PASSIERT",
+        "llm_census": {
+          "policy": "uniform-without-replacement-v1",
+          "day": "2026-12-16",
+          "n": 348,
+          "k": 5,
+          "pi": 0.014367816091954023,
+          "status": "analyzed"
+        },
+        "census_mismatch_dir_48h": -7.034,
+        "census_mismatch_dir_news": -7.034,
+        "census_move_since_news": -0.0652
+      }
+    }
+  ],
+  "not_analyzed": 0,
+  "completed_at": "2026-12-17T02:46:33.828333+00:00"
+}
