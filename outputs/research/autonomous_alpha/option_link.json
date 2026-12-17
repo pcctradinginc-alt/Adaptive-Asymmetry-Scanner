@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "decisions_by_class": {
     "ABSTAIN": 277,
     "TRADE": 151
@@ -18,7 +18,7 @@
     "n_real_trades": 7,
     "note": "The trade outcomes are scanner paper trades valued from archived bid/ask quotes, without broker fills: they are never EXECUTED evidence. EXECUTED needs a documented broker execution AND an ex-ante alpha_signal_id (neither exists today; trading path unchanged)."
   },
-  "generated_at": "2026-12-16T20:15:49+00:00",
+  "generated_at": "2026-12-17T16:01:25+00:00",
   "hypotheses": {
     "AUTO-9F3C98A8BD0B": {
       "by_structure": {
@@ -206,9 +206,9 @@
       "by_structure": {
         "BULL_CALL_SPREAD": {
           "ABSTAIN": 10,
-          "EXIT_MISSING": 0,
+          "EXIT_MISSING": 1,
           "EXIT_OBSERVED": 2,
-          "EXIT_PENDING": 12,
+          "EXIT_PENDING": 11,
           "TRADE": 14,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 1,
@@ -221,7 +221,7 @@
           "evidence": {
             "EXECUTED": 0,
             "QUOTE_VERIFIED_PAPER": 2,
-            "UNVERIFIABLE": 0
+            "UNVERIFIABLE": 1
           },
           "status": "NEED_MORE_DATA"
         },
@@ -325,9 +325,9 @@
       "by_structure": {
         "BULL_CALL_SPREAD": {
           "ABSTAIN": 11,
-          "EXIT_MISSING": 0,
+          "EXIT_MISSING": 1,
           "EXIT_OBSERVED": 5,
-          "EXIT_PENDING": 8,
+          "EXIT_PENDING": 7,
           "TRADE": 13,
           "abstain_reasons": {
             "IV_ABOVE_MAX": 1,
@@ -345,7 +345,7 @@
           "evidence": {
             "EXECUTED": 0,
             "QUOTE_VERIFIED_PAPER": 5,
-            "UNVERIFIABLE": 0
+            "UNVERIFIABLE": 1
           },
           "status": "NEED_MORE_DATA"
         },
@@ -392,9 +392,9 @@
       "by_structure": {
         "BULL_CALL_SPREAD": {
           "ABSTAIN": 16,
-          "EXIT_MISSING": 0,
+          "EXIT_MISSING": 1,
           "EXIT_OBSERVED": 3,
-          "EXIT_PENDING": 5,
+          "EXIT_PENDING": 4,
           "TRADE": 8,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 1,
@@ -411,7 +411,7 @@
           "evidence": {
             "EXECUTED": 0,
             "QUOTE_VERIFIED_PAPER": 3,
-            "UNVERIFIABLE": 0
+            "UNVERIFIABLE": 1
           },
           "status": "NEED_MORE_DATA"
         },
@@ -456,9 +456,9 @@
       "by_structure": {
         "BULL_CALL_SPREAD": {
           "ABSTAIN": 16,
-          "EXIT_MISSING": 0,
+          "EXIT_MISSING": 1,
           "EXIT_OBSERVED": 3,
-          "EXIT_PENDING": 5,
+          "EXIT_PENDING": 4,
           "TRADE": 8,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 1,
@@ -475,7 +475,7 @@
           "evidence": {
             "EXECUTED": 0,
             "QUOTE_VERIFIED_PAPER": 3,
-            "UNVERIFIABLE": 0
+            "UNVERIFIABLE": 1
           },
           "status": "NEED_MORE_DATA"
         },
@@ -520,9 +520,9 @@
       "by_structure": {
         "BULL_CALL_SPREAD": {
           "ABSTAIN": 13,
-          "EXIT_MISSING": 0,
+          "EXIT_MISSING": 1,
           "EXIT_OBSERVED": 1,
-          "EXIT_PENDING": 10,
+          "EXIT_PENDING": 9,
           "TRADE": 11,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 1,
@@ -533,7 +533,7 @@
           "evidence": {
             "EXECUTED": 0,
             "QUOTE_VERIFIED_PAPER": 1,
-            "UNVERIFIABLE": 0
+            "UNVERIFIABLE": 1
           },
           "status": "NEED_MORE_DATA"
         },
@@ -588,8 +588,8 @@
       },
       "outcomes": {
         "conflicting_duplicates": 0,
-        "rows": 47,
-        "unique": 47
+        "rows": 52,
+        "unique": 52
       },
       "signals": {
         "conflicting_duplicates": 0,
@@ -603,13 +603,13 @@
   "link_version": "alpha-option-link-v1",
   "llm_calls": 0,
   "n_decisions": 428,
-  "n_outcomes": 47,
+  "n_outcomes": 52,
   "n_signals": 388,
   "order_placed": false,
   "outcomes_by_evidence_class": {
     "EXECUTED": 0,
     "QUOTE_VERIFIED_PAPER": 47,
-    "UNVERIFIABLE": 0
+    "UNVERIFIABLE": 5
   },
   "pre_link": {
     "ml_prediction_rows": 48,
