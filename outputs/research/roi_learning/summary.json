@@ -77,7 +77,7 @@
       },
       "economics_first_earnings_gate": {
         "direction_known": 0,
-        "registered": 44,
+        "registered": 46,
         "underlying": {
           "20": {
             "independent_days": 15,
@@ -125,7 +125,7 @@
       },
       "economics_first_quote_probe_budget": {
         "direction_known": 0,
-        "registered": 5345,
+        "registered": 5433,
         "underlying": {
           "20": {
             "independent_days": 19,
@@ -268,8 +268,8 @@
         }
       },
       "options_design_roi_or_edge": {
-        "direction_known": 176,
-        "registered": 176,
+        "direction_known": 177,
+        "registered": 177,
         "underlying": {
           "20": {
             "independent_days": 23,
@@ -317,7 +317,7 @@
       },
       "pre_mc_sigma_unavailable": {
         "direction_known": 0,
-        "registered": 12,
+        "registered": 13,
         "underlying": {
           "20": {
             "independent_days": 9,
@@ -365,7 +365,7 @@
       },
       "prescreen_no": {
         "direction_known": 0,
-        "registered": 4012,
+        "registered": 4016,
         "underlying": {
           "20": {
             "independent_days": 38,
@@ -413,7 +413,7 @@
       },
       "sector_momentum_weak": {
         "direction_known": 1,
-        "registered": 1481,
+        "registered": 1494,
         "underlying": {
           "20": {
             "independent_days": 38,
@@ -535,13 +535,28 @@
     "direction_mixed_or_unknown": true,
     "interpretation": "Direction unknown for early deferrals, so their stock returns are not comparable to long-call option outcomes. No causal inference.",
     "lookback_days": 100,
-    "signals_read": 13061,
+    "signals_read": 13170,
     "stocks_are_not_option_returns": true,
     "unreadable_rows": 0
   },
   "economics_first_acquisition": {
     "budget_not_probed_is_unprofitable": false,
     "days": [
+      {
+        "budget_not_probed": 88,
+        "date": "2026-12-17",
+        "earnings_rejected": 2,
+        "haiku_audit_inputs": 2,
+        "haiku_inputs": 6,
+        "mismatch_rejected": 0,
+        "mode": "active",
+        "quick_mc_survivors": 1,
+        "quote_probes": 8,
+        "roi_approved": 0,
+        "sector_survivors": 96,
+        "sonnet_analyzed": 1,
+        "trades": 0
+      },
       {
         "budget_not_probed": 312,
         "date": "2026-12-16",
@@ -676,37 +691,22 @@
         "sector_survivors": 26,
         "sonnet_analyzed": 1,
         "trades": 0
-      },
-      {
-        "budget_not_probed": 273,
-        "date": "2026-12-01",
-        "earnings_rejected": 0,
-        "haiku_audit_inputs": 2,
-        "haiku_inputs": 7,
-        "mismatch_rejected": 2,
-        "mode": "active",
-        "quick_mc_survivors": 0,
-        "quote_probes": 8,
-        "roi_approved": 0,
-        "sector_survivors": 281,
-        "sonnet_analyzed": 3,
-        "trades": 0
       }
     ],
     "interpretation": "Quote-probe budget deferrals are unpriced, not economic rejects.",
     "options_outcomes_for_unprobed_candidates": "UNKNOWN",
     "status": "OBSERVED_DESCRIPTIVE_ONLY",
     "totals": {
-      "budget_not_probed": 1641,
-      "earnings_rejected": 14,
+      "budget_not_probed": 1456,
+      "earnings_rejected": 16,
       "haiku_audit_inputs": 18,
-      "haiku_inputs": 60,
-      "mismatch_rejected": 3,
-      "quick_mc_survivors": 5,
+      "haiku_inputs": 59,
+      "mismatch_rejected": 1,
+      "quick_mc_survivors": 6,
       "quote_probes": 80,
       "roi_approved": 0,
-      "sector_survivors": 1721,
-      "sonnet_analyzed": 18,
+      "sector_survivors": 1536,
+      "sonnet_analyzed": 16,
       "trades": 0
     }
   },
