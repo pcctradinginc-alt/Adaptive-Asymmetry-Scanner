@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T22:59:28+00:00",
- "as_of": "2026-12-17",
+ "generated": "2026-12-18T19:56:42+00:00",
+ "as_of": "2026-12-18",
  "spec_hash": "68d6d2eafa354139d66544c0f183964095f3fc25f1aa94508b297b5bd4432f6a",
  "n_labels": 241,
  "n_label_dates": 24,
@@ -12,7 +12,7 @@
  "population_shift": {
   "status": "OK",
   "n_target": 248,
-  "n_other": 829,
+  "n_other": 831,
   "n_shifted": 11,
   "shifted": [
    "final_mc_hit_rate",
@@ -30,49 +30,49 @@
   "top": [
    {
     "feature": "ml_q10_ret_60",
-    "smd": -1.262,
+    "smd": -1.263,
     "missing_target": 0.125,
-    "missing_other": 0.053
+    "missing_other": 0.054
    },
    {
     "feature": "sigma_30d",
-    "smd": 1.061,
+    "smd": 1.064,
     "missing_target": 0.0,
-    "missing_other": 0.875
+    "missing_other": 0.874
    },
    {
     "feature": "ml_exp_ret_60",
     "smd": 0.963,
     "missing_target": 0.125,
-    "missing_other": 0.053
+    "missing_other": 0.054
    },
    {
     "feature": "ml_exp_dd_60",
-    "smd": -0.473,
+    "smd": -0.467,
     "missing_target": 0.125,
-    "missing_other": 0.053
+    "missing_other": 0.054
    },
    {
     "feature": "sentiment_score",
-    "smd": 0.37,
+    "smd": 0.368,
     "missing_target": 0.06,
     "missing_other": 0.024
    },
    {
     "feature": "ml_disagreement_sd",
-    "smd": 0.263,
+    "smd": 0.264,
     "missing_target": 0.125,
-    "missing_other": 0.053
+    "missing_other": 0.054
    },
    {
     "feature": "sentiment_drift",
-    "smd": 0.203,
+    "smd": 0.205,
     "missing_target": 0.06,
     "missing_other": 0.024
    },
    {
     "feature": "scan_day_ret",
-    "smd": 0.169,
+    "smd": 0.166,
     "missing_target": 0.06,
     "missing_other": 0.024
    }

@@ -1,4 +1,4 @@
-# Gate- und Optionsökonomie – 2026-12-17
+# Gate- und Optionsökonomie – 2026-12-18
 
 **READ-ONLY SHADOW – keine Handels- oder Gate-Freigabe.**
 
@@ -6,6 +6,7 @@
 
 | Datum | Sektor | Quote-Probes | Budget-untersucht: nein | Earnings-Reject | Haiku | Sonnet | Quick-MC | ROI OK | Trades |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2026-12-18 | 207 | 8 | 199 | 2 | 6 | 2 | 0 | 0 | 0 |
 | 2026-12-17 | 96 | 8 | 88 | 2 | 6 | 1 | 1 | 0 | 0 |
 | 2026-12-16 | 320 | 8 | 312 | 3 | 5 | 2 | 0 | 0 | 0 |
 | 2026-12-14 | 233 | 8 | 225 | 1 | 6 | 2 | 0 | 0 | 0 |
@@ -15,7 +16,6 @@
 | 2026-12-08 | 48 | 8 | 40 | 0 | 8 | 2 | 1 | 0 | 0 |
 | 2026-12-07 | 53 | 8 | 45 | 1 | 6 | 2 | 2 | 0 | 0 |
 | 2026-12-04 | 98 | 8 | 90 | 2 | 4 | 1 | 0 | 0 | 0 |
-| 2026-12-03 | 26 | 8 | 18 | 2 | 6 | 1 | 0 | 0 | 0 |
 
 Budget-bedingt nicht untersuchte Kandidaten sind **keine** nachgewiesenen
 ökonomischen Rejects. Für unbepreiste Aktien existieren keine realen Options-Outcomes.
@@ -47,21 +47,21 @@ Es erfolgt keine Änderung an Champion, Gates, Sizing, PPO oder Promotion.
 
 | Ablehnungsgrund | Signale | Richtung bekannt | Aktienmark 5d | Ø 5d* | Aktienmark 20d | Ø 20d* |
 |---|---:|---:|---:|---:|---:|---:|
-| economics_first_quote_probe_budget | 5433 | 0 | 4808 | -0.5% | 3599 | -1.8% |
-| prescreen_no | 4016 | 0 | 3986 | 0.5% | 3949 | 1.9% |
-| sector_momentum_weak | 1494 | 1 | 1406 | -0.5% | 1169 | -0.5% |
+| economics_first_quote_probe_budget | 5632 | 0 | 4808 | -0.5% | 3676 | -1.7% |
+| prescreen_no | 4019 | 0 | 3986 | 0.5% | 3954 | 1.9% |
+| sector_momentum_weak | 1509 | 1 | 1406 | -0.5% | 1203 | -0.2% |
 | earnings_gate | 441 | 43 | 441 | -0.3% | 439 | -0.1% |
 | mismatch_below_min | 354 | 354 | 353 | 0.2% | 350 | -0.5% |
-| bearish_disabled | 326 | 326 | 318 | -0.1% | 312 | 0.4% |
+| bearish_disabled | 327 | 327 | 318 | -0.1% | 313 | 0.4% |
 | time_budget_exceeded | 253 | 0 | 251 | n/v | 251 | n/v |
-| pre_mc_sigma_too_low | 206 | 0 | 206 | 1.0% | 204 | 6.9% |
+| pre_mc_sigma_too_low | 207 | 0 | 206 | 1.0% | 204 | 6.9% |
 | options_design_roi_or_edge | 177 | 177 | 176 | 0.1% | 170 | -2.2% |
 | deep_analysis_veto_or_invalid | 168 | 0 | 166 | -0.5% | 164 | -3.3% |
-| mc_below_threshold | 101 | 101 | 101 | 0.9% | 101 | 4.7% |
-| economics_first_earnings_gate | 46 | 0 | 40 | -2.3% | 30 | -6.1% |
+| mc_below_threshold | 102 | 102 | 101 | 0.9% | 101 | 4.7% |
+| economics_first_earnings_gate | 48 | 0 | 40 | -2.3% | 30 | -6.1% |
 | prescreen_bearish_prefilter | 39 | 0 | 39 | n/v | 39 | n/v |
 | impact_x_surprise_below_floor | 37 | 37 | 37 | 0.1% | 36 | 2.2% |
-| economics_first_excessive_quote_friction | 20 | 0 | 19 | n/v | 10 | n/v |
+| economics_first_excessive_quote_friction | 20 | 0 | 19 | n/v | 12 | n/v |
 
 *Mittelwerte erst ab 20 Marks an 10 unabhängigen Signaltagen; nicht kausal.
 Richtungsunbekannte Budget-Signale sind keine Long-Call-Prognosen.
