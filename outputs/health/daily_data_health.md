@@ -4,16 +4,12 @@
 
 Status: HEALTHY 48 · DEGRADED 2 · STALE 1 · BROKEN 0 · UNVALIDATED 13
 
-## Neue Änderungen
-
-- degradation: nasdaq100_members HEALTHY → DEGRADED (Ingest FAIL: SourceTimeout('Zeitbudget 60s überschritten'))
-
 ## Nicht gesunde Quellen
 
 | Quelle | Status | Kritikalität | Fehler in Folge | letzter Datenstand | betroffene Features/Modelle/Entscheidungen | Grund |
 |---|---|---|---|---|---|---|
 | imf_portwatch_disruptions | STALE | NON_CRITICAL | 0 | 2026-08-14 | – | veraltet (Frequenz-Grenze der Registry) |
-| nasdaq100_members | DEGRADED | NON_CRITICAL | 1 | 2026-12-17 | – | Ingest FAIL: SourceTimeout('Zeitbudget 60s überschritten') |
+| nasdaq100_members | DEGRADED | NON_CRITICAL | 2 | 2026-12-17 | – | Ingest FAIL: SourceTimeout('Zeitbudget 60s überschritten') |
 | ncei_normals | DEGRADED | NON_CRITICAL | 0 | – | – | Missing-Rate 35% |
 
 ## Fallbacks
