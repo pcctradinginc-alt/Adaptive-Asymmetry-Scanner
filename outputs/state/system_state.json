@@ -12,10 +12,10 @@
   "unavailable_features": [],
   "stale_features": [],
   "global_reasons": [],
-  "generated": "2026-12-17T18:02:21+00:00",
+  "generated": "2026-12-18T15:58:00+00:00",
   "counts": {
-   "HEALTHY": 49,
-   "DEGRADED": 1,
+   "HEALTHY": 48,
+   "DEGRADED": 2,
    "STALE": 1,
    "BROKEN": 0,
    "UNVALIDATED": 13
@@ -107,7 +107,7 @@
    "safe_mode": false
   },
   "drift_input_timestamp": "2026-12-13T00:35:07+00:00",
-  "drift_input_age_days": 4.9,
+  "drift_input_age_days": 5.6,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -117,7 +117,7 @@
   "version": "scanner_rules@9aaf7a892de0"
  },
  "promotion_state": {
-  "generated": "2026-12-17T19:53:00+00:00",
+  "generated": "2026-12-17T22:59:32+00:00",
   "policy_version": "promo-v1",
   "counts": {
    "PROSPECTIVE_CHALLENGER": 21,
@@ -182,15 +182,15 @@
  "inputs": {
   "model_health": "a28738bd2b10",
   "meta_learning": "15453ef684c2",
-  "data_health": "2f87e806fbac",
-  "promotion": "359bdbb9dba5",
+  "data_health": "c6391d7c8cd2",
+  "promotion": "c91dfa96bb63",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
   "commodity_status": "23816ec251c3"
  },
- "state_version": 220,
- "fingerprint": "c83c872af90caf3e",
- "updated_at": "2026-12-17T22:59:32+00:00",
- "code_version": "8687eb1decf7"
+ "state_version": 221,
+ "fingerprint": "d7d7e1f091391c22",
+ "updated_at": "2026-12-18T15:58:00+00:00",
+ "code_version": "4aca6de174e1"
 }
