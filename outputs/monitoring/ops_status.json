@@ -1,20 +1,20 @@
 {
  "schema": "ops-report-v1",
- "as_of": "2026-12-17",
- "generated": "2026-12-17T16:19:39+00:00",
+ "as_of": "2026-12-18",
+ "generated": "2026-12-18T16:26:30+00:00",
  "read_only": true,
  "status": {
   "schema": "ops-status-v1",
-  "generated": "2026-12-17T16:19:39+00:00",
-  "as_of": "2026-12-17",
+  "generated": "2026-12-18T16:26:30+00:00",
+  "as_of": "2026-12-18",
   "read_only": true,
   "run": {
    "workflows": {
     "external_data": {
      "state": "OK",
      "conclusion": "success",
-     "last_run": "2026-12-17T13:10:03Z",
-     "delay_hours": 6.9
+     "last_run": "2026-12-18T12:50:29Z",
+     "delay_hours": 6.6
     },
     "source_health": {
      "state": "RECOVERY_TRIGGERED",
@@ -29,21 +29,21 @@
      "delay_hours": null
     },
     "feedback": {
-     "state": "OK",
-     "conclusion": "success",
-     "last_run": "2026-12-17T00:58:33Z",
-     "delay_hours": -14.5
+     "state": "PENDING",
+     "conclusion": null,
+     "last_run": null,
+     "delay_hours": null
     }
    },
-   "report_date": "2026-12-17",
+   "report_date": "2026-12-18",
    "report_is_today": true,
    "scanner": {
     "universe": 514,
-    "analyzed": 1,
-    "champion_candidates": 1,
+    "analyzed": 2,
+    "champion_candidates": 0,
     "contracts_designed": null,
     "trades": 0,
-    "stop_reason": "Alle Options-Kontrakte scheitern am ROI-Gate.",
+    "stop_reason": "Alle unter Quick-MC-Schwelle (48%).",
     "session": "regular",
     "direction_conflicts": 0,
     "direction_conflict_share": 0.0
@@ -184,23 +184,23 @@
      "pending": 2,
      "late_marks": 51,
      "unavailable": 4,
-     "oldest_pending_days": 11
+     "oldest_pending_days": 12
     },
     "real_opt_ret_45d": {
-     "due": 739,
-     "marked": 733,
-     "pending": 3,
+     "due": 778,
+     "marked": 772,
+     "pending": 2,
      "late_marks": 51,
-     "unavailable": 3,
+     "unavailable": 4,
      "oldest_pending_days": 14
     },
     "real_opt_ret_60d": {
-     "due": 393,
+     "due": 433,
      "marked": 0,
-     "pending": 393,
+     "pending": 433,
      "late_marks": 0,
      "unavailable": 0,
-     "oldest_pending_days": 20
+     "oldest_pending_days": 21
     },
     "real_strat_ret_5d": {
      "due": 1718,
@@ -216,23 +216,23 @@
      "pending": 3,
      "late_marks": 51,
      "unavailable": 4,
-     "oldest_pending_days": 11
+     "oldest_pending_days": 12
     },
     "real_strat_ret_45d": {
-     "due": 739,
-     "marked": 732,
+     "due": 778,
+     "marked": 770,
      "pending": 3,
      "late_marks": 51,
-     "unavailable": 4,
+     "unavailable": 5,
      "oldest_pending_days": 14
     },
     "real_strat_ret_60d": {
-     "due": 393,
+     "due": 433,
      "marked": 0,
-     "pending": 393,
+     "pending": 433,
      "late_marks": 0,
      "unavailable": 0,
-     "oldest_pending_days": 20
+     "oldest_pending_days": 21
     }
    }
   },
@@ -272,15 +272,15 @@
     }
    },
    "candidates": {
-    "SIGNAL": 1077,
-    "CONTRACT_SELECTED": 711,
-    "ENTRY_OBSERVED": 711,
+    "SIGNAL": 1079,
+    "CONTRACT_SELECTED": 713,
+    "ENTRY_OBSERVED": 713,
     "OUTCOME_FINAL": 705,
     "LATE_MARK": 0,
     "PRICE_BASIS_CHANGED": 37,
     "MARK_UNAVAILABLE": 1,
     "EXCLUDED_BUDGET_RANDOM_EXCLUSION": 366,
-    "EXIT_PENDING": 5
+    "EXIT_PENDING": 7
    },
    "definitions": {
     "LEARNED": "Consume-once-Schlüssel <trade_id>:close:<Ziel> vorhanden (feedback.learn_on_close)",
@@ -981,7 +981,7 @@
     }
    },
    "meta_label": {
-    "generated": "2026-12-17T01:02:16+00:00",
+    "generated": "2026-12-17T22:59:28+00:00",
     "as_of": "2026-12-17",
     "spec_hash": "68d6d2eafa354139d66544c0f183964095f3fc25f1aa94508b297b5bd4432f6a",
     "n_labels": 241,
@@ -993,7 +993,7 @@
     "n_labels_target_population": 241,
     "population_shift": {
      "status": "OK",
-     "n_target": 247,
+     "n_target": 248,
      "n_other": 829,
      "n_shifted": 11,
      "shifted": [
@@ -1013,49 +1013,49 @@
       {
        "feature": "ml_q10_ret_60",
        "smd": -1.262,
-       "missing_target": 0.126,
+       "missing_target": 0.125,
        "missing_other": 0.053
       },
       {
        "feature": "sigma_30d",
-       "smd": 1.056,
+       "smd": 1.061,
        "missing_target": 0.0,
        "missing_other": 0.875
       },
       {
        "feature": "ml_exp_ret_60",
-       "smd": 0.958,
-       "missing_target": 0.126,
+       "smd": 0.963,
+       "missing_target": 0.125,
        "missing_other": 0.053
       },
       {
        "feature": "ml_exp_dd_60",
-       "smd": -0.468,
-       "missing_target": 0.126,
+       "smd": -0.473,
+       "missing_target": 0.125,
        "missing_other": 0.053
       },
       {
        "feature": "sentiment_score",
-       "smd": 0.376,
-       "missing_target": 0.061,
+       "smd": 0.37,
+       "missing_target": 0.06,
        "missing_other": 0.024
       },
       {
        "feature": "ml_disagreement_sd",
-       "smd": 0.261,
-       "missing_target": 0.126,
+       "smd": 0.263,
+       "missing_target": 0.125,
        "missing_other": 0.053
       },
       {
        "feature": "sentiment_drift",
-       "smd": 0.207,
-       "missing_target": 0.061,
+       "smd": 0.203,
+       "missing_target": 0.06,
        "missing_other": 0.024
       },
       {
        "feature": "scan_day_ret",
-       "smd": 0.167,
-       "missing_target": 0.061,
+       "smd": 0.169,
+       "missing_target": 0.06,
        "missing_other": 0.024
       }
      ],
@@ -1109,17 +1109,17 @@
      "verdict": "NEED_MORE_DATA"
     },
     "CANDIDATE_20d|ALL": {
-     "n": 1055,
-     "n_signal_days": 36,
-     "n_entities": 337,
-     "mean_net": -0.003889,
-     "median_net": 0.0089,
-     "hit_rate": 0.5441,
-     "mean_gross": -0.001889,
+     "n": 1056,
+     "n_signal_days": 37,
+     "n_entities": 338,
+     "mean_net": -0.00382,
+     "median_net": 0.009,
+     "hit_rate": 0.5445,
+     "mean_gross": -0.00182,
      "worst": -0.3968,
      "ci": [
-      -0.0231,
-      0.009009
+      -0.021452,
+      0.01109
      ],
      "verdict": "INCONCLUSIVE"
     },
@@ -1150,17 +1150,17 @@
      "verdict": "NEED_MORE_DATA"
     },
     "CANDIDATE_45d|ALL": {
-     "n": 1023,
-     "n_signal_days": 21,
+     "n": 1024,
+     "n_signal_days": 22,
      "n_entities": 335,
-     "mean_net": -0.024126,
-     "median_net": -0.0122,
-     "hit_rate": 0.4624,
-     "mean_gross": -0.022126,
+     "mean_net": -0.02408,
+     "median_net": -0.01215,
+     "hit_rate": 0.4629,
+     "mean_gross": -0.02208,
      "worst": -0.5954,
      "ci": [
-      -0.054298,
-      0.000153
+      -0.057113,
+      0.000376
      ],
      "verdict": "INCONCLUSIVE"
     },
@@ -1228,17 +1228,17 @@
      "verdict": "NEED_MORE_DATA"
     },
     "CANDIDATE_OPTION_20d|ALL": {
-     "n": 687,
-     "n_signal_days": 36,
-     "n_entities": 291,
-     "mean_net": -0.053358,
-     "median_net": -0.110292,
-     "hit_rate": 0.425,
-     "mean_gross": -0.052105,
+     "n": 688,
+     "n_signal_days": 37,
+     "n_entities": 292,
+     "mean_net": -0.052919,
+     "median_net": -0.108039,
+     "hit_rate": 0.4259,
+     "mean_gross": -0.051667,
      "worst": -0.935352,
      "ci": [
-      -0.132178,
-      0.027221
+      -0.115647,
+      0.02533
      ],
      "verdict": "INCONCLUSIVE"
     },
@@ -1269,17 +1269,17 @@
      "verdict": "NEED_MORE_DATA"
     },
     "CANDIDATE_OPTION_45d|ALL": {
-     "n": 655,
-     "n_signal_days": 21,
+     "n": 656,
+     "n_signal_days": 22,
      "n_entities": 287,
-     "mean_net": -0.110871,
-     "median_net": -0.267938,
-     "hit_rate": 0.3634,
-     "mean_gross": -0.109602,
+     "mean_net": -0.110757,
+     "median_net": -0.266916,
+     "hit_rate": 0.3628,
+     "mean_gross": -0.10949,
      "worst": -0.998671,
      "ci": [
-      -0.20477,
-      -0.00196
+      -0.217423,
+      -0.010592
      ],
      "verdict": "NEGATIVE"
     },
@@ -1347,17 +1347,17 @@
      "verdict": "NEED_MORE_DATA"
     },
     "CANDIDATE_STRATEGY_20d|ALL": {
-     "n": 687,
-     "n_signal_days": 36,
-     "n_entities": 291,
-     "mean_net": -0.104804,
-     "median_net": -0.157885,
-     "hit_rate": 0.3785,
-     "mean_gross": -0.102897,
+     "n": 688,
+     "n_signal_days": 37,
+     "n_entities": 292,
+     "mean_net": -0.104373,
+     "median_net": -0.157855,
+     "hit_rate": 0.3794,
+     "mean_gross": -0.102463,
      "worst": -1.00486,
      "ci": [
-      -0.199471,
-      -0.01666
+      -0.176506,
+      -0.020213
      ],
      "verdict": "NEGATIVE"
     },
@@ -1388,17 +1388,17 @@
      "verdict": "NEED_MORE_DATA"
     },
     "CANDIDATE_STRATEGY_45d|ALL": {
-     "n": 654,
-     "n_signal_days": 21,
+     "n": 655,
+     "n_signal_days": 22,
      "n_entities": 287,
-     "mean_net": -0.140129,
-     "median_net": -0.311433,
-     "hit_rate": 0.3486,
-     "mean_gross": -0.138253,
+     "mean_net": -0.139971,
+     "median_net": -0.311047,
+     "hit_rate": 0.3481,
+     "mean_gross": -0.138097,
      "worst": -1.0208,
      "ci": [
-      -0.235261,
-      -0.026233
+      -0.25667,
+      -0.039218
      ],
      "verdict": "NEGATIVE"
     },
@@ -1441,7 +1441,7 @@
    "error": "AttributeError: Can't get attribute '_Masked' on <module 'modules.ops_report' from '/home/runner/work/Adaptive-Asymmetry-Scanner/Adaptive-Asymmetry-Scanner/modules/ops_report.py'>"
   },
   "promotion": {
-   "generated": "2026-12-17T01:02:18+00:00",
+   "generated": "2026-12-17T22:59:32+00:00",
    "max_automatic_influence": "ABSTENTION_ONLY",
    "kill_switch_active": false,
    "safe_mode": true,
@@ -1644,13 +1644,13 @@
    "registry_problems": [],
    "decision_ledger_duplicates": 0,
    "trade_outcome_duplicates": 0,
-   "quote_records_30d": 10419,
+   "quote_records_30d": 10556,
    "quote_duplicate_ids": 0,
    "quote_reobserved_ids": 0,
    "quote_non_observed_prices": 0,
    "closed_trade_quarantine": 7,
    "external_archive": {
-    "ok": 11025,
+    "ok": 11369,
     "legacy": 4663
    },
    "issues": []
@@ -1666,12 +1666,12 @@
     "production_source": "nasdaq_official"
    },
    "source_health": {
-    "generated": "2026-12-17T16:04:14+00:00",
+    "generated": "2026-12-18T15:58:00+00:00",
     "by_status": {
-     "HEALTHY": 49,
+     "HEALTHY": 48,
      "UNVALIDATED": 13,
      "STALE": 1,
-     "DEGRADED": 1
+     "DEGRADED": 2
     },
     "inactive_by_design": {
      "disabled": 2,
@@ -1681,21 +1681,35 @@
    },
    "external_data": {
     "by_status": {
-     "PASS": 39,
-     "DEFERRED": 18
+     "PASS": 38,
+     "DEFERRED": 18,
+     "FAIL": 1
     }
    },
    "quote_archive_days": {
-    "2026-12-17": {
-     "n": 556,
+    "2026-12-18": {
+     "n": 385,
      "by_context": {
-      "candidate_mark_rth": 215,
-      "candidate_mark": 227,
+      "candidate_mark_rth": 127,
+      "candidate_mark": 135,
+      "candidate_entry": 119,
+      "exit_mark": 4
+     },
+     "by_quality": {
+      "OK": 267,
+      "SUSPECT": 118
+     }
+    },
+    "2026-12-17": {
+     "n": 600,
+     "by_context": {
+      "candidate_mark_rth": 247,
+      "candidate_mark": 239,
       "candidate_entry": 114
      },
      "by_quality": {
       "OK": 475,
-      "SUSPECT": 81
+      "SUSPECT": 125
      }
     },
     "2026-12-16": {
@@ -1808,19 +1822,6 @@
       "OK": 17,
       "SUSPECT": 1
      }
-    },
-    "2026-12-04": {
-     "n": 256,
-     "by_context": {
-      "alpha_link_entry": 32,
-      "candidate_mark_rth": 72,
-      "candidate_mark": 45,
-      "candidate_entry": 107
-     },
-     "by_quality": {
-      "OK": 230,
-      "SUSPECT": 26
-     }
     }
    },
    "quote_archive_median_14d": 520,
@@ -1860,7 +1861,7 @@
     "need_dates": 20,
     "pending_maturing": 7,
     "new_rows_per_day": 0.43,
-    "eta": "2026-12-17",
+    "eta": "2026-12-18",
     "basis": "Zielpopulation ['CHAMPION', 'LATE'], Horizont 20 T; offene Labels reifen an label_available_at, Zulauf aus den letzten 14 T"
    },
    "champion_evidence": {
@@ -1869,20 +1870,20 @@
     "have_days": 8,
     "need_days": 20,
     "evaluable_per_day_30d": 0.067,
-    "eta": "2027-12-12"
+    "eta": "2027-12-13"
    },
    "note": "Projektion bei unverändertem Zulauf; frühestens-Datum, keine Qualitätsaussage"
   },
   "workflows": {
    "status": "OK",
    "window_hours": 26,
-   "since": "2026-12-16T14:19:39Z",
-   "runs_total": 53,
+   "since": "2026-12-17T14:26:30Z",
+   "runs_total": 47,
    "failed": [],
    "failed_by_workflow": {},
    "scanner_start": {
-    "started_et": "2026-12-17T11:04-05:00",
-    "run_id": 50095921535,
+    "started_et": "2026-12-18T10:58-05:00",
+    "run_id": 50332501466,
     "late": false,
     "late_after_et": "15:00",
     "trading_day": true
@@ -1890,8 +1891,8 @@
    "recent_outcomes": [
     {
      "workflow": "Adaptive Asymmetry Scanner (nach Source Health)",
-     "run_id": 50095921535,
-     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/50095921535",
+     "run_id": 50332501466,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/50332501466",
      "conclusion": "unknown",
      "effective_status": "UNVERIFIED",
      "skipped_jobs": [],
@@ -1900,8 +1901,8 @@
     },
     {
      "workflow": "Source Health Check (täglich, vor dem Scanner)",
-     "run_id": 50095730336,
-     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/50095730336",
+     "run_id": 50332222894,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/50332222894",
      "conclusion": "success",
      "effective_status": "TECHNICALLY_SUCCESSFUL",
      "skipped_jobs": [],
@@ -1910,8 +1911,8 @@
     },
     {
      "workflow": "Options-Capture (RTH, nur Quote-Archiv)",
-     "run_id": 50095465240,
-     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/50095465240",
+     "run_id": 50332015748,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/50332015748",
      "conclusion": "success",
      "effective_status": "TECHNICALLY_SUCCESSFUL",
      "skipped_jobs": [],
@@ -1920,8 +1921,8 @@
     },
     {
      "workflow": "Research – Technische Verbesserungsvorschläge (täglich P0, manuell)",
-     "run_id": 49954560796,
-     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/49954560796",
+     "run_id": 50196845656,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/50196845656",
      "conclusion": "success",
      "effective_status": "TECHNICALLY_SUCCESSFUL",
      "skipped_jobs": [],
@@ -1930,8 +1931,8 @@
     },
     {
      "workflow": "Feedback Loop (Exit-Alarme + Lernen)",
-     "run_id": 49946355023,
-     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/49946355023",
+     "run_id": 50177897658,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/50177897658",
      "conclusion": "success",
      "effective_status": "TECHNICALLY_SUCCESSFUL",
      "skipped_jobs": [],
@@ -1953,11 +1954,11 @@
  },
  "row": {
   "schema": "ops-history-v1",
-  "as_of": "2026-12-17",
-  "generated": "2026-12-17T16:19:39+00:00",
+  "as_of": "2026-12-18",
+  "generated": "2026-12-18T16:26:30+00:00",
   "run.scanner.universe": 514,
-  "run.scanner.analyzed": 1,
-  "run.scanner.champion_candidates": 1,
+  "run.scanner.analyzed": 2,
+  "run.scanner.champion_candidates": 0,
   "run.scanner.contracts_designed": null,
   "run.scanner.trades": 0,
   "run.scanner.direction_conflicts": 0,
@@ -2006,7 +2007,7 @@
   "lifecycle.champion.issue.LEARNED_NOT_ELIGIBLE": 0,
   "lifecycle.champion.exactly_once_ok": true,
   "lifecycle.candidates.EXIT_OVERDUE": 0,
-  "lifecycle.candidates.EXIT_PENDING": 5,
+  "lifecycle.candidates.EXIT_PENDING": 7,
   "lifecycle.candidates.OUTCOME_FINAL": 705,
   "forward.champion.n": 10,
   "forward.champion.n_independent_days": 8,
@@ -2019,41 +2020,50 @@
   "promotion.unjustified_influence": 0,
   "promotion.kill_switch_active": false,
   "integrity.issues": 0,
-  "data.source_health.DEGRADED": 1,
-  "data.source_health.HEALTHY": 49,
+  "data.source_health.DEGRADED": 2,
+  "data.source_health.HEALTHY": 48,
   "data.source_health.STALE": 1,
   "data.source_health.UNVALIDATED": 13,
-  "data.source_health.n_bad": 2,
+  "data.source_health.n_bad": 3,
   "data.quote_archive_median_14d": 520,
-  "data.quote_archive_today": 556
+  "data.quote_archive_today": 385
  },
  "deltas": {
   "run.scanner.universe": {
    "value": 514,
-   "prev": 518,
+   "prev": 514,
    "d7": 518,
    "d30": 518,
-   "diff_prev": -4,
+   "diff_prev": 0,
    "diff_d7": -4,
    "diff_d30": -4
   },
   "run.scanner.analyzed": {
-   "value": 1,
-   "prev": 2,
-   "d7": 2,
-   "d30": 1,
+   "value": 2,
+   "prev": 1,
+   "d7": 3,
+   "d30": 0,
+   "diff_prev": 1,
+   "diff_d7": -1,
+   "diff_d30": 2
+  },
+  "run.scanner.champion_candidates": {
+   "value": 0,
+   "prev": 1,
+   "d7": 1,
+   "d30": 0,
    "diff_prev": -1,
    "diff_d7": -1,
    "diff_d30": 0
   },
-  "run.scanner.champion_candidates": {
-   "value": 1,
-   "prev": 0,
+  "run.scanner.contracts_designed": {
+   "value": null,
+   "prev": null,
    "d7": 1,
-   "d30": 0,
-   "diff_prev": 1,
-   "diff_d7": 0,
-   "diff_d30": 1
+   "d30": null,
+   "diff_prev": null,
+   "diff_d7": null,
+   "diff_d30": null
   },
   "run.scanner.trades": {
    "value": 0,
@@ -2066,30 +2076,30 @@
   },
   "run.scanner.direction_conflicts": {
    "value": 0,
-   "prev": 1,
-   "d7": 0,
-   "d30": 0,
-   "diff_prev": -1,
-   "diff_d7": 0,
-   "diff_d30": 0
+   "prev": 0,
+   "d7": 1,
+   "d30": null,
+   "diff_prev": 0,
+   "diff_d7": -1,
+   "diff_d30": null
   },
   "run.scanner.direction_conflict_share": {
    "value": 0.0,
-   "prev": 0.5,
-   "d7": 0.0,
-   "d30": 0.0,
-   "diff_prev": -0.5,
-   "diff_d7": 0.0,
-   "diff_d30": 0.0
+   "prev": 0.0,
+   "d7": 0.3333,
+   "d30": null,
+   "diff_prev": 0.0,
+   "diff_d7": -0.3333,
+   "diff_d30": null
   },
   "workflows.failed_runs": {
    "value": 0,
    "prev": 0,
    "d7": 0,
-   "d30": 0,
+   "d30": 1,
    "diff_prev": 0,
    "diff_d7": 0,
-   "diff_d30": 0
+   "diff_d30": -1
   },
   "data.nasdaq100_mismatch": {
    "value": 0,
@@ -2103,10 +2113,10 @@
   "learning.meta_label.have": {
    "value": 241,
    "prev": 241,
-   "d7": 240,
+   "d7": 241,
    "d30": 235,
    "diff_prev": 0,
-   "diff_d7": 1,
+   "diff_d7": 0,
    "diff_d30": 6
   },
   "learning.champion_evidence.have": {
@@ -2301,7 +2311,7 @@
   "marks.real_opt_ret_5d.oldest_pending_days": {
    "value": null,
    "prev": null,
-   "d7": 12,
+   "d7": 13,
    "d30": null,
    "diff_prev": null,
    "diff_d7": null,
@@ -2319,7 +2329,7 @@
   "marks.real_strat_ret_5d.oldest_pending_days": {
    "value": null,
    "prev": null,
-   "d7": 12,
+   "d7": 13,
    "d30": null,
    "diff_prev": null,
    "diff_d7": null,
@@ -2425,22 +2435,22 @@
    "diff_d30": 0
   },
   "lifecycle.candidates.EXIT_PENDING": {
-   "value": 5,
-   "prev": 4,
-   "d7": 6,
-   "d30": 4,
-   "diff_prev": 1,
-   "diff_d7": -1,
-   "diff_d30": 1
+   "value": 7,
+   "prev": 5,
+   "d7": 9,
+   "d30": 2,
+   "diff_prev": 2,
+   "diff_d7": -2,
+   "diff_d30": 5
   },
   "lifecycle.candidates.OUTCOME_FINAL": {
    "value": 705,
    "prev": 705,
    "d7": 696,
-   "d30": 680,
+   "d30": 682,
    "diff_prev": 0,
    "diff_d7": 9,
-   "diff_d30": 25
+   "diff_d30": 23
   },
   "forward.champion.n": {
    "value": 10,
@@ -2515,31 +2525,31 @@
    "diff_d30": 0
   },
   "data.source_health.DEGRADED": {
-   "value": 1,
-   "prev": 2,
-   "d7": 2,
-   "d30": 4,
-   "diff_prev": -1,
-   "diff_d7": -1,
-   "diff_d30": -3
+   "value": 2,
+   "prev": 1,
+   "d7": 1,
+   "d30": 2,
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": 0
   },
   "data.source_health.HEALTHY": {
-   "value": 49,
-   "prev": 48,
+   "value": 48,
+   "prev": 49,
    "d7": 49,
-   "d30": 44,
-   "diff_prev": 1,
-   "diff_d7": 0,
-   "diff_d30": 5
+   "d30": 47,
+   "diff_prev": -1,
+   "diff_d7": -1,
+   "diff_d30": 1
   },
   "data.source_health.STALE": {
    "value": 1,
    "prev": 1,
    "d7": null,
-   "d30": null,
+   "d30": 1,
    "diff_prev": 0,
    "diff_d7": null,
-   "diff_d30": null
+   "diff_d30": 0
   },
   "data.source_health.UNVALIDATED": {
    "value": 13,
@@ -2551,56 +2561,48 @@
    "diff_d30": 0
   },
   "data.source_health.n_bad": {
-   "value": 2,
-   "prev": 3,
+   "value": 3,
+   "prev": 2,
    "d7": 2,
-   "d30": 6,
-   "diff_prev": -1,
-   "diff_d7": 0,
-   "diff_d30": -4
+   "d30": 3,
+   "diff_prev": 1,
+   "diff_d7": 1,
+   "diff_d30": 0
   },
   "data.quote_archive_median_14d": {
    "value": 520,
-   "prev": 509,
+   "prev": 520,
    "d7": 360.0,
    "d30": 292,
-   "diff_prev": 11,
+   "diff_prev": 0,
    "diff_d7": 160.0,
    "diff_d30": 228
   },
   "data.quote_archive_today": {
-   "value": 556,
-   "prev": 520,
-   "d7": 453,
-   "d30": 274,
-   "diff_prev": 36,
-   "diff_d7": 103,
-   "diff_d30": 282
+   "value": 385,
+   "prev": 556,
+   "d7": 211,
+   "d30": 255,
+   "diff_prev": -171,
+   "diff_d7": 174,
+   "diff_d30": 130
   },
   "data.source_health.BROKEN": {
    "value": null,
    "prev": null,
-   "d7": null,
-   "d30": 2,
+   "d7": 1,
+   "d30": null,
    "diff_prev": null,
    "diff_d7": null,
    "diff_d30": null
   }
  },
  "delta_refs": {
-  "prev": "2026-12-16",
-  "d7": "2026-12-10",
-  "d30": "2026-11-17"
+  "prev": "2026-12-17",
+  "d7": "2026-12-11",
+  "d30": "2026-11-18"
  },
  "alerts": [
-  {
-   "id": "SCANNER_FAILED:scanner",
-   "severity": "WARNING",
-   "component": "Lauf",
-   "cause": "Nicht mehr aktiv – Bedingung behoben.",
-   "since": "2026-12-10",
-   "status": "RESOLVED"
-  },
   {
    "id": "BRANCH_UNPROTECTED",
    "severity": "WARNING",
@@ -2621,20 +2623,15 @@
    "id": "OUTCOMES_OVERDUE:marks",
    "severity": "WARNING",
    "component": "Quote-Abdeckung",
-   "cause": "Fällige Marks offen: real_opt_ret_20d 2 von 1369 offen, ältester 11 Tage; real_opt_ret_45d 3 von 739 offen, ältester 14 Tage; real_opt_ret_60d 393 von 393 offen, ältester 20 Tage; real_strat_ret_20d 3 von 1369 offen, ältester 11 Tage; real_strat_ret_45d 3 von 739 offen, ältester 14 Tage; real_strat_ret_60d 393 von 393 offen, ältester 20 Tage (Schwelle > 3 Tage).",
+   "cause": "Fällige Marks offen: real_opt_ret_20d 2 von 1369 offen, ältester 12 Tage; real_opt_ret_45d 2 von 778 offen, ältester 14 Tage; real_opt_ret_60d 433 von 433 offen, ältester 21 Tage; real_strat_ret_20d 3 von 1369 offen, ältester 12 Tage; real_strat_ret_45d 3 von 778 offen, ältester 14 Tage; real_strat_ret_60d 433 von 433 offen, ältester 21 Tage (Schwelle > 3 Tage).",
    "since": "2026-11-13",
    "status": "ONGOING"
   }
  ],
  "mail": {
-  "status": "sent",
-  "attempts": 1,
-  "error": null,
-  "provider": "gmail_smtp",
-  "recipients": [
-   "p***@gmail.com"
-  ],
-  "subject": "[Scanner-Monitor] 2026-12-17: 0 neue Warnung(en), 1 behoben"
+  "status": "skipped",
+  "reason": "keine neuen/geänderten/behobenen oder kritischen Warnungen",
+  "subject": "[Scanner-Monitor] 2026-12-18: 0 neue Warnung(en)"
  },
  "history": {
   "appended": true,

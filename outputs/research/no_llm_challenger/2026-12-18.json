@@ -1,0 +1,66 @@
+{
+  "policy": "no-llm-acquisition-ridge-v1",
+  "day": "2026-12-18",
+  "mode": "research_only",
+  "production_influence": "NONE",
+  "orders": 0,
+  "model_id": "d488127505d6",
+  "action": "ABSTAIN",
+  "candidates_seen": 222,
+  "eligible_contracts": 38,
+  "watchlist": [
+    {
+      "ticker": "TSLA",
+      "signal_id": "2ec822286e5c462cbe634b8a86f3c1c9",
+      "contract": "TSLA270521C00390000",
+      "model_net_estimate": -0.036364,
+      "entry_ask_debit": 17.75,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "PG",
+      "signal_id": "98b6c108753243d8998b7851d2b7918e",
+      "contract": "PG270617C00175000",
+      "model_net_estimate": -0.052357,
+      "entry_ask_debit": 11.3,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "RTX",
+      "signal_id": "d2750d5655404fbba532461790c2d557",
+      "contract": "RTX270521C00200000",
+      "model_net_estimate": -0.057996,
+      "entry_ask_debit": 17.5,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "VZ",
+      "signal_id": "0add0a007910481aabe0f98abc4d291f",
+      "contract": "VZ270617C00050000",
+      "model_net_estimate": -0.06233,
+      "entry_ask_debit": 2.98,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "ticker": "MCD",
+      "signal_id": "e1dbdcbd1b7f46dcb210fb869f559f28",
+      "contract": "MCD270617C00285000",
+      "model_net_estimate": -0.065343,
+      "entry_ask_debit": 19.5,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    }
+  ],
+  "reason": "research_only_unvalidated",
+  "prediction_id": "02e072f86054e483",
+  "recorded_at": "2026-12-18T16:26:07.708876+00:00"
+}
