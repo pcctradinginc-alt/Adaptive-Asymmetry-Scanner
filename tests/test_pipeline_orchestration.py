@@ -191,7 +191,7 @@ def test_research_only_saves_unsigned_option_without_llm(env, monkeypatch, tmp_p
 
 
 @pytest.mark.parametrize("flag", [None, "false", "1", "invalid"])
-def test_paid_requests_blocked_before_transport(monkeypatch, flag):
+def test_paid_requests_blocked_before_transport(monkeypatch, flag, tmp_path):
     from unittest.mock import Mock
     from modules import cost_telemetry as ct, llm_census_offline
     monkeypatch.setenv("ANTHROPIC_API_KEY", "unused")
@@ -205,5 +205,8 @@ def test_paid_requests_blocked_before_transport(monkeypatch, flag):
     with pytest.raises(RuntimeError, match="Paid inference disabled"):
         ct.run_batch(client, workflow="prescreening", requests={"a": {}})
     assert not client.mock_calls
-    monkeypatch.setattr(llm_census_offline, "pending_cohorts", lambda *a: pytest.fail("disabled"))
-    assert llm_census_offline.main([]) == 0
+    monkeypatch.setattr(llm_census_offline, "policy", lambda: pytest.fail("disabled"))
+    args = ["--input", str(tmp_path), "--out", str(tmp_path / "out")]
+    monkeypatch.setattr(llm_census_offline, "pending_cohorts", lambda *a: (["2026-12-18"], []))
+    assert llm_census_offline.main(args) == 0
+    assert llm_census_offline.main(args + ["--day", "2026-12-18"]) == 0

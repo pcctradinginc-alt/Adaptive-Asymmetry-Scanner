@@ -164,10 +164,6 @@ def main(argv=None):
     p.add_argument("--input", type=Path, default=INPUT)
     p.add_argument("--out", type=Path, default=OUT)
     args = p.parse_args(argv)
-    from modules import llm_policy
-    if not llm_policy.enabled():
-        print("LLM census disabled")
-        return 0
     if args.day:
         return _run_day(args.day, args.input, args.out)
     fresh, stale = pending_cohorts(args.input, args.out)
@@ -184,6 +180,10 @@ def main(argv=None):
 
 
 def _run_day(day: str, input_root: Path, out_root: Path) -> int:
+    from modules import llm_policy
+    if not llm_policy.enabled():
+        print("LLM census disabled")
+        return 0
     cfg = policy()
     target = out_root / f"{day}.json"
     if target.exists():
