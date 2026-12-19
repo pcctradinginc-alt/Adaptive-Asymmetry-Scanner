@@ -452,7 +452,7 @@ def render(report, stamp):
         )
     lines += [
         "",
-        "A Long Call · B Liquidität · C Momentum · D relative Stärke · E IV-Rang · ",
+        "A Long Call · B Liquidität · C Short-Interest-Anstieg · D relative Stärke · E IV-Rang · ",
         "F VIX · G fünf Tage · H Aktie · R ursprüngliche Struktur · K/L bisheriges Ranking für 5/20 Tage",
         "",
         "## Vorschläge für künftige Tests",

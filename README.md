@@ -36,6 +36,14 @@ unter `outputs/research/profit_v1/latest.md`. Nur beobachtete Kurse nach der
 Prognose können simulierte Einstiege auslösen. Alte Signalpreise zählen nicht
 zur neuen Depotperformance.
 
+## Gewinne, Verluste und Ausstiege
+
+Die [ergänzende Optionsstudie](docs/EDGE_LAB.md) prüft 56 Regeln mit vorab
+gespeicherten Signalen. Sie vergleicht Kursmomentum, Liquidität, Gewinner,
+alternative Calls, die Aktie und verschiedene Ausstiege nach Handelskosten.
+Ergebnisse erscheinen in der Laufübersicht und unter
+`outputs/research/edge_v1/latest.md`. Enthaltungen werden gesondert ausgewiesen.
+
 ## Kernidee
 
 Gesucht werden **Underreactions**: Nachrichten mit fundamentalem Gewicht, auf die der Kurs in den ersten 48 Stunden

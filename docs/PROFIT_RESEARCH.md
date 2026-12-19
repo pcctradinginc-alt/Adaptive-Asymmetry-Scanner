@@ -10,7 +10,7 @@ Der Scanner schreibt zuerst das bisherige Ranking und dann einen neuen Tagesplan
 |---|---|
 | A | Long Call über 20 Kalendertage |
 | B | Wie A, nur wenn der Ask höchstens 5 % über dem Mittelkurs liegt |
-| C | Wie A mit positivem kurzfristigem Momentum |
+| C | Wie A mit gestiegenem Short Interest gegenüber dem Vormonat (short_mom) |
 | D | Wie A mit Tagesrendite über dem Median des Kandidatenuniversums |
 | E | Wie A bei verfügbarem IV-Rang von 0 bis 50 |
 | F | Wie A bei beobachtetem VIX unter 25 |
