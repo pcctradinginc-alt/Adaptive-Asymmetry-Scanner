@@ -62,7 +62,7 @@ def render(account: dict, economics: dict, validation: dict,
              f"Bewertungsstatus: {account.get('nav_market_status', 'NO_MARKS')}",
              f"Reiner Buchwert-NAV (kein Marktwert): {_usd(account.get('nav_at_cost_usd'))}",
              f"Trefferquote geschlossene Trades: {_pct(account.get('winrate_closed'))}",
-             f"Profitfaktor: {account.get('profit_factor_closed') or 'noch nicht bewertbar'}",
+             f"Profitfaktor: {account['profit_factor_closed'] if account.get('profit_factor_closed') is not None else 'noch nicht bewertbar'}",
              f"Drawdown geschlossene Buchungen (nicht Intraday): {_pct(account.get('max_drawdown_closed_book'))}",
              "Hinweis: Fehlende Quotes werden nicht durch theoretische Optionspreise ersetzt.", "",
              "B. Optionsstrategien (getrennte Forschungspopulation)"]
@@ -169,6 +169,28 @@ def render(account: dict, economics: dict, validation: dict,
     return "\n".join(lines) + "\n"
 
 
+def shadow_lines(view: dict) -> list[str]:
+    lines = ["", "I. Verlustanalyse und Gegenproben (nur Forschung)"]
+    if not view:
+        return lines + ["Aktuelle Diagnose fehlt."]
+    lines += [f"Vergleichbare Optionspaare (gleicher Signal- und Exit-Tag) im Forschungsbestand: {len(view['paired_options'])}",
+              f"Kursstatus aller Signale: {view['price_states']}",
+              f"Depotsignale und Ablehnungen, aussortiert: {view['quality']}",
+              "Aktien, Gegenrichtung und ETFs als Brutto-Kursvergleich. Keine Alpha-Bestätigung."]
+    for item in view["matched"][-6:]:
+        lines.append(f"{item['day']} gegenüber {item['control']} "
+                     f"({item['n_open']} / {item['n_skip']}): {item['delta']*100:+.2f} Prozentpunkte")
+    losses = [c for c in view["cases"] if "loss" in c]
+    for c in sorted(losses, key=lambda x: x["loss"]["net_usd"])[:5]:
+        loss = c["loss"]
+        lines.append(f"{c['ticker']} {loss['structure']} netto {_usd(loss['net_usd'])}, "
+                     f"Spreadkosten gegenüber Mitte {_usd(loss['half_spreads_usd'])}, "
+                     f"Gebühren {_usd(loss['fees_usd'])}, Aktie bis Exit {_pct(loss['stock_to_exit'])}")
+    lines.append(f"Risikotest ab Folgetag von {view['forward_after']}, abgeschlossene neue Wochen "
+                 f"{view['forward_weeks']}, Differenz nach Kosten (ADVERSE) {_usd(view['forward_adverse_delta_usd'])}")
+    return lines
+
+
 def generate(root: Path = Path("."), *, now: datetime | None = None) -> tuple[str, str]:
     root = Path(root)
     now = now or datetime.now(timezone.utc)
@@ -181,7 +203,10 @@ def generate(root: Path = Path("."), *, now: datetime | None = None) -> tuple[st
                      hypothesis_db=_json(root, HYP_DB),
                      factory_plan=_json(root, FACTORY_PLAN),
                      e2e_audit=_json(root, E2E_REPORT))
-    return week, content
+    view = _json(root, ROOT / "shadow.json")
+    if view and view.get("generated_at", "")[:10] != now.date().isoformat():
+        view = {}
+    return week, content + "\n".join(shadow_lines(view)) + "\n"
 
 
 def send(root: Path = Path("."), *, now: datetime | None = None) -> dict:

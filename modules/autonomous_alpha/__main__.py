@@ -63,7 +63,7 @@ def main(argv=None):
         elif args.command == "paper-diagnostics":
             # Audit 2026-11-28: Fälligkeitskalender, effektive Stichprobe, Bias abgewiesener Signale (nur Messung)
             from .paper_diagnostics import write as diag_write
-            result = diag_write(root, with_prices=args.with_prices)
+            result = diag_write(root, with_prices=args.with_prices, cache=args.panel_cache)
             code = 0
         elif args.command == "paper-report":
             from .paper_report import send
