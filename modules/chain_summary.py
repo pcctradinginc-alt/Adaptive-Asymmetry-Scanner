@@ -85,6 +85,9 @@ def record(ticker: str, expiration: str, options: list[dict], source: str, now: 
         s = summarize(ticker, expiration, options, now)
         if s is None:
             return False
+        if os.getenv("EDGE_INPUTS") == "1":
+            from modules.edge_inputs import call_grid
+            s["shadow_calls"] = call_grid(options, s["dte"])
         day = s["retrieved_at"][:10]
         key = (str(root), day, ticker, expiration)
         with _LOCK:

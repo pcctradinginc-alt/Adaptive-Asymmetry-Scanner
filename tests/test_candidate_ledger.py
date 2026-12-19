@@ -2373,3 +2373,28 @@ def test_variant_marks_and_capture_targets_use_their_own_prefix(monkeypatch, led
     assert oc["real_alt_ret_5d"] == pytest.approx(5.0 / 4.1 - 1.0, abs=1e-4)
     assert "real_opt_ret_5d" not in oc and "real_alt_mark_date_5d" in oc
 
+
+
+def test_shadow_price_signals_persist_without_direction(monkeypatch, ledger_root):
+    from datetime import date, timedelta
+
+    monkeypatch.setenv("EDGE_INPUTS", "1")
+    monkeypatch.setenv("TRADIER_API_KEY", "fake")
+    monkeypatch.setattr(cl, "_fetch_prices_batch", lambda ts: {"AAA": 100.})
+    monkeypatch.setattr(cl.market_snapshot, "fetch_underlying_quotes", _underlying_quotes)
+    monkeypatch.setattr(cl.market_snapshot, "select_contract", _fake_select([]))
+
+    def history(symbols, days):
+        assert set(symbols) == {"AAA", "SPY", "XLK"}
+        return {s: [(date(2026, 12, 18)-timedelta(days=i), 100.0 if s != "AAA" else 140.-i)
+                    for i in range(50)] for s in symbols}
+
+    monkeypatch.setattr(cl, "_fetch_history_batch", history)
+    cl.start_run("2026-12-18")
+    cl.note("AAA", stage="universe", sector="Technology")
+    cl.flush(reports_dir_root=ledger_root)
+    row, = _read_jsonl(ledger_root / "2026-12.jsonl")
+    assert row["direction"] is None
+    signals = row["features"]["price_signals"]
+    assert signals["through"] == "2026-12-17"
+    assert signals["mom20"] == signals["relative_sector"] == signals["relative_spy"] > 0

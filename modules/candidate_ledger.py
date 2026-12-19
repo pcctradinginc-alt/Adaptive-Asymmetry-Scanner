@@ -1384,7 +1384,22 @@ def flush(reports_dir_root: Path = LEDGER_ROOT) -> dict:
         # Ticker mit erfolgreichem real_option (für den replizierten
         # iv_rank in real_strategy — siehe compute_iv_rank_components).
         strategy_tickers = sorted({t for (t, _raw, _spec) in real_option_raw_by_id.values()})
-        closes_hist = _fetch_history_batch(strategy_tickers, 365) if strategy_tickers else {}
+        requested = strategy_tickers
+        sectors = {}
+        if strategy_tickers and os.getenv("EDGE_INPUTS") == "1":
+            from modules.options_designer import SECTOR_ETF
+            sectors = {t: SECTOR_ETF.get((e.get("features") or {}).get("sector"))
+                       for t, e in to_process if t in strategy_tickers}
+            requested = sorted(set(strategy_tickers) | {"SPY"} | {v for v in sectors.values() if v})
+        closes_hist = _fetch_history_batch(requested, 365) if requested else {}
+        if sectors:
+            from modules.edge_inputs import price_signals
+            for ticker, e in to_process:
+                if ticker in sectors:
+                    try:
+                        e["features"]["price_signals"] = price_signals(closes_hist, ticker, sectors[ticker], today)
+                    except (TypeError, ValueError, KeyError) as err:
+                        log.warning("Missing price factors for %s: %s", ticker, err)
         closes_by_ticker = {t: [p for _ts, p in hist] for t, hist in closes_hist.items()}
 
         # ── Pass 3: pro Kandidat höchstens EIN zusätzlicher Chain-Call für

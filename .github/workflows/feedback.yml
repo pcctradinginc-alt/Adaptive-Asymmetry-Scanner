@@ -43,6 +43,13 @@ jobs:
           TRADIER_API_KEY: ${{ secrets.TRADIER_API_KEY }}
         run: python -m modules.profit_research
 
+      - name: Matched call research and forward exits
+        id: edge_lab
+        continue-on-error: true
+        env:
+          TRADIER_API_KEY: ${{ secrets.TRADIER_API_KEY }}
+        run: python -m modules.edge_lab
+
       - name: Run Feedback Loop
         env:
           TRADIER_API_KEY: ${{ secrets.TRADIER_API_KEY }}
@@ -97,7 +104,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          bash scripts/ci_push.sh "chore: quote archive (Feedback-Fehler) $(date -u +%Y-%m-%dT%H:%M)" outputs/options_archive/ outputs/research/profit_v1/
+          bash scripts/ci_push.sh "chore: quote archive (Feedback-Fehler) $(date -u +%Y-%m-%dT%H:%M)" outputs/options_archive/ outputs/research/profit_v1/ outputs/research/edge_v1/
 
       - name: Daten-Sicherung als Artefakt (nur nach Fehler)
         if: failure()
@@ -109,6 +116,7 @@ jobs:
           path: |
             outputs/options_archive/
             outputs/research/profit_v1/
+            outputs/research/edge_v1/
             outputs/candidate_ledger/
             outputs/history.json
             outputs/models/meta_label/
@@ -117,6 +125,6 @@ jobs:
       - name: Stufen-Bilanz (zentrale Stufe ausgefallen -> Lauf rot, nach dem Commit)
         if: always()
         env:
-          CRITICAL: "profit_paper=${{ steps.profit_paper.outcome }} promotion_controller=${{ steps.promotion.outcome }} challenger_registrar=${{ steps.registrar.outcome }}"
+          CRITICAL: "edge_lab=${{ steps.edge_lab.outcome }} profit_paper=${{ steps.profit_paper.outcome }} promotion_controller=${{ steps.promotion.outcome }} challenger_registrar=${{ steps.registrar.outcome }}"
           DEGRADED: "abstention_proposals=${{ steps.abstention.outcome }} meta_label=${{ steps.meta_label.outcome }} roi_research_marks=${{ steps.roi_research_marks.outcome }}"
         run: bash scripts/ci_stage_check.sh
