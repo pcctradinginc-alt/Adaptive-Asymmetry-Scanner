@@ -151,3 +151,59 @@ def test_provider_outage_is_a_data_failure_not_a_market_finding(env, monkeypatch
     spec = load_cfg(repo / "config" / "workflow_schedule.yaml")["workflows"]["scanner"]["artifact"]
     day = date.fromisoformat(Path(__import__("glob").glob(TODAY_GLOB)[0]).stem)
     assert artifact_ok(spec, day) is False           # Guard/Watchdog: Tag nicht versorgt -> Recovery möglich
+
+
+def test_research_only_saves_unsigned_option_without_llm(env, monkeypatch, tmp_path):
+    from types import SimpleNamespace
+    from modules import candidate_ledger as ledger, economics_first, llm_census_offline
+    monkeypatch.delenv("LLM_ENABLED", raising=False)
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "unused")
+    monkeypatch.setenv("TRADIER_API_KEY", "fake")
+    monkeypatch.setattr(pipeline, "DataIngestion", lambda **kw: SimpleNamespace(
+        run=lambda: [{"ticker": "ABC", "news": [], "features": {}}]))
+    monkeypatch.setattr(pipeline, "score_candidate", lambda c: {"sentiment_score": .2})
+    monkeypatch.setattr(pipeline, "build_external_snapshot_stage", lambda: (None, {}))
+    monkeypatch.setattr(pipeline, "OptionsDesigner", lambda **kw: SimpleNamespace(
+        _sector_momentum_ok=lambda c: True))
+    monkeypatch.setattr(economics_first, "select_before_haiku", lambda *a, **k: (a[0], {}, {"probed": 1}))
+    def forbidden(*a, **kw):
+        pytest.fail("unexpected LLM stage")
+    for name in ("Prescreener", "DeepAnalysis"):
+        monkeypatch.setattr(pipeline, name, forbidden)
+    monkeypatch.setattr(llm_census_offline, "freeze", forbidden)
+    monkeypatch.setattr(ledger, "_fetch_prices_batch", lambda ts: {"ABC": 100.})
+    monkeypatch.setattr(ledger, "_fetch_history_batch", lambda *a: {})
+    monkeypatch.setattr(ledger.market_snapshot, "fetch_term_iv_point", lambda *a: None)
+    monkeypatch.setattr(ledger.market_snapshot, "select_liquid_contract", lambda *a: None)
+    monkeypatch.setattr(ledger.market_snapshot, "fetch_underlying_quotes", lambda ts: {})
+    monkeypatch.setattr(ledger.market_snapshot, "select_contract", lambda *a, **kw: {
+        "symbol": "ABC270319C00100000", "strike": 100., "expiry": "2027-03-19", "dte": 90,
+        "bid": 5., "ask": 5.4, "mid": 5.2, "iv": .3, "delta": .5, "open_interest": 500})
+    pipeline.main()
+    stats = _snapshot()["stats"]
+    assert stats["economics_first"]["probed"] == 1
+    assert stats["champion_paused"] and not stats["llm_enabled"]
+    assert env["status"] and not env["trade"] and stats["trades"] == 0
+    assert stats["stop_reason"].startswith("Forschungsmodus")
+    row = json.loads(next((tmp_path / "outputs/candidate_ledger").glob("*.jsonl")).read_text())
+    assert row["direction"] is None and row["option_sample"] == "research_census"
+    assert row["real_option"]["symbol"] == "ABC270319C00100000"
+
+
+@pytest.mark.parametrize("flag", [None, "false", "1", "invalid"])
+def test_paid_requests_blocked_before_transport(monkeypatch, flag):
+    from unittest.mock import Mock
+    from modules import cost_telemetry as ct, llm_census_offline
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "unused")
+    if flag is None:
+        monkeypatch.delenv("LLM_ENABLED", raising=False)
+    else:
+        monkeypatch.setenv("LLM_ENABLED", flag)
+    client = Mock()
+    with pytest.raises(RuntimeError, match="Paid inference disabled"):
+        ct.tracked_create(client, workflow="deep_analysis", model="unused")
+    with pytest.raises(RuntimeError, match="Paid inference disabled"):
+        ct.run_batch(client, workflow="prescreening", requests={"a": {}})
+    assert not client.mock_calls
+    monkeypatch.setattr(llm_census_offline, "pending_cohorts", lambda *a: pytest.fail("disabled"))
+    assert llm_census_offline.main([]) == 0

@@ -54,6 +54,7 @@ from pathlib import Path
 
 import yfinance as yf
 
+from modules import llm_policy
 from modules.data_ingestion      import DataIngestion
 from modules.prescreener         import Prescreener
 from modules.deep_analysis       import DeepAnalysis
@@ -764,7 +765,11 @@ def main() -> None:
     except Exception as e:
         log.warning(f"candidate_ledger.start_run Fehler (ignoriert): {e}")
 
+    use_llm = llm_policy.enabled() and bool(os.getenv("ANTHROPIC_API_KEY", "").strip())
     stats = {
+        "llm_enabled": use_llm,
+        "scanner_mode": "champion" if use_llm else "research_only",
+        "champion_paused": not use_llm,
         "vix": None, "universe": 0, "candidates": 0, "prescreened": 0,
         "sector_ok": 0, "pre_mc": 0, "analyzed": 0,
         "mismatch_ok": 0, "quick_mc": 0, "intraday_ok": 0, "final_mc": 0,
@@ -1067,24 +1072,25 @@ def main() -> None:
         enriched.append(c)
     candidates = enriched
 
-    # ── Research-Only: separate LLM-Zensus-Kohorte vor Sektor-/LLM-Gates einfrieren.
-    # Offline-Workflow liest NUR dieses gespeicherte Snapshot; keine künftigen Daten
-    # dürfen in die ursprüngliche LLM-Einschätzung einfließen.
-    try:
-        from modules import llm_census_offline as _lco
-        _lco.freeze(candidates, today)
-    except Exception as _e:  # noqa: BLE001 – Research darf Champion niemals blockieren
-        log.warning("Offline LLM census freeze failed: %s", _e)
+    if use_llm:
+        # ── Research-Only: separate LLM-Zensus-Kohorte vor Sektor-/LLM-Gates einfrieren.
+        # Offline-Workflow liest NUR dieses gespeicherte Snapshot; keine künftigen Daten
+        # dürfen in die ursprüngliche LLM-Einschätzung einfließen.
+        try:
+            from modules import llm_census_offline as _lco
+            _lco.freeze(candidates, today)
+        except Exception as _e:  # noqa: BLE001 – Research darf Champion niemals blockieren
+            log.warning("Offline LLM census freeze failed: %s", _e)
 
-    # ── LLM-Zensus (Aktionsplan Punkt 6, nur Research): Zufallsstichprobe ALLER Hard-Filter-Überlebenden vor jedem
-    # weiteren Gate; Auswertung erst am Laufende (_llm_census_finalize), nie im Trade-Pfad.
-    try:
-        from modules import llm_census as _lc
-        _lc_cfg = _lc.settings()
-        if _lc_cfg["enabled"]:
-            _census_ref[:] = [_lc.select(candidates, today, _lc_cfg["k"])]
-    except Exception as e:  # noqa: BLE001 – Research-Stichprobe, nie lauf-brechend
-        log.warning(f"LLM-Zensus-Auswahl Fehler (ignoriert): {e}")
+        # ── LLM-Zensus (Aktionsplan Punkt 6, nur Research): Zufallsstichprobe ALLER Hard-Filter-Überlebenden vor jedem
+        # weiteren Gate; Auswertung erst am Laufende (_llm_census_finalize), nie im Trade-Pfad.
+        try:
+            from modules import llm_census as _lc
+            _lc_cfg = _lc.settings()
+            if _lc_cfg["enabled"]:
+                _census_ref[:] = [_lc.select(candidates, today, _lc_cfg["k"])]
+        except Exception as e:  # noqa: BLE001 – Research-Stichprobe, nie lauf-brechend
+            log.warning(f"LLM-Zensus-Auswahl Fehler (ignoriert): {e}")
 
     # ── STUFE 1b-ext: externer Kontext für ALLE angereicherten Kandidaten (nur Ledger, SHADOW) ─
     # Vor Sektor-Check und economics-first, die die Kohorte vor Stufe 2b-ext stark verkleinern; der Snapshot wird
@@ -1132,7 +1138,7 @@ def main() -> None:
     # to candidates/shortlist/analyses/proposals; no Champion budget changes.
     try:
         from modules import throughput_shadow as _ts
-        if _ts.settings().get("enabled"):
+        if use_llm and _ts.settings().get("enabled"):
             import copy as _copy
             _throughput_ref[:] = [(_copy.deepcopy(candidates), None)]
     except Exception as _shadow_exc:
@@ -1167,6 +1173,19 @@ def main() -> None:
             reject("economics_first_" + str(_d.get("reason", "unknown")), _tk)
     log.info("Economics-first: %s -> %s Haiku inputs; quote probes=%s",
              _ef_start, len(candidates), _ef_summary.get("probed"))
+    if not use_llm:
+        # Keep observed quotes and neutral research snapshots. Do not invent
+        # a direction, an LLM score or a Champion trade for these candidates.
+        for c in candidates:
+            candidate_ledger.note(c["ticker"], stage="research_only", champion_paused=True)
+        stats["stop_reason"] = "Forschungsmodus ohne Claude. Champion pausiert."
+        if _ef_summary.get("mode") == "error_closed":
+            stats["stop_reason"] += " Fehler bei der Optionsvorprüfung."
+        log.info(stats["stop_reason"])
+        save_history(history)
+        send_email()  # flushes research_census before the separate ranking step
+        return
+
     if not candidates:
         if _ef_summary.get("mode") == "error_closed":
             stats["stop_reason"] = ("Economics-first VORFILTER-FEHLER: alle LLM-Aufrufe "

@@ -121,7 +121,8 @@ jobs:
       - name: Run Scanner
         id: scanner
         env:
-          ANTHROPIC_API_KEY:     ${{ secrets.ANTHROPIC_API_KEY }}
+          LLM_ENABLED: ${{ vars.LLM_ENABLED || 'false' }}
+          ANTHROPIC_API_KEY: ${{ vars.LLM_ENABLED == 'true' && secrets.ANTHROPIC_API_KEY || '' }}
           TRADIER_API_KEY:       ${{ secrets.TRADIER_API_KEY }}
           TRADIER_RESEARCH_80_APPROVED: ${{ vars.TRADIER_RESEARCH_80_APPROVED }}
           NEWS_API_KEY:          ${{ secrets.NEWS_API_KEY }}
@@ -143,14 +144,14 @@ jobs:
       - name: Run Feedback Loop
         id: feedback
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TRADIER_API_KEY:   ${{ secrets.TRADIER_API_KEY }}
         run: python feedback.py
 
       # ── LLM-freier Challenger (Research-only; immutable day-of predictions) ─
       # Must precede option_learner recommend: model must already exist before today.
       - name: No-LLM prospective options ranking (research)
-        if: steps.scanner.outcome == 'success'
+        id: no_llm_rank
+        if: always() && steps.scanner.outcome == 'success'
         continue-on-error: true
         run: python -m modules.no_llm_challenger --day "$(date -u +%Y-%m-%d)"
 
@@ -250,5 +251,5 @@ jobs:
         env:
           # 2026-11-01: das Options-Lernmodell friert hier die prospektiven Prognosen und Entscheidungen ein –
           # ein Ausfall darf nicht als grüner Lauf erscheinen (nach dem Commit, damit Daten gesichert sind).
-          CRITICAL: "universe_v2_shadow_scan=${{ steps.v2scan.outcome }} option_learner=${{ steps.option_learner.outcome }}"
+          CRITICAL: "no_llm_rank=${{ steps.no_llm_rank.outcome }} universe_v2_shadow_scan=${{ steps.v2scan.outcome }} option_learner=${{ steps.option_learner.outcome }}"
         run: bash scripts/ci_stage_check.sh

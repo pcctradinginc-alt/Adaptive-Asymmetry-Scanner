@@ -19,6 +19,8 @@ from __future__ import annotations
 import json
 import logging
 import os
+
+from modules import llm_policy
 import threading
 import time
 import uuid
@@ -214,6 +216,7 @@ def tracked_create(client: Any, *, workflow: str, stage: str | None = None, tick
 
 def _tracked_create(client: Any, *, workflow: str, stage: str | None = None, ticker: str | None = None,
                     batch: bool = False, ledger_dir: Path | None = None, **kwargs) -> Any:
+    llm_policy.require_enabled()
     model = kwargs.get("model")
     t0 = time.monotonic()
     base = {"kind": "llm", "workflow": workflow, "stage": stage or workflow, "ticker": ticker,
@@ -264,6 +267,7 @@ def run_batch(client: Any, *, workflow: str, requests: dict[str, dict], tickers:
         sampling_out["used"] = False
     if not requests:
         return {}
+    llm_policy.require_enabled()
     sleep, clock = sleep or time.sleep, clock or time.monotonic
     tickers = tickers or {}
     t0 = clock()

@@ -15,6 +15,9 @@ concurrency:
 
 jobs:
   census:
+    if: vars.LLM_ENABLED == 'true'
+    env:
+      LLM_ENABLED: ${{ vars.LLM_ENABLED }}
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:

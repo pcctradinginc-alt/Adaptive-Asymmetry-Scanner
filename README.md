@@ -8,6 +8,26 @@ ausschließlich an verlässlichen Netto-Optionsrenditen.
 
 ---
 
+## Standardbetrieb ohne kostenpflichtige Sprachmodelle
+
+Ohne ausdrückliche Freigabe läuft der Scanner im Forschungsmodus. Er erfasst
+Marktdaten, lokales FinBERT-Sentiment, Sektordaten und Optionskurse. Die
+richtungsneutrale Stichprobe im Kandidaten-Ledger benötigt einen Tradier-Zugang.
+Das tägliche Ranking bewertet Call-Strategien ausschließlich mit einem früheren
+Modell. Fehlende Daten oder kein gültiges Modell können zu ABSTAIN führen.
+Eine Watchlist ist kein Champion-Trade. Bestehende Paper-Positionen werden weiter
+beobachtet. Historische Ergebnisse und das Champion-Protokoll bleiben getrennt.
+
+Im Tagesbericht stehen unter stats die Felder scanner_mode, llm_enabled und
+champion_paused. Das Ranking liegt in outputs/research/no_llm_challenger/.
+Bei der Umstellung ändert sich die Stichprobe. Ergebnisse vor und nach dem
+Wechsel sollten auch getrennt betrachtet werden.
+
+Nur die GitHub-Actions-Variable LLM_ENABLED mit dem Wert `true` und ein
+Anthropic-Schlüssel aktivieren den kostenpflichtigen Scanner wieder.
+Lokal gilt derselbe Schalter als Umgebungsvariable. Der separate LLM-Zensus
+bleibt standardmäßig aus. Der Schalter betrifft keine bestehenden Datenabos.
+
 ## Kernidee
 
 Gesucht werden **Underreactions**: Nachrichten mit fundamentalem Gewicht, auf die der Kurs in den ersten 48 Stunden
@@ -64,7 +84,7 @@ Reproduzierbarkeit zusätzlich über den Analyse-Cache und `llm_audit` (SHA-256 
 | `weekly_report.yml` | Mo 05:47 | Wochenbericht (inkl. Champion-Protokoll-Status) |
 | `monthly_report.yml` | 1. d. M. 07:00 | Monatsbericht |
 
-Secrets: `ANTHROPIC_API_KEY` (Pflicht), `NEWS_API_KEY` (empfohlen), `TRADIER_API_KEY` (optional). Keine Keys im Code.
+Secrets: `ANTHROPIC_API_KEY` (nur für den optionalen LLM-Modus), `NEWS_API_KEY` (empfohlen), `TRADIER_API_KEY` (für Optionsstichproben). Keine Keys im Code.
 
 Lokal: `pip install -r requirements.txt`, dann `python pipeline.py` bzw. `python feedback.py`.
 

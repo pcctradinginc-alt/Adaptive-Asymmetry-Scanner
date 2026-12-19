@@ -22,6 +22,7 @@ def _isolate_cost_telemetry(tmp_path_factory, monkeypatch):
     from modules import cost_telemetry as ct
     d = tmp_path_factory.mktemp("costs")
     monkeypatch.setattr(ct, "LEDGER_DIR", d)
+    monkeypatch.setattr(ct, "_POLICY_CACHE", None)
     monkeypatch.setattr(ac, "CACHE_PATH", d / "analysis_cache.json")
     ac._PENDING.clear()
     ac._AUTO_DECISION.clear()
@@ -49,3 +50,16 @@ def _isolate_request_cache():
     rc.reset()
     yield
     rc.reset()
+
+
+@pytest.fixture(autouse=True)
+def _mock_llm_transport(request, monkeypatch):
+    """Only legacy fake-client suites opt in. Never inherit paid credentials."""
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.delenv("ANTHROPIC_AUTH_TOKEN", raising=False)
+    monkeypatch.delenv("LLM_ENABLED", raising=False)
+    if request.path.stem in {
+        "test_cost_telemetry", "test_llm_reproducibility", "test_ea_claim_extraction",
+        "test_external_context_integration", "test_hypothesis_factory", "test_production_gates",
+    }:
+        monkeypatch.setenv("LLM_ENABLED", "true")
