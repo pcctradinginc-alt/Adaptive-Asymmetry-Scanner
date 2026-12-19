@@ -4,16 +4,11 @@
 
 Status: HEALTHY 47 · DEGRADED 1 · STALE 1 · BROKEN 1 · UNVALIDATED 14
 
-## Neue Änderungen
-
-- degradation: eia_natural_gas HEALTHY → UNVALIDATED (AUTH_MISSING: Zugangsdaten fehlen (Env/Secret); Data-Quality-Befund schwerwiegend)
-- degradation: nasdaq100_members DEGRADED → BROKEN (Ingest FAIL: SourceTimeout('Zeitbudget 60s überschritten'); 3 Fehlschläge in Folge)
-
 ## Nicht gesunde Quellen
 
 | Quelle | Status | Kritikalität | Fehler in Folge | letzter Datenstand | betroffene Features/Modelle/Entscheidungen | Grund |
 |---|---|---|---|---|---|---|
-| nasdaq100_members | BROKEN | NON_CRITICAL | 3 | 2026-12-17 | – | Ingest FAIL: SourceTimeout('Zeitbudget 60s überschritten'); 3 Fehlschläge in Folge |
+| nasdaq100_members | BROKEN | NON_CRITICAL | 4 | 2026-12-17 | – | Ingest FAIL: SourceTimeout('Zeitbudget 60s überschritten'); 4 Fehlschläge in Folge |
 | imf_portwatch_disruptions | STALE | NON_CRITICAL | 0 | 2026-08-14 | – | veraltet (Frequenz-Grenze der Registry) |
 | ncei_normals | DEGRADED | NON_CRITICAL | 0 | – | – | Missing-Rate 35% |
 
