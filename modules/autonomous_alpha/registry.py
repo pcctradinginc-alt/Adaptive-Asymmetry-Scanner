@@ -313,8 +313,14 @@ def latest_records(events: list[dict]) -> dict[str, dict]:
     return {k: v[1] for k, v in most_recent.items()}
 
 
-def summary(events: list[dict], source_meta: dict | None = None) -> dict:
+def _active_records(events: list[dict]) -> dict[str, dict]:
     latest = latest_records(events)
+    superseded = {r.get("supersedes") for r in latest.values()}
+    return {k: v for k, v in latest.items() if k not in superseded}
+
+
+def summary(events: list[dict], source_meta: dict | None = None) -> dict:
+    latest = _active_records(events)
     cnt = Counter(r["status"] for r in latest.values())
     by_kind = Counter(r["kind"] for r in latest.values())
     historically_tested = [r for r in latest.values()
@@ -352,10 +358,50 @@ def _atomic_json(path: Path, value: dict) -> None:
             os.unlink(temp)
 
 
+def _version_enriched_proposals(root: Path, records: list[dict], journal: Path) -> None:
+    """Only complete missing AUTO metadata from the original frozen proposal.
+
+    A new registry key keeps the old observation intact. The source hypothesis
+    ID stays stable for joins and must never count as a second independent test.
+    All other conflicts still reach the strict append guard.
+    """
+    prior = latest_records(read_journal(journal))
+    for row in records:
+        key, spec = row["experiment_key"], row["spec"]
+        old = prior.get(key)
+        if not old or old["spec_hash"] == row["spec_hash"] or not key.startswith("research_lab:AUTO-"):
+            continue
+        before = old["spec"]
+        changed = {k for k in spec if spec[k] != before.get(k)}
+        if (not changed or not changed <= {"direction", "family", "domain"}
+                or any(before.get(k) is not None for k in changed)
+                or spec["source"] != "autonomous_explorer"):
+            continue
+        path = root / OUTPUT / "proposals.jsonl"
+        if not path.exists():
+            continue
+        proposals = [json.loads(line)["hypothesis"] for line in path.read_text().splitlines() if line.strip()]
+        matches = [p for p in proposals if p["id"] == spec["id"]]
+        if len(matches) != 1:
+            continue
+        proposal = matches[0]
+        contract = proposal["contract"]
+        sha = digest(contract)
+        if (sha != row["upstream_spec_hash"] or sha != proposal["spec_hash"]
+                or old.get("upstream_spec_hash") not in (None, sha)
+                or "AUTO-" + sha[:12].upper() != spec["id"]
+                or any(contract[k] != spec[k] for k in ("signal", "family", "direction"))
+                or spec["domain"] != proposal["domain"]):
+            continue
+        row.update(experiment_key=key + "@" + row["spec_hash"], supersedes=key,
+                   revision_reason="PREREGISTERED_METADATA_COMPLETED")
+
+
 def ingest(root: Path = Path("."), *, strict: bool = False) -> dict:
     root = Path(root)
     records, meta = load_inputs(root, strict=strict)
     journal = root / JOURNAL
+    _version_enriched_proposals(root, records, journal)
     update = append_records(records, journal)
     events = read_journal(journal)
     report = {**summary(events, meta), **update}
@@ -386,7 +432,7 @@ def build_sqlite(events: list[dict], path: Path | str = ":memory:") -> sqlite3.C
 def leaderboard(events: list[dict], limit: int = 15) -> list[dict]:
     """Historical **research** ranking; never label it a live options strategy."""
     rows = []
-    for rec in latest_records(events).values():
+    for rec in _active_records(events).values():
         if rec.get("evidence_class") == "PROSPECTIVE_OBSERVATIONS_UNVALIDATED":
             continue  # Never rank young forward observations as historical backtest Sharpe
         m = _d(rec.get("metrics"))

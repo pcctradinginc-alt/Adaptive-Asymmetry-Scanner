@@ -143,7 +143,10 @@ def _skip_class(reason) -> str:
 def skip_bias(current: dict, decisions: list[dict], today: date,
               close_price: Callable[[str, date], float | None]) -> dict:
     by_signal = defaultdict(list)
+    selected = {p["signal_id"]: p["decision_id"] for p in current["positions"].values()}
     for d in decisions:
+        if d.get("excluded_by_correction") or selected.get(d["signal_id"], d["decision_id"]) != d["decision_id"]:
+            continue
         by_signal[d["signal_id"]].append(d)
     groups: dict[str, list[dict]] = defaultdict(list)
     entries = [("OPEN", p["signal_id"]) for p in current["positions"].values()]
@@ -158,7 +161,7 @@ def skip_bias(current: dict, decisions: list[dict], today: date,
         target = _day(d["exit_target_day"])
         row = {"signal_id": sid, "ticker": d.get("ticker"), "decision_day": d.get("decision_day"),
                "exit_target_day": target.isoformat()}
-        if target > today:
+        if target > today or (target == today and hasattr(close_price, "check")):
             groups[group].append({**row, "status": "NOT_DUE"})
             continue
         close = close_price(d["ticker"], target) if isinstance(spot, (int, float)) and spot > 0 else None
@@ -166,6 +169,8 @@ def skip_bias(current: dict, decisions: list[dict], today: date,
             groups[group].append({**row, "status": "NO_PRICE"})
             continue
         groups[group].append({**row, "status": "PRICED", "ret": round(close / float(spot) - 1, 6)})
+    from .paper_shadow import clean
+    quality = clean(groups, close_price if hasattr(close_price, "check") else None)
     out = {}
     for g, rows in sorted(groups.items()):
         rets = [r["ret"] for r in rows if r["status"] == "PRICED"]
@@ -176,8 +181,9 @@ def skip_bias(current: dict, decisions: list[dict], today: date,
         v["diff_vs_open"] = (round(v["mean_underlying_ret"] - base, 6)
                              if g != "OPEN" and base is not None and v["mean_underlying_ret"] is not None else None)
     priced = sum(v["n_priced"] for v in out.values())
-    return {"as_of": today.isoformat(), "groups": out,
-            "status": "NOT_DUE" if priced == 0 else "DESCRIPTIVE",
+    return {"as_of": today.isoformat(), "groups": out, "quality": quality,
+            "status": ("DESCRIPTIVE" if priced else "NO_USABLE_PRICE"
+                       if any(r["status"] != "NOT_DUE" for rows in groups.values() for r in rows) else "NOT_DUE"),
             "note": ("Underlying vom Entscheidungs-Spot bis Schluss am Exit-Zieltag; beschreibend, kleine und "
                      "zeitlich gebündelte Stichprobe – keine Signifikanzaussage."), "rows": dict(groups)}
 
@@ -240,10 +246,31 @@ def build(root: Path = Path("."), now: datetime | None = None,
     return out
 
 
-def write(root: Path = Path("."), now: datetime | None = None, with_prices: bool = False) -> dict:
+def write(root: Path = Path("."), now: datetime | None = None, with_prices: bool = False, cache: Path | None = None) -> dict:
     root = Path(root)
-    rep = build(root, now, close_price=yf_close if with_prices else None)
-    bias = rep.pop("skip_bias", None)
+    now = now or datetime.now(timezone.utc)
+    rep = build(root, now)
+    bias = None
+    if with_prices:
+        from . import paper_shadow as shadow, option_economics as oe
+        from .registry import digest
+        import json
+        data = al.read_all(root)
+        current = pa._replay(pa.events(root), pa.policy(root))
+        today = al._ny_day(now)
+        start = min([s["pit_data_date"] for s in data["signals"]] + [str(today)])
+        prices = shadow.Prices(_day(start), today)
+        excluded = {s["signal_id"] for s in data["signals"] if s.get("excluded_by_correction")}
+        bias = skip_bias(current, [d for d in data["decisions"] if d["signal_id"] not in excluded], today, prices)
+        path = root / DIAGNOSTICS.with_name("shadow.json")
+        prior = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        if prior and (prior["plan_hash"] != digest(shadow.PLAN) or prior["plan"] != shadow.PLAN):
+            raise ValueError("Frozen paper shadow plan changed; register a new version")
+        trades, _ = oe.trades(root, data, al.config(root))
+        view = shadow.compare(current, data, bias, prices, shadow.sector_map(cache), trades,
+                              prior["forward_after"] if prior else str(today))
+        view["generated_at"] = rep["generated_at"]
+        _atomic_json(path, view)
     _atomic_json(root / DIAGNOSTICS, rep)
     if bias is not None:
         _atomic_json(root / SKIP_BIAS, bias)
