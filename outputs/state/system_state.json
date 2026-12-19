@@ -2,22 +2,32 @@
  "schema": "system-state-v2",
  "safe_mode": true,
  "safe_mode_reason": [
-  "DATA HEALTH unbekannt: Health-Snapshot veraltet (2026-12-18T17:52:26+00:00)",
-  "DRIFT: MODEL DRIFT SEVERE: 0.5 der Modelle verschlechtern sich",
-  "DRIFT: DATA DRIFT SEVERE: Data Quality None"
+  "DRIFT: MODEL DRIFT SEVERE: 0.5 der Modelle verschlechtern sich"
  ],
  "safe_mode_scope": "research_influence_only",
  "safe_mode_effect": "Wirkt nur auf den Research-Einfluss: keine positiven Boosts/Gewichte des Production Intelligence Adapters (validierte Abstinenz bleibt erlaubt), Promotionen pausiert, Meta-Learning nicht aktiv. Champion-Entscheidungen (Gates, Filter, Optionsauswahl) unverändert.",
  "data_health": {
-  "status": "UNKNOWN",
-  "data_quality": null,
+  "status": "OK",
+  "data_quality": 0.976,
   "blocked_decisions": [],
   "disabled_signals": [],
-  "unavailable_features": [],
+  "unavailable_features": [
+   "cmdx_natural_gas__div_gas_storage_price",
+   "cmdx_natural_gas__lng_exports_yoy",
+   "cmdx_natural_gas__natgas_storage_chg_z_52w",
+   "cmdx_natural_gas__natgas_storage_vs_5y"
+  ],
   "stale_features": [],
   "global_reasons": [],
-  "generated": null,
-  "counts": null
+  "generated": "2026-12-19T17:12:55+00:00",
+  "counts": {
+   "HEALTHY": 47,
+   "DEGRADED": 1,
+   "STALE": 1,
+   "BROKEN": 1,
+   "UNVALIDATED": 14
+  },
+  "fallbacks": []
  },
  "model_health": {
   "status": "OK",
@@ -89,15 +99,13 @@
     "n_models": 6
    },
    "data": {
-    "level": "SEVERE",
-    "data_quality": null,
-    "note": "Data Health unbekannt"
+    "level": "NORMAL",
+    "data_quality": 0.976
    }
   },
   "reasons": [
    "FEATURE DRIFT MODERATE: ['tnx']",
-   "MODEL DRIFT SEVERE: 0.5 der Modelle verschlechtern sich",
-   "DATA DRIFT SEVERE: Data Quality None"
+   "MODEL DRIFT SEVERE: 0.5 der Modelle verschlechtern sich"
   ],
   "policy_version": "drift-v1",
   "consequences": {
@@ -107,7 +115,7 @@
    "safe_mode": true
   },
   "drift_input_timestamp": "2026-12-19T14:34:21+00:00",
-  "drift_input_age_days": 0.4,
+  "drift_input_age_days": 0.1,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -126,7 +134,7 @@
   "with_influence": [],
   "max_automatic_influence": "ABSTENTION_ONLY"
  },
- "known": false,
+ "known": true,
  "allowed_influence": {
   "max_automatic_influence": "ABSTENTION_ONLY",
   "by_hypothesis": {},
@@ -149,11 +157,11 @@
  "commodity_data_health": {
   "overall": "UNVALIDATED",
   "sources": {
-   "eia_petroleum_weekly": "UNVALIDATED",
+   "eia_petroleum_weekly": "HEALTHY",
    "eia_natural_gas": "UNVALIDATED",
-   "fred_commodities": "UNVALIDATED",
-   "fred_regime_macro": "UNVALIDATED",
-   "cftc_cot": "UNVALIDATED"
+   "fred_commodities": "HEALTHY",
+   "fred_regime_macro": "HEALTHY",
+   "cftc_cot": "HEALTHY"
   },
   "research_status": "RESEARCH_ONLY",
   "unavailable_series": [],
@@ -182,15 +190,15 @@
  "inputs": {
   "model_health": "434819676d7d",
   "meta_learning": "a12cbb8da79d",
-  "data_health": "a00977b35891",
+  "data_health": "5a29bacfb53d",
   "promotion": "aef5defa532c",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
   "commodity_status": "68c1f0681f0c"
  },
- "state_version": 226,
- "fingerprint": "78b582716106d30d",
- "updated_at": "2026-12-19T23:59:00+00:00",
- "code_version": "36a75eac8cb4"
+ "state_version": 227,
+ "fingerprint": "89d41f6a0becb1cf",
+ "updated_at": "2026-12-19T17:12:55+00:00",
+ "code_version": "a9f07c4aad15"
 }
