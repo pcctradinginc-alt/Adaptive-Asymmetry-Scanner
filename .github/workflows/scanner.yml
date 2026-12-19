@@ -121,8 +121,7 @@ jobs:
       - name: Run Scanner
         id: scanner
         env:
-          LLM_ENABLED: ${{ vars.LLM_ENABLED || 'false' }}
-          ANTHROPIC_API_KEY: ${{ vars.LLM_ENABLED == 'true' && secrets.ANTHROPIC_API_KEY || '' }}
+          LLM_ENABLED: 'false'
           TRADIER_API_KEY:       ${{ secrets.TRADIER_API_KEY }}
           TRADIER_RESEARCH_80_APPROVED: ${{ vars.TRADIER_RESEARCH_80_APPROVED }}
           NEWS_API_KEY:          ${{ secrets.NEWS_API_KEY }}
@@ -140,13 +139,6 @@ jobs:
           HF_TOKEN:              ${{ secrets.HF_TOKEN }}
         run: python pipeline.py
 
-      # ── Feedback Loop ────────────────────────────────────────────────────
-      - name: Run Feedback Loop
-        id: feedback
-        env:
-          TRADIER_API_KEY:   ${{ secrets.TRADIER_API_KEY }}
-        run: python feedback.py
-
       # ── LLM-freier Challenger (Research-only; immutable day-of predictions) ─
       # Must precede option_learner recommend: model must already exist before today.
       - name: No-LLM prospective options ranking (research)
@@ -154,6 +146,21 @@ jobs:
         if: always() && steps.scanner.outcome == 'success'
         continue-on-error: true
         run: python -m modules.no_llm_challenger --day "$(date -u +%Y-%m-%d)"
+
+      - name: Forward paper accounts (read-only quotes)
+        id: profit_paper
+        if: steps.scanner.outcome == 'success'
+        continue-on-error: true
+        env:
+          TRADIER_API_KEY: ${{ secrets.TRADIER_API_KEY }}
+        run: python -m modules.profit_research --scan
+
+      # ── Feedback Loop ────────────────────────────────────────────────────
+      - name: Run Feedback Loop
+        id: feedback
+        env:
+          TRADIER_API_KEY:   ${{ secrets.TRADIER_API_KEY }}
+        run: python feedback.py
 
       # ── Forensic audit: genuine archived option-entry evidence only ────────
       - name: Audit missing historical option entries (read-only)
@@ -210,7 +217,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          bash scripts/ci_push.sh "chore: ops monitoring + quote archive (Scanner-Fehler) $(date -u +%Y-%m-%dT%H:%M)" outputs/monitoring/ outputs/options_archive/
+          bash scripts/ci_push.sh "chore: ops monitoring + quote archive (Scanner-Fehler) $(date -u +%Y-%m-%dT%H:%M)" outputs/monitoring/ outputs/options_archive/ outputs/research/profit_v1/
 
       # Letzte Sicherung, falls ein Push scheitert (Konflikt/Netz): Daten als Run-Artefakt (14 Tage) statt Verlust
       # mit dem kurzlebigen Runner. Wiederherstellung: docs/OPERATIONS_READINESS.md.
@@ -223,6 +230,7 @@ jobs:
           if-no-files-found: ignore
           path: |
             outputs/options_archive/
+            outputs/research/profit_v1/
             outputs/candidate_ledger/
             outputs/monitoring/
             outputs/history.json
@@ -251,5 +259,5 @@ jobs:
         env:
           # 2026-11-01: das Options-Lernmodell friert hier die prospektiven Prognosen und Entscheidungen ein –
           # ein Ausfall darf nicht als grüner Lauf erscheinen (nach dem Commit, damit Daten gesichert sind).
-          CRITICAL: "no_llm_rank=${{ steps.no_llm_rank.outcome }} universe_v2_shadow_scan=${{ steps.v2scan.outcome }} option_learner=${{ steps.option_learner.outcome }}"
+          CRITICAL: "profit_paper=${{ steps.profit_paper.outcome }} no_llm_rank=${{ steps.no_llm_rank.outcome }} universe_v2_shadow_scan=${{ steps.v2scan.outcome }} option_learner=${{ steps.option_learner.outcome }}"
         run: bash scripts/ci_stage_check.sh
