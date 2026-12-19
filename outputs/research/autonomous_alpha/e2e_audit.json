@@ -2,9 +2,9 @@
   "broker_connection": "NONE",
   "capture": {
     "alpha_link_status": "OK",
-    "latest_session": "2026-12-11",
-    "missing_contracts": 10,
-    "observed_at": "2026-12-11T19:22:21.353503+00:00",
+    "latest_session": "2026-12-18",
+    "missing_contracts": 7,
+    "observed_at": "2026-12-18T20:05:05.087927+00:00",
     "paper_status": "ACTIVE",
     "recent_failed_attempts": 0,
     "status": "PARTIAL_MISSING_QUOTES"
@@ -21,7 +21,7 @@
     "validation_plans": 0,
     "verdicts_reconciled_to_memory": 0
   },
-  "generated_at": "2026-12-13T00:36:52.852158+00:00",
+  "generated_at": "2026-12-19T14:35:30.248921+00:00",
   "issues": [
     {
       "id": "PAPER_LEGACY_QUOTE_CLOCK_TRUNCATION",
@@ -43,9 +43,9 @@
   "no_second_learner": true,
   "paper_account": {
     "activation_verified_from_events": true,
-    "closed_bookings": 0,
+    "closed_bookings": 5,
     "new_live_broker_orders": 0,
-    "open_bookings": 17,
+    "open_bookings": 12,
     "signed_events_are_source_of_truth": true,
     "snapshot_status": "ACTIVE"
   },
@@ -57,12 +57,14 @@
     "conflicting_records": 0,
     "dangling_decisions": 0,
     "dangling_outcomes": 0,
-    "decisions": 370,
-    "outcomes": 38,
+    "decisions": 428,
+    "outcomes": 52,
     "pending_economics": 99,
-    "signals": 388,
-    "unverifiable_economics": {},
-    "verified_settled_economics": 38
+    "signals": 429,
+    "unverifiable_economics": {
+      "EXIT_MISSING": 5
+    },
+    "verified_settled_economics": 47
   },
   "status": "NEED_MORE_DATA"
 }

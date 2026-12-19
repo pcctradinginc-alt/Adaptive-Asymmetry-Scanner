@@ -1,8 +1,12 @@
 {
- "active": false,
- "reasons": [],
+ "active": true,
+ "reasons": [
+  "MODEL DRIFT SEVERE: 50% der Modelle 'deteriorating'"
+ ],
  "components": {
-  "drift": [],
+  "drift": [
+   "MODEL DRIFT SEVERE: 50% der Modelle 'deteriorating'"
+  ],
   "model": [],
   "data": []
  },
@@ -12,12 +16,12 @@
   "independent_significance": false,
   "production_promotion_eligible": false,
   "raw_rows": 12,
-  "raw_t_12": -1.01932,
+  "raw_t_12": 0.610192,
   "trigger_is_conservative": true
  },
  "drift": {
   "feature": {
-   "level": "MILD",
+   "level": "MODERATE",
    "features_out_of_range": [
     "tnx"
    ],
@@ -26,52 +30,53 @@
     "vix": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": 23.25,
+     "value": 17.39,
      "p01": 12.2374,
      "p99": 33.3101
     },
     "vix_chg_21": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": 5.76,
+     "value": -7.17,
      "p01": -11.8762,
      "p99": 13.7307
     },
     "spy_trend_200": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": -0.0381,
+     "value": -0.0057,
      "p01": -0.1303,
      "p99": 0.1626
     },
     "spy_mom_63": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": -0.0708,
+     "value": -0.0565,
      "p01": -0.1323,
      "p99": 0.1471
     },
     "tnx": {
-     "level": "MILD",
-     "excess": 0.0275,
-     "value": 4.883,
+     "level": "MODERATE",
+     "excess": 0.0536,
+     "value": 4.979,
      "p01": 1.0993,
      "p99": 4.7817
     },
     "curve_10y_3m": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": 0.638,
+     "value": 0.689,
      "p01": -1.5086,
      "p99": 2.0797
     }
    }
   },
   "model": {
-   "level": "MODERATE",
-   "share_deteriorating": 0.333,
+   "level": "SEVERE",
+   "share_deteriorating": 0.5,
    "deteriorating": [
     "enet_xs20_v1",
+    "hgb_xs20_v1",
     "momentum_12_1"
    ],
    "n_models": 6
@@ -80,11 +85,11 @@
  "canonical": false,
  "see": "outputs/state/system_state.json",
  "fallback": "Referenz (statisches Ensemble); keine HC-Alerts",
- "updated": "2026-12-13T00:35:29+00:00",
+ "updated": "2026-12-19T14:34:32+00:00",
  "independent_forward_audit": {
   "status": "INSUFFICIENT_EVIDENCE",
   "metric": "fwd_xs_20 (cross-sectional stock return, NOT options net P&L)",
-  "unique_signal_dates": 9,
+  "unique_signal_dates": 10,
   "independent_blocks_upper_bound": 0,
   "hac_t_stat": null,
   "alpha_after_costs": "NOT_EVALUATED",

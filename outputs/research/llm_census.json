@@ -1,18 +1,27 @@
 {
  "policy": "uniform-without-replacement-v1",
- "as_of": "2026-12-13",
- "analyzed_rows": 50,
- "days": 10,
+ "as_of": "2026-12-19",
+ "analyzed_rows": 70,
+ "days": 14,
  "production_influence": "NONE",
  "horizons": {
   "20d": {
-   "n": 0,
-   "mean_dir_return": null,
-   "ic_census_impact": null,
-   "ic_census_mismatch": null,
-   "ic_census_mismatch_dir_48h": null,
-   "ic_census_mismatch_dir_news": null,
-   "by_red_team": {}
+   "n": 5,
+   "mean_dir_return": -0.02476,
+   "ic_census_impact": 0.3,
+   "ic_census_mismatch": -0.7,
+   "ic_census_mismatch_dir_48h": 0.5,
+   "ic_census_mismatch_dir_news": 0.4,
+   "by_red_team": {
+    "VETO": {
+     "n": 2,
+     "mean_dir_return": -0.1089
+    },
+    "NO_VETO": {
+     "n": 3,
+     "mean_dir_return": 0.031333
+    }
+   }
   },
   "45d": {
    "n": 0,

@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-19",
+  "caveats": [
+    "Single holdout is not a repeated purged walk-forward.",
+    "The holdout is re-read every week: exploratory only; binding evidence is the option_learner forward test on pre-registered predictions.",
+    "Exploratory training search requires multiple-testing correction before promotion."
+  ],
+  "discoveries": [
+    {
+      "feature": "ml_exp_ret_60",
+      "holdout_control_n": 171,
+      "holdout_delta": 0.10720116959064344,
+      "holdout_group_n": 220,
+      "holdout_independent_days": 10,
+      "holdout_mean_control": -0.34670116959064345,
+      "holdout_mean_group": -0.23950000000000002,
+      "operator": "lt",
+      "promotion_eligible": false,
+      "threshold": 0.0386,
+      "train_delta": 0.275772
+    }
+  ],
+  "evidence_class": "EXPLORATORY_REPEATED_HOLDOUT",
+  "genuine_option_labels": 1087,
+  "missing_or_immature_option_labels": 12030,
+  "no_option_proxy": true,
+  "population_rows": 13392,
+  "production_influence": "NONE",
+  "provenance_counts": {
+    "ENTRY_NOT_ARCHIVED": 272,
+    "EXIT_NOT_ARCHIVED": 1,
+    "EXIT_PRICE_MISMATCH": 2,
+    "VERIFIED": 1087
+  },
+  "status": "HOLDOUT_OBSERVED",
+  "test_dates": 10,
+  "test_rows": 391,
+  "test_start": "2026-11-11",
+  "train_dates": 20,
+  "train_end": "2026-11-10",
+  "train_rows": 696,
+  "train_rules_tested": 144,
+  "unverified_option_labels": 275,
+  "verified_label_dates": 30
+}
