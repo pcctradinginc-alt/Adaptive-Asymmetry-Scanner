@@ -1,0 +1,74 @@
+# Selection-Execution-Study ses-v1 – VORREGISTRIERTER Prüfplan (Entscheidung pcc, 2026-12-08)
+#
+# Zwei Fragen, gleiche Quotes, gleiche Zeitfenster, gleiche Kostenregeln für alle Gruppen:
+#   A) Auswahl: Lässt die budgetbedingte Vorauswahl Chancen liegen oder sortiert sie überwiegend schlechte
+#      Kandidaten aus? Geschichtete Zufallsstichprobe der zurückgestellten Kandidaten (bekanntes pi) gegen die
+#      bestehende Champion-Auswahl.
+#   B) Umsetzung: Je Signal erst die Aktie (gerichtete Rendite gegen vergleichbare Aktien desselben Tages und
+#      Sektors, nach Volatilität gematcht), dann Einzeloption vs. Debit-Spread vs. Aussetzen bei gleichem
+#      Risikobudget (Rendite je eingesetztem Debit = maximaler Verlust).
+#
+# NUR RESEARCH. Champion, ROI-Gate, Produktionsfilter, Sizing und Orders bleiben unverändert; kein Ergebnis dieser
+# Studie stuft eine Strategie hoch. Jede Änderung an diesem Plan nach dem Start erfordert eine NEUE Version
+# (version + Lock-Datei config/selection_execution_study.lock.json) in einem eigenen PR; die Auswertung meldet
+# PLAN_HASH_MISMATCH, solange Plan und Lock nicht zusammenpassen.
+version: ses-v1
+registered_at: "2026-12-08"
+start_date: "2026-12-09"            # erste Signale, die zählen (erster Scannerlauf nach dem Merge)
+
+selection_rule:
+  frame: "Alle Sektor-Überlebenden ohne Champion-Quote (quote_probe_budget, haiku_budget, time_budget)"
+  strata: "Terzile der eingefrorenen Legacy-Priorität (economics_first.priority) innerhalb des Rahmens: high/mid/low"
+  allocation: "gleich je Schicht (Rest an high, mid, low), höchstens Schichtgröße"
+  draw: "SHA256(Tag:ses-v1:Ticker) je Schicht, ohne Zurücklegen; pi = n_h / N_h je Zeile geloggt"
+  funnel: "Stichprobenmitglieder durchlaufen dieselbe Kette wie der Champion (Quote-Prüfung, Haiku, Sonnet) mit reservierten Plätzen innerhalb der bestehenden Shadow-Caps"
+  comparison_group: "Champion-Auswahl desselben Tages (Produktionsrichtung), unverändert"
+
+sample_budget:
+  quote_probes_per_day: 6           # = bestehende audit_quote_probes des Throughput-Shadows, kein Mehrverbrauch
+  haiku_reserved_max: 6             # innerhalb max_haiku_candidates (12)
+  sonnet_reserved_max: 6            # innerhalb max_sonnet_candidates (6)
+  option_snapshots_shadow_max: 8    # Options-Snapshots in Sonnet-Richtung je Lauf, aus dem bestehenden Ledger-Budget
+
+costs:
+  fill: "Kauf zum Ask, Verkauf zum Bid je Leg (RTH-Quote-Archiv, timing-v2-Entry)"
+  commission_per_leg_side_usd: 0.65
+  risk_budget: "Rendite je eingesetztem Netto-Debit (= maximaler Verlust beider Strukturen); Aussetzen = 0"
+  missing_quote: "UNKNOWN, nie geschätzt; Anteil je Gruppe/Struktur ausgewiesen, Sensitivität 'fehlend = Totalverlust'"
+
+stock_benchmark:
+  peers: "andere Ledger-Kandidaten desselben Signaltags und Sektors"
+  vol_match: "gleiches Tagesterzil der Vola-Proxy (ml_q90_ret_60 - ml_q10_ret_60, vor dem Signal bekannt)"
+  min_peers: 2
+  fallback: "Sektor ohne Vola-Match, dann Tagesterzil ohne Sektor; Ebene je Zeile geloggt"
+
+uncertainty:
+  method: "Cluster-Block-Bootstrap über Signaltage (Blocklänge = Horizont in Handelstagen), 4000 Ziehungen"
+  seed: "ses-v1"
+
+horizons:
+  5:
+    looks: ["2026-12-28", "2027-02-01", "2027-03-12"]    # erster Blick nach dem 27.12. (Option-Learner-Prüfpunkt)
+    look_alpha: [0.01, 0.015, 0.025]                      # Bonferroni über Blicke, Summe 0.05
+  20:
+    looks: ["2027-03-13", "2027-05-14"]                   # erster Blick nach dem 12.03.2027
+    look_alpha: [0.02, 0.03]
+
+sufficient_size:                       # "ausreichend groß" – vorab fest, nicht nachträglich verhandelbar
+  min_signal_days: 20
+  min_observations: 40
+  min_independent_windows: {5: 4, 20: 3}   # nicht überlappende Haltefenster über die Signaltage
+
+primary_endpoints:                     # je Horizont, Bonferroni: look_alpha / 2
+  - single_minus_abstain
+  - spread_minus_abstain
+
+decision_rules:
+  stop_structure: "ausreichend groß UND oberes KI-Ende (Struktur − Aussetzen) < 0 -> getestete Umsetzung beenden"
+  positive_structure: "ausreichend groß UND unteres KI-Ende > 0 -> nur Notiz; Hochstufung nur über separates registriertes Experiment"
+  thesis_rejected: "ausreichend groß UND oberes KI-Ende der gerichteten Überrendite < 0 -> News-These neu prüfen"
+  thesis_not_supported: "ausreichend groß UND Punktschätzer <= 0 -> News-These neu prüfen"
+  focus_structure: "These gestützt (unteres KI-Ende > 0) ODER Punktschätzer > 0, aber beide Strukturen negativ -> nächste Forschungsrunde auf Struktur und Ausführung"
+  selection: "Stichprobe (IPW) − Champion: unteres KI-Ende > 0 -> Vorauswahl lässt Chancen liegen; oberes KI-Ende < 0 -> Vorauswahl sortiert überwiegend schlechte Kandidaten aus; sonst offen"
+  missingness_bias: "Fehlquote unteres minus oberes Liquiditätsterzil >= 0.15 (je >= 10 Zeilen) -> Warnung, Ergebnis nur mit Sensitivität berichten"
+  never: ["ROI-Gate lockern", "Champion ändern", "Strategie hochstufen"]

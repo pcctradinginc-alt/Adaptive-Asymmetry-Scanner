@@ -97,6 +97,33 @@ def budget_ok(status: dict, p: dict) -> bool:
         return False
 
 
+def reserve_slots(selected: list[dict], must: list[dict], cap: int) -> list[dict]:
+    """Put every `must` candidate into `selected` without exceeding `cap`.
+
+    Evicts non-reserved entries from the END (lowest rank) first. Never grows the
+    list beyond max(cap, len(selected)); if `must` alone exceeds the cap, the
+    first `cap` reserved candidates (in given order) are kept.
+    """
+    cap = max(0, int(cap))
+    must_ids = [c["ticker"] for c in must]
+    keep = {t for t in must_ids[:cap]}
+    out = list(selected)
+    present = {c["ticker"] for c in out}
+    for c in must:
+        t = c["ticker"]
+        if t in present or t not in keep:
+            continue
+        if len(out) >= cap:
+            idx = next((i for i in range(len(out) - 1, -1, -1) if out[i]["ticker"] not in keep), None)
+            if idx is None:
+                continue
+            present.discard(out[idx]["ticker"])
+            del out[idx]
+        out.append(c)
+        present.add(t)
+    return out
+
+
 def run(raw_candidates: list[dict], champion_decisions: dict, *, day: str,
         probe, note, policy: dict | None = None, economics_policy: dict | None = None,
         run_deadline: float | None = None, finalize_reserve_s: float = 600,
@@ -153,9 +180,11 @@ def run(raw_candidates: list[dict], champion_decisions: dict, *, day: str,
     quote_cap = sa.effective_quote_cap(p, budget, len(pool))
     if quote_cap <= 0:
         return {**summary, "reason": "budget_guard_dynamic"}
+    design: dict = {}
     cohort, origins = sa.select_probe_cohort(
         pool, champion_decisions, day=day, cap=quote_cap,
-        audit_cap=p["audit_quote_probes"])
+        audit_cap=p["audit_quote_probes"], design_out=design)
+    sample_ids = {t for t, o in origins.items() if o == "random_audit"}
     ep = {**ef.settings(), **(economics_policy or {})}
     ep.update(mode="active", max_quote_probes=quote_cap,
               audit_quote_probes=min(p["audit_quote_probes"], quote_cap // 4),
@@ -165,6 +194,15 @@ def run(raw_candidates: list[dict], champion_decisions: dict, *, day: str,
     try:
         selected, sampled_decisions, counts = ef.select_before_haiku(
             cohort, day=day, probe=shadow_probe, policy=ep, deadline=stop)
+        # ses-v1: every quote-qualified sample member reaches Haiku (reserved
+        # slots inside the unchanged cap), so its funnel is not cut by ranking.
+        def _qualified(t):
+            d = sampled_decisions.get(t) or {}
+            return d.get("status") in ("pass", "unknown") or d.get("probe_status") in ("pass", "unknown")
+        before = {c["ticker"] for c in selected}
+        selected = reserve_slots(selected, [c for c in cohort if c["ticker"] in sample_ids
+                                            and _qualified(c["ticker"])], p["max_haiku_candidates"])
+        evicted = before - {c["ticker"] for c in selected}
         # The full population must still be recorded as budget-deferred;
         # never label unquoted stocks economically rejected.
         decisions = {
@@ -183,6 +221,11 @@ def run(raw_candidates: list[dict], champion_decisions: dict, *, day: str,
                 "quoted_friction": d.get("immediate_friction"),
                 "haiku": "not_selected", "sonnet": "not_selected"}
             for t, d in decisions.items()}
+    for t, row in rows.items():
+        if t in design:
+            row["ses_design"] = design[t]
+        if t in evicted:
+            row["haiku"] = "slot_reserved_for_sample"
     extra = [c for c in selected if c["ticker"] not in production_haiku]
     for c in selected:
         if c["ticker"] in production_haiku:
@@ -195,6 +238,7 @@ def run(raw_candidates: list[dict], champion_decisions: dict, *, day: str,
                        for key in ("champion_cached", "legacy_rank", "cheap_rank_v1", "random_audit", "legacy_backfill")
                    },
                    cached_champion_probes=cached, new_probes=new,
+                   ses_sample=design.get("_frame"),
                    quoted_pass=counts.get("quoted_pass", 0),
                    quota_selected=len(selected), additional_haiku_inputs=len(extra),
                    haiku_yes=0, sonnet_inputs=0, sonnet_analyzed=0)
@@ -222,6 +266,11 @@ def run(raw_candidates: list[dict], champion_decisions: dict, *, day: str,
             # Research Sonnet is NEVER run on production names or Haiku NO.
             if yes and time.monotonic() < stop and budget_ok(budget_fn(), p):
                 deep, sonnet_skips = ef.select_before_sonnet(yes, day=day, policy=ep)
+                # ses-v1: sample members with Haiku YES always reach Sonnet.
+                deep = reserve_slots(deep, [c for c in yes if c["ticker"] in sample_ids],
+                                     p["max_sonnet_candidates"])
+                sonnet_skips = {t: r for t, r in sonnet_skips.items()
+                                if t not in {c["ticker"] for c in deep}}
                 summary["sonnet_inputs"] = len(deep)
                 for c in yes:
                     if c["ticker"] in sonnet_skips:
