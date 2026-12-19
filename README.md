@@ -23,10 +23,18 @@ champion_paused. Das Ranking liegt in outputs/research/no_llm_challenger/.
 Bei der Umstellung ändert sich die Stichprobe. Ergebnisse vor und nach dem
 Wechsel sollten auch getrennt betrachtet werden.
 
-Nur die GitHub-Actions-Variable LLM_ENABLED mit dem Wert `true` und ein
-Anthropic-Schlüssel aktivieren den kostenpflichtigen Scanner wieder.
-Lokal gilt derselbe Schalter als Umgebungsvariable. Der separate LLM-Zensus
-bleibt standardmäßig aus. Der Schalter betrifft keine bestehenden Datenabos.
+Die automatischen Workflows erhalten keinen Anthropic-Schlüssel. Der separate
+LLM-Zensus ist deaktiviert. Lokale API-Aufrufe erfordern eine explizite
+Freigabe über `LLM_ENABLED=true`. Bestehende Datenabos bleiben unverändert.
+
+## Prospektive Profitabilitätsprüfung
+
+Scanner und Feedback führen [elf getrennte virtuelle Depots](docs/PROFIT_RESEARCH.md).
+Das 20-Tage-Modell verwendet geprüfte Long-Call-Labels vor dem Prognosetag.
+Die Tagesübersicht erscheint während der US-Sitzung in GitHub Actions und
+unter `outputs/research/profit_v1/latest.md`. Nur beobachtete Kurse nach der
+Prognose können simulierte Einstiege auslösen. Alte Signalpreise zählen nicht
+zur neuen Depotperformance.
 
 ## Kernidee
 

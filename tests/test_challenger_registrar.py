@@ -19,6 +19,9 @@ def _setup(tmp_path, first_ledger_day: date, n_rows: int = 150):
         dst = tmp_path / name
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(REPO / name, dst)
+    # Recreate the pre-registration state even after activation on main.
+    registry = tmp_path / "challengers.yaml"
+    registry.write_text(registry.read_text().split("  # ── automatisch registriert (modules/challenger_registrar.py)")[0])
     ledger = tmp_path / "ledger"
     ledger.mkdir()
     rows = [{"date": (first_ledger_day + timedelta(days=i % 60)).isoformat(), "ticker": f"T{i}"}

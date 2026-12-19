@@ -18,7 +18,7 @@ from modules import research_evidence_discovery as red
 OUT = Path("outputs/research/no_llm_challenger")
 LEDGER = Path("outputs/candidate_ledger")
 MODEL = Path("outputs/research/option_learner")
-POLICY = "no-llm-acquisition-ridge-v1"
+POLICY = "no-llm-acquisition-ridge-v2"
 MAX_WATCH = 5
 
 
@@ -79,8 +79,18 @@ def decide(rows: list[dict], day: date, model: dict | None) -> dict:
         score = predict(ol.acquisition_features(row), model)
         if score is None:
             continue
+        # Freeze the entire structure, irrespective of how many legs later receive labels.
+        legs = sorted(rs["legs"], key=lambda g: g.get("side") != "long")
+        symbols = [leg.get("symbol") for leg in legs]
+        if len(legs) == 1 and not symbols[0]:
+            symbols[0] = option["symbol"]
+        expected = ["long"] if rs["strategy"] == "LONG_CALL" else ["long", "short"]
+        if ([leg.get("side") for leg in legs] != expected or not all(symbols)
+                or symbols[0] != option["symbol"] or len(set(symbols)) != len(legs)):
+            continue
         report["eligible_contracts"] += 1
-        scores.append({"ticker": row.get("ticker"), "signal_id": row.get("signal_id"),
+        scores.append({"strategy": rs["strategy"], "contracts": symbols, "sides": expected,
+                       "ticker": row.get("ticker"), "signal_id": row.get("signal_id"),
                        "contract": option["symbol"], "model_net_estimate": score,
                        "entry_ask_debit": debit,
                        "sample": row.get("option_sample"),
@@ -113,6 +123,7 @@ def main(argv=None):
     model = ol.load_acquisition_model(args.day, args.model_dir)
     report = decide(candidates, args.day, model)
     report["recorded_at"] = datetime.now(timezone.utc).isoformat()
+    report["execution_basis"] = "signal_snapshot_only"
     args.out.mkdir(parents=True, exist_ok=True)
     with target.open("x", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=2)

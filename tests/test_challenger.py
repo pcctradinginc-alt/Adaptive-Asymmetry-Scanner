@@ -350,7 +350,7 @@ def test_seed_registry_loads_and_evaluates(tmp_path):
     assert {"final_mc_dte_shadow", "trade_score_61"} <= ids
     for c in registry:
         assert c["status"] == "active"
-        assert c["min_n"] == 30
+        assert c["min_n"] == (40 if c["id"] == "ext_joint_freight_contraction" else 30)
 
 
 # ── No-writes guard ────────────────────────────────────────────────────────────

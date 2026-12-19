@@ -31,15 +31,22 @@ def evaluate(predictions: list[dict], candidates: list[dict]) -> dict:
             c = lookup.get(k)
             matches = ([e for e in c.get("exprs", []) if pick.get("contract") in (e.get("contract") or [])]
                        if c else [])
-            verified = [e for e in matches if e.get("status") == "VERIFIED"]
+            # Legacy single-symbol picks cannot identify a spread uniquely.
+            # Resolve identity before looking at availability or returns.
+            if "contracts" in pick:
+                matches = [e for e in matches if e.get("contract") == pick["contracts"]
+                           and e.get("strategy") == pick.get("strategy")]
+            verified = [e for e in matches if e.get("status") == "VERIFIED"] if len(matches) == 1 else []
             if verified:
                 # Precommitted option identity; never choose the best outcome.
-                e = verified[0]
+                e, = verified
                 observed.append({"day": day, "ticker": pick.get("ticker"),
-                                 "contract": pick.get("contract"), "status": "VERIFIED",
+                                 "contract": pick.get("contract"), "contracts": e["contract"],
+                                 "strategy": e.get("strategy"), "status": "VERIFIED",
                                  "net_return": e["y"], "label_day": str(e["label_day"])})
             else:
-                reasons = sorted({e.get("status") for e in matches if e.get("status")})
+                reasons = (["AMBIGUOUS_CONTRACT"] if len(matches) > 1 else
+                           sorted({e.get("status") for e in matches if e.get("status")}))
                 observed.append({"day": day, "ticker": pick.get("ticker"),
                                  "contract": pick.get("contract"), "status": "UNVERIFIED",
                                  "reason": reasons or ["NO_MATCHING_EXPRESSION"]})
@@ -48,7 +55,7 @@ def evaluate(predictions: list[dict], candidates: list[dict]) -> dict:
         if row["status"] == "VERIFIED":
             groups[row["day"]].append(row["net_return"])
     daily_means = [sum(vals)/len(vals) for _day, vals in sorted(groups.items())]
-    return {"schema": "no_llm_forward_v1", "mode": "research_only",
+    return {"schema": "no_llm_forward_v2", "execution_basis": "signal_snapshot_only", "mode": "research_only",
             "production_influence": "NONE",
             "predictions": len(predictions), "selected": len(observed),
             "verified": sum(r["status"] == "VERIFIED" for r in observed),
