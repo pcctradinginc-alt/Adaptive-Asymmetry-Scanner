@@ -1,83 +1,82 @@
 {
  "version": "wm-v1",
- "generated": "2026-12-14T00:49:17+00:00",
+ "generated": "2026-12-20T15:14:33+00:00",
  "no_llm_ground_truth": true,
  "current": {
-  "growth_score": -0.4174,
+  "growth_score": -0.4769,
   "growth_state": "neutral",
   "inflation_score": 0.0471,
   "inflation_state": "neutral",
-  "liquidity_score": -0.127,
+  "liquidity_score": -0.1259,
   "liquidity_state": "neutral",
-  "interest_rates_score": 0.4358,
-  "interest_rates_state": "neutral",
-  "credit_conditions_score": -1.0489,
+  "interest_rates_score": 0.5558,
+  "interest_rates_state": "high",
+  "credit_conditions_score": -0.626,
   "credit_conditions_state": "low",
-  "risk_appetite_score": -0.7719,
+  "risk_appetite_score": -0.5817,
   "risk_appetite_state": "low",
-  "volatility_score": 1.1427,
-  "volatility_state": "high",
+  "volatility_score": 0.4714,
+  "volatility_state": "neutral",
   "earnings_momentum_score": null,
   "earnings_momentum_state": "unavailable",
-  "consumer_demand_score": -0.9199,
+  "consumer_demand_score": -0.8468,
   "consumer_demand_state": "low",
-  "industrial_activity_score": 0.3764,
+  "industrial_activity_score": 0.3473,
   "industrial_activity_state": "neutral",
-  "freight_supply_chain_score": -0.817,
+  "freight_supply_chain_score": -0.8158,
   "freight_supply_chain_state": "low",
-  "inventories_score": null,
-  "inventories_state": "no_data",
-  "commodities_score": -1.0761,
+  "inventories_score": -1.0791,
+  "inventories_state": "low",
+  "commodities_score": -1.5697,
   "commodities_state": "low",
-  "fx_usd_score": 2.0289,
+  "fx_usd_score": 2.1531,
   "fx_usd_state": "high",
-  "labour_market_score": 0.0049,
+  "labour_market_score": 0.0085,
   "labour_market_state": "neutral",
-  "breadth_score": -0.489,
+  "breadth_score": -0.446,
   "breadth_state": "neutral",
-  "uncertainty": 0.4036,
-  "n_dims_available": "14",
-  "interest_rates_uncertainty": 0.872,
-  "volatility_uncertainty": 0.0,
-  "consumer_demand_uncertainty": 0.16,
-  "growth_uncertainty": 0.835,
-  "industrial_activity_uncertainty": 0.753,
-  "credit_conditions_uncertainty": 0.5,
-  "risk_appetite_uncertainty": 0.456,
+  "uncertainty": 0.4996,
+  "n_dims_available": "15",
+  "interest_rates_uncertainty": 0.888,
+  "volatility_uncertainty": 0.943,
+  "consumer_demand_uncertainty": 0.306,
+  "growth_uncertainty": 0.954,
+  "industrial_activity_uncertainty": 0.695,
+  "credit_conditions_uncertainty": 0.874,
+  "risk_appetite_uncertainty": 0.837,
   "commodities_uncertainty": 0.0,
-  "breadth_uncertainty": 0.978,
-  "freight_supply_chain_uncertainty": 0.366,
-  "liquidity_uncertainty": 0.627,
-  "labour_market_uncertainty": 0.01,
+  "breadth_uncertainty": 0.892,
+  "freight_supply_chain_uncertainty": 0.368,
+  "liquidity_uncertainty": 0.626,
+  "labour_market_uncertainty": 0.017,
   "inflation_uncertainty": 0.094,
-  "inventories_uncertainty": null,
+  "inventories_uncertainty": 0.0,
   "fx_usd_uncertainty": 0.0,
-  "date": "2026-12-11",
-  "state_hash": "ca147059a840fed4"
+  "date": "2026-12-18",
+  "state_hash": "15b6ae3917848718"
  },
  "previous": {
   "growth_state": "neutral",
-  "inflation_state": "high",
+  "inflation_state": "neutral",
   "liquidity_state": "neutral",
-  "interest_rates_state": "high",
+  "interest_rates_state": "neutral",
   "credit_conditions_state": "low",
-  "risk_appetite_state": "neutral",
+  "risk_appetite_state": "low",
   "volatility_state": "high",
   "earnings_momentum_state": "unavailable",
   "consumer_demand_state": "low",
   "industrial_activity_state": "neutral",
   "freight_supply_chain_state": "low",
-  "inventories_state": "low",
+  "inventories_state": "no_data",
   "commodities_state": "low",
   "fx_usd_state": "high",
   "labour_market_state": "neutral",
   "breadth_state": "neutral"
  },
  "changes": [
-  "inflation: high -> neutral",
-  "interest_rates: high -> neutral",
-  "risk_appetite: neutral -> low",
-  "inventories: low -> no_data"
+  "interest_rates: neutral -> high",
+  "volatility: high -> neutral",
+  "inventories: no_data -> low"
  ],
  "indicator_coverage": {
   "spy_trend_200": 0.953,
@@ -100,58 +99,58 @@
   "cpi_trend": 0.714,
   "fed_assets_13w": 0.782,
   "usd_63d": 0.526,
-  "wti_63d": 0.769,
-  "nfci_neg": 0.129,
-  "nfci_credit_neg": 0.129,
+  "wti_63d": 0.77,
+  "nfci_neg": 0.131,
+  "nfci_credit_neg": 0.131,
   "freight_yoy": 0.787,
   "payems_3m": 0.759,
   "claims_13w_neg": 0.776,
-  "retail_yoy": 0.678,
+  "retail_yoy": 0.679,
   "inv_sales_yoy": 0.562,
   "breadth_13w": 0.822,
-  "breadth_near_high": 0.838
+  "breadth_near_high": 0.839
  },
  "validation": {
   "targets": {
    "dd60": {
     "kind": "regression",
     "baseline": {
-     "mse": 0.02254242000061519,
+     "mse": 0.022542408618114934,
      "n": 326,
-     "skill_vs_climatology": -3.8126362018786812
+     "skill_vs_climatology": -3.8126274034739867
     },
     "world_model": {
-     "mse": 0.01000163108301117,
+     "mse": 0.010001816547282891,
      "n": 326,
-     "skill_vs_climatology": -1.1352726027915834
+     "skill_vs_climatology": -1.1353093724550898
     },
     "combined": {
-     "mse": 0.018645566720722696,
+     "mse": 0.018646693358004854,
      "n": 326,
-     "skill_vs_climatology": -2.980687495053572
+     "skill_vs_climatology": -2.980922755822835
     },
     "climatology": {
-     "mse": 0.004684006655607052,
+     "mse": 0.0046840128537361395,
      "n": 326
     },
     "wm_vs_baseline": {
-     "mean_gain": 0.012269365354712269,
+     "mean_gain": 0.01226916243370429,
      "ci": [
-      0.0039795783596448505,
-      0.024966093126857082
+      0.003979098690746303,
+      0.024966082928179117
      ],
-     "relative_mse_reduction": 0.5563195485339095,
+     "relative_mse_reduction": 0.5563110971537666,
      "n_months": 75,
      "significantly_better": true,
      "significantly_worse": false
     },
     "combined_vs_baseline": {
-     "mean_gain": 0.003567726721815186,
+     "mean_gain": 0.0035665972669065454,
      "ci": [
-      -0.006458369858899752,
-      0.017602471640208023
+      -0.006459067258159809,
+      0.01760062153356768
      ],
-     "relative_mse_reduction": 0.1728675661169539,
+     "relative_mse_reduction": 0.1728171698999152,
      "n_months": 75,
      "significantly_better": false,
      "significantly_worse": false
@@ -161,22 +160,22 @@
    "dd60_bin": {
     "kind": "binary",
     "baseline": {
-     "mse": 0.276635117251416,
+     "mse": 0.2766350868450923,
      "n": 326,
      "auc": 0.515293810735016,
-     "skill_vs_climatology": -0.864079504185365
+     "skill_vs_climatology": -0.8640792992952362
     },
     "world_model": {
-     "mse": 0.2561092290293518,
+     "mse": 0.25610350174365676,
      "n": 326,
-     "auc": 0.40722624404878366,
-     "skill_vs_climatology": -0.7257677528787663
+     "auc": 0.4073566816669928,
+     "skill_vs_climatology": -0.7257291601072309
     },
     "combined": {
-     "mse": 0.38036061299773055,
+     "mse": 0.3803443663885719,
      "n": 326,
      "auc": 0.42705276201656556,
-     "skill_vs_climatology": -1.5630239209437242
+     "skill_vs_climatology": -1.5629144447085808
     },
     "climatology": {
      "mse": 0.14840306791115668,
@@ -184,23 +183,23 @@
      "auc": 0.33476814713363334
     },
     "wm_vs_baseline": {
-     "mean_gain": 0.02068422504506374,
+     "mean_gain": 0.02069024083232437,
      "ci": [
-      -0.0633081615876309,
-      0.11140382487965349
+      -0.06329810033664282,
+      0.11141446510387291
      ],
-     "relative_mse_reduction": 0.07419841857391357,
+     "relative_mse_reduction": 0.07421902021030571,
      "n_months": 75,
      "significantly_better": false,
      "significantly_worse": false
     },
     "combined_vs_baseline": {
-     "mean_gain": -0.10438816823751647,
+     "mean_gain": -0.10437179521859057,
      "ci": [
-      -0.18128561561349596,
-      -0.04319457924681171
+      -0.18126687269898714,
+      -0.043195782133836076
      ],
-     "relative_mse_reduction": -0.37495418794586743,
+     "relative_mse_reduction": -0.3748956096865391,
      "n_months": 75,
      "significantly_better": false,
      "significantly_worse": true
@@ -210,42 +209,42 @@
    "rv20": {
     "kind": "regression",
     "baseline": {
-     "mse": 0.32369959701924866,
+     "mse": 0.32371496923358983,
      "n": 335,
-     "skill_vs_climatology": -0.059509528207424056
+     "skill_vs_climatology": -0.05955827369195754
     },
     "world_model": {
-     "mse": 0.9734267790802039,
+     "mse": 0.9735197137612827,
      "n": 335,
-     "skill_vs_climatology": -2.186148382465889
+     "skill_vs_climatology": -2.1864478487359396
     },
     "combined": {
-     "mse": 0.9478703849498544,
+     "mse": 0.9478932849636055,
      "n": 335,
-     "skill_vs_climatology": -2.1024990874495613
+     "skill_vs_climatology": -2.1025694457011896
     },
     "climatology": {
-     "mse": 0.3055183444805008,
+     "mse": 0.3055187970979901,
      "n": 335
     },
     "wm_vs_baseline": {
-     "mean_gain": -0.6530001676153862,
+     "mean_gain": -0.6530780685413989,
      "ci": [
-      -1.324558691203455,
-      -0.08464652571471565
+      -1.3247129495323806,
+      -0.08465739954918036
      ],
-     "relative_mse_reduction": -2.0071918162515336,
+     "relative_mse_reduction": -2.007336102084299,
      "n_months": 77,
      "significantly_better": false,
      "significantly_worse": true
     },
     "combined_vs_baseline": {
-     "mean_gain": -0.6276107301549576,
+     "mean_gain": -0.6276182077047312,
      "ci": [
-      -1.166954336554498,
-      -0.1342073522766355
+      -1.166946067042362,
+      -0.134217319417512
      ],
-     "relative_mse_reduction": -1.9282408556520065,
+     "relative_mse_reduction": -1.928172543913514,
      "n_months": 77,
      "significantly_better": false,
      "significantly_worse": true
@@ -255,42 +254,42 @@
    "rot60": {
     "kind": "regression",
     "baseline": {
-     "mse": 0.04739765865387281,
+     "mse": 0.047397474097472025,
      "n": 326,
-     "skill_vs_climatology": -10.669435948647067
+     "skill_vs_climatology": -10.669383661854344
     },
     "world_model": {
-     "mse": 0.018560026010806696,
+     "mse": 0.018560460363075525,
      "n": 326,
-     "skill_vs_climatology": -3.569530244520535
+     "skill_vs_climatology": -3.5696345014495314
     },
     "combined": {
-     "mse": 0.04300370652600639,
+     "mse": 0.04300298553690104,
      "n": 326,
-     "skill_vs_climatology": -9.587632661864479
+     "skill_vs_climatology": -9.587448938804028
     },
     "climatology": {
-     "mse": 0.004061692344210348,
+     "mse": 0.004061694727923638,
      "n": 326
     },
     "wm_vs_baseline": {
-     "mean_gain": 0.027907558476607648,
+     "mean_gain": 0.027906946952024114,
      "ci": [
-      -0.008919618777208338,
-      0.08712087964629607
+      -0.008920355117387401,
+      0.0871198691732814
      ],
-     "relative_mse_reduction": 0.6084189274760688,
+     "relative_mse_reduction": 0.6084082386984108,
      "n_months": 75,
      "significantly_better": false,
      "significantly_worse": false
     },
     "combined_vs_baseline": {
-     "mean_gain": 0.0037110877066312176,
+     "mean_gain": 0.003711660481633399,
      "ci": [
-      -0.03440071557490861,
-      0.05654548537808751
+      -0.03439850801024466,
+      0.056544103886520744
      ],
-     "relative_mse_reduction": 0.0927039911391783,
+     "relative_mse_reduction": 0.09271566985898448,
      "n_months": 75,
      "significantly_better": false,
      "significantly_worse": false
@@ -300,42 +299,42 @@
    "sb60": {
     "kind": "regression",
     "baseline": {
-     "mse": 0.06425372263321733,
+     "mse": 0.0642536605716476,
      "n": 326,
-     "skill_vs_climatology": -7.771030141048403
+     "skill_vs_climatology": -7.771021293236997
     },
     "world_model": {
-     "mse": 0.02043944052098485,
+     "mse": 0.0204398411579189,
      "n": 326,
-     "skill_vs_climatology": -1.7901099193752268
+     "skill_vs_climatology": -1.7901644891745905
     },
     "combined": {
-     "mse": 0.059801861105983366,
+     "mse": 0.05979478636434562,
      "n": 326,
-     "skill_vs_climatology": -7.16332353606243
+     "skill_vs_climatology": -7.16235744018692
     },
     "climatology": {
-     "mse": 0.007325675730209846,
+     "mse": 0.007325676044269915,
      "n": 326
     },
     "wm_vs_baseline": {
-     "mean_gain": 0.0424655386387914,
+     "mean_gain": 0.042465104787439194,
      "ci": [
-      -0.006225803418851703,
-      0.12201164517584506
+      -0.006225755941750767,
+      0.12201103802716269
      ],
-     "relative_mse_reduction": 0.681894843079205,
+     "relative_mse_reduction": 0.6818883005875293,
      "n_months": 75,
      "significantly_better": false,
      "significantly_worse": false
     },
     "combined_vs_baseline": {
-     "mean_gain": 0.0037955999949654856,
+     "mean_gain": 0.003802505690797576,
      "ci": [
-      -0.023216244582995562,
-      0.04331727956465491
+      -0.023213736772526496,
+      0.04333147634504999
      ],
-     "relative_mse_reduction": 0.06928565917723953,
+     "relative_mse_reduction": 0.06939486665246104,
      "n_months": 75,
      "significantly_better": false,
      "significantly_worse": false
@@ -345,22 +344,22 @@
    "regime_flip20": {
     "kind": "binary",
     "baseline": {
-     "mse": 0.36531237435128366,
+     "mse": 0.36531236636628217,
      "n": 335,
      "auc": 0.5027486256871564,
-     "skill_vs_climatology": -0.36304066888170095
+     "skill_vs_climatology": -0.3630406390883445
     },
     "world_model": {
-     "mse": 0.42072722265331336,
+     "mse": 0.4207204011900514,
      "n": 335,
      "auc": 0.41197258513600343,
-     "skill_vs_climatology": -0.5698025997626528
+     "skill_vs_climatology": -0.5697771477591069
     },
     "combined": {
-     "mse": 0.4399417877337316,
+     "mse": 0.4399345084466158,
      "n": 335,
      "auc": 0.4357821089455272,
-     "skill_vs_climatology": -0.6414953084643289
+     "skill_vs_climatology": -0.6414681482445392
     },
     "climatology": {
      "mse": 0.2680128206673409,
@@ -368,23 +367,23 @@
      "auc": 0.4518455058185193
     },
     "wm_vs_baseline": {
-     "mean_gain": -0.05673098995708575,
+     "mean_gain": -0.05672416786676794,
      "ci": [
-      -0.1571792549456558,
-      0.045774215718799104
+      -0.15717275779514597,
+      0.045779066418283665
      ],
-     "relative_mse_reduction": -0.1516916814012517,
+     "relative_mse_reduction": -0.1516730336147833,
      "n_months": 77,
      "significantly_better": false,
      "significantly_worse": false
     },
     "combined_vs_baseline": {
-     "mean_gain": -0.07459667105052033,
+     "mean_gain": -0.07458917075123696,
      "ci": [
-      -0.1601622218471693,
-      0.012184578098528314
+      -0.16014963623458917,
+      0.012192364079159575
      ],
-     "relative_mse_reduction": -0.2042893113461425,
+     "relative_mse_reduction": -0.2042694114699458,
      "n_months": 77,
      "significantly_better": false,
      "significantly_worse": false
@@ -394,42 +393,42 @@
    "ic_mom20": {
     "kind": "regression",
     "baseline": {
-     "mse": 0.14615464959870997,
+     "mse": 0.14616106735407983,
      "n": 335,
-     "skill_vs_climatology": -1.7425367646253451
+     "skill_vs_climatology": -1.7425677816305014
     },
     "world_model": {
-     "mse": 0.0639671949300201,
+     "mse": 0.06396756174503147,
      "n": 335,
-     "skill_vs_climatology": -0.20032023823540768
+     "skill_vs_climatology": -0.20028799109947193
     },
     "combined": {
-     "mse": 0.2916612893280493,
+     "mse": 0.2915986176098534,
      "n": 335,
-     "skill_vs_climatology": -4.472913868949299
+     "skill_vs_climatology": -4.471559480934876
     },
     "climatology": {
-     "mse": 0.05329177405527907,
+     "mse": 0.053293511406738936,
      "n": 335
     },
     "wm_vs_baseline": {
-     "mean_gain": 0.08411370199446837,
+     "mean_gain": 0.08411987984231291,
      "ci": [
-      0.014605193089299988,
-      0.19960249773367503
+      0.014597728848651568,
+      0.19962833757296447
      ],
-     "relative_mse_reduction": 0.5623321248714847,
+     "relative_mse_reduction": 0.5623488326746545,
      "n_months": 77,
      "significantly_better": true,
      "significantly_worse": false
     },
     "combined_vs_baseline": {
-     "mean_gain": -0.14633422937428114,
+     "mean_gain": -0.14626540712980152,
      "ci": [
-      -0.3852283473394564,
-      -0.0019076433680845339
+      -0.38503846703754485,
+      -0.0019011864658594032
      ],
-     "relative_mse_reduction": -0.9955662726355279,
+     "relative_mse_reduction": -0.9950498644310419,
      "n_months": 77,
      "significantly_better": false,
      "significantly_worse": true
@@ -439,42 +438,42 @@
    "ic_rev20": {
     "kind": "regression",
     "baseline": {
-     "mse": 0.0760388972949038,
+     "mse": 0.07602704803048585,
      "n": 335,
-     "skill_vs_climatology": -1.1040477776194586
+     "skill_vs_climatology": -1.103679550109311
     },
     "world_model": {
-     "mse": 0.04631757297223227,
+     "mse": 0.04631659486963328,
      "n": 335,
-     "skill_vs_climatology": -0.2816386079218416
+     "skill_vs_climatology": -0.2815869612466748
     },
     "combined": {
-     "mse": 0.05020345357546361,
+     "mse": 0.05020392390030344,
      "n": 335,
-     "skill_vs_climatology": -0.3891635555235138
+     "skill_vs_climatology": -0.3891499246684287
     },
     "climatology": {
-     "mse": 0.0361393396593565,
+     "mse": 0.03614003284223367,
      "n": 335
     },
     "wm_vs_baseline": {
-     "mean_gain": 0.029086821669222985,
+     "mean_gain": 0.029075849037541006,
      "ci": [
-      -0.00019851819030150162,
-      0.08314562341111831
+      -0.00019698748975273216,
+      0.08310134789480157
      ],
-     "relative_mse_reduction": 0.3908700070623393,
+     "relative_mse_reduction": 0.3907879357480652,
      "n_months": 77,
      "significantly_better": false,
      "significantly_worse": false
     },
     "combined_vs_baseline": {
-     "mean_gain": 0.025111159772460385,
+     "mean_gain": 0.025098813305607474,
      "ci": [
-      -0.0048524933226269905,
-      0.0804171086456171
+      -0.004852209464216804,
+      0.08037781795122273
      ],
-     "relative_mse_reduction": 0.3397661544096552,
+     "relative_mse_reduction": 0.33965706678270163,
      "n_months": 77,
      "significantly_better": false,
      "significantly_worse": false
