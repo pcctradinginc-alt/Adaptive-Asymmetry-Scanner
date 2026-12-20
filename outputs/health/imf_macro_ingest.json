@@ -1,6 +1,6 @@
 {
-  "run_id": "20261214T071234Z-f5dd5b40",
-  "now": "2026-12-14T07:12:34+00:00",
+  "run_id": "20261220T204649Z-da9af1d7",
+  "now": "2026-12-20T20:46:49+00:00",
   "sources": {
     "imf_fsi": {
       "status": "PASS",
@@ -24,11 +24,27 @@
     },
     "imf_climate": {
       "status": "PASS",
-      "skipped": "min_refetch_days"
+      "counts": {
+        "new": 0,
+        "duplicate": 109,
+        "revision": 0
+      },
+      "pit_errors": 0,
+      "archive_error": "",
+      "dq_issues": []
     },
     "imf_fas": {
-      "status": "PASS",
-      "skipped": "min_refetch_days"
+      "status": "SCHEMA_CHANGED",
+      "counts": {
+        "new": 0,
+        "duplicate": 0,
+        "revision": 0
+      },
+      "pit_errors": 0,
+      "archive_error": "",
+      "dq_issues": [
+        "EMPTY_RESULT"
+      ]
     },
     "imf_aipi": {
       "status": "DEFERRED",
@@ -43,17 +59,17 @@
   },
   "compaction": {
     "enabled": true,
-    "files": 2,
-    "bytes_before": 46596,
-    "bytes_after": 4509,
+    "files": 1,
+    "bytes_before": 12067209,
+    "bytes_after": 852784,
     "failures": 0
   },
   "arcgis_request_telemetry": {},
   "alerts": [
     {
-      "source_id": "entsoe_power",
-      "type": "PIT_INTEGRITY_FAILURE",
-      "message": "2397 Tageswerte (5 Preiszonen, Last ['DE']) | entsoe_power|actual_load|A65:A16:10Y1001A1001A83F|DE|load_daily_mean|2026-12-13T00:00:00+00:00||: available_at > retrieved_at"
+      "source_id": "imf_fas",
+      "type": "SCHEMA_CHANGED",
+      "message": "IMF SDMX3 FAS: SDMX3Error: REQUIRED_INDICATOR_ABSENT:FA26"
     }
   ]
 }

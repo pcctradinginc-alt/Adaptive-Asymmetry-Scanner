@@ -1,16 +1,16 @@
 {
-  "measured_at": "2026-12-20T12:34:05+00:00",
-  "total_bytes_per_day": 130084495.0,
+  "measured_at": "2026-12-20T20:47:05+00:00",
+  "total_bytes_per_day": 130103631.0,
   "one_off_backfill_bytes": 1172927917,
   "projections_bytes": {
-    "30d": 3902534850.0,
-    "1y": 47480840675.0,
-    "5y": 237404203375.0
+    "30d": 3903108930.0,
+    "1y": 47487825315.0,
+    "5y": 237439126575.0
   },
   "warn_mb_1y": 200.0,
   "flagged": true,
   "backend": "git",
-  "bytes_in_git": 164592631,
+  "bytes_in_git": 153378764,
   "bytes_offloaded": 0,
   "per_source": {
     "bea_release_calendar": {
@@ -182,18 +182,18 @@
       "normalized_bytes_per_day": 0.0
     },
     "imf_climate": {
-      "retrieval_days": 1,
+      "retrieval_days": 2,
       "rows": 109,
       "one_off_backfill_bytes": 145599,
-      "raw_bytes_per_day": 0.0,
-      "normalized_bytes_per_day": 0.0
+      "raw_bytes_per_day": 12442,
+      "normalized_bytes_per_day": 0
     },
     "imf_fas": {
-      "retrieval_days": 1,
+      "retrieval_days": 2,
       "rows": 79,
       "one_off_backfill_bytes": 113422,
-      "raw_bytes_per_day": 0.0,
-      "normalized_bytes_per_day": 0.0
+      "raw_bytes_per_day": 6694,
+      "normalized_bytes_per_day": 0
     },
     "imf_fiscal_monitor": {
       "retrieval_days": 2,
