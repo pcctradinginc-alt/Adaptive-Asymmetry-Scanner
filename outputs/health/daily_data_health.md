@@ -1,4 +1,4 @@
-# Daily Data Health Report – 2026-12-19
+# Daily Data Health Report – 2026-12-20
 
 **Safe Mode (Daten): aus** – gewichtete Data Quality 0.976
 
@@ -8,7 +8,7 @@ Status: HEALTHY 47 · DEGRADED 1 · STALE 1 · BROKEN 1 · UNVALIDATED 14
 
 | Quelle | Status | Kritikalität | Fehler in Folge | letzter Datenstand | betroffene Features/Modelle/Entscheidungen | Grund |
 |---|---|---|---|---|---|---|
-| nasdaq100_members | BROKEN | NON_CRITICAL | 4 | 2026-12-17 | – | Ingest FAIL: SourceTimeout('Zeitbudget 60s überschritten'); 4 Fehlschläge in Folge |
+| nasdaq100_members | BROKEN | NON_CRITICAL | 5 | 2026-12-17 | – | Ingest FAIL: SourceTimeout('Zeitbudget 60s überschritten'); letzte erfolgreiche Aktualisierung 3.18 T > 3 T; 5 Fehlschläge in Folge |
 | imf_portwatch_disruptions | STALE | NON_CRITICAL | 0 | 2026-08-14 | – | veraltet (Frequenz-Grenze der Registry) |
 | ncei_normals | DEGRADED | NON_CRITICAL | 0 | – | – | Missing-Rate 35% |
 
