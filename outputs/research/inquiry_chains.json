@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-14T23:27:20+00:00",
-  "n": 17,
+  "generated": "2026-12-21T13:32:58+00:00",
+  "n": 18,
   "status_counts": {
     "UNDER_TEST": 11,
     "HISTORICALLY_REJECTED": 2,
-    "OPEN_QUESTION": 4
+    "OPEN_QUESTION": 5
   },
   "chains": [
     {
@@ -570,6 +570,22 @@
     },
     {
       "question_1_not_understood": {
+        "id": "model_drift:hgb_xs20_v1",
+        "kind": "model_drift",
+        "finding": "Modell hgb_xs20_v1 verliert Prognosekraft",
+        "keys": [
+          "model_drift:hgb_xs20_v1"
+        ]
+      },
+      "question_2_explanations": [],
+      "question_3_data": [],
+      "question_4_new_data": [],
+      "question_5_behaviour": "keine Änderung",
+      "status": "OPEN_QUESTION",
+      "next_step": "falsifizierbare Erklärung formulieren (Director/Fabrik)"
+    },
+    {
+      "question_1_not_understood": {
         "id": "model_drift:momentum_12_1",
         "kind": "model_drift",
         "finding": "Modell momentum_12_1 verliert Prognosekraft",
@@ -701,7 +717,7 @@
       "question_1_not_understood": {
         "id": "failure:underlying_unknown",
         "kind": "prediction_error",
-        "finding": "Verlust-Ursache underlying_unknown: 89 % der Verlierer (Ø -0.6382837837837838)",
+        "finding": "Verlust-Ursache underlying_unknown: 89 % der Verlierer (Ø -0.6361068493150686)",
         "keys": [
           "champion_trades",
           "underlying_unknown"
@@ -752,7 +768,7 @@
   "research_learning": {
     "by_quarter": {
       "2026-Q4": {
-        "tested": 98,
+        "tested": 99,
         "success_rate": 0.0
       }
     },

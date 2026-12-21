@@ -68,90 +68,90 @@
   "label": "SHADOW_ONLY – keine Produktionsentscheidung, keine Schwellensuche",
   "ivrv_spread_min": 1.0,
   "iv_rank_vs_contract_iv": {
-   "n": 1737,
-   "rank_corr": 0.1696,
+   "n": 1855,
+   "rank_corr": 0.1863,
    "note": "Rangkorrelation 'IV-Rank' (Produktionsformel) gegen die IV des Kontrakts"
   },
   "entry_cost_vs_mid_median": {
    "spread": 0.2,
    "long": 0.04
   },
-  "rows_with_ivrv": 864,
-  "rows_with_spread_counterfactual": 398,
+  "rows_with_ivrv": 982,
+  "rows_with_spread_counterfactual": 471,
   "horizons": {
    "5d": {
     "executable": {
      "production_minus_long_only": {
-      "n": 1625,
-      "days": 45,
-      "mean_daily_diff": -0.1095,
+      "n": 1705,
+      "days": 47,
+      "mean_daily_diff": -0.1068,
       "ci95": [
-       -0.1327,
-       -0.0861
+       -0.1294,
+       -0.0842
       ],
-      "t": -9.26,
-      "days_negative": 43,
+      "t": -9.31,
+      "days_negative": 45,
       "verdict": "A_WORSE"
      },
      "ivrv_minus_long_only": {
-      "n": 741,
-      "days": 19,
-      "mean_daily_diff": -0.0642,
+      "n": 821,
+      "days": 21,
+      "mean_daily_diff": -0.0689,
       "ci95": [
-       -0.0844,
-       -0.0461
+       -0.0871,
+       -0.0522
       ],
-      "t": -6.4,
-      "days_negative": 19,
+      "t": -7.17,
+      "days_negative": 21,
       "verdict": "A_WORSE"
      },
      "ivrv_minus_production": {
-      "n": 741,
-      "days": 19,
-      "mean_daily_diff": 0.0975,
+      "n": 821,
+      "days": 21,
+      "mean_daily_diff": 0.0819,
       "ci95": [
-       0.0633,
-       0.1305
+       0.0445,
+       0.1165
       ],
-      "t": 5.68,
-      "days_negative": 2,
+      "t": 4.33,
+      "days_negative": 4,
       "verdict": "A_BETTER"
      }
     },
     "mid": {
      "production_minus_long_only": {
-      "n": 1625,
-      "days": 45,
-      "mean_daily_diff": 0.0013,
+      "n": 1705,
+      "days": 47,
+      "mean_daily_diff": 0.0016,
       "ci95": [
-       -0.005,
-       0.0075
+       -0.0044,
+       0.0073
       ],
-      "t": 0.4,
-      "days_negative": 22,
+      "t": 0.52,
+      "days_negative": 21,
       "verdict": "NO_SIGNIFICANT_DIFFERENCE"
      },
      "ivrv_minus_long_only": {
-      "n": 741,
-      "days": 19,
-      "mean_daily_diff": 0.0055,
+      "n": 821,
+      "days": 21,
+      "mean_daily_diff": 0.0096,
       "ci95": [
-       0.0,
-       0.0111
+       0.0028,
+       0.017
       ],
-      "t": 1.87,
+      "t": 2.55,
       "days_negative": 7,
-      "verdict": "NO_SIGNIFICANT_DIFFERENCE"
+      "verdict": "A_BETTER"
      },
      "ivrv_minus_production": {
-      "n": 741,
-      "days": 19,
-      "mean_daily_diff": -0.0018,
+      "n": 821,
+      "days": 21,
+      "mean_daily_diff": 0.002,
       "ci95": [
-       -0.0102,
-       0.0063
+       -0.0076,
+       0.0113
       ],
-      "t": -0.39,
+      "t": 0.4,
       "days_negative": 9,
       "verdict": "NO_SIGNIFICANT_DIFFERENCE"
      }
@@ -160,77 +160,77 @@
    "20d": {
     "executable": {
      "production_minus_long_only": {
-      "n": 1312,
-      "days": 37,
-      "mean_daily_diff": -0.0875,
+      "n": 1351,
+      "days": 38,
+      "mean_daily_diff": -0.0895,
       "ci95": [
-       -0.1109,
-       -0.0656
+       -0.1128,
+       -0.0674
       ],
-      "t": -7.41,
-      "days_negative": 36,
+      "t": -7.68,
+      "days_negative": 37,
       "verdict": "A_WORSE"
      },
      "ivrv_minus_long_only": {
-      "n": 432,
-      "days": 11,
-      "mean_daily_diff": -0.0395,
+      "n": 472,
+      "days": 12,
+      "mean_daily_diff": -0.0377,
       "ci95": [
-       -0.054,
-       -0.0257
+       -0.052,
+       -0.0254
       ],
-      "t": -5.22,
-      "days_negative": 11,
+      "t": -5.29,
+      "days_negative": 12,
       "verdict": "A_WORSE"
      },
      "ivrv_minus_production": {
-      "n": 432,
-      "days": 11,
-      "mean_daily_diff": 0.1036,
+      "n": 471,
+      "days": 12,
+      "mean_daily_diff": 0.1069,
       "ci95": [
-       0.0683,
+       0.0729,
        0.1403
       ],
-      "t": 5.29,
+      "t": 5.88,
       "days_negative": 0,
       "verdict": "A_BETTER"
      }
     },
     "mid": {
      "production_minus_long_only": {
-      "n": 1312,
-      "days": 37,
-      "mean_daily_diff": 0.0081,
+      "n": 1351,
+      "days": 38,
+      "mean_daily_diff": 0.0084,
       "ci95": [
-       0.0,
-       0.0167
+       0.0007,
+       0.0165
       ],
-      "t": 1.94,
+      "t": 2.06,
       "days_negative": 17,
-      "verdict": "NO_SIGNIFICANT_DIFFERENCE"
+      "verdict": "A_BETTER"
      },
      "ivrv_minus_long_only": {
-      "n": 432,
-      "days": 11,
-      "mean_daily_diff": 0.0094,
+      "n": 472,
+      "days": 12,
+      "mean_daily_diff": 0.0101,
       "ci95": [
-       0.0035,
-       0.0148
+       0.0044,
+       0.015
       ],
-      "t": 3.07,
+      "t": 3.51,
       "days_negative": 2,
       "verdict": "A_BETTER"
      },
      "ivrv_minus_production": {
-      "n": 432,
-      "days": 11,
-      "mean_daily_diff": -0.0051,
+      "n": 471,
+      "days": 12,
+      "mean_daily_diff": -0.0049,
       "ci95": [
-       -0.0209,
-       0.0094
+       -0.0188,
+       0.0083
       ],
-      "t": -0.64,
-      "days_negative": 6,
+      "t": -0.67,
+      "days_negative": 7,
       "verdict": "NO_SIGNIFICANT_DIFFERENCE"
      }
     }
