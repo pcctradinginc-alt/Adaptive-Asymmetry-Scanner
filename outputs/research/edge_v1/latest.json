@@ -1,0 +1,358 @@
+{
+  "policy": "edge-v1",
+  "asof": "2026-12-21",
+  "production_influence": "NONE",
+  "real_orders": 0,
+  "gated_20d": null,
+  "eligible_fills": 0,
+  "cohorts": [
+    {
+      "day": "2026-12-21",
+      "action": "ABSTAIN",
+      "paths": {
+        "base": {
+          "symbol": "MSFT270521C00465000",
+          "role": "base",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-21T15:53:59.833742+00:00",
+            "px": 46.21,
+            "mid": 45.375,
+            "age": 0,
+            "spot": 464.25,
+            "proxy": {
+              "iv": 0.7757507565091328,
+              "theta_daily": 0.2968604361893652,
+              "decay": 0.006542378758994274
+            }
+          },
+          "cost": 46.2165,
+          "eligible_fill": false
+        },
+        "alternative": {
+          "symbol": "MSFT270521C00515000",
+          "role": "alternative",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-21T15:53:59.833742+00:00",
+            "px": 24.51,
+            "mid": 24.1,
+            "age": 0,
+            "spot": 464.25,
+            "proxy": {
+              "iv": 0.7642920705964551,
+              "theta_daily": 0.30129652150317043,
+              "decay": 0.012501930352828648
+            }
+          },
+          "cost": 24.5165
+        },
+        "stock": {
+          "symbol": "MSFT",
+          "role": "stock",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-21T15:53:59.833742+00:00",
+            "px": 464.3,
+            "mid": 464.25,
+            "age": 0
+          },
+          "cost": 464.3
+        }
+      }
+    }
+  ],
+  "observed_exits": {},
+  "paired_difference_vs_base20": {},
+  "loss_indicators": {},
+  "hypotheses": {
+    "mom5": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom10": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom20": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "relative_spy": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "relative_sector": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "breakout": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "volume": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "calm": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "liquid": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "cheap_iv": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom5+mom10": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom5+mom20": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom5+relative_spy": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom5+relative_sector": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom5+breakout": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom5+volume": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom5+calm": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom5+liquid": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom5+cheap_iv": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom10+mom20": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom10+relative_spy": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom10+relative_sector": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom10+breakout": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom10+volume": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom10+calm": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom10+liquid": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom10+cheap_iv": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom20+relative_spy": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom20+relative_sector": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom20+breakout": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom20+volume": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom20+calm": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom20+liquid": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "mom20+cheap_iv": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "relative_spy+relative_sector": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "relative_spy+breakout": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "relative_spy+volume": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "relative_spy+calm": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "relative_spy+liquid": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "relative_spy+cheap_iv": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "relative_sector+breakout": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "relative_sector+volume": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "relative_sector+calm": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "relative_sector+liquid": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "relative_sector+cheap_iv": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "breakout+volume": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "breakout+calm": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "breakout+liquid": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "breakout+cheap_iv": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "volume+calm": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "volume+liquid": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "volume+cheap_iv": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "calm+liquid": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "calm+cheap_iv": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "liquid+cheap_iv": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    },
+    "positive_ev": {
+      "status": "COLLECTING",
+      "blocks": 0,
+      "observations": 0
+    }
+  },
+  "last_signal_day": "2026-12-21",
+  "last_action": "ABSTAIN",
+  "coverage": {
+    "PENDING": 1
+  }
+}
