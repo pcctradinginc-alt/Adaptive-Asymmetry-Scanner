@@ -5,27 +5,23 @@
   "skipped": false,
   "alpha_link": {
     "status": "OK",
-    "pending": 23,
+    "pending": 7,
     "window_missed": 0,
-    "underlyings_observed": 15,
+    "underlyings_observed": 7,
     "underlyings_retry_later": [],
-    "n_new_decisions": 32,
-    "n_trade": 18
+    "n_new_decisions": 14,
+    "n_trade": 8
   },
-  "targets": 666,
-  "already_captured": 0,
-  "requested": 666,
-  "quotes": 656,
+  "targets": 57,
+  "already_captured": 27,
+  "requested": 30,
+  "quotes": 24,
   "missing": [
     "GE270521C00040000",
-    "KVUE270219C00019000",
     "SNDK261224C00820000",
-    "SNDK261231C00790000",
     "SNDK270115C00790000",
     "SNDK270115C00870000",
-    "SNDK270319C00820000",
     "SNDK270319C00840000",
-    "SNDK270319C00900000",
     "SNDK270319C00920000"
   ],
   "alpha_link_settlement": {
@@ -37,18 +33,18 @@
   "alpha_link_coverage": {
     "schema": "alpha-option-link-coverage-v1",
     "as_of": "2026-12-21",
-    "generated_at": "2026-12-21T15:24:18+00:00",
+    "generated_at": "2026-12-21T17:13:38+00:00",
     "link_version": "alpha-option-link-v1",
     "link_start": "2026-11-02",
     "rule_version": "alpha-option-rule-v1",
     "rule_hash": "03f872d1d33961ec8075665ed67226a745c26af58ae32f32265640104ba953e0",
     "status": "NEED_MORE_DATA",
     "n_signals": 429,
-    "n_decisions": 460,
+    "n_decisions": 474,
     "n_outcomes": 52,
     "decisions_by_class": {
-      "TRADE": 169,
-      "ABSTAIN": 291
+      "TRADE": 177,
+      "ABSTAIN": 297
     },
     "outcomes_by_evidence_class": {
       "EXECUTED": 0,
@@ -187,22 +183,22 @@
         "signals": 45,
         "distinct_signal_dates": 9,
         "untradable": {},
-        "pending_decision": 6,
+        "pending_decision": 0,
         "overdue_decision": 0,
         "excluded_by_correction": 0,
         "by_structure": {
           "LONG_CALL": {
-            "TRADE": 15,
-            "ABSTAIN": 27,
+            "TRADE": 16,
+            "ABSTAIN": 29,
             "abstain_reasons": {
               "IV_UNKNOWN": 1,
-              "LONG_OPEN_INTEREST_BELOW_MIN": 18,
-              "LONG_SPREAD_TOO_WIDE": 9,
+              "LONG_OPEN_INTEREST_BELOW_MIN": 20,
+              "LONG_SPREAD_TOO_WIDE": 10,
               "NO_EXPIRY_IN_DTE_WINDOW": 7
             },
             "EXIT_OBSERVED": 6,
             "EXIT_MISSING": 0,
-            "EXIT_PENDING": 9,
+            "EXIT_PENDING": 10,
             "evidence": {
               "EXECUTED": 0,
               "QUOTE_VERIFIED_PAPER": 6,
@@ -212,21 +208,21 @@
             "status": "NEED_MORE_DATA"
           },
           "BULL_CALL_SPREAD": {
-            "TRADE": 6,
-            "ABSTAIN": 36,
+            "TRADE": 7,
+            "ABSTAIN": 38,
             "abstain_reasons": {
               "IV_UNKNOWN": 1,
-              "LONG_OPEN_INTEREST_BELOW_MIN": 18,
-              "LONG_SPREAD_TOO_WIDE": 9,
+              "LONG_OPEN_INTEREST_BELOW_MIN": 20,
+              "LONG_SPREAD_TOO_WIDE": 10,
               "NO_EXPIRY_IN_DTE_WINDOW": 7,
               "SHORT_BID_BELOW_MIN": 4,
-              "SHORT_OPEN_INTEREST_BELOW_MIN": 16,
+              "SHORT_OPEN_INTEREST_BELOW_MIN": 18,
               "SHORT_QUOTE_NOT_USABLE_RTH": 4,
-              "SHORT_SPREAD_TOO_WIDE": 27
+              "SHORT_SPREAD_TOO_WIDE": 29
             },
             "EXIT_OBSERVED": 4,
             "EXIT_MISSING": 0,
-            "EXIT_PENDING": 2,
+            "EXIT_PENDING": 3,
             "evidence": {
               "EXECUTED": 0,
               "QUOTE_VERIFIED_PAPER": 4,
@@ -368,12 +364,12 @@
         "untradable": {
           "NO_ALLOWED_STRUCTURE": 27
         },
-        "pending_decision": 2,
+        "pending_decision": 0,
         "overdue_decision": 0,
         "excluded_by_correction": 0,
         "by_structure": {
           "LONG_CALL": {
-            "TRADE": 13,
+            "TRADE": 14,
             "ABSTAIN": 13,
             "abstain_reasons": {
               "CAPITAL_ABOVE_MAX": 2,
@@ -386,7 +382,7 @@
             },
             "EXIT_OBSERVED": 4,
             "EXIT_MISSING": 0,
-            "EXIT_PENDING": 9,
+            "EXIT_PENDING": 10,
             "evidence": {
               "EXECUTED": 0,
               "QUOTE_VERIFIED_PAPER": 4,
@@ -396,7 +392,7 @@
             "status": "NEED_MORE_DATA"
           },
           "BULL_CALL_SPREAD": {
-            "TRADE": 14,
+            "TRADE": 15,
             "ABSTAIN": 12,
             "abstain_reasons": {
               "IV_ABOVE_MAX": 1,
@@ -412,7 +408,7 @@
             },
             "EXIT_OBSERVED": 5,
             "EXIT_MISSING": 1,
-            "EXIT_PENDING": 8,
+            "EXIT_PENDING": 9,
             "evidence": {
               "EXECUTED": 0,
               "QUOTE_VERIFIED_PAPER": 5,
@@ -435,12 +431,12 @@
         "untradable": {
           "NO_ALLOWED_STRUCTURE": 27
         },
-        "pending_decision": 2,
+        "pending_decision": 0,
         "overdue_decision": 0,
         "excluded_by_correction": 0,
         "by_structure": {
           "LONG_CALL": {
-            "TRADE": 8,
+            "TRADE": 9,
             "ABSTAIN": 18,
             "abstain_reasons": {
               "CAPITAL_ABOVE_MAX": 5,
@@ -451,7 +447,7 @@
             },
             "EXIT_OBSERVED": 3,
             "EXIT_MISSING": 0,
-            "EXIT_PENDING": 5,
+            "EXIT_PENDING": 6,
             "evidence": {
               "EXECUTED": 0,
               "QUOTE_VERIFIED_PAPER": 3,
@@ -461,7 +457,7 @@
             "status": "NEED_MORE_DATA"
           },
           "BULL_CALL_SPREAD": {
-            "TRADE": 9,
+            "TRADE": 10,
             "ABSTAIN": 17,
             "abstain_reasons": {
               "CAPITAL_ABOVE_MAX": 1,
@@ -476,7 +472,7 @@
             },
             "EXIT_OBSERVED": 3,
             "EXIT_MISSING": 1,
-            "EXIT_PENDING": 5,
+            "EXIT_PENDING": 6,
             "evidence": {
               "EXECUTED": 0,
               "QUOTE_VERIFIED_PAPER": 3,
@@ -499,17 +495,17 @@
         "untradable": {
           "NO_ALLOWED_STRUCTURE": 27
         },
-        "pending_decision": 2,
+        "pending_decision": 0,
         "overdue_decision": 0,
         "excluded_by_correction": 0,
         "by_structure": {
           "LONG_CALL": {
             "TRADE": 8,
-            "ABSTAIN": 18,
+            "ABSTAIN": 19,
             "abstain_reasons": {
               "CAPITAL_ABOVE_MAX": 6,
               "IV_UNKNOWN": 1,
-              "LONG_OPEN_INTEREST_BELOW_MIN": 13,
+              "LONG_OPEN_INTEREST_BELOW_MIN": 14,
               "LONG_SPREAD_TOO_WIDE": 2,
               "NO_EXPIRY_IN_DTE_WINDOW": 2
             },
@@ -526,11 +522,11 @@
           },
           "BULL_CALL_SPREAD": {
             "TRADE": 9,
-            "ABSTAIN": 17,
+            "ABSTAIN": 18,
             "abstain_reasons": {
               "CAPITAL_ABOVE_MAX": 1,
               "IV_UNKNOWN": 1,
-              "LONG_OPEN_INTEREST_BELOW_MIN": 13,
+              "LONG_OPEN_INTEREST_BELOW_MIN": 14,
               "LONG_SPREAD_TOO_WIDE": 2,
               "NO_EXPIRY_IN_DTE_WINDOW": 2,
               "SHORT_BID_BELOW_MIN": 1,
@@ -563,12 +559,12 @@
         "untradable": {
           "NO_ALLOWED_STRUCTURE": 27
         },
-        "pending_decision": 2,
+        "pending_decision": 0,
         "overdue_decision": 0,
         "excluded_by_correction": 0,
         "by_structure": {
           "LONG_CALL": {
-            "TRADE": 8,
+            "TRADE": 9,
             "ABSTAIN": 18,
             "abstain_reasons": {
               "CAPITAL_ABOVE_MAX": 12,
@@ -576,7 +572,7 @@
             },
             "EXIT_OBSERVED": 1,
             "EXIT_MISSING": 0,
-            "EXIT_PENDING": 7,
+            "EXIT_PENDING": 8,
             "evidence": {
               "EXECUTED": 0,
               "QUOTE_VERIFIED_PAPER": 1,
@@ -586,7 +582,7 @@
             "status": "NEED_MORE_DATA"
           },
           "BULL_CALL_SPREAD": {
-            "TRADE": 13,
+            "TRADE": 14,
             "ABSTAIN": 13,
             "abstain_reasons": {
               "CAPITAL_ABOVE_MAX": 1,
@@ -595,7 +591,7 @@
             },
             "EXIT_OBSERVED": 1,
             "EXIT_MISSING": 1,
-            "EXIT_PENDING": 11,
+            "EXIT_PENDING": 12,
             "evidence": {
               "EXECUTED": 0,
               "QUOTE_VERIFIED_PAPER": 1,
@@ -647,8 +643,8 @@
           "conflicting_duplicates": 0
         },
         "decisions": {
-          "rows": 460,
-          "unique": 460,
+          "rows": 474,
+          "unique": 474,
           "conflicting_duplicates": 0
         },
         "outcomes": {
@@ -675,7 +671,7 @@
   "paper_account": {
     "schema": "github-paper-account-report-v1",
     "status": "ACTIVE",
-    "generated_at": "2026-12-21T15:24:18+00:00",
+    "generated_at": "2026-12-21T17:13:38+00:00",
     "activated_at": "2026-11-09T20:00:47+00:00",
     "starting_cash_usd": 100000.0,
     "cash_usd": 82976.6,
@@ -696,7 +692,7 @@
     "return_on_starting_capital_at_cost": -0.027558,
     "open_trades": 15,
     "closed_trades": 5,
-    "account_skips": 116,
+    "account_skips": 119,
     "winrate_closed": 0.0,
     "profit_factor_closed": 0.0,
     "max_drawdown_closed_book": 0.027558,
@@ -768,9 +764,9 @@
       "ALD-d59d1fc4792bf6077adf": {
         "status": "OBSERVED",
         "day": "2026-12-21",
-        "value_usd": 2029.35,
+        "value_usd": 2074.35,
         "quote_record_ids": [
-          "4a19680ce40ef44e4ab4"
+          "88acc46afe218d521be1"
         ]
       },
       "ALD-8d845b035f44fd78079f": {
@@ -839,9 +835,9 @@
     "broker_orders": 0,
     "broker_connection": "NONE",
     "production_influence": "NONE",
-    "new_events": 12,
-    "new_open_or_skip": 12,
+    "new_events": 3,
+    "new_open_or_skip": 3,
     "new_close": 0
   },
-  "observed_at": "2026-12-21T15:24:19.352467+00:00"
+  "observed_at": "2026-12-21T17:13:39.198509+00:00"
 }
