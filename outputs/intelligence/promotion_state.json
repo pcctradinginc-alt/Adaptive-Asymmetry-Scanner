@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-22T01:46:10+00:00",
+ "generated": "2026-12-22T20:58:04+00:00",
  "policy_version": "promo-v1",
  "policy_hash": "3c13594cc843f89d",
  "max_automatic_influence": "ABSTENTION_ONLY",
- "code_version": "89b1b104adbf",
+ "code_version": "e8b6f49e4494",
  "data_version": "9f3cd02b7f8f9d98",
  "integrity": {
   "registry": [],
@@ -254,7 +254,7 @@
      "vix_normal"
     ],
     "max_sector_share_fired": 0.5,
-    "dominant_sector_fired": "Financial Services",
+    "dominant_sector_fired": "Technology",
     "abstention": {
      "n_blocked": 2,
      "blocked_trade_win_rate": 0.0,
@@ -2335,9 +2335,9 @@
     "dominant_sector_fired": null,
     "secondary_horizons": {
      "20": {
-      "n": 568,
-      "fired_expectancy": -0.03795,
-      "non_fired_expectancy": 0.024
+      "n": 570,
+      "fired_expectancy": -0.03776,
+      "non_fired_expectancy": 0.0242
      },
      "120": {
       "n": 0,
@@ -2443,9 +2443,9 @@
     "dominant_sector_fired": null,
     "secondary_horizons": {
      "20": {
-      "n": 524,
+      "n": 526,
       "fired_expectancy": 0.02905,
-      "non_fired_expectancy": -0.01067
+      "non_fired_expectancy": -0.01042
      },
      "120": {
       "n": 0,
@@ -2551,9 +2551,9 @@
     "dominant_sector_fired": null,
     "secondary_horizons": {
      "20": {
-      "n": 304,
+      "n": 305,
       "fired_expectancy": null,
-      "non_fired_expectancy": -0.03795
+      "non_fired_expectancy": -0.03776
      },
      "120": {
       "n": 0,
@@ -2747,9 +2747,9 @@
     "dominant_sector_fired": null,
     "secondary_horizons": {
      "20": {
-      "n": 516,
+      "n": 518,
       "fired_expectancy": -0.09338,
-      "non_fired_expectancy": 0.0207
+      "non_fired_expectancy": 0.02084
      },
      "120": {
       "n": 0,
@@ -2862,8 +2862,8 @@
     },
     "secondary_horizons": {
      "20": {
-      "n": 572,
-      "fired_expectancy": 0.00105,
+      "n": 574,
+      "fired_expectancy": 0.00124,
       "non_fired_expectancy": -0.08879
      },
      "120": {
@@ -3061,6 +3061,7 @@
  "safe_mode": {
   "active": true,
   "reasons": [
+   "DATA: 2 wichtige Quellen ausgefallen aus 1 unabhängigen Ausfall-Domänen: ['imf_portwatch_chokepoints', 'imf_portwatch_ports'] (Domänen: ['imf_portwatch_arcgis']; Safe-Mode-Schwelle unverändert)",
    "DRIFT: MODEL DRIFT SEVERE: 0.5 der Modelle verschlechtern sich"
   ]
  },
@@ -3148,5 +3149,5 @@
   "n_resolved_decisions": 5,
   "n_excluded_approximate_outcomes": 0
  },
- "state_hash": "564ef34ac26759655b2544be431fcd883d1f22214301c95e51540bf1d61dbb1b"
+ "state_hash": "9fe450dbf95dd2c55b46847f4e17ea980bd180c872be4c79fb50f0d999d43fa8"
 }

@@ -6,6 +6,7 @@
 
 | Datum | Sektor | Quote-Probes | Budget-untersucht: nein | Earnings-Reject | Haiku | Sonnet | Quick-MC | ROI OK | Trades |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2026-12-22 | 19 | 8 | 11 | 1 | 7 | 0 | 0 | 0 | 0 |
 | 2026-12-21 | 28 | 8 | 20 | 0 | 8 | 0 | 0 | 0 | 0 |
 | 2026-12-18 | 207 | 8 | 199 | 2 | 6 | 2 | 0 | 0 | 0 |
 | 2026-12-17 | 96 | 8 | 88 | 2 | 6 | 1 | 1 | 0 | 0 |
@@ -15,7 +16,6 @@
 | 2026-12-10 | 267 | 8 | 259 | 2 | 6 | 2 | 1 | 0 | 0 |
 | 2026-12-09 | 74 | 8 | 66 | 2 | 5 | 0 | 0 | 0 | 0 |
 | 2026-12-08 | 48 | 8 | 40 | 0 | 8 | 2 | 1 | 0 | 0 |
-| 2026-12-07 | 53 | 8 | 45 | 1 | 6 | 2 | 2 | 0 | 0 |
 
 Budget-bedingt nicht untersuchte Kandidaten sind **keine** nachgewiesenen
 ökonomischen Rejects. Für unbepreiste Aktien existieren keine realen Options-Outcomes.
@@ -47,9 +47,9 @@ Es erfolgt keine Änderung an Champion, Gates, Sizing, PPO oder Promotion.
 
 | Ablehnungsgrund | Signale | Richtung bekannt | Aktienmark 5d | Ø 5d* | Aktienmark 20d | Ø 20d* |
 |---|---:|---:|---:|---:|---:|---:|
-| economics_first_quote_probe_budget | 5652 | 0 | 5345 | -0.1% | 3977 | -1.7% |
+| economics_first_quote_probe_budget | 5663 | 0 | 5345 | -0.1% | 3977 | -1.7% |
 | prescreen_no | 4019 | 0 | 3992 | 0.5% | 3962 | 1.9% |
-| sector_momentum_weak | 1516 | 1 | 1461 | -0.2% | 1260 | -0.2% |
+| sector_momentum_weak | 1522 | 1 | 1461 | -0.2% | 1260 | -0.2% |
 | earnings_gate | 441 | 43 | 441 | -0.3% | 440 | -0.0% |
 | mismatch_below_min | 354 | 354 | 353 | 0.2% | 352 | -0.5% |
 | bearish_disabled | 327 | 327 | 322 | -0.1% | 314 | 0.4% |
@@ -58,7 +58,7 @@ Es erfolgt keine Änderung an Champion, Gates, Sizing, PPO oder Promotion.
 | options_design_roi_or_edge | 177 | 177 | 176 | 0.1% | 171 | -2.1% |
 | deep_analysis_veto_or_invalid | 168 | 0 | 167 | -0.5% | 164 | -3.3% |
 | mc_below_threshold | 102 | 102 | 101 | 0.9% | 101 | 4.7% |
-| economics_first_earnings_gate | 48 | 0 | 44 | -1.7% | 30 | -6.1% |
+| economics_first_earnings_gate | 49 | 0 | 44 | -1.7% | 30 | -6.1% |
 | prescreen_bearish_prefilter | 39 | 0 | 39 | n/v | 39 | n/v |
 | impact_x_surprise_below_floor | 37 | 37 | 37 | 0.1% | 36 | 2.2% |
 | economics_first_excessive_quote_friction | 20 | 0 | 20 | 0.6% | 15 | n/v |
