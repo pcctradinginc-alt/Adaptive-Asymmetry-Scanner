@@ -1,9 +1,11 @@
 {
- "generated": "2026-12-21T21:16:54+00:00",
- "active": false,
- "global_reasons": [],
+ "generated": "2026-12-22T15:57:05+00:00",
+ "active": true,
+ "global_reasons": [
+  "2 wichtige Quellen ausgefallen aus 1 unabhängigen Ausfall-Domänen: ['imf_portwatch_chokepoints', 'imf_portwatch_ports'] (Domänen: ['imf_portwatch_arcgis']; Safe-Mode-Schwelle unverändert)"
+ ],
  "reasons": [],
- "data_quality": 0.937,
+ "data_quality": 0.898,
  "blocked_decisions": [],
  "disabled_signals": [],
  "unavailable_features": [
@@ -13,5 +15,11 @@
   "cmdx_natural_gas__natgas_storage_vs_5y"
  ],
  "stale_features": [],
- "effects": []
+ "effects": [
+  "keine neuen High-Confidence-Labels",
+  "keine positiven Intelligence-Boosts",
+  "keine Promotion neuer Hypothesen",
+  "keine Signale mit fehlenden Pflichtdaten",
+  "Champion nur mit HEALTHY-Pflichtdaten"
+ ]
 }

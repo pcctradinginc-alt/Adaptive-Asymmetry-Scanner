@@ -1,5 +1,41 @@
 {
- "at": "2026-12-21T21:16:54+00:00",
- "changes": [],
- "mail": "no_change"
+ "at": "2026-12-22T15:57:05+00:00",
+ "changes": [
+  {
+   "source_id": "eia_natural_gas",
+   "type": "degradation",
+   "from": "UNVALIDATED",
+   "to": "STALE",
+   "error": "AUTH_MISSING: Zugangsdaten fehlen (Env/Secret); Data-Quality-Befund schwerwiegend; letzte erfolgreiche Aktualisierung 10.68 T > 10 T"
+  },
+  {
+   "source_id": "entsoe_power",
+   "type": "recovery",
+   "from": "DEGRADED",
+   "to": "HEALTHY",
+   "error": null
+  },
+  {
+   "source_id": "imf_portwatch_chokepoints",
+   "type": "degradation",
+   "from": "DEGRADED",
+   "to": "BROKEN",
+   "error": "Ingest FAIL: UPSTREAM_UNAVAILABLE service=https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0 arcgis_code=499 reason=Token Required; Data-Quality-Befund schwerwiegend; 3 Fehlschläge in Folge"
+  },
+  {
+   "source_id": "imf_portwatch_ports",
+   "type": "degradation",
+   "from": "DEGRADED",
+   "to": "BROKEN",
+   "error": "Ingest FAIL: [Isolation basis=FAIL(499) where=ERROR(FetchError) outFields=ERROR(FetchError) orderByFields=ERROR(FetchError) paging=ERROR(FetchError)] ArcGIS-Query-Fehler: {'code': 499, 'message': 'Token Required',; Data-Quality-Befund schwerwiegend; 3 Fehlschläge in Folge"
+  },
+  {
+   "source_id": "*",
+   "type": "safe_mode_on",
+   "from": false,
+   "to": true,
+   "error": "2 wichtige Quellen ausgefallen aus 1 unabhängigen Ausfall-Domänen: ['imf_portwatch_chokepoints', 'imf_portwatch_ports'] (Domänen: ['imf_portwatch_arcgis']; Safe-Mode-Schwelle unverändert)"
+  }
+ ],
+ "mail": "sent"
 }

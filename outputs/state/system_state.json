@@ -2,13 +2,14 @@
  "schema": "system-state-v2",
  "safe_mode": true,
  "safe_mode_reason": [
+  "DATA: 2 wichtige Quellen ausgefallen aus 1 unabhängigen Ausfall-Domänen: ['imf_portwatch_chokepoints', 'imf_portwatch_ports'] (Domänen: ['imf_portwatch_arcgis']; Safe-Mode-Schwelle unverändert)",
   "DRIFT: MODEL DRIFT SEVERE: 0.5 der Modelle verschlechtern sich"
  ],
  "safe_mode_scope": "research_influence_only",
  "safe_mode_effect": "Wirkt nur auf den Research-Einfluss: keine positiven Boosts/Gewichte des Production Intelligence Adapters (validierte Abstinenz bleibt erlaubt), Promotionen pausiert, Meta-Learning nicht aktiv. Champion-Entscheidungen (Gates, Filter, Optionsauswahl) unverändert.",
  "data_health": {
-  "status": "OK",
-  "data_quality": 0.937,
+  "status": "SAFE_MODE",
+  "data_quality": 0.898,
   "blocked_decisions": [],
   "disabled_signals": [],
   "unavailable_features": [
@@ -18,14 +19,16 @@
    "cmdx_natural_gas__natgas_storage_vs_5y"
   ],
   "stale_features": [],
-  "global_reasons": [],
-  "generated": "2026-12-21T21:16:54+00:00",
+  "global_reasons": [
+   "2 wichtige Quellen ausgefallen aus 1 unabhängigen Ausfall-Domänen: ['imf_portwatch_chokepoints', 'imf_portwatch_ports'] (Domänen: ['imf_portwatch_arcgis']; Safe-Mode-Schwelle unverändert)"
+  ],
+  "generated": "2026-12-22T15:57:05+00:00",
   "counts": {
-   "HEALTHY": 43,
-   "DEGRADED": 4,
-   "STALE": 1,
-   "BROKEN": 2,
-   "UNVALIDATED": 14
+   "HEALTHY": 44,
+   "DEGRADED": 1,
+   "STALE": 2,
+   "BROKEN": 4,
+   "UNVALIDATED": 13
   },
   "fallbacks": []
  },
@@ -99,13 +102,14 @@
     "n_models": 6
    },
    "data": {
-    "level": "NORMAL",
-    "data_quality": 0.937
+    "level": "MILD",
+    "data_quality": 0.898
    }
   },
   "reasons": [
    "FEATURE DRIFT MODERATE: ['tnx']",
-   "MODEL DRIFT SEVERE: 0.5 der Modelle verschlechtern sich"
+   "MODEL DRIFT SEVERE: 0.5 der Modelle verschlechtern sich",
+   "DATA DRIFT MILD: Data Quality 0.898"
   ],
   "policy_version": "drift-v1",
   "consequences": {
@@ -115,7 +119,7 @@
    "safe_mode": true
   },
   "drift_input_timestamp": "2026-12-19T14:34:21+00:00",
-  "drift_input_age_days": 2.5,
+  "drift_input_age_days": 3.1,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -125,7 +129,7 @@
   "version": "scanner_rules@9aaf7a892de0"
  },
  "promotion_state": {
-  "generated": "2026-12-21T22:45:17+00:00",
+  "generated": "2026-12-22T01:46:10+00:00",
   "policy_version": "promo-v1",
   "counts": {
    "PROSPECTIVE_CHALLENGER": 21,
@@ -155,10 +159,10 @@
   "v2_latest_snapshot": "2026-12-20"
  },
  "commodity_data_health": {
-  "overall": "UNVALIDATED",
+  "overall": "STALE",
   "sources": {
    "eia_petroleum_weekly": "HEALTHY",
-   "eia_natural_gas": "UNVALIDATED",
+   "eia_natural_gas": "STALE",
    "fred_commodities": "HEALTHY",
    "fred_regime_macro": "HEALTHY",
    "cftc_cot": "HEALTHY"
@@ -183,22 +187,22 @@
    "universe_v1": "OK",
    "universe_v2": "SHADOW",
    "commodity_intelligence": "RESEARCH",
-   "commodity_sources": "UNVALIDATED",
+   "commodity_sources": "STALE",
    "research_memory": "ACTIVE"
   }
  },
  "inputs": {
   "model_health": "434819676d7d",
   "meta_learning": "a12cbb8da79d",
-  "data_health": "b8aa1bd41b86",
-  "promotion": "a203f06476ef",
+  "data_health": "53312d79f22b",
+  "promotion": "1c9dc48e99ca",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
   "commodity_status": "68c1f0681f0c"
  },
- "state_version": 232,
- "fingerprint": "75f86c756dee67bc",
- "updated_at": "2026-12-22T01:46:10+00:00",
- "code_version": "89b1b104adbf"
+ "state_version": 233,
+ "fingerprint": "f0063a4a6a67089d",
+ "updated_at": "2026-12-22T15:57:05+00:00",
+ "code_version": "fc5ee453917d"
 }
