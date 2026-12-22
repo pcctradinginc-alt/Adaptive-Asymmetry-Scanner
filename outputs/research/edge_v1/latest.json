@@ -1,6 +1,6 @@
 {
   "policy": "edge-v1",
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "production_influence": "NONE",
   "real_orders": 0,
   "gated_20d": null,
@@ -61,6 +61,64 @@
             "age": 0
           },
           "cost": 464.3
+        }
+      }
+    },
+    {
+      "day": "2026-12-22",
+      "action": "ABSTAIN",
+      "paths": {
+        "base": {
+          "symbol": "NVDA270521C00135000",
+          "role": "base",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-22T16:02:49.488203+00:00",
+            "px": 18.860000000000003,
+            "mid": 18.700000000000003,
+            "age": 0,
+            "spot": 135.51,
+            "proxy": {
+              "iv": 1.0870002721086536,
+              "theta_daily": 0.11795149728090422,
+              "decay": 0.0063075666995135934
+            }
+          },
+          "cost": 18.866500000000002,
+          "eligible_fill": false
+        },
+        "alternative": {
+          "symbol": "NVDA270219C00125000",
+          "role": "alternative",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-22T16:02:49.488203+00:00",
+            "px": 17.560000000000002,
+            "mid": 17.450000000000003,
+            "age": 0,
+            "spot": 135.51,
+            "proxy": {
+              "iv": 1.1003522884770325,
+              "theta_daily": 0.1868202706103862,
+              "decay": 0.010706032699735597
+            }
+          },
+          "cost": 17.5665
+        },
+        "stock": {
+          "symbol": "NVDA",
+          "role": "stock",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-22T16:02:49.488203+00:00",
+            "px": 135.53,
+            "mid": 135.51,
+            "age": 0
+          },
+          "cost": 135.53
         }
       }
     }
@@ -350,9 +408,9 @@
       "observations": 0
     }
   },
-  "last_signal_day": "2026-12-21",
+  "last_signal_day": "2026-12-22",
   "last_action": "ABSTAIN",
   "coverage": {
-    "PENDING": 1
+    "PENDING": 2
   }
 }

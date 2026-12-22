@@ -1,6 +1,6 @@
-## Optionsforschung · 2026-12-21
+## Optionsforschung · 2026-12-22
 
-Letzter Plan vom 2026-12-21 · ABSTAIN · 674 historische Trainingsbeispiele.
+Letzter Plan vom 2026-12-22 · ABSTAIN · 750 historische Trainingsbeispiele.
 Alle Vergleiche enthalten auch bewusst ausgelassene Beobachtungen. Keine Depotperformance.
 
 | Ausstieg | Anzahl | Mittlere Nettorendite | Median |
@@ -15,10 +15,10 @@ Alle Vergleiche enthalten auch bewusst ausgelassene Beobachtungen. Keine Depotpe
 
 ### Historische Gewinner und vergleichbare Verlierer
 
-- Ab +100 % · 6 Gewinne, 6 zugeordnete Vergleiche
+- Ab +100 % · 7 Gewinne, 7 zugeordnete Vergleiche
 - Ab +200 % · 2 Gewinne, 2 zugeordnete Vergleiche
-- Ab +25 % · 56 Gewinne, 55 zugeordnete Vergleiche
-- Ab +50 % · 28 Gewinne, 28 zugeordnete Vergleiche
+- Ab +25 % · 67 Gewinne, 66 zugeordnete Vergleiche
+- Ab +50 % · 34 Gewinne, 34 zugeordnete Vergleiche
 
 ### Vergleich zum 20-Tage-Call in Prozentpunkten
 

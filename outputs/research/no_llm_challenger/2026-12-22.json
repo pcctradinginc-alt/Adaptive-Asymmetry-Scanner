@@ -1,0 +1,110 @@
+{
+  "policy": "no-llm-acquisition-ridge-v2",
+  "day": "2026-12-22",
+  "mode": "research_only",
+  "production_influence": "NONE",
+  "orders": 0,
+  "model_id": "3bd4be8d7eae",
+  "action": "ABSTAIN",
+  "candidates_seen": 25,
+  "eligible_contracts": 25,
+  "watchlist": [
+    {
+      "strategy": "BULL_CALL_SPREAD",
+      "contracts": [
+        "AVGO270521C00380000",
+        "AVGO270521C00420000"
+      ],
+      "sides": [
+        "long",
+        "short"
+      ],
+      "ticker": "AVGO",
+      "signal_id": "ae4aad86ccbc4b8596fd650252711bb5",
+      "contract": "AVGO270521C00380000",
+      "model_net_estimate": -0.019212,
+      "entry_ask_debit": 18.2,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "BULL_CALL_SPREAD",
+      "contracts": [
+        "AMD270521C00470000",
+        "AMD270521C00520000"
+      ],
+      "sides": [
+        "long",
+        "short"
+      ],
+      "ticker": "AMD",
+      "signal_id": "1b2e4b4aec3748218f3a643f69307152",
+      "contract": "AMD270521C00470000",
+      "model_net_estimate": -0.036404,
+      "entry_ask_debit": 22.45,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "BULL_CALL_SPREAD",
+      "contracts": [
+        "MU270521C00770000",
+        "MU270521C00850000"
+      ],
+      "sides": [
+        "long",
+        "short"
+      ],
+      "ticker": "MU",
+      "signal_id": "fc5f2e75a728470fbdf3d7fade285c4e",
+      "contract": "MU270521C00770000",
+      "model_net_estimate": -0.048552,
+      "entry_ask_debit": 38.1,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "HLT270617C00350000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "HLT",
+      "signal_id": "6f725079dd8943c0a286a3912f3c5859",
+      "contract": "HLT270617C00350000",
+      "model_net_estimate": -0.051591,
+      "entry_ask_debit": 31.5,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "BULL_CALL_SPREAD",
+      "contracts": [
+        "CDNS270521C00290000",
+        "CDNS270521C00320000"
+      ],
+      "sides": [
+        "long",
+        "short"
+      ],
+      "ticker": "CDNS",
+      "signal_id": "6c2c2e9bb6d540faaefefa002e094e12",
+      "contract": "CDNS270521C00290000",
+      "model_net_estimate": -0.058105,
+      "entry_ask_debit": 16.0,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    }
+  ],
+  "reason": "research_only_unvalidated",
+  "prediction_id": "66bf010135fb8612",
+  "recorded_at": "2026-12-22T16:01:58.813383+00:00",
+  "execution_basis": "signal_snapshot_only"
+}
