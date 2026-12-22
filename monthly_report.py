@@ -863,12 +863,14 @@ def build_challenger_html() -> str:
             ci = ""
             if r.get("ci_lower") is not None and r.get("ci_upper") is not None:
                 ci = f"[{_fmt_signed_pct(r['ci_lower'])}, {_fmt_signed_pct(r['ci_upper'])}]"
+            evidence_note = (" · KI rein deskriptiv, formaler Look fehlt"
+                             if r.get("evidence_status") == "DESCRIPTIVE_UNTIL_REGISTERED_LOOK_IS_FROZEN" else "")
             rows_html += (
                 f"<li><b>{r['id']}</b> — {r.get('hypothesis', '').strip()}<br>"
                 f"n Baseline/Challenger: {r.get('n_baseline')}/{r.get('n_challenger')} · "
                 f"Ø Baseline {_fmt_signed_pct(r.get('mean_baseline'))} vs. "
                 f"Ø Challenger {_fmt_signed_pct(r.get('mean_challenger'))} · "
-                f"CI(Diff) {ci} · "
+                f"CI(Diff) {ci}{evidence_note} · "
                 f"Verdikt: <b style='color:{color}'>{verdict}</b></li>"
             )
         return (

@@ -75,7 +75,7 @@ def synth(env: Env, c: dict, start: datetime, n_dates: int, *, fired_ret=-0.4, k
                          "final_production_decision": "TRADE",
                          "intelligence": {k: {"spec_hash": h, "evaluable": True, "in_scope": True, "fired": fired,
                                               "applied": False}}})
-            outs.append({"decision_id": did, "outcome": (fired_ret if fired else kept_ret) + rng.uniform(-noise, noise),
+            outs.append({"decision_id": did, "schema": "promotion-outcome-v2", "outcome_reliable": True, "outcome": (fired_ret if fired else kept_ret) + rng.uniform(-noise, noise),
                          "outcome_method": "option_quote"})
     env.ledger.mkdir(parents=True, exist_ok=True)
     with open(env.ledger / f"{start:%Y-%m}-{seed}.jsonl", "a") as fh:
@@ -483,19 +483,28 @@ def test_counterfactual_outcome_of_blocked_trade_resolved(tmp_path):
            "champion_decision": "TRADE", "final_production_decision": "ABSTAIN", "intelligence": {}}
     row2 = {**row, "decision_id": "d2", "ticker": "BBB", "final_production_decision": "TRADE"}
     row3 = {**row, "decision_id": "d3", "ticker": "CCC", "final_production_decision": "TRADE"}
+    trades = []
+    for decision, gross, net, method, symbol in (
+        (row, -0.40, -0.42, "option_quote", "AAA261120C00010000"),
+        (row2, 0.32, 0.30, "option_quote", "BBB261120C00010000"),
+        (row3, 5.0, 4.9, "delta_approx_clipped", "CCC261120C00010000"),
+    ):
+        decision.update(strategy="LONG_CALL", occ_symbols=[symbol])
+        trades.append({"ticker": decision["ticker"], "entry_date": decision["date"],
+                       "intelligence_decision_id": decision["decision_id"], "strategy": "LONG_CALL",
+                       "option": {"symbol": symbol}, "close_date": "2026-11-20", "close_reason": "stop_loss",
+                       "outcome": gross, "outcome_net": net, "outcome_method": method,
+                       "outcome_evaluation": {"status": "OK"}})
     e.ledger.mkdir()
     (e.ledger / "2026-10.jsonl").write_text("".join(json.dumps(r) + "\n" for r in (row, row2, row3)))
-    hist = {"counterfactual_closed": [{"ticker": "AAA", "entry_date": "2026-10-06", "outcome": -0.42,
-                                       "close_date": "2026-11-20", "close_reason": "stop_loss",
-                                       "outcome_method": "option_quote"}],
-            "closed_trades": [{"ticker": "BBB", "entry_date": "2026-10-06", "outcome": 0.3,
-                               "outcome_method": "spread_quote"},
-                              {"ticker": "CCC", "entry_date": "2026-10-06", "outcome": 4.9,
-                               "outcome_method": "delta_approx_clipped"}]}
+    other_contract = {**trades[1], "intelligence_decision_id": "unrelated",
+                      "option": {"symbol": "BBB261120C00020000"}, "outcome_net": -0.9}
+    hist = {"counterfactual_closed": [trades[0]], "closed_trades": [*trades[1:], other_contract]}
     assert pc.resolve_outcomes(hist, e.ledger, e.out) == 3
     assert pc.resolve_outcomes(hist, e.ledger, e.out) == 0                          # append-only, einmalig
     o = pc.read_outcomes(e.out)
     assert o["d1"]["outcome"] == -0.42 and o["d1"]["source"] == "counterfactual_trade"
+    assert o["d2"]["outcome"] == 0.30 and o["d2"]["outcome_gross"] == 0.32
     assert o["d1"]["close_reason"] == "stop_loss" and o["d3"]["outcome_method"] == "delta_approx_clipped"
     arms = pc.evaluate_arms(pc.read_jsonl_dir(e.ledger), o)
     assert arms["n_excluded_approximate_outcomes"] == 1                              # Näherung zählt nicht
@@ -628,3 +637,12 @@ def test_safe_mode_blocks_promotion_but_not_demotion(tmp_path, monkeypatch):
     assert h["state"] == "PROSPECTIVE_CHALLENGER" and h["influence_level"] == "NONE" and st["safe_mode"]["active"]
     assert any("SAFE MODE" in r for r in h["reasons"])
     assert [x["new_state"] for x in pc.read_transitions(e.tr)[0]] == ["PROSPECTIVE_CHALLENGER"]
+
+
+def test_legacy_gross_outcome_remains_visible_but_ineligible():
+    decision = {"decision_id": "old", "champion_decision": "TRADE"}
+    gross = {"outcome": .3, "outcome_method": "option_quote"}
+    arms = pc.evaluate_arms([decision], {"old": gross})
+    assert arms["CHAMPION_ONLY"]["trade_count"] == 0
+    assert arms["n_excluded_approximate_outcomes"] == 0
+    assert arms["n_excluded_unverified_outcomes"] == 1

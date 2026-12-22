@@ -238,3 +238,13 @@ def test_full_monthly_report_with_controlled_data_and_missing_research(tmp_path,
     assert mr.EXPLORATIVE_BANNER in html and "Gesamt (alle closed Trades, alle Evidenzklassen)" in html
     assert "Win-Rate 57% (4/7)" in html                                           # beide UNH-Kontrakte gezählt
     assert "Fehlende Forschungsdateien" in html and "Edge" not in html
+
+
+def test_conflicting_reliability_flags_do_not_admit_approximate_outcomes():
+    from modules.outcomes import is_reliable_outcome, outcome_class
+
+    approximation = {"outcome": .2, "outcome_method": "delta_approx", "outcome_reliable": True}
+    flagged_unusable = {"outcome": .2, "outcome_method": "option_quote", "outcome_reliable": False}
+    for record in (approximation, flagged_unusable):
+        assert not is_reliable_outcome(record)
+        assert outcome_class(record) != "RELIABLE"

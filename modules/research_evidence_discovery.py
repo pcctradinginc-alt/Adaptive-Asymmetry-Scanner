@@ -58,8 +58,10 @@ def quote_index(records):
     by_id, by_symbol, by_symbol_short, by_symbol_long_exit = {}, {}, {}, {}
     for r in sorted((r for r in records or [] if isinstance(r, dict)),
                     key=lambda r: str(r.get("retrieved_at") or "")):
-        if r.get("record_id"):
-            by_id.setdefault(r["record_id"], r)
+        if record_id := r.get("record_id"):
+            if record_id in by_id:
+                continue
+            by_id[record_id] = r
         if oq.usable_rth_quote(r):
             by_symbol.setdefault(r.get("occ_symbol"), []).append(r)
         if oq.usable_rth_exit_quote(r, "short"):      # Spread-Short-Leg: Rückkauf zum Ask, Bid 0 zulässig

@@ -40,6 +40,28 @@ OUT = Path("outputs/research/champion_protocol")
 DECISION_SECTIONS = ("gates", "filters", "risk", "options", "pipeline", "models", "costs", "learning")
 
 
+REPO_ROOT = Path(__file__).resolve().parents[1]
+# Static inputs on the proposal and outcome paths. This inventory does not
+# cover external provider responses, environment overrides or mutable state.
+DECISION_FILES = (
+    "pipeline.py", "feedback.py", "requirements.txt",
+    ".github/workflows/scanner.yml", ".github/workflows/feedback.yml",
+    "config/data_freshness.yaml", "config/drift_policy.yaml", "config/market_calendar.yaml",
+    "config/production_kill_switch.yaml", "config/promotion_approvals.yaml",
+    "config/promotion_hypotheses.yaml", "config/promotion_policy.yaml",
+    "config/source_health.yaml", "config/timing_policy.yaml", "config/workflow_schedule.yaml",
+    "modules/alpha_sources.py", "modules/analysis_cache.py", "modules/champion_protocol.py", "modules/config.py",
+    "modules/data_ingestion.py", "modules/data_validator.py", "modules/deep_analysis.py",
+    "modules/economics_first.py", "modules/finbert_sentiment.py", "modules/intraday_delta.py",
+    "modules/macro_context.py", "modules/market_snapshot.py", "modules/mirofish_simulation.py",
+    "modules/mismatch_scorer.py", "modules/option_quotes.py", "modules/options_designer.py",
+    "modules/outcomes.py", "modules/position_sizing.py", "modules/prescreener.py",
+    "modules/production_intelligence_adapter.py", "modules/promotion_controller.py",
+    "modules/risk_gates.py", "modules/sentiment_tracker.py", "modules/source_health.py",
+    "modules/system_state.py", "modules/timing_policy.py", "modules/trade_scorer.py",
+)
+
+
 def _sha(obj) -> str:
     return hashlib.sha256(json.dumps(obj, sort_keys=True, ensure_ascii=False, default=str).encode()).hexdigest()
 
@@ -62,24 +84,52 @@ def decision_config_sha(config: Path = CONFIG, economics_first: Path = ECONOMICS
     return _sha(decision_config(config, economics_first))
 
 
+def decision_manifest(root: Path = REPO_ROOT, *, config: Path = CONFIG,
+                      economics_first: Path = ECONOMICS_FIRST) -> dict:
+    """Fingerprint a documented subset of static decision inputs."""
+    paths = {name: root / name for name in DECISION_FILES}
+    paths.update({"config.yaml": root / config,
+                  "config/economics_first.yaml": root / economics_first})
+    hashes, missing = {}, []
+    for name, path in sorted(paths.items()):
+        try:
+            hashes[name] = hashlib.sha256(path.read_bytes()).hexdigest()
+        except OSError:
+            missing.append(name)
+    return {
+        "schema": "champion-static-inputs-v1",
+        "sha256": _sha(hashes) if not missing else None,
+        "files": hashes,
+        "missing_or_unreadable": missing,
+    }
+
+
 def load_protocol(path: Path = PROTOCOL) -> dict:
     return yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}
 
 
-def reliable_trades(history: dict, start: date) -> list[dict]:
+def reliable_trades(history: dict, start: date, as_of: date = date.max) -> list[dict]:
     """Verlässliche, geschlossene Champion-Trades ab start (Reihenfolge: Schließdatum, dann Ticker)."""
     from modules.outcomes import is_reliable_outcome
     out = []
     for t in history.get("closed_trades") or []:
         try:
             entry = date.fromisoformat(str(t.get("entry_date"))[:10])
+            close = date.fromisoformat(str(t.get("close_date"))[:10])
+            available = close
+            for key in ("exit_fill_time", "outcome_recorded_at"):
+                if stamp := t.get(key):
+                    dt = datetime.fromisoformat(str(stamp).replace("Z", "+00:00"))
+                    available = max(available, dt.astimezone(timezone.utc).date() if dt.tzinfo else dt.date())
+            if fill := t.get("exit_fill_time"):
+                close = max(close, datetime.fromisoformat(str(fill).replace("Z", "+00:00")).date())
         except ValueError:
             continue
         y = t.get("outcome_net")
-        if entry < start or not is_reliable_outcome(t) or not isinstance(y, (int, float)) or not math.isfinite(y):
+        if not start <= entry <= close <= available <= as_of or not is_reliable_outcome(t) or isinstance(y, bool) or not isinstance(y, (int, float)) or not math.isfinite(y):
             continue
         out.append({"ticker": t.get("ticker"), "entry_date": entry.isoformat(),
-                    "close_date": str(t.get("close_date") or "")[:10], "y": float(y)})
+                    "close_date": close.isoformat(), "y": float(y)})
     return sorted(out, key=lambda r: (r["close_date"], r["ticker"] or "", r["entry_date"]))
 
 
@@ -165,7 +215,7 @@ def feasibility(history: dict, trades: list[dict], start: date, today: date, loo
                   if is_trading_day(date.fromordinal(o)))
     remaining = sum(1 for o in range(max(today, start).toordinal() + 1, end.toordinal() + 1)
                     if is_trading_day(date.fromordinal(o)))
-    prior = [t["y"] for t in reliable_trades(history, date.min) if date.fromisoformat(t["entry_date"]) < start]
+    prior = [t["y"] for t in reliable_trades(history, date.min, start - timedelta(days=1))]
     sd = stdev(prior) if len(prior) >= 3 else None
     rate = len(trades) / elapsed if elapsed else None
     z = NormalDist().inv_cdf
@@ -188,18 +238,42 @@ def feasibility(history: dict, trades: list[dict], start: date, today: date, loo
             "note": "Nur Messung; Test, Alpha und Prüfzeitpunkte bleiben wie registriert."}
 
 
-def _freeze(out: Path, look: int, report: dict) -> dict:
-    """Prüfbericht je Prüfung einmal einfrieren (create-only); ein bestehender Bericht gilt unverändert."""
-    p = out / f"look_{look}.json"
-    if p.exists():
-        try:
-            return json.loads(p.read_text(encoding="utf-8"))
-        except (OSError, ValueError):
-            return {**report, "status": "LOOK_REPORT_UNREADABLE"}
-    out.mkdir(parents=True, exist_ok=True)
-    rep = {**report, "report_sha256": _sha(report)}
-    p.write_text(json.dumps(rep, indent=1, ensure_ascii=False), encoding="utf-8")
-    return rep
+def _freeze(out: Path, look: int, report: dict, *, persist: bool = True) -> dict:
+    """Read or publish a complete immutable report for this protocol and look."""
+    from modules.atomic_io import atomic_write_text
+
+    protocol = report["protocol"]
+    namespace = _sha(protocol)
+    p = out / namespace / f"look_{look}.json"
+    legacy = out / f"look_{look}.json"
+    payload = {**report, "report_sha256": _sha(report)}
+    try:
+        if not p.exists() and legacy.exists():
+            prior = json.loads(legacy.read_text(encoding="utf-8"))
+            if not isinstance(prior, dict) or not prior.get("protocol"):
+                raise ValueError("invalid legacy look")
+            if prior["protocol"] == protocol:
+                p = legacy
+        if not p.exists() and persist:
+            try:
+                atomic_write_text(p, json.dumps(payload, indent=1, ensure_ascii=False), exclusive=True)
+            except FileExistsError:
+                pass  # Another writer published the same look.
+        if not p.exists() and not persist:
+            return report
+        saved = json.loads(p.read_text(encoding="utf-8"))
+        digest = saved.pop("report_sha256", None)
+        if (digest != _sha(saved)
+                or any(saved.get(key) != report.get(key) for key in ("protocol", "look", "n_trades", "look_alpha"))
+                or (saved.get("verdict") in ("CONFIRMED_POSITIVE", "REJECTED_NEGATIVE")
+                    and (saved.get("test") or {}).get("holding_blocks") is None)
+                or _date_field(saved, "evaluated_on") is None
+                or _date_field(saved, "evaluated_on") > _date_field(report, "evaluated_on")):
+            raise ValueError("look identity, hash or date mismatch")
+        return {**saved, "report_sha256": digest}
+    except (OSError, ValueError, TypeError, AttributeError):
+        log.warning("Champion look %s cannot be verified (%s)", look, p)
+        return {"look": look, "verdict": "LOOK_REPORT_UNVERIFIED"}
 
 
 def evaluate(today: date | None = None, *, protocol_path: Path = PROTOCOL, history_path: Path = HISTORY,
@@ -211,16 +285,27 @@ def evaluate(today: date | None = None, *, protocol_path: Path = PROTOCOL, histo
     start = date.fromisoformat(str(proto["start_date"]))
     looks = [int(n) for n in proto["looks_at_n"]]
     current_sha = decision_config_sha(config, economics_first)
+    manifest = decision_manifest(config=config, economics_first=economics_first)
+    pinned_manifest = proto.get("decision_manifest_sha256")
+    manifest["pinned_sha256"] = pinned_manifest
+    if manifest["sha256"] is None:
+        manifest["status"] = "INCOMPLETE"
+    elif pinned_manifest is None:
+        manifest["status"] = "UNPINNED_DIAGNOSTIC"
+    else:
+        manifest["status"] = "MATCH" if manifest["sha256"] == pinned_manifest else "MISMATCH"
     alloc = lr.ledger_alpha(lr.champion_test_id(proto), alpha_ledger_path)
     look_alpha = lr.per_look_alpha(alloc, len(looks))
     try:
         history = json.loads(Path(history_path).read_text(encoding="utf-8"))
     except (OSError, ValueError):
         history = {}
-    trades = reliable_trades(history, start)
+    end_date = start + timedelta(days=int(proto.get("max_duration_days", 365)))
+    trades = reliable_trades(history, start, min(today, end_date))
     res = {"protocol": proto.get("version"), "as_of": today.isoformat(), "start_date": start.isoformat(),
            "primary_metric": proto.get("primary_metric"), "decision_config_sha256": current_sha,
            "decision_config_pinned": proto.get("decision_config_sha256"),
+           "decision_manifest": manifest,
            "ledger_alpha": (alloc or {}).get("alpha"), "look_alpha": look_alpha, "looks_at_n": looks,
            "reliable_trades": len(trades), "looks": [], "production_influence": "NONE"}
     try:
@@ -237,26 +322,46 @@ def evaluate(today: date | None = None, *, protocol_path: Path = PROTOCOL, histo
         res["reason"] = ("Entscheidungs-Konfiguration weicht vom registrierten Stand ab – neue Protokollversion "
                          "registrieren (neuer Start, neue Ledger-Zuteilung); bisherige Trades zählen nicht weiter.")
         return res
+    if pinned_manifest is not None and manifest["status"] != "MATCH":
+        res["status"] = "PROTOCOL_BROKEN"
+        res["reason"] = "Das statische Entscheidungsmanifest fehlt oder weicht von der Registrierung ab."
+        return res
+    if pinned_manifest is not None and alloc and alloc.get("spec_hash") != lr.spec_hash(proto):
+        res["status"] = "PROTOCOL_BROKEN"
+        res["reason"] = "Das registrierte Protokoll passt nicht zur Alpha-Ledger-Zuteilung."
+        return res
     if look_alpha is None:
         res["status"] = "AWAITING_ALLOCATION"
         res["reason"] = "Noch keine Zuteilung aus dem globalen Alpha-Ledger – keine Bestätigung möglich."
         return res
+    from modules.evidence_core import holding_window_groups
+
     status = "NEED_MORE_DATA"
     for k, n in enumerate(looks, start=1):
         if len(trades) < n:
             break
         subset = trades[:n]
-        test = one_sided_test(day_means(subset), look_alpha)
-        verdict = ("CONFIRMED_POSITIVE" if test["p_value"] is not None and test["p_value"] < look_alpha
-                   and (test["mean"] or 0) > 0 else
-                   "REJECTED_NEGATIVE" if test["upper"] is not None and test["upper"] < 0 else "CONTINUE")
+        windows = [(_date_field(t, "entry_date"), _date_field(t, "close_date")) for t in subset]
+        n_blocks = len(set(holding_window_groups(windows)))
+        xs = day_means(subset)
+        if n_blocks < len(xs):
+            # The registered daily t-test assumes independence. Its formal
+            # inference is withheld when distinct entry days overlap.
+            test = {"n_days": len(xs), "mean": sum(xs) / len(xs), "p_value": None,
+                    "lower": None, "upper": None, "holding_blocks": n_blocks}
+            verdict = "DEPENDENCE_UNVALIDATED"
+        else:
+            test = {**one_sided_test(xs, look_alpha), "holding_blocks": n_blocks}
+            verdict = ("CONFIRMED_POSITIVE" if test["p_value"] is not None and test["p_value"] < look_alpha
+                       and (test["mean"] or 0) > 0 else
+                       "REJECTED_NEGATIVE" if test["upper"] is not None and test["upper"] < 0 else "CONTINUE")
         report = {"protocol": proto.get("version"), "look": k, "n_trades": n,
                   "trade_ids": [f"{t['ticker']}|{t['entry_date']}|{t['close_date']}" for t in subset],
                   "test": test, "look_alpha": look_alpha, "verdict": verdict, "evaluated_on": today.isoformat()}
-        rep = _freeze(out, k, report) if persist else report
+        rep = _freeze(out, k, report, persist=persist)
         res["looks"].append({k2: rep.get(k2) for k2 in ("look", "n_trades", "test", "verdict", "evaluated_on")})
         status = rep.get("verdict", verdict)
-        if status in ("CONFIRMED_POSITIVE", "REJECTED_NEGATIVE"):
+        if status in ("CONFIRMED_POSITIVE", "REJECTED_NEGATIVE", "LOOK_REPORT_UNVERIFIED"):
             break
     end = start.toordinal() + int(proto.get("max_duration_days", 365))
     if status in ("CONTINUE", "NEED_MORE_DATA") and (len(res["looks"]) == len(looks) or today.toordinal() > end):
@@ -266,10 +371,21 @@ def evaluate(today: date | None = None, *, protocol_path: Path = PROTOCOL, histo
 
 
 def main() -> int:
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--decision-manifest", action="store_true", help="print the static input manifest")
+    if parser.parse_args().decision_manifest:
+        manifest = decision_manifest()
+        print(json.dumps(manifest, indent=2, sort_keys=True))
+        return 0 if manifest["sha256"] else 1
+
     logging.basicConfig(level=logging.INFO, format="%(message)s")
     res = evaluate()
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "status.json").write_text(json.dumps(res, indent=1, ensure_ascii=False), encoding="utf-8")
+    from modules.atomic_io import atomic_write_json
+
+    atomic_write_json(OUT / "status.json", res, indent=1, ensure_ascii=False)
     print(json.dumps({k: res[k] for k in ("protocol", "status", "reliable_trades", "look_alpha")}, ensure_ascii=False))
     return 0
 

@@ -39,11 +39,12 @@ def is_reliable_outcome(t: dict) -> bool:
     keine Calibration, keine Promotion-/Alpha-Evidenz und keine Meta-Learning-Evidenz ein."""
     if t.get("outcome_method_reconstructed"):
         return False                      # nachträglich geschätzt (Delta-Approx), nie Lernbasis
+    method = t.get("outcome_method")
+    if method and method not in RELIABLE_OUTCOME_METHODS:
+        return False
     if "outcome_reliable" in t:
-        return bool(t["outcome_reliable"])
-    if t.get("outcome_method"):
-        return t["outcome_method"] in RELIABLE_OUTCOME_METHODS
-    return False
+        return t["outcome_reliable"] is True
+    return method in RELIABLE_OUTCOME_METHODS
 
 
 # Vier Klassen (Audit 2026-10-04). Nur RELIABLE darf produktives Lernen beeinflussen. Altbestand
@@ -60,13 +61,13 @@ def outcome_class(t: dict, strict: bool = False) -> str:
     if t.get("outcome_method_reconstructed"):
         return "RECONSTRUCTED"
     if m in RELIABLE_OUTCOME_METHODS:
-        return "RELIABLE"
+        return "RELIABLE" if is_reliable_outcome(t) else "UNKNOWN"
     if m in APPROX_METHODS or (m and "approx" in str(m)):
         return "APPROXIMATED"
     if m:
         return "UNKNOWN"
     if "outcome_reliable" in t:
-        return "RELIABLE" if t["outcome_reliable"] else "APPROXIMATED"
+        return "RELIABLE" if is_reliable_outcome(t) else "APPROXIMATED"
     return "UNKNOWN"
 
 

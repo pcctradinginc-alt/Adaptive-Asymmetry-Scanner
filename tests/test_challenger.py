@@ -880,3 +880,20 @@ def test_borderline_case_rejects_with_alpha_spending():
     # and potentially different verdict (if borderline)
     assert result_long["alpha"] < result_short["alpha"]
 
+
+
+def test_post_registration_real_outcomes_need_verified_mark_at_cutoff(monkeypatch):
+    from modules import research_evidence_discovery
+
+    challenger = _make_challenger(start_date="2026-11-10", registered_on="2026-11-09",
+                                  metric="outcomes.real_strat_ret_45d")
+    real = {"date": "2026-11-10", "features": {"trade_score": 65}, "status": "proposed",
+            "outcomes": {"real_strat_ret_45d": .2, "real_strat_mark_date_45d": "2026-12-26"}}
+    future = {**real, "date": "2027-01-01"}
+    naked = {**real, "outcomes": {"real_strat_ret_45d": .3}}
+    monkeypatch.setattr(research_evidence_discovery, "provenance", lambda *args: "VERIFIED")
+    assert ch.evaluate(challenger, [real, future, naked], date(2026, 12, 25), 1,
+                       quote_index={})["n_challenger"] == 0
+    assert ch.evaluate(challenger, [real, future, naked], date(2026, 12, 26), 1,
+                       quote_index={})["n_challenger"] == 1
+    assert ch.evaluate(challenger, [real], date(2026, 12, 26), 1)["n_challenger"] == 0

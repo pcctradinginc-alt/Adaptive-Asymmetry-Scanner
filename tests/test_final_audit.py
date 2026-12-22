@@ -93,7 +93,8 @@ def write_ledger(env: Env, c: dict, start: datetime, n_dates: int, *, fired_ret:
                          "final_production_decision": "TRADE",
                          "intelligence": {k: {"spec_hash": h, "evaluable": True, "in_scope": True, "fired": fired,
                                               "applied": False}}})
-            outs.append({"decision_id": did, "outcome": (fired_ret if fired else kept_ret) + rng.uniform(-noise, noise),
+            outs.append({"decision_id": did, "schema": "promotion-outcome-v2", "outcome_reliable": True,
+                         "outcome": (fired_ret if fired else kept_ret) + rng.uniform(-noise, noise),
                          "outcome_method": "option_quote"})
     env.ledger.mkdir(parents=True, exist_ok=True)
     with open(env.ledger / f"{start:%Y-%m-%d}-{k}-{seed}.jsonl", "a") as fh:

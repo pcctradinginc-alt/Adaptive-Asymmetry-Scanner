@@ -73,7 +73,7 @@ import json
 import random
 import statistics
 from datetime import date, datetime, timedelta, timezone
-from math import ceil
+from math import ceil, isfinite
 from pathlib import Path
 
 log = logging.getLogger(__name__)
@@ -359,7 +359,7 @@ def _row_is_time_eligible(row: dict, start_date: date, registered_at: str | None
 
 
 def evaluate(challenger: dict, rows: list[dict], today: date, n_active: int,
-             ledger_path: Path | None = None) -> dict:
+             ledger_path: Path | None = None, *, quote_index: dict | None = None) -> dict:
     """Evaluates a single pre-registered challenger against the ledger rows.
     Never writes anything — purely computes a recommendation.
 
@@ -384,16 +384,38 @@ def evaluate(challenger: dict, rows: list[dict], today: date, n_active: int,
     else:
         n_looks = max(1, ceil(max_duration_days / LOOK_INTERVAL_DAYS))
 
-    # Walk-forward: only rows at/after start_date (or, if registered_at is
-    # pre-registered and the row carries a signal_timestamp, only rows whose
-    # signal_timestamp is strictly after registered_at) whose horizon has
-    # elapsed (i.e. the metric — or its fallback — is already present).
+    from modules import ledger_registration as lr
+    from modules import research_evidence_discovery as quote_evidence
+
+    registered_on = _parse_date(challenger.get("registered_on", challenger["start_date"]))
+    modern = lr.uses_ledger(registered_on)
+    end_date = registered_on + timedelta(days=max_duration_days)
+    cutoff = min(today, end_date) if modern else today
+    horizon = int(challenger.get("horizon_days") or 0)
+    real_metric = metric == f"outcomes.real_strat_ret_{horizon}d"
     eligible = []
     for r in rows:
         if not _row_is_time_eligible(r, start_date, registered_at):
             continue
-        if metric_value(r, metric, fallback) is None:
+        signal_day = _parse_date(r["date"])
+        signal_time = _parse_ts(r.get("signal_timestamp"))
+        if signal_day > cutoff or (signal_time and signal_time.astimezone(timezone.utc).date() > cutoff):
             continue
+        value = metric_value(r, metric, fallback)
+        if type(value) not in (int, float) or not isfinite(value):
+            continue
+        if modern and horizon:
+            try:
+                entry = _parse_date(r.get("entry_effective_date") or r["date"])
+                if not signal_day <= entry or entry + timedelta(days=horizon) > cutoff:
+                    continue
+                if real_metric:
+                    mark = _parse_date((r.get("outcomes") or {}).get(f"real_strat_mark_date_{horizon}d"))
+                    if (not entry + timedelta(days=horizon) <= mark <= cutoff or quote_index is None
+                            or quote_evidence.provenance(r, quote_index, horizon) != "VERIFIED"):
+                        continue
+            except (TypeError, ValueError):
+                continue
         eligible.append(r)
 
     baseline_rule = challenger.get("baseline_rule") or []
@@ -414,17 +436,16 @@ def evaluate(challenger: dict, rows: list[dict], today: date, n_active: int,
     base_stats = _arm_stats(baseline_vals)
     chal_stats = _arm_stats(challenger_vals)
 
-    registered_on = _parse_date(challenger.get("registered_on", challenger["start_date"]))
-    expired = today > registered_on + timedelta(days=max_duration_days)
+    expired = today > end_date
 
     # Count distinct clusters (trading days)
-    n_clusters = len(set(clusters))
+    n_clusters = len({d for d, base, alt in zip(clusters, base_flags, chal_flags) if base or alt})
 
     # Alpha: ab 2026-11-09 registrierte Challenger ausschließlich aus dem globalen Ledger (Zuteilung / Looks,
     # fail closed ohne Zuteilung). Altfamilie: exakt die registrierte Regel ALPHA_BASE/(n_aktiv·Looks), n_aktiv
     # zählt nur die Altfamilie (neue Challenger gehören nicht mehr dazu).
     from modules import ledger_registration as lr
-    if lr.uses_ledger(challenger.get("registered_on")):
+    if modern:
         alloc = lr.ledger_alpha(lr.challenger_test_id(challenger), ledger_path)
         alpha = lr.per_look_alpha(alloc, n_looks)
         alpha_regime = "alpha-ledger-v1" if alloc else "awaiting_ledger_allocation"
@@ -483,6 +504,13 @@ def evaluate(challenger: dict, rows: list[dict], today: date, n_active: int,
         result["verdict"] = "running"
         return result
 
+    if modern:
+        # A stateless report cannot spend a registered look or establish
+        # independence of overlapping holding windows.
+        result["evidence_status"] = "DESCRIPTIVE_UNTIL_REGISTERED_LOOK_IS_FROZEN"
+        result["verdict"] = "running"
+        return result
+
     promote = lower > 0 and chal_stats["total_loss_rate"] <= base_stats["total_loss_rate"] + LOSS_MARGIN
     if promote:
         result["verdict"] = "promote_recommended"
@@ -524,7 +552,13 @@ def evaluate_all(registry_path: Path | str = REGISTRY_PATH,
     n_active = len(to_evaluate)
     results = [evaluate(c, rows, today, n_active, alpha_ledger_path) for c in to_evaluate]
     # Ledger-Challenger: Alpha je Test aus dem globalen Budget, Obergrenze = Registrierungsgrenze des Ledgers
-    results += [evaluate(c, rows, today, len(ledgered), alpha_ledger_path) for c in ledgered]
+    if ledgered:
+        from modules import option_quotes, research_evidence_discovery as quote_evidence
+
+        start = min(_parse_date(c["start_date"]) for c in ledgered)
+        index = quote_evidence.quote_index(option_quotes.read(start.isoformat(), today.isoformat()))
+        results += [evaluate(c, rows, today, len(ledgered), alpha_ledger_path, quote_index=index)
+                    for c in ledgered]
 
     for c in invalid:
         results.append({

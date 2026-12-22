@@ -45,7 +45,7 @@ import yaml
 
 from modules import hypothesis_contract as hc
 from modules.atomic_io import append_jsonl, read_jsonl
-from modules.outcomes import RELIABLE_OUTCOME_METHODS
+from modules.outcomes import RELIABLE_OUTCOME_METHODS, is_reliable_outcome
 
 log = logging.getLogger(__name__)
 
@@ -215,42 +215,88 @@ def read_outcomes(path: Path | None = None) -> dict[str, dict]:
     path = path or OUTCOMES
     out: dict[str, dict] = {}
     for e in read_jsonl(path):
-        out.setdefault(e["decision_id"], e)                  # erstes Outcome gilt (append-only)
+        key = e["decision_id"]
+        # Previously published outcomes lack identity and were gross. Keep them
+        # readable for diagnostics and allow a verified record to supersede them.
+        if key not in out or (out[key].get("schema") != "promotion-outcome-v2"
+                              and e.get("schema") == "promotion-outcome-v2"):
+            out[key] = e
     return out
+
+
+def contract_symbols(trade: dict) -> list[str]:
+    from modules.timing_policy import trade_legs
+
+    legs = trade_legs(trade)
+    symbols = [leg["symbol"] for leg in legs]
+    expected = 2 if "SPREAD" in str(trade.get("strategy") or "") else 1
+    return symbols if len(symbols) == expected and all(symbols) and len(set(symbols)) == expected else []
 
 
 def resolve_outcomes(history: dict, ledger_dir: Path | None = None, outcomes_path: Path | None = None,
                      now: str | None = None) -> int:
-    """Verbindet Decision-Ledger-Zeilen mit realisierten Outcomes aus history.json:
-    umgesetzte Trades -> closed_trades; abstinierte Trades -> counterfactual_closed
-    (gleicher Lebenszyklus wie echte Trades). Append-only, je decision_id einmal;
-    outcome_method wird mitgeführt (nur Quote-basierte Outcomes zählen als Evidenz)."""
+    """Append outcomes for uniquely identified decisions. Legacy rows stay exploratory."""
+    from modules.atomic_io import append_jsonl
+
     ledger_dir, outcomes_path = ledger_dir or LEDGER_DIR, outcomes_path or OUTCOMES
     have = read_outcomes(outcomes_path)
-    closed = {(t.get("ticker"), str(t.get("entry_date", ""))[:10]): t for t in history.get("closed_trades") or []
-              if t.get("outcome") is not None}
-    shadow = {(t.get("ticker"), str(t.get("entry_date", ""))[:10]): t for t in history.get("counterfactual_closed") or []
-              if t.get("outcome") is not None}
-    n = 0
-    for r in read_jsonl_dir(ledger_dir):
-        if r["decision_id"] in have:
+    by_id = {}
+    for key, source in (("closed_trades", "closed_trade"), ("counterfactual_closed", "counterfactual_trade")):
+        for trade in history.get(key) or []:
+            if identity := trade.get("intelligence_decision_id"):
+                by_id.setdefault(identity, []).append((trade, source))
+    recorded_at = now or datetime.now(timezone.utc).isoformat(timespec="seconds")
+    entries = []
+    for row in read_jsonl_dir(ledger_dir):
+        identity = row["decision_id"]
+        if have.get(identity, {}).get("schema") == "promotion-outcome-v2":
             continue
-        k = (r.get("ticker"), str(r.get("date"))[:10])
-        if r.get("final_production_decision") == "TRADE" and k in closed:
-            t, src = closed[k], "closed_trade"
-        elif r.get("final_production_decision") == "ABSTAIN" and k in shadow:
-            t, src = shadow[k], "counterfactual_trade"
-        else:
+        candidates = by_id.get(identity, [])
+        if len(candidates) != 1:
+            if candidates:
+                log.warning("Ambiguous promotion outcome for decision %s", identity)
             continue
-        e = {"decision_id": r["decision_id"], "outcome": float(t["outcome"]), "source": src,
-             "outcome_method": t.get("outcome_method") or "unknown", "close_reason": t.get("close_reason"),
-             "close_date": t.get("close_date"), "mfe": t.get("mfe"), "mae": t.get("mae"),
-             "resolved_at": now or datetime.now(timezone.utc).isoformat(timespec="seconds")}
-        from modules.atomic_io import append_jsonl
-        append_jsonl(outcomes_path, [e], sort_keys=True)
-        have[r["decision_id"]] = e
-        n += 1
-    return n
+        trade, source = candidates[0]
+        expected_source = {"TRADE": "closed_trade", "ABSTAIN": "counterfactual_trade"}.get(
+            row.get("final_production_decision"))
+        symbols = contract_symbols(trade)
+        if (source != expected_source or not symbols or symbols != row.get("occ_symbols")
+                or trade.get("ticker") != row.get("ticker") or trade.get("strategy") != row.get("strategy")
+                or str(trade.get("entry_date") or "")[:10] != row.get("date")):
+            log.warning("Contract or lifecycle mismatch for promotion decision %s", identity)
+            continue
+        try:
+            cutoff = _ts(recorded_at)
+            closed = _ts(trade["close_date"])
+            available = max(_ts(trade.get(key) or trade["close_date"])
+                            for key in ("exit_fill_time", "outcome_recorded_at"))
+            if not _ts(row["timestamp"]) <= max(closed, available) <= cutoff:
+                continue
+        except (KeyError, TypeError, ValueError):
+            continue
+        gross, net = trade.get("outcome"), trade.get("outcome_net")
+        if type(gross) not in (int, float) or not math.isfinite(gross):
+            continue
+        net = net if type(net) in (int, float) and math.isfinite(net) else None
+        entry = {"schema": "promotion-outcome-v2", "decision_id": identity, "occ_symbols": symbols,
+                 "strategy": trade["strategy"], "outcome": net, "outcome_gross": gross, "source": source,
+                 "outcome_method": trade.get("outcome_method") or "unknown",
+                 "outcome_reliable": is_reliable_outcome(trade)
+                 and (trade.get("outcome_evaluation") or {}).get("status") == "OK",
+                 "close_reason": trade.get("close_reason"), "close_date": trade.get("close_date"),
+                 "exit_fill_time": trade.get("exit_fill_time"), "mfe": trade.get("mfe"), "mae": trade.get("mae"),
+                 "entry_quote_record_ids": trade.get("outcome_entry_quote_record_ids"),
+                 "exit_quote_record_ids": trade.get("outcome_exit_quote_record_ids"),
+                 "cost_model": trade.get("cost_model"), "recorded_at": recorded_at}
+        entries.append(entry)
+        have[identity] = entry
+    return append_jsonl(outcomes_path, entries, sort_keys=True)
+
+
+def _net_promotion_outcome(o: dict | None) -> bool:
+    return bool(o and o.get("schema") == "promotion-outcome-v2" and o.get("outcome") is not None
+                and type(o["outcome"]) in (int, float) and math.isfinite(o["outcome"])
+                and o.get("outcome_reliable") is True and o.get("outcome_method") in REAL_OUTCOME_METHODS)
 
 
 # ── Kennzahlen ──────────────────────────────────────────────────────────────
@@ -331,7 +377,7 @@ def observations(contract: dict, spec_hash: str, rows: list[dict], outcomes: dic
         if r.get("champion_decision") != "TRADE":
             continue
         o = outcomes.get(r["decision_id"])
-        if o is None or o.get("outcome") is None or o.get("outcome_method") not in REAL_OUTCOME_METHODS:
+        if not _net_promotion_outcome(o):
             continue
         out.append({"decision_id": r["decision_id"], "date": str(r["date"])[:10], "ts": t, "fired": bool(h.get("fired")),
                     "outcome": float(o["outcome"]), "prob": r.get("champion_probability"),
@@ -971,10 +1017,10 @@ def evaluate_arms(rows: list[dict], outs: dict[str, dict]) -> dict:
     """CHAMPION ONLY vs. +ABSTENTION vs. +RERANK vs. +LIMITED INTELLIGENCE auf denselben
     prospektiven Champion-Trades. Abstinierte Trades werden über ihr Shadow-Outcome bewertet."""
     res = [(r, outs.get(r["decision_id"])) for r in rows if r.get("champion_decision") == "TRADE"]
-    n_approx = sum(1 for _, o in res if o and o.get("outcome") is not None
-                   and o.get("outcome_method") not in REAL_OUTCOME_METHODS)
-    res = [(r, o) for r, o in res if o and o.get("outcome") is not None
-           and o.get("outcome_method") in REAL_OUTCOME_METHODS]
+    n_approx = sum(1 for _, o in res if o and o.get("outcome_method") not in REAL_OUTCOME_METHODS)
+    n_unverified = sum(1 for _, o in res if o and o.get("outcome_method") in REAL_OUTCOME_METHODS
+                       and not _net_promotion_outcome(o))
+    res = [(r, o) for r, o in res if _net_promotion_outcome(o)]
     arms = {}
 
     def arm(name, sel_fn):
@@ -1015,6 +1061,7 @@ def evaluate_arms(rows: list[dict], outs: dict[str, dict]) -> dict:
     arms["data_kind"] = "prospective_forward_only"
     arms["n_resolved_decisions"] = len(res)
     arms["n_excluded_approximate_outcomes"] = n_approx
+    arms["n_excluded_unverified_outcomes"] = n_unverified
     return arms
 
 

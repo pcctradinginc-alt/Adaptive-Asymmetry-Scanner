@@ -1200,6 +1200,9 @@ def champion_protocol_text(data: dict) -> str:
                  f"{cohort['verified']} mit verifiziertem Netto-Outcome · "
                  f"{cohort['verified_entry_days']} verifizierte Entry-Tage, "
                  f"{cohort['verified_holding_blocks']} getrennte Halteblöcke")
+    manifest_status = _d(cp.get("decision_manifest")).get("status")
+    if manifest_status:
+        feas += f" · Entscheidungsmanifest {manifest_status}"
     return (f"{cp.get('status', NA)} · {cp.get('protocol', NA)} ab {cp.get('start_date', NA)} · "
             f"{int(n) if n is not None else NA} verlässliche Netto-Trades"
             + (f" (nächste Prüfung bei {nxt})" if nxt else "")
