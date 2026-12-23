@@ -33,7 +33,19 @@
         "alternative": {
           "symbol": "MSFT270521C00515000",
           "role": "alternative",
-          "results": {},
+          "results": {
+            "stop15": {
+              "at": "2026-12-23T20:49:32.473287+00:00",
+              "age": 2,
+              "net": -0.148185915607856,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "IV_DOWN"
+              ],
+              "trigger": "2026-12-23T16:59:49.411955+00:00"
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-21T15:53:59.833742+00:00",

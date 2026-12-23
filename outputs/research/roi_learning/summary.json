@@ -1,6 +1,6 @@
 {
   "actual_production_roi_gate_changed": false,
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "candidate_underlying_by_gate": {
     "by_reject_reason": {
       "bearish_disabled": {
@@ -92,16 +92,16 @@
             "status": "NEED_MORE_DATA"
           },
           "5": {
-            "independent_days": 23,
-            "mean_stock_return": -0.016532,
-            "observed": 44,
+            "independent_days": 24,
+            "mean_stock_return": -0.016485,
+            "observed": 46,
             "status": "DESCRIPTIVE_ONLY"
           }
         }
       },
       "economics_first_excessive_quote_friction": {
         "direction_known": 0,
-        "registered": 20,
+        "registered": 21,
         "underlying": {
           "20": {
             "independent_days": 12,
@@ -125,7 +125,7 @@
       },
       "economics_first_quote_probe_budget": {
         "direction_known": 0,
-        "registered": 5663,
+        "registered": 5677,
         "underlying": {
           "20": {
             "independent_days": 22,
@@ -140,9 +140,9 @@
             "status": "NEED_MORE_DATA"
           },
           "5": {
-            "independent_days": 31,
-            "mean_stock_return": -0.001218,
-            "observed": 5345,
+            "independent_days": 32,
+            "mean_stock_return": -0.000812,
+            "observed": 5433,
             "status": "DESCRIPTIVE_ONLY"
           }
         }
@@ -284,9 +284,9 @@
             "status": "DESCRIPTIVE_ONLY"
           },
           "5": {
-            "independent_days": 28,
-            "mean_stock_return": 0.001422,
-            "observed": 176,
+            "independent_days": 29,
+            "mean_stock_return": 0.001347,
+            "observed": 177,
             "status": "DESCRIPTIVE_ONLY"
           }
         }
@@ -332,9 +332,9 @@
             "status": "NEED_MORE_DATA"
           },
           "5": {
-            "independent_days": 10,
+            "independent_days": 11,
             "mean_stock_return": null,
-            "observed": 12,
+            "observed": 13,
             "status": "NEED_MORE_DATA"
           }
         }
@@ -380,9 +380,9 @@
             "status": "DESCRIPTIVE_ONLY"
           },
           "5": {
-            "independent_days": 50,
-            "mean_stock_return": 0.004875,
-            "observed": 3992,
+            "independent_days": 51,
+            "mean_stock_return": 0.004893,
+            "observed": 3995,
             "status": "DESCRIPTIVE_ONLY"
           }
         }
@@ -413,7 +413,7 @@
       },
       "sector_momentum_weak": {
         "direction_known": 1,
-        "registered": 1522,
+        "registered": 1527,
         "underlying": {
           "20": {
             "independent_days": 41,
@@ -428,9 +428,9 @@
             "status": "DESCRIPTIVE_ONLY"
           },
           "5": {
-            "independent_days": 50,
-            "mean_stock_return": -0.002475,
-            "observed": 1461,
+            "independent_days": 51,
+            "mean_stock_return": -0.002366,
+            "observed": 1474,
             "status": "DESCRIPTIVE_ONLY"
           }
         }
@@ -509,7 +509,7 @@
       },
       "unlabeled_after_research_only": {
         "direction_known": 0,
-        "registered": 15,
+        "registered": 22,
         "underlying": {
           "20": {
             "independent_days": 0,
@@ -559,13 +559,28 @@
     "direction_mixed_or_unknown": true,
     "interpretation": "Direction unknown for early deferrals, so their stock returns are not comparable to long-call option outcomes. No causal inference.",
     "lookback_days": 100,
-    "signals_read": 13452,
+    "signals_read": 13479,
     "stocks_are_not_option_returns": true,
     "unreadable_rows": 0
   },
   "economics_first_acquisition": {
     "budget_not_probed_is_unprofitable": false,
     "days": [
+      {
+        "budget_not_probed": 14,
+        "date": "2026-12-23",
+        "earnings_rejected": 0,
+        "haiku_audit_inputs": 1,
+        "haiku_inputs": 7,
+        "mismatch_rejected": 0,
+        "mode": "active",
+        "quick_mc_survivors": 0,
+        "quote_probes": 8,
+        "roi_approved": 0,
+        "sector_survivors": 22,
+        "sonnet_analyzed": 0,
+        "trades": 0
+      },
       {
         "budget_not_probed": 11,
         "date": "2026-12-22",
@@ -700,37 +715,22 @@
         "sector_survivors": 74,
         "sonnet_analyzed": 0,
         "trades": 0
-      },
-      {
-        "budget_not_probed": 40,
-        "date": "2026-12-08",
-        "earnings_rejected": 0,
-        "haiku_audit_inputs": 2,
-        "haiku_inputs": 8,
-        "mismatch_rejected": 0,
-        "mode": "active",
-        "quick_mc_survivors": 1,
-        "quote_probes": 8,
-        "roi_approved": 0,
-        "sector_survivors": 48,
-        "sonnet_analyzed": 2,
-        "trades": 0
       }
     ],
     "interpretation": "Quote-probe budget deferrals are unpriced, not economic rejects.",
     "options_outcomes_for_unprobed_candidates": "UNKNOWN",
     "status": "OBSERVED_DESCRIPTIVE_ONLY",
     "totals": {
-      "budget_not_probed": 1533,
+      "budget_not_probed": 1507,
       "earnings_rejected": 14,
-      "haiku_audit_inputs": 20,
-      "haiku_inputs": 64,
+      "haiku_audit_inputs": 19,
+      "haiku_inputs": 63,
       "mismatch_rejected": 1,
-      "quick_mc_survivors": 4,
+      "quick_mc_survivors": 3,
       "quote_probes": 80,
       "roi_approved": 0,
-      "sector_survivors": 1613,
-      "sonnet_analyzed": 14,
+      "sector_survivors": 1587,
+      "sonnet_analyzed": 12,
       "trades": 0
     }
   },
