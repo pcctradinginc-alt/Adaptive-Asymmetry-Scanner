@@ -113,3 +113,20 @@ survivorship-freie Kursquelle (kostenpflichtig) oder den prospektiven Test.
 - Zwei verwandte Tests auf großen Werten sind bereits gescheitert.
 - Stark gefallene kleine Firmen verwässern oft oder verschwinden vom Markt.
 - Spreads kleiner Werte können höher sein als die angesetzten Kosten.
+
+## 9. Erste Zählung (2026-12-23, ohne Renditen)
+
+Nur aus dem vorhandenen Cache `outputs/external_data/sec/insider/` (618 Emittenten des
+**Large-Cap-Research-Universums**, nicht die Zielpopulation). Ereignisse 2017 bis 2026-09-30.
+
+| Regel | Ereignisse | Emittenten |
+|---|---|---|
+| ≥ 3 Käufer, ≥ 200.000 USD, keine Routinekäufer | 317 | 179 |
+| ≥ 3 Käufer, ohne Mindestbetrag | 341 | 186 |
+| ≥ 2 Käufer, ≥ 200.000 USD | 668 | 312 |
+
+**Nicht angewendet:** 40-%-Kurssturz und Größenklasse (keine Kurse), Ausschluss von Emissionen
+und 10b5-1-Plänen. Die Zahlen sind daher Obergrenzen für diese Population.
+
+**Offen:** Zählung für Small/Micro Caps. `data.sec.gov` ist erreichbar, der Bulk-Download der
+Form-4-Datensätze auf `www.sec.gov` wurde mit HTTP 403 („Request Rate Threshold Exceeded") abgewiesen.
