@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "decisions_by_class": {
     "ABSTAIN": 297,
     "TRADE": 177
@@ -18,7 +18,7 @@
     "n_real_trades": 7,
     "note": "The trade outcomes are scanner paper trades valued from archived bid/ask quotes, without broker fills: they are never EXECUTED evidence. EXECUTED needs a documented broker execution AND an ex-ante alpha_signal_id (neither exists today; trading path unchanged)."
   },
-  "generated_at": "2026-12-22T20:23:15+00:00",
+  "generated_at": "2026-12-23T15:13:58+00:00",
   "hypotheses": {
     "AUTO-9F3C98A8BD0B": {
       "by_structure": {
@@ -89,8 +89,8 @@
         "BULL_CALL_SPREAD": {
           "ABSTAIN": 11,
           "EXIT_MISSING": 0,
-          "EXIT_OBSERVED": 0,
-          "EXIT_PENDING": 4,
+          "EXIT_OBSERVED": 1,
+          "EXIT_PENDING": 3,
           "TRADE": 4,
           "abstain_reasons": {
             "LONG_OPEN_INTEREST_BELOW_MIN": 7,
@@ -99,10 +99,10 @@
             "SHORT_OPEN_INTEREST_BELOW_MIN": 5,
             "SHORT_SPREAD_TOO_WIDE": 6
           },
-          "distinct_verified_signal_dates": 0,
+          "distinct_verified_signal_dates": 1,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 0,
+            "QUOTE_VERIFIED_PAPER": 1,
             "UNVERIFIABLE": 0
           },
           "status": "NEED_MORE_DATA"
@@ -110,18 +110,18 @@
         "LONG_CALL": {
           "ABSTAIN": 10,
           "EXIT_MISSING": 0,
-          "EXIT_OBSERVED": 0,
-          "EXIT_PENDING": 5,
+          "EXIT_OBSERVED": 1,
+          "EXIT_PENDING": 4,
           "TRADE": 5,
           "abstain_reasons": {
             "LONG_OPEN_INTEREST_BELOW_MIN": 7,
             "LONG_SPREAD_TOO_WIDE": 4,
             "NO_EXPIRY_IN_DTE_WINDOW": 3
           },
-          "distinct_verified_signal_dates": 0,
+          "distinct_verified_signal_dates": 1,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 0,
+            "QUOTE_VERIFIED_PAPER": 1,
             "UNVERIFIABLE": 0
           },
           "status": "NEED_MORE_DATA"
@@ -147,8 +147,8 @@
         "BULL_CALL_SPREAD": {
           "ABSTAIN": 38,
           "EXIT_MISSING": 0,
-          "EXIT_OBSERVED": 4,
-          "EXIT_PENDING": 3,
+          "EXIT_OBSERVED": 6,
+          "EXIT_PENDING": 1,
           "TRADE": 7,
           "abstain_reasons": {
             "IV_UNKNOWN": 1,
@@ -160,10 +160,10 @@
             "SHORT_QUOTE_NOT_USABLE_RTH": 4,
             "SHORT_SPREAD_TOO_WIDE": 29
           },
-          "distinct_verified_signal_dates": 2,
+          "distinct_verified_signal_dates": 3,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 4,
+            "QUOTE_VERIFIED_PAPER": 6,
             "UNVERIFIABLE": 0
           },
           "status": "NEED_MORE_DATA"
@@ -171,8 +171,8 @@
         "LONG_CALL": {
           "ABSTAIN": 29,
           "EXIT_MISSING": 0,
-          "EXIT_OBSERVED": 6,
-          "EXIT_PENDING": 10,
+          "EXIT_OBSERVED": 9,
+          "EXIT_PENDING": 7,
           "TRADE": 16,
           "abstain_reasons": {
             "IV_UNKNOWN": 1,
@@ -180,10 +180,10 @@
             "LONG_SPREAD_TOO_WIDE": 10,
             "NO_EXPIRY_IN_DTE_WINDOW": 7
           },
-          "distinct_verified_signal_dates": 2,
+          "distinct_verified_signal_dates": 3,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 6,
+            "QUOTE_VERIFIED_PAPER": 9,
             "UNVERIFIABLE": 0
           },
           "status": "NEED_MORE_DATA"
@@ -207,8 +207,8 @@
         "BULL_CALL_SPREAD": {
           "ABSTAIN": 10,
           "EXIT_MISSING": 1,
-          "EXIT_OBSERVED": 2,
-          "EXIT_PENDING": 14,
+          "EXIT_OBSERVED": 3,
+          "EXIT_PENDING": 13,
           "TRADE": 17,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 1,
@@ -217,10 +217,10 @@
             "SHORT_OPEN_INTEREST_BELOW_MIN": 5,
             "SHORT_SPREAD_TOO_WIDE": 1
           },
-          "distinct_verified_signal_dates": 2,
+          "distinct_verified_signal_dates": 3,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 2,
+            "QUOTE_VERIFIED_PAPER": 3,
             "UNVERIFIABLE": 1
           },
           "status": "NEED_MORE_DATA"
@@ -228,18 +228,18 @@
         "LONG_CALL": {
           "ABSTAIN": 13,
           "EXIT_MISSING": 0,
-          "EXIT_OBSERVED": 2,
-          "EXIT_PENDING": 12,
+          "EXIT_OBSERVED": 3,
+          "EXIT_PENDING": 11,
           "TRADE": 14,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 6,
             "LONG_OPEN_INTEREST_BELOW_MIN": 9,
             "LONG_SPREAD_TOO_WIDE": 1
           },
-          "distinct_verified_signal_dates": 2,
+          "distinct_verified_signal_dates": 3,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 2,
+            "QUOTE_VERIFIED_PAPER": 3,
             "UNVERIFIABLE": 0
           },
           "status": "NEED_MORE_DATA"
@@ -265,8 +265,8 @@
         "BULL_CALL_SPREAD": {
           "ABSTAIN": 15,
           "EXIT_MISSING": 0,
-          "EXIT_OBSERVED": 4,
-          "EXIT_PENDING": 8,
+          "EXIT_OBSERVED": 7,
+          "EXIT_PENDING": 5,
           "TRADE": 12,
           "abstain_reasons": {
             "LONG_OPEN_INTEREST_BELOW_MIN": 6,
@@ -277,10 +277,10 @@
             "SHORT_QUOTE_NOT_USABLE_RTH": 1,
             "SHORT_SPREAD_TOO_WIDE": 7
           },
-          "distinct_verified_signal_dates": 2,
+          "distinct_verified_signal_dates": 3,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 4,
+            "QUOTE_VERIFIED_PAPER": 7,
             "UNVERIFIABLE": 0
           },
           "status": "NEED_MORE_DATA"
@@ -288,8 +288,8 @@
         "LONG_CALL": {
           "ABSTAIN": 15,
           "EXIT_MISSING": 0,
-          "EXIT_OBSERVED": 5,
-          "EXIT_PENDING": 7,
+          "EXIT_OBSERVED": 7,
+          "EXIT_PENDING": 5,
           "TRADE": 12,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 1,
@@ -297,10 +297,10 @@
             "LONG_SPREAD_TOO_WIDE": 5,
             "NO_EXPIRY_IN_DTE_WINDOW": 5
           },
-          "distinct_verified_signal_dates": 2,
+          "distinct_verified_signal_dates": 3,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 5,
+            "QUOTE_VERIFIED_PAPER": 7,
             "UNVERIFIABLE": 0
           },
           "status": "NEED_MORE_DATA"
@@ -326,8 +326,8 @@
         "BULL_CALL_SPREAD": {
           "ABSTAIN": 12,
           "EXIT_MISSING": 1,
-          "EXIT_OBSERVED": 5,
-          "EXIT_PENDING": 9,
+          "EXIT_OBSERVED": 6,
+          "EXIT_PENDING": 8,
           "TRADE": 15,
           "abstain_reasons": {
             "IV_ABOVE_MAX": 1,
@@ -341,10 +341,10 @@
             "SHORT_QUOTE_NOT_USABLE_RTH": 2,
             "SHORT_SPREAD_TOO_WIDE": 4
           },
-          "distinct_verified_signal_dates": 3,
+          "distinct_verified_signal_dates": 4,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 5,
+            "QUOTE_VERIFIED_PAPER": 6,
             "UNVERIFIABLE": 1
           },
           "status": "NEED_MORE_DATA"
@@ -352,8 +352,8 @@
         "LONG_CALL": {
           "ABSTAIN": 13,
           "EXIT_MISSING": 0,
-          "EXIT_OBSERVED": 4,
-          "EXIT_PENDING": 10,
+          "EXIT_OBSERVED": 5,
+          "EXIT_PENDING": 9,
           "TRADE": 14,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 2,
@@ -364,10 +364,10 @@
             "LONG_QUOTE_NOT_USABLE_RTH": 2,
             "LONG_SPREAD_TOO_WIDE": 3
           },
-          "distinct_verified_signal_dates": 3,
+          "distinct_verified_signal_dates": 4,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 4,
+            "QUOTE_VERIFIED_PAPER": 5,
             "UNVERIFIABLE": 0
           },
           "status": "NEED_MORE_DATA"
@@ -393,8 +393,8 @@
         "BULL_CALL_SPREAD": {
           "ABSTAIN": 17,
           "EXIT_MISSING": 1,
-          "EXIT_OBSERVED": 3,
-          "EXIT_PENDING": 6,
+          "EXIT_OBSERVED": 5,
+          "EXIT_PENDING": 4,
           "TRADE": 10,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 1,
@@ -407,10 +407,10 @@
             "SHORT_QUOTE_NOT_USABLE_RTH": 1,
             "SHORT_SPREAD_TOO_WIDE": 5
           },
-          "distinct_verified_signal_dates": 2,
+          "distinct_verified_signal_dates": 3,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 3,
+            "QUOTE_VERIFIED_PAPER": 5,
             "UNVERIFIABLE": 1
           },
           "status": "NEED_MORE_DATA"
@@ -418,8 +418,8 @@
         "LONG_CALL": {
           "ABSTAIN": 18,
           "EXIT_MISSING": 0,
-          "EXIT_OBSERVED": 3,
-          "EXIT_PENDING": 6,
+          "EXIT_OBSERVED": 5,
+          "EXIT_PENDING": 4,
           "TRADE": 9,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 5,
@@ -428,10 +428,10 @@
             "LONG_SPREAD_TOO_WIDE": 2,
             "NO_EXPIRY_IN_DTE_WINDOW": 3
           },
-          "distinct_verified_signal_dates": 2,
+          "distinct_verified_signal_dates": 3,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 3,
+            "QUOTE_VERIFIED_PAPER": 5,
             "UNVERIFIABLE": 0
           },
           "status": "NEED_MORE_DATA"
@@ -457,8 +457,8 @@
         "BULL_CALL_SPREAD": {
           "ABSTAIN": 18,
           "EXIT_MISSING": 1,
-          "EXIT_OBSERVED": 3,
-          "EXIT_PENDING": 5,
+          "EXIT_OBSERVED": 4,
+          "EXIT_PENDING": 4,
           "TRADE": 9,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 1,
@@ -471,10 +471,10 @@
             "SHORT_QUOTE_NOT_USABLE_RTH": 1,
             "SHORT_SPREAD_TOO_WIDE": 8
           },
-          "distinct_verified_signal_dates": 2,
+          "distinct_verified_signal_dates": 3,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 3,
+            "QUOTE_VERIFIED_PAPER": 4,
             "UNVERIFIABLE": 1
           },
           "status": "NEED_MORE_DATA"
@@ -482,8 +482,8 @@
         "LONG_CALL": {
           "ABSTAIN": 19,
           "EXIT_MISSING": 0,
-          "EXIT_OBSERVED": 4,
-          "EXIT_PENDING": 4,
+          "EXIT_OBSERVED": 5,
+          "EXIT_PENDING": 3,
           "TRADE": 8,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 6,
@@ -492,10 +492,10 @@
             "LONG_SPREAD_TOO_WIDE": 2,
             "NO_EXPIRY_IN_DTE_WINDOW": 2
           },
-          "distinct_verified_signal_dates": 2,
+          "distinct_verified_signal_dates": 3,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 4,
+            "QUOTE_VERIFIED_PAPER": 5,
             "UNVERIFIABLE": 0
           },
           "status": "NEED_MORE_DATA"
@@ -521,18 +521,18 @@
         "BULL_CALL_SPREAD": {
           "ABSTAIN": 13,
           "EXIT_MISSING": 1,
-          "EXIT_OBSERVED": 1,
-          "EXIT_PENDING": 12,
+          "EXIT_OBSERVED": 4,
+          "EXIT_PENDING": 9,
           "TRADE": 14,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 1,
             "LONG_OPEN_INTEREST_BELOW_MIN": 12,
             "SHORT_OPEN_INTEREST_BELOW_MIN": 8
           },
-          "distinct_verified_signal_dates": 1,
+          "distinct_verified_signal_dates": 2,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 1,
+            "QUOTE_VERIFIED_PAPER": 4,
             "UNVERIFIABLE": 1
           },
           "status": "NEED_MORE_DATA"
@@ -540,17 +540,17 @@
         "LONG_CALL": {
           "ABSTAIN": 18,
           "EXIT_MISSING": 0,
-          "EXIT_OBSERVED": 1,
-          "EXIT_PENDING": 8,
+          "EXIT_OBSERVED": 3,
+          "EXIT_PENDING": 6,
           "TRADE": 9,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 12,
             "LONG_OPEN_INTEREST_BELOW_MIN": 12
           },
-          "distinct_verified_signal_dates": 1,
+          "distinct_verified_signal_dates": 2,
           "evidence": {
             "EXECUTED": 0,
-            "QUOTE_VERIFIED_PAPER": 1,
+            "QUOTE_VERIFIED_PAPER": 3,
             "UNVERIFIABLE": 0
           },
           "status": "NEED_MORE_DATA"
@@ -588,8 +588,8 @@
       },
       "outcomes": {
         "conflicting_duplicates": 0,
-        "rows": 52,
-        "unique": 52
+        "rows": 79,
+        "unique": 79
       },
       "signals": {
         "conflicting_duplicates": 0,
@@ -603,12 +603,12 @@
   "link_version": "alpha-option-link-v1",
   "llm_calls": 0,
   "n_decisions": 474,
-  "n_outcomes": 52,
+  "n_outcomes": 79,
   "n_signals": 429,
   "order_placed": false,
   "outcomes_by_evidence_class": {
     "EXECUTED": 0,
-    "QUOTE_VERIFIED_PAPER": 47,
+    "QUOTE_VERIFIED_PAPER": 74,
     "UNVERIFIABLE": 5
   },
   "pre_link": {
