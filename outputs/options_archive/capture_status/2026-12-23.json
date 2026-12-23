@@ -10,8 +10,8 @@
     "n_new_decisions": 0,
     "n_trade": 0
   },
-  "targets": 217,
-  "already_captured": 190,
+  "targets": 39,
+  "already_captured": 12,
   "requested": 27,
   "quotes": 21,
   "missing": [
@@ -31,7 +31,7 @@
   "alpha_link_coverage": {
     "schema": "alpha-option-link-coverage-v1",
     "as_of": "2026-12-23",
-    "generated_at": "2026-12-23T16:51:17+00:00",
+    "generated_at": "2026-12-23T17:52:55+00:00",
     "link_version": "alpha-option-link-v1",
     "link_start": "2026-11-02",
     "rule_version": "alpha-option-rule-v1",
@@ -669,23 +669,24 @@
   "paper_account": {
     "schema": "github-paper-account-report-v1",
     "status": "ACTIVE",
-    "generated_at": "2026-12-23T16:51:17+00:00",
+    "generated_at": "2026-12-23T17:52:55+00:00",
     "activated_at": "2026-11-09T20:00:47+00:00",
     "starting_cash_usd": 100000.0,
     "cash_usd": 93305.85,
     "open_risk_usd": 4203.7,
     "open_cost_basis_usd": 4197.85,
-    "open_market_value_usd": 4062.15,
+    "open_market_value_usd": null,
     "nav_at_cost_usd": 97503.7,
-    "nav_market_usd": 97368.0,
-    "nav_market_status": "VERIFIED_MARKS",
+    "nav_market_usd": null,
+    "nav_market_status": "STALE_OR_MIXED_NAV",
     "valuation_day": "2026-12-23",
     "observed_mark_days": [
+      "2026-12-22",
       "2026-12-23"
     ],
-    "nav_last_observed_usd": 97368.0,
+    "nav_last_observed_usd": 97343.0,
     "realized_pnl_usd": -2496.3,
-    "unrealized_pnl_usd": -135.7,
+    "unrealized_pnl_usd": null,
     "return_on_starting_capital_realized": -0.024963,
     "return_on_starting_capital_at_cost": -0.024963,
     "open_trades": 6,
@@ -751,11 +752,11 @@
       },
       "ALD-aef781fb6b1ea43cdd2c": {
         "status": "OBSERVED",
-        "day": "2026-12-23",
-        "value_usd": 388.7,
+        "day": "2026-12-22",
+        "value_usd": 363.7,
         "quote_record_ids": [
-          "3b5f3a4faa1ee1b5a859",
-          "f1c5acb3f06cd4cb5a9d"
+          "a48391eb5186759e3df9",
+          "39d1ddc917c5cc632fd8"
         ]
       }
     },
@@ -769,5 +770,5 @@
     "new_open_or_skip": 0,
     "new_close": 0
   },
-  "observed_at": "2026-12-23T16:51:17.879784+00:00"
+  "observed_at": "2026-12-23T17:52:56.031864+00:00"
 }

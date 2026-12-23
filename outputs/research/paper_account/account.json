@@ -5,7 +5,7 @@
   "broker_orders": 0,
   "cash_usd": 93305.85,
   "closed_trades": 14,
-  "generated_at": "2026-12-23T16:51:17+00:00",
+  "generated_at": "2026-12-23T17:52:55+00:00",
   "marks": {
     "ALD-142e0143cf339e62f6b4": {
       "day": "2026-12-23",
@@ -25,13 +25,13 @@
       "value_usd": 1629.35
     },
     "ALD-aef781fb6b1ea43cdd2c": {
-      "day": "2026-12-23",
+      "day": "2026-12-22",
       "quote_record_ids": [
-        "3b5f3a4faa1ee1b5a859",
-        "f1c5acb3f06cd4cb5a9d"
+        "a48391eb5186759e3df9",
+        "39d1ddc917c5cc632fd8"
       ],
       "status": "OBSERVED",
-      "value_usd": 388.7
+      "value_usd": 363.7
     },
     "ALD-db745c8ea9bafc81fac6": {
       "day": "2026-12-23",
@@ -61,19 +61,20 @@
   },
   "max_drawdown_closed_book": 0.028571,
   "nav_at_cost_usd": 97503.7,
-  "nav_last_observed_usd": 97368.0,
-  "nav_market_status": "VERIFIED_MARKS",
-  "nav_market_usd": 97368.0,
+  "nav_last_observed_usd": 97343.0,
+  "nav_market_status": "STALE_OR_MIXED_NAV",
+  "nav_market_usd": null,
   "net_pnl_adverse_usd": -3778.55,
   "net_pnl_base_usd": -2496.3,
   "new_close": 0,
   "new_events": 0,
   "new_open_or_skip": 0,
   "observed_mark_days": [
+    "2026-12-22",
     "2026-12-23"
   ],
   "open_cost_basis_usd": 4197.85,
-  "open_market_value_usd": 4062.15,
+  "open_market_value_usd": null,
   "open_risk_usd": 4203.7,
   "open_trades": 6,
   "production_influence": "NONE",
@@ -96,7 +97,7 @@
       "net_pnl_usd": -2428.1
     }
   },
-  "unrealized_pnl_usd": -135.7,
+  "unrealized_pnl_usd": null,
   "valuation_day": "2026-12-23",
   "verified_outcome_count": 14,
   "winrate_closed": 0.285714
