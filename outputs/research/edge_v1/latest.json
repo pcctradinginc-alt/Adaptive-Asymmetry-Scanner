@@ -1,6 +1,6 @@
 {
   "policy": "edge-v1",
-  "asof": "2026-12-22",
+  "asof": "2026-12-23",
   "production_influence": "NONE",
   "real_orders": 0,
   "gated_20d": null,
@@ -119,6 +119,64 @@
             "age": 0
           },
           "cost": 135.53
+        }
+      }
+    },
+    {
+      "day": "2026-12-23",
+      "action": "ABSTAIN",
+      "paths": {
+        "base": {
+          "symbol": "MU270521C00760000",
+          "role": "base",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-23T16:59:49.411955+00:00",
+            "px": 120.01,
+            "mid": 117.85,
+            "age": 0,
+            "spot": 762.935,
+            "proxy": {
+              "iv": 1.2288862782315022,
+              "theta_daily": 0.7410217712545398,
+              "decay": 0.006287838534192108
+            }
+          },
+          "cost": 120.01650000000001,
+          "eligible_fill": false
+        },
+        "alternative": {
+          "symbol": "MU270521C00880000",
+          "role": "alternative",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-23T16:59:49.411955+00:00",
+            "px": 73.46000000000001,
+            "mid": 71.825,
+            "age": 0,
+            "spot": 762.935,
+            "proxy": {
+              "iv": 1.2652577157207179,
+              "theta_daily": 0.8045568762552916,
+              "decay": 0.011201627236411995
+            }
+          },
+          "cost": 73.46650000000001
+        },
+        "stock": {
+          "symbol": "MU",
+          "role": "stock",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-23T16:59:49.411955+00:00",
+            "px": 763.01,
+            "mid": 762.935,
+            "age": 0
+          },
+          "cost": 763.01
         }
       }
     }
@@ -408,9 +466,9 @@
       "observations": 0
     }
   },
-  "last_signal_day": "2026-12-22",
+  "last_signal_day": "2026-12-23",
   "last_action": "ABSTAIN",
   "coverage": {
-    "PENDING": 2
+    "PENDING": 3
   }
 }

@@ -1,0 +1,110 @@
+{
+  "policy": "no-llm-acquisition-ridge-v2",
+  "day": "2026-12-23",
+  "mode": "research_only",
+  "production_influence": "NONE",
+  "orders": 0,
+  "model_id": "cd6243185efd",
+  "action": "PAPER_ONLY",
+  "candidates_seen": 27,
+  "eligible_contracts": 26,
+  "watchlist": [
+    {
+      "strategy": "BULL_CALL_SPREAD",
+      "contracts": [
+        "AVGO270521C00400000",
+        "AVGO270521C00440000"
+      ],
+      "sides": [
+        "long",
+        "short"
+      ],
+      "ticker": "AVGO",
+      "signal_id": "c95ceed6ba334eac84225228a1a8bac7",
+      "contract": "AVGO270521C00400000",
+      "model_net_estimate": 0.016651,
+      "entry_ask_debit": 17.45,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "BULL_CALL_SPREAD",
+      "contracts": [
+        "TSLA270521C00390000",
+        "TSLA270521C00430000"
+      ],
+      "sides": [
+        "long",
+        "short"
+      ],
+      "ticker": "TSLA",
+      "signal_id": "9ac4e6f830454ed3a9422b1cc85186a3",
+      "contract": "TSLA270521C00390000",
+      "model_net_estimate": -0.003712,
+      "entry_ask_debit": 17.6,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "BULL_CALL_SPREAD",
+      "contracts": [
+        "DAL270617C00082500",
+        "DAL270617C00090000"
+      ],
+      "sides": [
+        "long",
+        "short"
+      ],
+      "ticker": "DAL",
+      "signal_id": "1901fe9227be45deb67eb7252085aad9",
+      "contract": "DAL270617C00082500",
+      "model_net_estimate": -0.008018,
+      "entry_ask_debit": 3.95,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "BULL_CALL_SPREAD",
+      "contracts": [
+        "CDNS270521C00275000",
+        "CDNS270521C00300000"
+      ],
+      "sides": [
+        "long",
+        "short"
+      ],
+      "ticker": "CDNS",
+      "signal_id": "e8e57ecd0e234bb5a72cce938ddb661b",
+      "contract": "CDNS270521C00275000",
+      "model_net_estimate": -0.028347,
+      "entry_ask_debit": 13.9,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "DIS270617C00135000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "DIS",
+      "signal_id": "627acaffb05d438a8f8e5fb856efdcd1",
+      "contract": "DIS270617C00135000",
+      "model_net_estimate": -0.03687,
+      "entry_ask_debit": 12.1,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    }
+  ],
+  "reason": "research_only_unvalidated",
+  "prediction_id": "529954354a1997ae",
+  "recorded_at": "2026-12-23T16:58:59.677431+00:00",
+  "execution_basis": "signal_snapshot_only"
+}

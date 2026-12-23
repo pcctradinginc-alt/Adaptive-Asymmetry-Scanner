@@ -1,6 +1,6 @@
-## Optionsforschung · 2026-12-22
+## Optionsforschung · 2026-12-23
 
-Letzter Plan vom 2026-12-22 · ABSTAIN · 750 historische Trainingsbeispiele.
+Letzter Plan vom 2026-12-23 · ABSTAIN · 750 historische Trainingsbeispiele.
 Alle Vergleiche enthalten auch bewusst ausgelassene Beobachtungen. Keine Depotperformance.
 
 | Ausstieg | Anzahl | Mittlere Nettorendite | Median |
