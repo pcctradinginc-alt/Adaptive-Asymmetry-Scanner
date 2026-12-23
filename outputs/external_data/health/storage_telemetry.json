@@ -1,45 +1,45 @@
 {
-  "measured_at": "2026-12-23T07:56:11+00:00",
-  "total_bytes_per_day": 130134428.5,
+  "measured_at": "2026-12-23T14:08:29+00:00",
+  "total_bytes_per_day": 130137621.5,
   "one_off_backfill_bytes": 1172927917,
   "projections_bytes": {
-    "30d": 3904032855.0,
-    "1y": 47499066402.5,
-    "5y": 237495332012.5
+    "30d": 3904128645.0,
+    "1y": 47500231847.5,
+    "5y": 237501159237.5
   },
   "warn_mb_1y": 200.0,
   "flagged": true,
   "backend": "git",
-  "bytes_in_git": 151846685,
+  "bytes_in_git": 154498716,
   "bytes_offloaded": 0,
   "per_source": {
     "bea_release_calendar": {
-      "retrieval_days": 67,
+      "retrieval_days": 68,
       "rows": 86,
       "one_off_backfill_bytes": 70996,
-      "raw_bytes_per_day": 12096.0,
-      "normalized_bytes_per_day": 0.0
+      "raw_bytes_per_day": 12096,
+      "normalized_bytes_per_day": 0
     },
     "bls_release_calendar": {
-      "retrieval_days": 67,
+      "retrieval_days": 68,
       "rows": 34,
       "one_off_backfill_bytes": 186207,
-      "raw_bytes_per_day": 80672.0,
-      "normalized_bytes_per_day": 0.0
+      "raw_bytes_per_day": 80672,
+      "normalized_bytes_per_day": 0
     },
     "bts_freight_tsi": {
-      "retrieval_days": 85,
+      "retrieval_days": 86,
       "rows": 7883,
       "one_off_backfill_bytes": 10385195,
-      "raw_bytes_per_day": 753276.0,
-      "normalized_bytes_per_day": 0.0
+      "raw_bytes_per_day": 753276,
+      "normalized_bytes_per_day": 0
     },
     "bts_open_data_tsi": {
-      "retrieval_days": 85,
+      "retrieval_days": 86,
       "rows": 1361,
       "one_off_backfill_bytes": 6475131,
-      "raw_bytes_per_day": 760435.5,
-      "normalized_bytes_per_day": 0.0
+      "raw_bytes_per_day": 760442,
+      "normalized_bytes_per_day": 0
     },
     "cftc_cot": {
       "retrieval_days": 12,
@@ -56,11 +56,11 @@
       "normalized_bytes_per_day": 76613
     },
     "destatis_truck_toll": {
-      "retrieval_days": 85,
+      "retrieval_days": 86,
       "rows": 1199,
       "one_off_backfill_bytes": 837809,
-      "raw_bytes_per_day": 15021.0,
-      "normalized_bytes_per_day": 0.0
+      "raw_bytes_per_day": 15021,
+      "normalized_bytes_per_day": 0
     },
     "eia_natural_gas": {
       "retrieval_days": 11,
@@ -77,109 +77,109 @@
       "normalized_bytes_per_day": 17759
     },
     "entsoe_power": {
-      "retrieval_days": 80,
-      "rows": 3220,
+      "retrieval_days": 81,
+      "rows": 3227,
       "one_off_backfill_bytes": 139210600,
-      "raw_bytes_per_day": 49048261,
-      "normalized_bytes_per_day": 6517
+      "raw_bytes_per_day": 49047019.5,
+      "normalized_bytes_per_day": 6517.0
     },
     "estat_jp_truck": {
-      "retrieval_days": 79,
+      "retrieval_days": 80,
       "rows": 4440,
       "one_off_backfill_bytes": 13564181,
-      "raw_bytes_per_day": 565183.0,
-      "normalized_bytes_per_day": 0.0
-    },
-    "eurostat_industrial_production": {
-      "retrieval_days": 85,
-      "rows": 3149,
-      "one_off_backfill_bytes": 18339613,
-      "raw_bytes_per_day": 2067758.5,
-      "normalized_bytes_per_day": 0.0
-    },
-    "eurostat_road_freight": {
-      "retrieval_days": 85,
-      "rows": 15128,
-      "one_off_backfill_bytes": 40940420,
-      "raw_bytes_per_day": 2217450.5,
-      "normalized_bytes_per_day": 0.0
-    },
-    "eurostat_road_freight_quarterly": {
-      "retrieval_days": 85,
-      "rows": 60962,
-      "one_off_backfill_bytes": 64667759,
-      "raw_bytes_per_day": 2908280.5,
-      "normalized_bytes_per_day": 0.0
-    },
-    "eurostat_sentiment": {
-      "retrieval_days": 85,
-      "rows": 8864,
-      "one_off_backfill_bytes": 22440721,
-      "raw_bytes_per_day": 2268616.5,
-      "normalized_bytes_per_day": 0.0
-    },
-    "finra_short_interest": {
-      "retrieval_days": 67,
-      "rows": 7566,
-      "one_off_backfill_bytes": 39896845,
-      "raw_bytes_per_day": 19075412.0,
-      "normalized_bytes_per_day": 0.0
-    },
-    "finra_short_volume": {
-      "retrieval_days": 67,
-      "rows": 32741,
-      "one_off_backfill_bytes": 7694724,
-      "raw_bytes_per_day": 2729956.5,
-      "normalized_bytes_per_day": 467371.5
-    },
-    "fomc_calendar": {
-      "retrieval_days": 67,
-      "rows": 22,
-      "one_off_backfill_bytes": 342144,
-      "raw_bytes_per_day": 168455.0,
-      "normalized_bytes_per_day": 0.0
-    },
-    "fred_commodities": {
-      "retrieval_days": 78,
-      "rows": 7500,
-      "one_off_backfill_bytes": 7864635,
-      "raw_bytes_per_day": 722847,
+      "raw_bytes_per_day": 565183,
       "normalized_bytes_per_day": 0
     },
+    "eurostat_industrial_production": {
+      "retrieval_days": 86,
+      "rows": 3149,
+      "one_off_backfill_bytes": 18339613,
+      "raw_bytes_per_day": 2067889,
+      "normalized_bytes_per_day": 0
+    },
+    "eurostat_road_freight": {
+      "retrieval_days": 86,
+      "rows": 15128,
+      "one_off_backfill_bytes": 40940420,
+      "raw_bytes_per_day": 2217581,
+      "normalized_bytes_per_day": 0
+    },
+    "eurostat_road_freight_quarterly": {
+      "retrieval_days": 86,
+      "rows": 60962,
+      "one_off_backfill_bytes": 64667759,
+      "raw_bytes_per_day": 2908411,
+      "normalized_bytes_per_day": 0
+    },
+    "eurostat_sentiment": {
+      "retrieval_days": 86,
+      "rows": 8864,
+      "one_off_backfill_bytes": 22440721,
+      "raw_bytes_per_day": 2268747,
+      "normalized_bytes_per_day": 0
+    },
+    "finra_short_interest": {
+      "retrieval_days": 68,
+      "rows": 7566,
+      "one_off_backfill_bytes": 39896845,
+      "raw_bytes_per_day": 19075412,
+      "normalized_bytes_per_day": 0
+    },
+    "finra_short_volume": {
+      "retrieval_days": 68,
+      "rows": 33370,
+      "one_off_backfill_bytes": 7694724,
+      "raw_bytes_per_day": 2730143,
+      "normalized_bytes_per_day": 467358
+    },
+    "fomc_calendar": {
+      "retrieval_days": 68,
+      "rows": 22,
+      "one_off_backfill_bytes": 342144,
+      "raw_bytes_per_day": 168455,
+      "normalized_bytes_per_day": 0
+    },
+    "fred_commodities": {
+      "retrieval_days": 79,
+      "rows": 7500,
+      "one_off_backfill_bytes": 7864635,
+      "raw_bytes_per_day": 722847.0,
+      "normalized_bytes_per_day": 0.0
+    },
     "fred_liquidity": {
-      "retrieval_days": 67,
-      "rows": 3681,
+      "retrieval_days": 68,
+      "rows": 3683,
       "one_off_backfill_bytes": 3580810,
-      "raw_bytes_per_day": 629663.0,
-      "normalized_bytes_per_day": 1297.0
+      "raw_bytes_per_day": 629758,
+      "normalized_bytes_per_day": 1297
     },
     "fred_market_expectations": {
-      "retrieval_days": 67,
-      "rows": 19999,
+      "retrieval_days": 68,
+      "rows": 20007,
       "one_off_backfill_bytes": 21495968,
-      "raw_bytes_per_day": 4262791.0,
-      "normalized_bytes_per_day": 3961.0
+      "raw_bytes_per_day": 4263171,
+      "normalized_bytes_per_day": 3961
     },
     "fred_regime_macro": {
-      "retrieval_days": 83,
-      "rows": 27298,
+      "retrieval_days": 84,
+      "rows": 27311,
       "one_off_backfill_bytes": 24465978,
-      "raw_bytes_per_day": 2634984.5,
-      "normalized_bytes_per_day": 609.0
+      "raw_bytes_per_day": 2635321,
+      "normalized_bytes_per_day": 649
     },
     "fred_us_macro": {
-      "retrieval_days": 85,
+      "retrieval_days": 86,
       "rows": 41760,
       "one_off_backfill_bytes": 53866311,
-      "raw_bytes_per_day": 3922939.0,
-      "normalized_bytes_per_day": 0.0
+      "raw_bytes_per_day": 3922939,
+      "normalized_bytes_per_day": 0
     },
     "fred_world_macro": {
-      "retrieval_days": 83,
+      "retrieval_days": 84,
       "rows": 6343,
       "one_off_backfill_bytes": 3992679,
-      "raw_bytes_per_day": 609055.0,
-      "normalized_bytes_per_day": 0.0
+      "raw_bytes_per_day": 609055,
+      "normalized_bytes_per_day": 0
     },
     "imf_climate": {
       "retrieval_days": 2,
@@ -266,11 +266,11 @@
       "normalized_bytes_per_day": 0
     },
     "nhc_storms": {
-      "retrieval_days": 85,
-      "rows": 2758,
+      "retrieval_days": 86,
+      "rows": 2759,
       "one_off_backfill_bytes": 1514550,
-      "raw_bytes_per_day": 24.0,
-      "normalized_bytes_per_day": 653.0
+      "raw_bytes_per_day": 24,
+      "normalized_bytes_per_day": 653
     },
     "noaa_storm_events": {
       "retrieval_days": 2,
@@ -280,18 +280,18 @@
       "normalized_bytes_per_day": 768158
     },
     "nws_alerts": {
-      "retrieval_days": 84,
-      "rows": 4238,
+      "retrieval_days": 85,
+      "rows": 4287,
       "one_off_backfill_bytes": 2211981,
-      "raw_bytes_per_day": 62493,
-      "normalized_bytes_per_day": 28939
+      "raw_bytes_per_day": 63767.5,
+      "normalized_bytes_per_day": 28939.0
     },
     "nws_forecast": {
-      "retrieval_days": 85,
-      "rows": 222106,
+      "retrieval_days": 86,
+      "rows": 224480,
       "one_off_backfill_bytes": 158927790,
-      "raw_bytes_per_day": 11445195.0,
-      "normalized_bytes_per_day": 1711430.5
+      "raw_bytes_per_day": 11446680,
+      "normalized_bytes_per_day": 1711480
     },
     "sec_13f_holdings": {
       "retrieval_days": 26,
@@ -308,11 +308,11 @@
       "normalized_bytes_per_day": 22722.5
     },
     "wikimedia_pageviews": {
-      "retrieval_days": 67,
-      "rows": 35699,
+      "retrieval_days": 68,
+      "rows": 36205,
       "one_off_backfill_bytes": 2630031,
-      "raw_bytes_per_day": 801568.0,
-      "normalized_bytes_per_day": 345386.5
+      "raw_bytes_per_day": 801629,
+      "normalized_bytes_per_day": 345398
     }
   },
   "migration_note": "1y-Projektion \u00fcberschreitet die konfigurierte Schwelle. GitHub-Actions- Artefakte/Checkout sind KEIN dauerhafter Speicher \u2014 bei anhaltendem Wachstum auf Object Storage (z.B. S3/GCS/Backblaze B2) migrieren, outputs/external_data als Git-Verlauf entlasten (z.B. Kompaktierung alter raw/-Monate oder externe Ablage der normalisierten JSONL-Dateien)."
