@@ -3,102 +3,84 @@
   "activated_at": "2026-11-09T20:00:47+00:00",
   "broker_connection": "NONE",
   "broker_orders": 0,
-  "cash_usd": 93305.85,
-  "closed_trades": 14,
-  "generated_at": "2026-12-23T19:54:55+00:00",
+  "cash_usd": 93998.9,
+  "closed_trades": 16,
+  "generated_at": "2026-12-24T15:07:47+00:00",
   "marks": {
     "ALD-142e0143cf339e62f6b4": {
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "quote_record_ids": [
-        "c3480c71d6be10887d0a",
-        "efde389da60ce9229e22"
+        "ce394aec46d1c996388a",
+        "4832a3c592c23ab3bc87"
       ],
       "status": "OBSERVED",
-      "value_usd": 105.7
+      "value_usd": 128.7
     },
     "ALD-2f82534b017f1b829fd4": {
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "quote_record_ids": [
-        "99d4da075f730edd8666"
+        "58f78365e2b49a6e3afa"
       ],
       "status": "OBSERVED",
-      "value_usd": 1629.35
+      "value_usd": 1704.35
     },
     "ALD-aef781fb6b1ea43cdd2c": {
-      "day": "2026-12-22",
+      "day": "2026-12-24",
       "quote_record_ids": [
-        "a48391eb5186759e3df9",
-        "39d1ddc917c5cc632fd8"
+        "ee1ee8e1d8372d248fd7",
+        "aa0aaf70a5cf19b5fe55"
       ],
       "status": "OBSERVED",
-      "value_usd": 363.7
+      "value_usd": 308.7
     },
     "ALD-db745c8ea9bafc81fac6": {
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "quote_record_ids": [
-        "e1949fc395ec8d553624"
+        "6041bc2228ffb117cb7b"
       ],
       "status": "OBSERVED",
-      "value_usd": 1319.35
-    },
-    "ALD-f6442dfac803b9248988": {
-      "day": "2026-12-23",
-      "quote_record_ids": [
-        "843a7b09088efb615b6b"
-      ],
-      "status": "OBSERVED",
-      "value_usd": 499.35
-    },
-    "ALD-f8930a543f14a3313ac3": {
-      "day": "2026-12-23",
-      "quote_record_ids": [
-        "e8a0dd5283cb55d9f1ab",
-        "3a6040705a71e3029c55"
-      ],
-      "status": "OBSERVED",
-      "value_usd": 119.7
+      "value_usd": 1309.35
     }
   },
   "max_drawdown_closed_book": 0.028571,
-  "nav_at_cost_usd": 97503.7,
-  "nav_last_observed_usd": 97343.0,
-  "nav_market_status": "STALE_OR_MIXED_NAV",
-  "nav_market_usd": null,
-  "net_pnl_adverse_usd": -3778.55,
-  "net_pnl_base_usd": -2496.3,
-  "new_close": 0,
-  "new_events": 0,
+  "nav_at_cost_usd": 97718.8,
+  "nav_last_observed_usd": 97450.0,
+  "nav_market_status": "VERIFIED_MARKS",
+  "nav_market_usd": 97450.0,
+  "net_pnl_adverse_usd": -3641.2,
+  "net_pnl_base_usd": -2281.2,
+  "new_close": 2,
+  "new_events": 2,
   "new_open_or_skip": 0,
   "observed_mark_days": [
-    "2026-12-22",
-    "2026-12-23"
+    "2026-12-24"
   ],
-  "open_cost_basis_usd": 4197.85,
-  "open_market_value_usd": null,
-  "open_risk_usd": 4203.7,
-  "open_trades": 6,
+  "open_cost_basis_usd": 3719.9,
+  "open_market_value_usd": 3451.1,
+  "open_risk_usd": 3723.8,
+  "open_trades": 4,
   "production_influence": "NONE",
-  "profit_factor_closed": 0.4122,
-  "realized_pnl_usd": -2496.3,
+  "profit_factor_closed": 0.4646,
+  "realized_pnl_usd": -2281.2,
   "research_source": "EXISTING_ALPHA_OPTION_LINK_AND_OPTION_VALIDATION",
-  "return_on_starting_capital_at_cost": -0.024963,
-  "return_on_starting_capital_realized": -0.024963,
+  "return_on_starting_capital_at_cost": -0.022812,
+  "return_on_starting_capital_realized": -0.022812,
   "schema": "github-paper-account-report-v1",
   "starting_cash_usd": 100000.0,
   "statistical_alpha_status": "NOT_ESTABLISHED_BY_ACCOUNT_PERFORMANCE",
   "status": "ACTIVE",
   "trades_by_structure": {
     "BULL_CALL_SPREAD": {
-      "count": 7,
-      "net_pnl_usd": -68.2
+      "count": 8,
+      "net_pnl_usd": -81.8
     },
     "LONG_CALL": {
-      "count": 7,
-      "net_pnl_usd": -2428.1
+      "count": 8,
+      "net_pnl_usd": -2199.4
     }
   },
-  "unrealized_pnl_usd": null,
-  "valuation_day": "2026-12-23",
-  "verified_outcome_count": 14,
-  "winrate_closed": 0.285714
+  "unrealized_pnl_usd": -268.8,
+  "valuation_day": "2026-12-24",
+  "verified_outcome_count": 16,
+  "winrate_closed": 0.3125
 }
