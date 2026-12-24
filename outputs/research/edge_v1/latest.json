@@ -1,6 +1,6 @@
 {
   "policy": "edge-v1",
-  "asof": "2026-12-23",
+  "asof": "2026-12-24",
   "production_influence": "NONE",
   "real_orders": 0,
   "gated_20d": null,
@@ -13,7 +13,19 @@
         "base": {
           "symbol": "MSFT270521C00465000",
           "role": "base",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-24T16:57:10.010648+00:00",
+              "age": 3,
+              "net": -0.04939794229333683,
+              "gaps": 0,
+              "reasons": [
+                "MOVE_INSUFFICIENT",
+                "IV_DOWN"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-21T15:53:59.833742+00:00",
@@ -44,6 +56,17 @@
                 "IV_DOWN"
               ],
               "trigger": "2026-12-23T16:59:49.411955+00:00"
+            },
+            "d3": {
+              "at": "2026-12-24T16:57:10.010648+00:00",
+              "age": 3,
+              "net": -0.08292374523280244,
+              "gaps": 0,
+              "reasons": [
+                "MOVE_INSUFFICIENT",
+                "IV_DOWN"
+              ],
+              "trigger": null
             }
           },
           "state": "PENDING",
@@ -64,7 +87,18 @@
         "stock": {
           "symbol": "MSFT",
           "role": "stock",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-24T16:57:10.010648+00:00",
+              "age": 3,
+              "net": -0.00010768899418478473,
+              "gaps": 0,
+              "reasons": [
+                "TRADING_COST"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-21T15:53:59.833742+00:00",
@@ -191,9 +225,74 @@
           "cost": 763.01
         }
       }
+    },
+    {
+      "day": "2026-12-24",
+      "action": "ABSTAIN",
+      "paths": {
+        "base": {
+          "symbol": "NVDA270521C00140000",
+          "role": "base",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-24T16:57:10.010648+00:00",
+            "px": 19.91,
+            "mid": 19.775,
+            "age": 0,
+            "spot": 142.415,
+            "proxy": {
+              "iv": 1.0489383307107638,
+              "theta_daily": 0.12018018413351782,
+              "decay": 0.006077379728622899
+            }
+          },
+          "cost": 19.9165,
+          "eligible_fill": false
+        },
+        "alternative": {
+          "symbol": "NVDA270521C00125000",
+          "role": "alternative",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-24T16:57:10.010648+00:00",
+            "px": 28.71,
+            "mid": 28.575,
+            "age": 0,
+            "spot": 142.415,
+            "proxy": {
+              "iv": 1.1014699479480907,
+              "theta_daily": 0.11657164358700242,
+              "decay": 0.004079497588346541
+            }
+          },
+          "cost": 28.7165
+        },
+        "stock": {
+          "symbol": "NVDA",
+          "role": "stock",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-24T16:57:10.010648+00:00",
+            "px": 142.42999999999998,
+            "mid": 142.415,
+            "age": 0
+          },
+          "cost": 142.42999999999998
+        }
+      }
     }
   ],
-  "observed_exits": {},
+  "observed_exits": {
+    "d3": {
+      "n": 1,
+      "mean": -0.04939794229333683,
+      "median": -0.04939794229333683,
+      "positive": 0
+    }
+  },
   "paired_difference_vs_base20": {},
   "loss_indicators": {},
   "hypotheses": {
@@ -478,9 +577,9 @@
       "observations": 0
     }
   },
-  "last_signal_day": "2026-12-23",
+  "last_signal_day": "2026-12-24",
   "last_action": "ABSTAIN",
   "coverage": {
-    "PENDING": 3
+    "PENDING": 4
   }
 }

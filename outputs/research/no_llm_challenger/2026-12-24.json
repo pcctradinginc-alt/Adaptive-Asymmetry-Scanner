@@ -1,0 +1,104 @@
+{
+  "policy": "no-llm-acquisition-ridge-v2",
+  "day": "2026-12-24",
+  "mode": "research_only",
+  "production_influence": "NONE",
+  "orders": 0,
+  "model_id": "52f476e79d49",
+  "action": "ABSTAIN",
+  "candidates_seen": 22,
+  "eligible_contracts": 21,
+  "watchlist": [
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "TSLA270521C00395000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "TSLA",
+      "signal_id": "7e168c4725e444d2bf1080fa9145f130",
+      "contract": "TSLA270521C00395000",
+      "model_net_estimate": -0.007405,
+      "entry_ask_debit": 46.8,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "BULL_CALL_SPREAD",
+      "contracts": [
+        "AFL270521C00115000",
+        "AFL270521C00125000"
+      ],
+      "sides": [
+        "long",
+        "short"
+      ],
+      "ticker": "AFL",
+      "signal_id": "79254aaeadb6400d9d6124cc17cc76a7",
+      "contract": "AFL270521C00115000",
+      "model_net_estimate": -0.032456,
+      "entry_ask_debit": 6.0,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "ROST270521C00195000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "ROST",
+      "signal_id": "81aa3eccadc24e3da0f8f74c445b7f77",
+      "contract": "ROST270521C00195000",
+      "model_net_estimate": -0.034677,
+      "entry_ask_debit": 18.9,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "TPR270521C00130000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "TPR",
+      "signal_id": "05140553786f4034b929062aa153ea38",
+      "contract": "TPR270521C00130000",
+      "model_net_estimate": -0.037179,
+      "entry_ask_debit": 15.7,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "VLO270617C00370000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "VLO",
+      "signal_id": "c9d2e149ed7e49c28d8078582bb84f57",
+      "contract": "VLO270617C00370000",
+      "model_net_estimate": -0.0377,
+      "entry_ask_debit": 44.8,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    }
+  ],
+  "reason": "research_only_unvalidated",
+  "prediction_id": "276c8c31ae7e82a2",
+  "recorded_at": "2026-12-24T16:56:40.469930+00:00",
+  "execution_basis": "signal_snapshot_only"
+}
