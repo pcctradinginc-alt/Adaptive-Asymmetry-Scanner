@@ -8,24 +8,29 @@
  "safe_mode_effect": "Wirkt nur auf den Research-Einfluss: keine positiven Boosts/Gewichte des Production Intelligence Adapters (validierte Abstinenz bleibt erlaubt), Promotionen pausiert, Meta-Learning nicht aktiv. Champion-Entscheidungen (Gates, Filter, Optionsauswahl) unverändert.",
  "data_health": {
   "status": "OK",
-  "data_quality": 0.961,
+  "data_quality": 0.969,
   "blocked_decisions": [],
   "disabled_signals": [],
   "unavailable_features": [
    "cmdx_natural_gas__div_gas_storage_price",
    "cmdx_natural_gas__lng_exports_yoy",
    "cmdx_natural_gas__natgas_storage_chg_z_52w",
-   "cmdx_natural_gas__natgas_storage_vs_5y"
+   "cmdx_natural_gas__natgas_storage_vs_5y",
+   "cmdx_oil__crude_stocks_chg_z_52w",
+   "cmdx_oil__crude_stocks_vs_5y",
+   "cmdx_oil__div_oil_price_inventory",
+   "cmdx_oil__product_supplied_chg_4w",
+   "cmdx_oil__refinery_utilization_z_52w"
   ],
   "stale_features": [],
   "global_reasons": [],
-  "generated": "2026-12-24T19:12:39+00:00",
+  "generated": "2026-12-25T16:51:22+00:00",
   "counts": {
-   "HEALTHY": 45,
+   "HEALTHY": 44,
    "DEGRADED": 2,
    "STALE": 2,
    "BROKEN": 2,
-   "UNVALIDATED": 13
+   "UNVALIDATED": 14
   },
   "fallbacks": []
  },
@@ -100,7 +105,7 @@
    },
    "data": {
     "level": "NORMAL",
-    "data_quality": 0.961
+    "data_quality": 0.969
    }
   },
   "reasons": [
@@ -115,7 +120,7 @@
    "safe_mode": true
   },
   "drift_input_timestamp": "2026-12-19T14:34:21+00:00",
-  "drift_input_age_days": 5.4,
+  "drift_input_age_days": 6.1,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -125,7 +130,7 @@
   "version": "scanner_rules@9aaf7a892de0"
  },
  "promotion_state": {
-  "generated": "2026-12-24T20:48:13+00:00",
+  "generated": "2026-12-24T23:42:24+00:00",
   "policy_version": "promo-v1",
   "counts": {
    "PROSPECTIVE_CHALLENGER": 21,
@@ -157,7 +162,7 @@
  "commodity_data_health": {
   "overall": "STALE",
   "sources": {
-   "eia_petroleum_weekly": "HEALTHY",
+   "eia_petroleum_weekly": "UNVALIDATED",
    "eia_natural_gas": "STALE",
    "fred_commodities": "HEALTHY",
    "fred_regime_macro": "HEALTHY",
@@ -190,15 +195,15 @@
  "inputs": {
   "model_health": "434819676d7d",
   "meta_learning": "a12cbb8da79d",
-  "data_health": "f9d760ea27a6",
-  "promotion": "697e92568867",
+  "data_health": "0658e71dd06e",
+  "promotion": "4bd60a610a28",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
   "commodity_status": "68c1f0681f0c"
  },
- "state_version": 241,
- "fingerprint": "d6ace14e00c69e88",
- "updated_at": "2026-12-24T23:42:24+00:00",
- "code_version": "95c56f1e6ba7"
+ "state_version": 242,
+ "fingerprint": "d7a3d24ec0b564df",
+ "updated_at": "2026-12-25T16:51:22+00:00",
+ "code_version": "4da22e345d13"
 }

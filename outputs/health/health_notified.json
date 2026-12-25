@@ -1,5 +1,27 @@
 {
- "at": "2026-12-24T19:12:39+00:00",
- "changes": [],
- "mail": "no_change"
+ "at": "2026-12-25T16:51:22+00:00",
+ "changes": [
+  {
+   "source_id": "eia_petroleum_weekly",
+   "type": "degradation",
+   "from": "HEALTHY",
+   "to": "UNVALIDATED",
+   "error": "AUTH_MISSING: Zugangsdaten fehlen (Env/Secret); Data-Quality-Befund schwerwiegend"
+  },
+  {
+   "source_id": "imf_portwatch_ports",
+   "type": "recovery",
+   "from": "DEGRADED",
+   "to": "HEALTHY",
+   "error": null
+  },
+  {
+   "source_id": "estat_jp_truck",
+   "type": "degradation",
+   "from": "HEALTHY",
+   "to": "DEGRADED",
+   "error": "Ingest FAIL: e-Stat getStatsList fehlgeschlagen: HTTPSConnectionPool(host='api.e-stat.go.jp', port=443): Read timed out. (read timeout=30); Data-Quality-Befund schwerwiegend"
+  }
+ ],
+ "mail": "sent"
 }
