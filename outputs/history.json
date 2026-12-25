@@ -151750,7 +151750,7 @@
         "surprise": 4,
         "time_to_materialization": "4-8 Wochen"
       },
-      "outcome": null,
+      "outcome": -0.0522,
       "final_mc_shadow": {
         "dte_used": 45,
         "hit_rate_used": 0.5942,
@@ -151879,7 +151879,9 @@
           "score_delta": 0.0,
           "veto": false
         }
-      }
+      },
+      "outcome_method": "stock_fallback",
+      "close_date": "2026-12-25"
     },
     {
       "ticker": "TTWO",
@@ -151963,7 +151965,7 @@
       },
       "vix": 20.82,
       "mc_hit_rate": 0.5942,
-      "outcome": null,
+      "outcome": -0.8284,
       "external_context_entry": {
         "snapshot_id": "2c01dfc509b6ec09",
         "feature_version": {
@@ -152084,7 +152086,9 @@
           "score_delta": 0.0,
           "veto": false
         }
-      }
+      },
+      "outcome_method": "spread_quote",
+      "close_date": "2026-12-25"
     },
     {
       "ticker": "MU",
@@ -156729,15 +156733,16 @@
         "strat_ret_count": 116
       },
       "CONTRACTION": {
-        "count": 1,
-        "mean": -0.7111,
-        "_m2": 0.0,
+        "count": 2,
+        "mean": -0.7697499999999999,
+        "_m2": 0.006879645000000015,
         "wins": 0,
         "outcomes": [
-          -0.7111
+          -0.7111,
+          -0.8284
         ],
-        "strat_ret_sum": -0.7111,
-        "strat_ret_count": 1
+        "strat_ret_sum": -1.5394999999999999,
+        "strat_ret_count": 2
       }
     },
     "maritime_state": {
@@ -156767,9 +156772,9 @@
         "strat_ret_count": 15
       },
       "NEUTRAL": {
-        "count": 101,
-        "mean": -0.3987267326732673,
-        "_m2": 30.165402677821778,
+        "count": 102,
+        "mean": -0.4029392156862745,
+        "_m2": 30.34821180313725,
         "wins": 22,
         "outcomes": [
           -0.1818,
@@ -156872,10 +156877,11 @@
           -0.1701,
           -0.8957,
           0.1623,
-          -0.2723
+          -0.2723,
+          -0.8284
         ],
-        "strat_ret_sum": -40.271399999999986,
-        "strat_ret_count": 101
+        "strat_ret_sum": -41.09979999999999,
+        "strat_ret_count": 102
       },
       "STRONG_CONTRACTION": {
         "count": 1,
@@ -156891,9 +156897,9 @@
     },
     "weather_operational_risk": {
       "elevated": {
-        "count": 113,
-        "mean": -0.40370088495575224,
-        "_m2": 33.209883989911496,
+        "count": 114,
+        "mean": -0.4074263157894737,
+        "_m2": 33.388671141052626,
         "wins": 24,
         "outcomes": [
           -0.5079,
@@ -157008,10 +157014,11 @@
           -0.1701,
           -0.8957,
           0.1623,
-          -0.2723
+          -0.2723,
+          -0.8284
         ],
-        "strat_ret_sum": -45.6182,
-        "strat_ret_count": 113
+        "strat_ret_sum": -46.446600000000004,
+        "strat_ret_count": 114
       },
       "normal": {
         "count": 4,
@@ -157030,9 +157037,9 @@
     },
     "external_relation": {
       "NEUTRAL": {
-        "count": 112,
-        "mean": -0.41477499999999995,
-        "_m2": 32.08904886999999,
+        "count": 113,
+        "mean": -0.41843539823008846,
+        "_m2": 32.258620478407074,
         "wins": 22,
         "outcomes": [
           -0.5079,
@@ -157146,10 +157153,11 @@
           -0.1701,
           -0.8957,
           0.1623,
-          -0.2723
+          -0.2723,
+          -0.8284
         ],
-        "strat_ret_sum": -46.4548,
-        "strat_ret_count": 112
+        "strat_ret_sum": -47.2832,
+        "strat_ret_count": 113
       },
       "CONTRADICT": {
         "count": 5,
@@ -157194,9 +157202,9 @@
         "strat_ret_count": 15
       },
       "A_STRONGER": {
-        "count": 101,
-        "mean": -0.3987267326732673,
-        "_m2": 30.165402677821778,
+        "count": 102,
+        "mean": -0.4029392156862745,
+        "_m2": 30.34821180313725,
         "wins": 22,
         "outcomes": [
           -0.1818,
@@ -157299,10 +157307,11 @@
           -0.1701,
           -0.8957,
           0.1623,
-          -0.2723
+          -0.2723,
+          -0.8284
         ],
-        "strat_ret_sum": -40.271399999999986,
-        "strat_ret_count": 101
+        "strat_ret_sum": -41.09979999999999,
+        "strat_ret_count": 102
       },
       "BOTH_CONTRACTING": {
         "count": 1,
@@ -157318,9 +157327,9 @@
     },
     "shipping_breadth_bucket": {
       "<0.33": {
-        "count": 77,
-        "mean": -0.47730649350649346,
-        "_m2": 16.082883506753248,
+        "count": 78,
+        "mean": -0.48180769230769227,
+        "_m2": 16.204569815384616,
         "wins": 11,
         "outcomes": [
           -0.5079,
@@ -157399,10 +157408,11 @@
           -0.1701,
           -0.8957,
           0.1623,
-          -0.2723
+          -0.2723,
+          -0.8284
         ],
-        "strat_ret_sum": -36.75259999999998,
-        "strat_ret_count": 77
+        "strat_ret_sum": -37.58099999999998,
+        "strat_ret_count": 78
       },
       "0.33-0.66": {
         "count": 40,
@@ -157482,9 +157492,9 @@
         "strat_ret_count": 15
       },
       "medium": {
-        "count": 87,
-        "mean": -0.4423344827586207,
-        "_m2": 23.896410396551722,
+        "count": 88,
+        "mean": -0.4467215909090909,
+        "_m2": 24.043763268977273,
         "wins": 17,
         "outcomes": [
           -0.1818,
@@ -157573,10 +157583,11 @@
           -0.726,
           -0.7405,
           -0.6162,
-          0.2759
+          0.2759,
+          -0.8284
         ],
-        "strat_ret_sum": -38.48309999999999,
-        "strat_ret_count": 87
+        "strat_ret_sum": -39.311499999999995,
+        "strat_ret_count": 88
       },
       "low": {
         "count": 15,
@@ -158034,7 +158045,8 @@
     "shadow:e8234a2c197b0797:45d:feature_stats_external": "2026-12-11",
     "shadow:ca7c0b823acffe68:45d:feature_stats_external": "2026-12-11",
     "shadow:6caf1f3ca01604cd:45d:feature_stats_external": "2026-12-11",
-    "shadow:cad1888068c3c7ea:45d:feature_stats_external": "2026-12-21"
+    "shadow:cad1888068c3c7ea:45d:feature_stats_external": "2026-12-21",
+    "shadow:220dbcbaf32ce751:45d:feature_stats_external": "2026-12-25"
   },
   "processed_outcomes_meta": {
     "duplicate_skips": 0,
