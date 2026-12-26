@@ -1,5 +1,20 @@
 {
- "at": "2026-12-25T18:58:16+00:00",
- "changes": [],
- "mail": "no_change"
+ "at": "2026-12-26T17:50:19+00:00",
+ "changes": [
+  {
+   "source_id": "imf_mfs",
+   "type": "degradation",
+   "from": "HEALTHY",
+   "to": "STALE",
+   "error": "veraltet (Frequenz-Grenze der Registry)"
+  },
+  {
+   "source_id": "estat_jp_truck",
+   "type": "recovery",
+   "from": "DEGRADED",
+   "to": "HEALTHY",
+   "error": null
+  }
+ ],
+ "mail": "sent"
 }
