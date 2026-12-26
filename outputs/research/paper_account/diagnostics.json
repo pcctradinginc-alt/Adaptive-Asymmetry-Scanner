@@ -1,39 +1,37 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-26",
   "closed_trades": {
-    "mean_net_return": -0.71405,
-    "mean_net_return_adverse": -0.743872,
-    "n": 5,
-    "wins": 0
+    "mean_net_return": -0.197451,
+    "mean_net_return_adverse": -0.311101,
+    "n": 16,
+    "wins": 5
   },
   "effective_sample": {
-    "effective_issuers_by_risk": 8.59,
-    "independent_holding_windows": 1,
-    "max_issuer_risk_share": 0.2308,
-    "max_week_risk_share": 0.707,
-    "n_decision_weeks": 3,
-    "n_issuers": 13,
-    "n_positions": 17,
+    "effective_issuers_by_risk": 11.06,
+    "independent_holding_windows": 2,
+    "max_issuer_risk_share": 0.1857,
+    "max_week_risk_share": 0.5689,
+    "n_decision_weeks": 4,
+    "n_issuers": 16,
+    "n_positions": 20,
     "note": "Unabhängige Marktperioden = nicht überlappende Haltefenster; Positionen im selben Fenster teilen den Marktverlauf und zählen statistisch nicht als getrennte Beobachtungen.",
     "risk_by_week": {
       "2026-W47": 4277.8,
       "2026-W48": 10559.4,
-      "2026-W49": 98.6
+      "2026-W49": 98.6,
+      "2026-W52": 3625.2
     }
   },
   "entry_quote_coverage": {
-    "opened": 17,
-    "share": 0.7391,
+    "opened": 20,
+    "share": 0.7692,
     "skipped_unverified_quote": 6
   },
   "exit_calendar": {
-    "early_close_in_exit_window": [
-      "2026-12-23",
-      "2026-12-24"
-    ],
-    "n_in_depot": 17,
-    "n_trade_decisions": 151,
-    "next_target_day": "2026-12-16",
+    "early_close_in_exit_window": [],
+    "n_in_depot": 20,
+    "n_trade_decisions": 177,
+    "next_target_day": "2026-12-29",
     "overdue_unsettled": [],
     "rows": [
       {
@@ -50,7 +48,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "AAPL",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -66,7 +64,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "AAPL",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -82,7 +80,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "AMD",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -98,7 +96,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "AMD",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -114,7 +112,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "AVGO",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -130,7 +128,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "AVGO",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -146,7 +144,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "DELL",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -162,7 +160,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "DELL",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -178,7 +176,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "GRMN",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -194,7 +192,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "HAS",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -210,7 +208,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "INTC",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -226,7 +224,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "INTC",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -242,7 +240,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "INTC",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -258,7 +256,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "INTC",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -274,7 +272,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "INTU",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -290,7 +288,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "INTU",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -306,7 +304,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "META",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -322,7 +320,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "META",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -338,7 +336,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "MRNA",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -354,7 +352,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "MRNA",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -370,7 +368,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "MRNA",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -386,7 +384,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "MRNA",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -402,7 +400,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "MRVL",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -418,7 +416,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "MRVL",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -434,7 +432,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "MU",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -450,7 +448,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "NVDA",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -466,7 +464,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "NVDA",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -482,7 +480,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "RDDT",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -498,7 +496,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "RDDT",
-        "trading_days_to_target": -12
+        "trading_days_to_target": -16
       },
       {
         "calendar_risk": {
@@ -514,7 +512,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "AAPL",
-        "trading_days_to_target": -8
+        "trading_days_to_target": -12
       },
       {
         "calendar_risk": {
@@ -530,7 +528,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "AVGO",
-        "trading_days_to_target": -8
+        "trading_days_to_target": -12
       },
       {
         "calendar_risk": {
@@ -546,7 +544,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "AVGO",
-        "trading_days_to_target": -8
+        "trading_days_to_target": -12
       },
       {
         "calendar_risk": {
@@ -562,7 +560,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "NVDA",
-        "trading_days_to_target": -7
+        "trading_days_to_target": -11
       },
       {
         "calendar_risk": {
@@ -578,7 +576,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "NVDA",
-        "trading_days_to_target": -7
+        "trading_days_to_target": -11
       },
       {
         "calendar_risk": {
@@ -594,7 +592,7 @@
         "state": "EXIT_MISSING",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SNDK",
-        "trading_days_to_target": -7
+        "trading_days_to_target": -11
       },
       {
         "calendar_risk": {
@@ -610,7 +608,7 @@
         "state": "EXIT_MISSING",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SNDK",
-        "trading_days_to_target": -7
+        "trading_days_to_target": -11
       },
       {
         "calendar_risk": {
@@ -626,7 +624,7 @@
         "state": "EXIT_MISSING",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SNDK",
-        "trading_days_to_target": -7
+        "trading_days_to_target": -11
       },
       {
         "calendar_risk": {
@@ -642,7 +640,7 @@
         "state": "EXIT_MISSING",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SNDK",
-        "trading_days_to_target": -7
+        "trading_days_to_target": -11
       },
       {
         "calendar_risk": {
@@ -658,7 +656,7 @@
         "state": "EXIT_MISSING",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SNDK",
-        "trading_days_to_target": -7
+        "trading_days_to_target": -11
       },
       {
         "calendar_risk": {
@@ -674,7 +672,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SNPS",
-        "trading_days_to_target": -7
+        "trading_days_to_target": -11
       },
       {
         "calendar_risk": {
@@ -690,7 +688,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "SNPS",
-        "trading_days_to_target": -7
+        "trading_days_to_target": -11
       },
       {
         "calendar_risk": {
@@ -706,7 +704,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "WDC",
-        "trading_days_to_target": -7
+        "trading_days_to_target": -11
       },
       {
         "calendar_risk": {
@@ -722,7 +720,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "WDC",
-        "trading_days_to_target": -7
+        "trading_days_to_target": -11
       },
       {
         "calendar_risk": {
@@ -738,7 +736,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "FANG",
-        "trading_days_to_target": -3
+        "trading_days_to_target": -7
       },
       {
         "calendar_risk": {
@@ -754,7 +752,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "FANG",
-        "trading_days_to_target": -3
+        "trading_days_to_target": -7
       },
       {
         "calendar_risk": {
@@ -770,7 +768,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "GIS",
-        "trading_days_to_target": -3
+        "trading_days_to_target": -7
       },
       {
         "calendar_risk": {
@@ -786,7 +784,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "GIS",
-        "trading_days_to_target": -3
+        "trading_days_to_target": -7
       },
       {
         "calendar_risk": {
@@ -802,7 +800,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "INCY",
-        "trading_days_to_target": -3
+        "trading_days_to_target": -7
       },
       {
         "calendar_risk": {
@@ -818,7 +816,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "SMCI",
-        "trading_days_to_target": -2
+        "trading_days_to_target": -6
       },
       {
         "calendar_risk": {
@@ -834,7 +832,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SMCI",
-        "trading_days_to_target": -2
+        "trading_days_to_target": -6
       },
       {
         "calendar_risk": {
@@ -847,10 +845,10 @@
         "exit_deadline_day": "2026-12-23",
         "exit_target_day": "2026-12-16",
         "in_depot": false,
-        "state": "DUE_PENDING",
+        "state": "EXIT_MISSING",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SNDK",
-        "trading_days_to_target": -2
+        "trading_days_to_target": -6
       },
       {
         "calendar_risk": {
@@ -863,10 +861,10 @@
         "exit_deadline_day": "2026-12-23",
         "exit_target_day": "2026-12-16",
         "in_depot": false,
-        "state": "DUE_PENDING",
+        "state": "EXIT_MISSING",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SNDK",
-        "trading_days_to_target": -2
+        "trading_days_to_target": -6
       },
       {
         "calendar_risk": {
@@ -882,7 +880,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "TSLA",
-        "trading_days_to_target": -2
+        "trading_days_to_target": -6
       },
       {
         "calendar_risk": {
@@ -898,7 +896,7 @@
         "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "TSLA",
-        "trading_days_to_target": -2
+        "trading_days_to_target": -6
       },
       {
         "calendar_risk": {
@@ -915,10 +913,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "AMAT",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -935,10 +933,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": true,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "AMAT",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -955,10 +953,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": true,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "AMD",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -975,10 +973,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "APO",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -995,10 +993,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "APO",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1015,10 +1013,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "BA",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1035,10 +1033,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "BA",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1055,10 +1053,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": true,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "BE",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1075,10 +1073,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": true,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "BE",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1095,10 +1093,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "BE",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1115,10 +1113,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "BE",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1135,10 +1133,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "COHR",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1155,10 +1153,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": true,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "COHR",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1175,10 +1173,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "DELL",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1195,10 +1193,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "DELL",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1215,10 +1213,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "GOOG",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1235,10 +1233,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": true,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "GOOG",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1255,10 +1253,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "GOOGL",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1275,10 +1273,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": true,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "GOOGL",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1295,10 +1293,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "KEY",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1315,10 +1313,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": true,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "KO",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1335,10 +1333,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "KO",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1355,10 +1353,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "MRNA",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1375,10 +1373,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": true,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "MRNA",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1395,10 +1393,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "MRNA",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1415,10 +1413,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "MRNA",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1435,10 +1433,10 @@
         "exit_deadline_day": "2026-12-31",
         "exit_target_day": "2026-12-23",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "MU",
-        "trading_days_to_target": 3
+        "trading_days_to_target": -1
       },
       {
         "calendar_risk": {
@@ -1456,10 +1454,10 @@
         "exit_deadline_day": "2027-01-04",
         "exit_target_day": "2026-12-24",
         "in_depot": true,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "OKE",
-        "trading_days_to_target": 4
+        "trading_days_to_target": 0
       },
       {
         "calendar_risk": {
@@ -1477,10 +1475,10 @@
         "exit_deadline_day": "2027-01-04",
         "exit_target_day": "2026-12-24",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "ON",
-        "trading_days_to_target": 4
+        "trading_days_to_target": 0
       },
       {
         "calendar_risk": {
@@ -1498,10 +1496,10 @@
         "exit_deadline_day": "2027-01-04",
         "exit_target_day": "2026-12-24",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "ON",
-        "trading_days_to_target": 4
+        "trading_days_to_target": 0
       },
       {
         "calendar_risk": {
@@ -1519,10 +1517,10 @@
         "exit_deadline_day": "2027-01-04",
         "exit_target_day": "2026-12-24",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "ORCL",
-        "trading_days_to_target": 4
+        "trading_days_to_target": 0
       },
       {
         "calendar_risk": {
@@ -1540,10 +1538,10 @@
         "exit_deadline_day": "2027-01-04",
         "exit_target_day": "2026-12-24",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "ORCL",
-        "trading_days_to_target": 4
+        "trading_days_to_target": 0
       },
       {
         "calendar_risk": {
@@ -1561,10 +1559,10 @@
         "exit_deadline_day": "2027-01-04",
         "exit_target_day": "2026-12-24",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "RDDT",
-        "trading_days_to_target": 4
+        "trading_days_to_target": 0
       },
       {
         "calendar_risk": {
@@ -1582,10 +1580,10 @@
         "exit_deadline_day": "2027-01-04",
         "exit_target_day": "2026-12-24",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "RDDT",
-        "trading_days_to_target": 4
+        "trading_days_to_target": 0
       },
       {
         "calendar_risk": {
@@ -1603,10 +1601,10 @@
         "exit_deadline_day": "2027-01-04",
         "exit_target_day": "2026-12-24",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "SMCI",
-        "trading_days_to_target": 4
+        "trading_days_to_target": 0
       },
       {
         "calendar_risk": {
@@ -1624,10 +1622,10 @@
         "exit_deadline_day": "2027-01-04",
         "exit_target_day": "2026-12-24",
         "in_depot": true,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SMCI",
-        "trading_days_to_target": 4
+        "trading_days_to_target": 0
       },
       {
         "calendar_risk": {
@@ -1645,10 +1643,10 @@
         "exit_deadline_day": "2027-01-04",
         "exit_target_day": "2026-12-24",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "TMO",
-        "trading_days_to_target": 4
+        "trading_days_to_target": 0
       },
       {
         "calendar_risk": {
@@ -1666,10 +1664,10 @@
         "exit_deadline_day": "2027-01-04",
         "exit_target_day": "2026-12-24",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "WDC",
-        "trading_days_to_target": 4
+        "trading_days_to_target": 0
       },
       {
         "calendar_risk": {
@@ -1687,10 +1685,10 @@
         "exit_deadline_day": "2027-01-04",
         "exit_target_day": "2026-12-24",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "WDC",
-        "trading_days_to_target": 4
+        "trading_days_to_target": 0
       },
       {
         "calendar_risk": {
@@ -1708,10 +1706,10 @@
         "exit_deadline_day": "2027-01-04",
         "exit_target_day": "2026-12-24",
         "in_depot": false,
-        "state": "NOT_DUE",
+        "state": "EXIT_OBSERVED",
         "structure": "LONG_CALL",
         "ticker": "WELL",
-        "trading_days_to_target": 4
+        "trading_days_to_target": 0
       },
       {
         "calendar_risk": {
@@ -1729,7 +1727,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "COIN",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1747,7 +1745,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "COIN",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1765,7 +1763,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "CVX",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1783,7 +1781,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "CVX",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1801,7 +1799,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "DELL",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1819,7 +1817,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "DELL",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1837,7 +1835,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "EOG",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1855,7 +1853,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "EOG",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1873,7 +1871,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "GD",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1891,7 +1889,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "GOOG",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1909,7 +1907,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "GOOG",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1927,7 +1925,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "GOOGL",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1945,7 +1943,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "GOOGL",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1963,7 +1961,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "KO",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1981,7 +1979,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "KO",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -1999,7 +1997,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "META",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2017,7 +2015,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "META",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2035,7 +2033,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "MRNA",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2053,7 +2051,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "MRNA",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2071,7 +2069,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "MRNA",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2089,7 +2087,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "MRNA",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2107,7 +2105,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "MSFT",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2125,7 +2123,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "MSFT",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2143,7 +2141,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "MU",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2161,7 +2159,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "MU",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2179,7 +2177,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "ORCL",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2197,7 +2195,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "ORCL",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2215,7 +2213,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "PLTR",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2233,7 +2231,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "PLTR",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2251,7 +2249,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "SJM",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2269,7 +2267,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SMCI",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2287,7 +2285,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "SMCI",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2305,7 +2303,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "TSLA",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2323,7 +2321,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "TSLA",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2341,7 +2339,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "WDC",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2359,7 +2357,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "WDC",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2377,7 +2375,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "XOM",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2395,7 +2393,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "XOM",
-        "trading_days_to_target": 6
+        "trading_days_to_target": 2
       },
       {
         "calendar_risk": {
@@ -2411,7 +2409,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "SNDK",
-        "trading_days_to_target": 10
+        "trading_days_to_target": 6
       },
       {
         "calendar_risk": {
@@ -2427,7 +2425,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SNDK",
-        "trading_days_to_target": 10
+        "trading_days_to_target": 6
       },
       {
         "calendar_risk": {
@@ -2443,7 +2441,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "NVDA",
-        "trading_days_to_target": 11
+        "trading_days_to_target": 7
       },
       {
         "calendar_risk": {
@@ -2459,7 +2457,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "NVDA",
-        "trading_days_to_target": 11
+        "trading_days_to_target": 7
       },
       {
         "calendar_risk": {
@@ -2475,7 +2473,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "PLD",
-        "trading_days_to_target": 11
+        "trading_days_to_target": 7
       },
       {
         "calendar_risk": {
@@ -2493,7 +2491,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "KO",
-        "trading_days_to_target": 16
+        "trading_days_to_target": 12
       },
       {
         "calendar_risk": {
@@ -2511,7 +2509,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "NVDA",
-        "trading_days_to_target": 18
+        "trading_days_to_target": 14
       },
       {
         "calendar_risk": {
@@ -2529,7 +2527,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "NVDA",
-        "trading_days_to_target": 18
+        "trading_days_to_target": 14
       },
       {
         "calendar_risk": {
@@ -2547,7 +2545,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "ORCL",
-        "trading_days_to_target": 18
+        "trading_days_to_target": 14
       },
       {
         "calendar_risk": {
@@ -2565,7 +2563,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "ORCL",
-        "trading_days_to_target": 18
+        "trading_days_to_target": 14
       },
       {
         "calendar_risk": {
@@ -2583,7 +2581,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "SMCI",
-        "trading_days_to_target": 18
+        "trading_days_to_target": 14
       },
       {
         "calendar_risk": {
@@ -2601,7 +2599,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SMCI",
-        "trading_days_to_target": 18
+        "trading_days_to_target": 14
       },
       {
         "calendar_risk": {
@@ -2619,7 +2617,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "SNDK",
-        "trading_days_to_target": 18
+        "trading_days_to_target": 14
       },
       {
         "calendar_risk": {
@@ -2637,7 +2635,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SNDK",
-        "trading_days_to_target": 18
+        "trading_days_to_target": 14
       },
       {
         "calendar_risk": {
@@ -2655,7 +2653,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "SNDK",
-        "trading_days_to_target": 18
+        "trading_days_to_target": 14
       },
       {
         "calendar_risk": {
@@ -2673,7 +2671,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "SNDK",
-        "trading_days_to_target": 18
+        "trading_days_to_target": 14
       },
       {
         "calendar_risk": {
@@ -2691,7 +2689,7 @@
         "state": "NOT_DUE",
         "structure": "BULL_CALL_SPREAD",
         "ticker": "TSLA",
-        "trading_days_to_target": 18
+        "trading_days_to_target": 14
       },
       {
         "calendar_risk": {
@@ -2709,7 +2707,7 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "TSLA",
-        "trading_days_to_target": 18
+        "trading_days_to_target": 14
       },
       {
         "calendar_risk": {
@@ -2727,31 +2725,431 @@
         "state": "NOT_DUE",
         "structure": "LONG_CALL",
         "ticker": "WELL",
-        "trading_days_to_target": 18
+        "trading_days_to_target": 14
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-2f82534b017f1b829fd4",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "AAPL",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-35856e822735bd33595b",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "AAPL",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-74533e1c10bc1c040d34",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "ACN",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-db745c8ea9bafc81fac6",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "ACN",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-aef781fb6b1ea43cdd2c",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": true,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "COIN",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-f15b36f4ba872baaf4d4",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "COIN",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-af3c85b24118d8a009c7",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "GEV",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-3e0bf08d6a28c0530deb",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "GS",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-cbad9b865ae2ecfce616",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "HONA",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-05654b6327ddf48e104e",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "LRCX",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-df596e962632c592b2f1",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "LRCX",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-22ae44de50ff1e73faaf",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "MRNA",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-23f56a16f6b355bd0a83",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MRNA",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-35579d297e976232c6bb",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "MRNA",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-fd2b3cdad92dfb793de9",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MRNA",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-87c540f497e174220e99",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "MU",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-0b53169a6c61ee4bf27c",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "NVDA",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-4441a796a85b0ae172af",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "NVDA",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-0759addaf79152e5d80b",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "OKTA",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-75a1cc6e9fae32000dce",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "OKTA",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-58bb5f3eca1ee1095131",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "SNDK",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-94d356a8d9b4dda7e20c",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "SNDK",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-0591d4e9a7d20b611191",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "TSLA",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-20f0f88908a5624cd872",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "TSLA",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-9e2de0c39050da68349e",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "BULL_CALL_SPREAD",
+        "ticker": "WFC",
+        "trading_days_to_target": 17
+      },
+      {
+        "calendar_risk": {
+          "early_close_days": [],
+          "holidays": [],
+          "trading_days_in_window": 6
+        },
+        "decision_day": "2026-12-21",
+        "decision_id": "ALD-a5373876ed09281767f6",
+        "exit_deadline_day": "2027-01-28",
+        "exit_target_day": "2027-01-21",
+        "in_depot": false,
+        "state": "NOT_DUE",
+        "structure": "LONG_CALL",
+        "ticker": "WFC",
+        "trading_days_to_target": 17
       }
     ],
     "states": {
-      "DUE_PENDING": 2,
-      "EXIT_MISSING": 5,
-      "EXIT_OBSERVED": 47,
-      "NOT_DUE": 97
+      "EXIT_MISSING": 7,
+      "EXIT_OBSERVED": 87,
+      "NOT_DUE": 83
     },
     "targets": [
-      {
-        "day": "2026-12-16",
-        "n": 2,
-        "n_in_depot": 0
-      },
-      {
-        "day": "2026-12-23",
-        "n": 27,
-        "n_in_depot": 9
-      },
-      {
-        "day": "2026-12-24",
-        "n": 13,
-        "n_in_depot": 2
-      },
       {
         "day": "2026-12-29",
         "n": 38,
@@ -2776,10 +3174,15 @@
         "day": "2027-01-15",
         "n": 13,
         "n_in_depot": 0
+      },
+      {
+        "day": "2027-01-21",
+        "n": 26,
+        "n_in_depot": 3
       }
     ]
   },
-  "generated_at": "2026-12-19T14:34:43+00:00",
+  "generated_at": "2026-12-26T15:09:58+00:00",
   "orders_created": 0,
   "production_influence": "NONE",
   "schema": "paper-diagnostics-v1"

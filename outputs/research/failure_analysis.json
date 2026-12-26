@@ -1,89 +1,89 @@
 {
   "sample_close_date_range": [
     "2026-09-29",
-    "2026-12-11"
+    "2026-12-25"
   ],
   "sample_sources": {
     "closed_trades": 9,
-    "shadow_trades": 173
+    "shadow_trades": 175
   },
   "last_n": 100,
-  "n_cases": 398,
-  "n_losses_total": 277,
+  "n_cases": 402,
+  "n_losses_total": 281,
   "n_wins_total": 118,
   "reliable": {
-    "n": 82,
-    "mean_outcome": -0.6039390243902437,
+    "n": 84,
+    "mean_outcome": -0.6078869047619047,
     "primary": {
       "underlying_unknown": {
-        "n": 73,
-        "share": 0.8902439024390244,
-        "mean_outcome": -0.6361068493150686
+        "n": 75,
+        "share": 0.8928571428571429,
+        "mean_outcome": -0.6396706666666668
       },
       "structure_decay": {
         "n": 4,
-        "share": 0.04878048780487805,
+        "share": 0.047619047619047616,
         "mean_outcome": -0.26302499999999995
       },
       "signal_wrong": {
         "n": 2,
-        "share": 0.024390243902439025,
+        "share": 0.023809523809523808,
         "mean_outcome": -0.52995
       },
       "timing_too_early": {
         "n": 2,
-        "share": 0.024390243902439025,
+        "share": 0.023809523809523808,
         "mean_outcome": -0.41165
       },
       "weak_adverse_move": {
         "n": 1,
-        "share": 0.012195121951219513,
+        "share": 0.011904761904761904,
         "mean_outcome": -0.1519
       }
     },
     "labels": {
       "underlying_unknown": {
-        "n": 73,
-        "share": 0.8902439024390244
+        "n": 75,
+        "share": 0.8928571428571429
       },
       "regime_changed": {
-        "n": 58,
-        "share": 0.7073170731707317
+        "n": 59,
+        "share": 0.7023809523809523
       },
       "entry_cost_high": {
-        "n": 21,
-        "share": 0.25609756097560976
+        "n": 23,
+        "share": 0.27380952380952384
       },
       "structure_decay": {
         "n": 4,
-        "share": 0.04878048780487805
+        "share": 0.047619047619047616
       },
       "low_data_confidence": {
         "n": 3,
-        "share": 0.036585365853658534
+        "share": 0.03571428571428571
       },
       "weak_adverse_move": {
         "n": 3,
-        "share": 0.036585365853658534
+        "share": 0.03571428571428571
       },
       "signal_wrong": {
         "n": 2,
-        "share": 0.024390243902439025
+        "share": 0.023809523809523808
       },
       "timing_too_early": {
         "n": 2,
-        "share": 0.024390243902439025
+        "share": 0.023809523809523808
       }
     }
   },
   "unreliable": {
     "n": 100,
-    "mean_outcome": -0.16274700000000003,
+    "mean_outcome": -0.15448900000000004,
     "primary": {
       "unreliable_outcome": {
         "n": 100,
         "share": 1.0,
-        "mean_outcome": -0.16274700000000003
+        "mean_outcome": -0.15448900000000004
       }
     },
     "labels": {
@@ -96,71 +96,71 @@
   "winner_vs_loser": {
     "impact": {
       "mean_winners": 4.666666666666667,
-      "mean_losers": 4.463414634146342,
+      "mean_losers": 4.5,
       "n_winners": 18,
-      "n_losers": 82,
-      "diff": 0.2032520325203251,
-      "effect_size": 0.3650514268836886
+      "n_losers": 84,
+      "diff": 0.16666666666666696,
+      "effect_size": 0.27519766100122534
     },
     "surprise": {
       "mean_winners": 3.3333333333333335,
-      "mean_losers": 3.1463414634146343,
+      "mean_losers": 3.1785714285714284,
       "n_winners": 18,
-      "n_losers": 82,
-      "diff": 0.1869918699186992,
-      "effect_size": 0.43172411465085503
+      "n_losers": 84,
+      "diff": 0.1547619047619051,
+      "effect_size": 0.3282286009594031
     },
     "mismatch": {
       "mean_winners": 2.1206111111111112,
-      "mean_losers": 2.3192317073170736,
+      "mean_losers": 2.30179761904762,
       "n_winners": 18,
-      "n_losers": 82,
-      "diff": -0.1986205962059624,
-      "effect_size": -0.15307157011816958
+      "n_losers": 84,
+      "diff": -0.1811865079365087,
+      "effect_size": -0.14057311618831844
     },
     "z_score": {
       "mean_winners": 0.5092222222222222,
-      "mean_losers": 0.4288536585365855,
+      "mean_losers": 0.43965476190476205,
       "n_winners": 18,
-      "n_losers": 82,
-      "diff": 0.08036856368563672,
-      "effect_size": 0.3006040680768141
+      "n_losers": 84,
+      "diff": 0.0695674603174602,
+      "effect_size": 0.25398015497129034
     },
     "sigma_30d": {
       "mean_winners": 0.023655555555555555,
-      "mean_losers": 0.027981707317073178,
+      "mean_losers": 0.027966666666666674,
       "n_winners": 18,
-      "n_losers": 82,
-      "diff": -0.004326151761517624,
-      "effect_size": -0.44988214757401657
+      "n_losers": 84,
+      "diff": -0.00431111111111112,
+      "effect_size": -0.4524081624480449
     },
     "price_move_48h": {
       "mean_winners": 0.01208888888888889,
-      "mean_losers": 0.012093902439024383,
+      "mean_losers": 0.012364285714285708,
       "n_winners": 18,
-      "n_losers": 82,
-      "diff": -5.013550135492609e-06,
-      "effect_size": -0.0005512197128560852
+      "n_losers": 84,
+      "diff": -0.00027539682539681754,
+      "effect_size": -0.030053352540754228
     },
     "eps_drift": {
       "mean_winners": 0.0,
-      "mean_losers": 0.0004707317073170732,
+      "mean_losers": 0.00045952380952380957,
       "n_winners": 18,
-      "n_losers": 82,
-      "diff": -0.0004707317073170732,
-      "effect_size": -0.12256558722673318
+      "n_losers": 84,
+      "diff": -0.00045952380952380957,
+      "effect_size": -0.12082594452549869
     },
     "quick_mc_hit_rate": {
       "mean_winners": 0.5547666666666669,
-      "mean_losers": 0.5823048780487804,
+      "mean_losers": 0.582495238095238,
       "n_winners": 18,
-      "n_losers": 82,
-      "diff": -0.027538211382113542,
-      "effect_size": -0.4291244834144381
+      "n_losers": 84,
+      "diff": -0.027728571428571103,
+      "effect_size": -0.4295151166552417
     }
   },
   "note": "Kleine Stichprobe: Anteile sind deskriptiv, keine Signifikanzaussage.",
-  "generated_at": "2026-12-19T14:34:36+00:00",
+  "generated_at": "2026-12-26T15:09:51+00:00",
   "reliability_definition": "outcome-classes-v3-2026-10-10",
   "outcome_classes": {
     "UNKNOWN": 70,

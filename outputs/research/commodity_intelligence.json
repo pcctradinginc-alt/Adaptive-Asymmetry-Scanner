@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:28:10+00:00",
+ "generated": "2026-12-26T15:03:47+00:00",
  "version": "commodity-intel-1",
  "feature_version": "cmd-features-1",
  "research_status": "RESEARCH_ONLY",
@@ -15,17 +15,17 @@
      "2020-04-20"
     ]
    },
-   "n_periods": 3119,
+   "n_periods": 3124,
    "first_period": "2015-01-01",
-   "last_period": "2026-12-15"
+   "last_period": "2026-12-22"
   },
   "price:brent": {
    "issues": [],
    "severe": false,
    "detail": {},
-   "n_periods": 3119,
+   "n_periods": 3124,
    "first_period": "2015-01-01",
-   "last_period": "2026-12-15"
+   "last_period": "2026-12-22"
   },
   "price:henry_hub": {
    "issues": [
@@ -42,9 +42,9 @@
     ],
     "invalid_nonpositive_vintages": 10
    },
-   "n_periods": 3118,
+   "n_periods": 3123,
    "first_period": "2015-01-01",
-   "last_period": "2026-12-15"
+   "last_period": "2026-12-22"
   },
   "price:copper": {
    "issues": [],
@@ -382,14 +382,14 @@
   }
  },
  "latest": {
-  "date": "2026-12-18",
-  "cmd_wti_ret_20d": -0.129,
-  "cmd_henry_hub_ret_20d": 0.0281,
+  "date": "2026-12-25",
+  "cmd_wti_ret_20d": 0.0641,
+  "cmd_henry_hub_ret_20d": -0.1768,
   "cmd_crude_stocks_vs_5y": -0.0123,
   "cmd_natgas_storage_vs_5y": 0.0488,
-  "cmd_cot_crude_oil_mm_pctile_1y": 0.0192,
-  "cmd_cot_natural_gas_mm_pctile_1y": 0.0385,
-  "cmd_cot_gold_mm_pctile_1y": 0.6538
+  "cmd_cot_crude_oil_mm_pctile_1y": 0.0577,
+  "cmd_cot_natural_gas_mm_pctile_1y": 0.0577,
+  "cmd_cot_gold_mm_pctile_1y": 0.6346
  },
  "mapping": {
   "version": "exposure-v1",
@@ -413,29 +413,29 @@
   "fred_regime_macro": {
    "status": "PASS",
    "staleness": "FRESH",
-   "latest_observation": "2026-12-16T00:00:00+00:00",
-   "last_success": "2026-12-19T12:16:06+00:00",
+   "latest_observation": "2026-12-22T00:00:00+00:00",
+   "last_success": "2026-12-26T13:11:11+00:00",
    "consecutive_failures": 0,
-   "message": "27293 ALFRED-Vintage-Beobachtungen (CPI/NFCI/WALCL/Dollar/WTI)",
+   "message": "27316 ALFRED-Vintage-Beobachtungen (CPI/NFCI/WALCL/Dollar/WTI)",
    "health": "HEALTHY"
   },
   "fred_commodities": {
    "status": "PASS",
    "staleness": "FRESH",
-   "latest_observation": "2026-12-15T00:00:00+00:00",
-   "last_success": "2026-12-19T12:16:06+00:00",
+   "latest_observation": "2026-12-22T00:00:00+00:00",
+   "last_success": "2026-12-26T13:11:11+00:00",
    "consecutive_failures": 0,
-   "message": "7505 ALFRED-Vintage-Beobachtungen (Brent/HenryHub/Kupfer/Weizen/Mais/Soja)",
+   "message": "7510 ALFRED-Vintage-Beobachtungen (Brent/HenryHub/Kupfer/Weizen/Mais/Soja)",
    "health": "HEALTHY"
   },
   "eia_petroleum_weekly": {
-   "status": "PASS",
-   "staleness": "FRESH",
+   "status": "AUTH_MISSING",
+   "staleness": "UNKNOWN",
    "latest_observation": "2026-12-15T00:00:00+00:00",
    "last_success": "2026-12-18T12:51:37+00:00",
    "consecutive_failures": 0,
-   "message": "übersprungen: alle Serien auf dem Stand der letzten Veröffentlichung",
-   "health": "HEALTHY"
+   "message": "EIA lehnt den API-Key ab (401/403).",
+   "health": "DEGRADED"
   },
   "eia_natural_gas": {
    "status": "AUTH_MISSING",
@@ -452,9 +452,9 @@
    "latest_observation": "2026-12-16T00:00:00+00:00",
    "last_success": "2026-12-19T12:16:06+00:00",
    "consecutive_failures": 0,
-   "message": "1600 COT-Werte, 8/8 Märkte, 0 Revisionen",
+   "message": "übersprungen: Report 2026-12-15 bereits archiviert",
    "health": "HEALTHY"
   }
  },
- "n_dates": 2861
+ "n_dates": 2866
 }

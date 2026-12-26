@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-19T14:30:39+00:00",
- "as_of": "2026-12-19",
+ "generated": "2026-12-26T15:05:57+00:00",
+ "as_of": "2026-12-26",
  "protocol": "error-research-v3",
  "protocol_sha256": "b2a493966867763406a01525bc8c91d36544b34bf9d9dc6e792173e2e3f56823",
  "seen_until": "2026-11-06",
  "window_method": "alternierende Haltefenster mit Purging (v2)",
- "code_sha": "36a75eac8cb4",
+ "code_sha": "c9fcc6eb4b3e",
  "forecast_provenance": {
-  "TOO_FEW_MODELS": 618,
-  "VERIFIED": 12755
+  "TOO_FEW_MODELS": 626,
+  "VERIFIED": 12856
  },
  "horizons": {
   "5": {
-   "verified_errors": 11841,
-   "dates": 47,
-   "mean_abs_error": 0.3412,
+   "verified_errors": 12749,
+   "dates": 51,
+   "mean_abs_error": 0.3343,
    "ensemble_ic": {
-    "n_periods": 5,
-    "mean": -0.05647,
-    "t": -0.673,
-    "p_one_sided": 0.7311185822210351,
-    "p_two_sided": 0.5377628355579297
+    "n_periods": 6,
+    "mean": -0.05394,
+    "t": -0.787,
+    "p_one_sided": 0.7665347793371105,
+    "p_two_sided": 0.46693044132577904
    },
    "ensemble_ic_blocks": [
     {
@@ -86,17 +86,31 @@
       "2026-11-23",
       "2026-11-27"
      ]
+    },
+    {
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "n_dates": 5,
+     "n_purged": 0,
+     "mean_ic": -0.041318,
+     "dates": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ]
     }
    ],
    "patterns": {
     "status": "OK",
-    "windows": 5,
-    "n_tests": 18,
-    "n_significant": 1,
+    "windows": 6,
+    "n_tests": 23,
+    "n_significant": 0,
     "discovery": {
      "start": "2026-09-29",
-     "end": "2026-11-01",
-     "periods": 3
+     "end": "2026-11-15",
+     "periods": 4
     }
    },
    "candidates": [
@@ -112,28 +126,28 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 21,
+     "n_dates": 31,
      "coverage": 1.0,
-     "same_sign_share": 0.667,
+     "same_sign_share": 0.645,
      "discovery": {
-      "n_periods": 3,
-      "mean": -0.01905,
-      "t": -8.461,
-      "p_one_sided": 0.9931583590800713,
-      "p_two_sided": 0.013683281839857269
+      "n_periods": 4,
+      "mean": -0.01499,
+      "t": -3.44,
+      "p_one_sided": 0.9793779018043753,
+      "p_two_sided": 0.04124419639124925
      },
      "control_size": {
-      "n_periods": 3,
-      "mean": -0.0061,
-      "t": -0.396,
-      "p_one_sided": 0.6348711181906648,
-      "p_two_sided": 0.7302577636186705
+      "n_periods": 4,
+      "mean": -0.0109,
+      "t": -0.917,
+      "p_one_sided": 0.786531870936422,
+      "p_two_sided": 0.4269362581271562
      },
-     "p": 0.013683281839857269,
+     "p": 0.04124419639124925,
      "fdr_significant": false,
      "verdict": "EXPLAINED_BY_KNOWN_FACTOR",
      "reasons": [
-      "nach Größenkontrolle nicht mehr vorhanden (Residual-IC -0.01905 -> -0.0061, t=-0.396)"
+      "nach Größenkontrolle nicht mehr vorhanden (Residual-IC -0.01499 -> -0.0109, t=-0.917)"
      ]
     },
     {
@@ -148,28 +162,29 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 21,
+     "n_dates": 31,
      "coverage": 1.0,
-     "same_sign_share": 0.667,
+     "same_sign_share": 0.581,
      "discovery": {
-      "n_periods": 3,
-      "mean": 0.02257,
-      "t": 0.966,
-      "p_one_sided": 0.21805877231303006,
-      "p_two_sided": 0.4361175446260601
+      "n_periods": 4,
+      "mean": 0.00617,
+      "t": 0.265,
+      "p_one_sided": 0.40404158973400983,
+      "p_two_sided": 0.8080831794680197
      },
      "control_size": {
-      "n_periods": 3,
-      "mean": 0.02072,
-      "t": 0.85,
-      "p_one_sided": 0.24232072557590376,
-      "p_two_sided": 0.4846414511518075
+      "n_periods": 4,
+      "mean": 0.00409,
+      "t": 0.171,
+      "p_one_sided": 0.4376090177071103,
+      "p_two_sided": 0.8752180354142206
      },
-     "p": 0.4361175446260601,
+     "p": 0.8080831794680197,
      "fdr_significant": false,
      "verdict": "NOT_RECURRING",
      "reasons": [
-      "Screen nicht bestanden: p=0.436 >= 0.1"
+      "Screen nicht bestanden: p=0.808 >= 0.1",
+      "Vorzeichen nur an 0.581 der Stichtage gleich"
      ]
     },
     {
@@ -184,29 +199,29 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 21,
+     "n_dates": 31,
      "coverage": 1.0,
-     "same_sign_share": 0.429,
+     "same_sign_share": 0.516,
      "discovery": {
-      "n_periods": 3,
-      "mean": -0.01139,
-      "t": -0.698,
-      "p_one_sided": 0.7212191669174133,
-      "p_two_sided": 0.5575616661651736
+      "n_periods": 4,
+      "mean": -0.03444,
+      "t": -1.336,
+      "p_one_sided": 0.8630808824461091,
+      "p_two_sided": 0.27383823510778166
      },
      "control_size": {
-      "n_periods": 3,
-      "mean": -0.00993,
-      "t": -0.713,
-      "p_one_sided": 0.7250796032631014,
-      "p_two_sided": 0.5498407934737972
+      "n_periods": 4,
+      "mean": -0.0343,
+      "t": -1.305,
+      "p_one_sided": 0.8584927192491562,
+      "p_two_sided": 0.28301456150168763
      },
-     "p": 0.5575616661651736,
+     "p": 0.27383823510778166,
      "fdr_significant": false,
      "verdict": "NOT_RECURRING",
      "reasons": [
-      "Screen nicht bestanden: p=0.558 >= 0.1",
-      "Vorzeichen nur an 0.429 der Stichtage gleich"
+      "Screen nicht bestanden: p=0.274 >= 0.1",
+      "Vorzeichen nur an 0.516 der Stichtage gleich"
      ]
     },
     {
@@ -221,28 +236,28 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 21,
+     "n_dates": 31,
      "coverage": 1.0,
-     "same_sign_share": 0.667,
+     "same_sign_share": 0.645,
      "discovery": {
-      "n_periods": 3,
-      "mean": 0.01503,
-      "t": 0.572,
-      "p_one_sided": 0.3126241623733811,
-      "p_two_sided": 0.6252483247467622
+      "n_periods": 4,
+      "mean": 0.00774,
+      "t": 0.388,
+      "p_one_sided": 0.3620464524036102,
+      "p_two_sided": 0.7240929048072204
      },
      "control_size": {
-      "n_periods": 3,
-      "mean": 0.01318,
-      "t": 0.576,
-      "p_one_sided": 0.31150203928008097,
-      "p_two_sided": 0.6230040785601619
+      "n_periods": 4,
+      "mean": 0.0066,
+      "t": 0.378,
+      "p_one_sided": 0.36540027163309685,
+      "p_two_sided": 0.7308005432661937
      },
-     "p": 0.6252483247467622,
+     "p": 0.7240929048072204,
      "fdr_significant": false,
      "verdict": "NOT_RECURRING",
      "reasons": [
-      "Screen nicht bestanden: p=0.625 >= 0.1"
+      "Screen nicht bestanden: p=0.724 >= 0.1"
      ]
     },
     {
@@ -257,29 +272,29 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 21,
-     "coverage": 0.991,
-     "same_sign_share": 0.476,
+     "n_dates": 31,
+     "coverage": 0.99,
+     "same_sign_share": 0.581,
      "discovery": {
-      "n_periods": 3,
-      "mean": 0.00534,
-      "t": 0.259,
-      "p_one_sided": 0.4098199628265222,
-      "p_two_sided": 0.8196399256530444
+      "n_periods": 4,
+      "mean": -0.01915,
+      "t": -0.672,
+      "p_one_sided": 0.7251238694718761,
+      "p_two_sided": 0.5497522610562477
      },
      "control_size": {
-      "n_periods": 3,
-      "mean": -0.02829,
-      "t": -2.874,
-      "p_one_sided": 0.9486270412812488,
-      "p_two_sided": 0.1027459174375024
+      "n_periods": 4,
+      "mean": -0.0322,
+      "t": -4.033,
+      "p_one_sided": 0.9862929408557377,
+      "p_two_sided": 0.02741411828852457
      },
-     "p": 0.8196399256530444,
+     "p": 0.5497522610562477,
      "fdr_significant": false,
      "verdict": "NOT_RECURRING",
      "reasons": [
-      "Screen nicht bestanden: p=0.82 >= 0.1",
-      "Vorzeichen nur an 0.476 der Stichtage gleich"
+      "Screen nicht bestanden: p=0.55 >= 0.1",
+      "Vorzeichen nur an 0.581 der Stichtage gleich"
      ]
     },
     {
@@ -294,28 +309,28 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 21,
-     "coverage": 0.998,
-     "same_sign_share": 0.762,
+     "n_dates": 31,
+     "coverage": 0.997,
+     "same_sign_share": 0.774,
      "discovery": {
-      "n_periods": 3,
-      "mean": 0.02575,
-      "t": 0.864,
-      "p_one_sided": 0.2392347092912372,
-      "p_two_sided": 0.4784694185824744
+      "n_periods": 4,
+      "mean": 0.03696,
+      "t": 1.549,
+      "p_one_sided": 0.10957441131108837,
+      "p_two_sided": 0.21914882262217675
      },
      "control_size": {
-      "n_periods": 3,
-      "mean": 0.01848,
-      "t": 0.758,
-      "p_one_sided": 0.2636948231157568,
-      "p_two_sided": 0.5273896462315136
+      "n_periods": 4,
+      "mean": 0.03176,
+      "t": 1.46,
+      "p_one_sided": 0.12020018665016546,
+      "p_two_sided": 0.24040037330033093
      },
-     "p": 0.4784694185824744,
+     "p": 0.21914882262217675,
      "fdr_significant": false,
      "verdict": "NOT_RECURRING",
      "reasons": [
-      "Screen nicht bestanden: p=0.478 >= 0.1"
+      "Screen nicht bestanden: p=0.219 >= 0.1"
      ]
     },
     {
@@ -330,28 +345,29 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 21,
+     "n_dates": 31,
      "coverage": 1.0,
-     "same_sign_share": 0.667,
+     "same_sign_share": 0.581,
      "discovery": {
-      "n_periods": 3,
-      "mean": -0.01441,
-      "t": -0.823,
-      "p_one_sided": 0.751510207347067,
-      "p_two_sided": 0.49697958530586595
+      "n_periods": 4,
+      "mean": -0.01045,
+      "t": -0.804,
+      "p_one_sided": 0.759801399069252,
+      "p_two_sided": 0.480397201861496
      },
      "control_size": {
-      "n_periods": 3,
-      "mean": -0.01006,
-      "t": -0.616,
-      "p_one_sided": 0.6995424750757097,
-      "p_two_sided": 0.6009150498485807
+      "n_periods": 4,
+      "mean": -0.00546,
+      "t": -0.439,
+      "p_one_sided": 0.6548149239214547,
+      "p_two_sided": 0.6903701521570907
      },
-     "p": 0.49697958530586595,
+     "p": 0.480397201861496,
      "fdr_significant": false,
      "verdict": "NOT_RECURRING",
      "reasons": [
-      "Screen nicht bestanden: p=0.497 >= 0.1"
+      "Screen nicht bestanden: p=0.48 >= 0.1",
+      "Vorzeichen nur an 0.581 der Stichtage gleich"
      ]
     },
     {
@@ -366,29 +382,29 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 21,
+     "n_dates": 31,
      "coverage": 1.0,
-     "same_sign_share": 0.476,
+     "same_sign_share": 0.484,
      "discovery": {
-      "n_periods": 3,
-      "mean": -0.02038,
-      "t": -1.211,
-      "p_one_sided": 0.8251917597784655,
-      "p_two_sided": 0.34961648044306914
+      "n_periods": 4,
+      "mean": -0.01541,
+      "t": -1.195,
+      "p_one_sided": 0.8410645364844014,
+      "p_two_sided": 0.31787092703119724
      },
      "control_size": {
-      "n_periods": 3,
-      "mean": -0.01469,
-      "t": -1.058,
-      "p_one_sided": 0.7995264517156745,
-      "p_two_sided": 0.400947096568651
+      "n_periods": 4,
+      "mean": -0.01205,
+      "t": -1.185,
+      "p_one_sided": 0.8393547020816181,
+      "p_two_sided": 0.3212905958367637
      },
-     "p": 0.34961648044306914,
+     "p": 0.31787092703119724,
      "fdr_significant": false,
      "verdict": "NOT_RECURRING",
      "reasons": [
-      "Screen nicht bestanden: p=0.35 >= 0.1",
-      "Vorzeichen nur an 0.476 der Stichtage gleich"
+      "Screen nicht bestanden: p=0.318 >= 0.1",
+      "Vorzeichen nur an 0.484 der Stichtage gleich"
      ]
     },
     {
@@ -403,29 +419,29 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 21,
+     "n_dates": 31,
      "coverage": 0.996,
-     "same_sign_share": 0.524,
+     "same_sign_share": 0.516,
      "discovery": {
-      "n_periods": 3,
-      "mean": -0.02058,
-      "t": -1.126,
-      "p_one_sided": 0.8115040300936074,
-      "p_two_sided": 0.3769919398127852
+      "n_periods": 4,
+      "mean": -0.01464,
+      "t": -1.03,
+      "p_one_sided": 0.8105637185917468,
+      "p_two_sided": 0.37887256281650633
      },
      "control_size": {
-      "n_periods": 3,
-      "mean": -0.01427,
-      "t": -0.954,
-      "p_one_sided": 0.7796403453296394,
-      "p_two_sided": 0.44071930934072123
+      "n_periods": 4,
+      "mean": -0.01069,
+      "t": -0.957,
+      "p_one_sided": 0.7954421547194546,
+      "p_two_sided": 0.40911569056109076
      },
-     "p": 0.3769919398127852,
+     "p": 0.37887256281650633,
      "fdr_significant": false,
      "verdict": "NOT_RECURRING",
      "reasons": [
-      "Screen nicht bestanden: p=0.377 >= 0.1",
-      "Vorzeichen nur an 0.524 der Stichtage gleich"
+      "Screen nicht bestanden: p=0.379 >= 0.1",
+      "Vorzeichen nur an 0.516 der Stichtage gleich"
      ]
     },
     {
@@ -440,28 +456,29 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 21,
+     "n_dates": 31,
      "coverage": 1.0,
-     "same_sign_share": 0.619,
+     "same_sign_share": 0.516,
      "discovery": {
-      "n_periods": 3,
-      "mean": -0.0382,
-      "t": -0.526,
-      "p_one_sided": 0.6741887211211672,
-      "p_two_sided": 0.6516225577576656
+      "n_periods": 4,
+      "mean": -0.00515,
+      "t": -0.084,
+      "p_one_sided": 0.5309283531579767,
+      "p_two_sided": 0.9381432936840467
      },
      "control_size": {
-      "n_periods": 3,
-      "mean": -0.03535,
-      "t": -0.495,
-      "p_one_sided": 0.6651040581945852,
-      "p_two_sided": 0.6697918836108296
+      "n_periods": 4,
+      "mean": -0.0023,
+      "t": -0.038,
+      "p_one_sided": 0.5139936024657359,
+      "p_two_sided": 0.9720127950685282
      },
-     "p": 0.6516225577576656,
+     "p": 0.9381432936840467,
      "fdr_significant": false,
      "verdict": "NOT_RECURRING",
      "reasons": [
-      "Screen nicht bestanden: p=0.652 >= 0.1"
+      "Screen nicht bestanden: p=0.938 >= 0.1",
+      "Vorzeichen nur an 0.516 der Stichtage gleich"
      ]
     },
     {
@@ -476,22 +493,23 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 21,
+     "n_dates": 31,
      "coverage": 1.0,
-     "same_sign_share": 0.619,
+     "same_sign_share": 0.581,
      "discovery": {
-      "n_periods": 3,
-      "mean": -0.0471,
-      "t": -1.031,
-      "p_one_sided": 0.7946152496518932,
-      "p_two_sided": 0.41076950069621343
+      "n_periods": 4,
+      "mean": -0.01893,
+      "t": -0.442,
+      "p_one_sided": 0.6557516194636526,
+      "p_two_sided": 0.6884967610726949
      },
      "control_size": null,
-     "p": 0.41076950069621343,
+     "p": 0.6884967610726949,
      "fdr_significant": false,
      "verdict": "NOT_RECURRING",
      "reasons": [
-      "Screen nicht bestanden: p=0.411 >= 0.1"
+      "Screen nicht bestanden: p=0.688 >= 0.1",
+      "Vorzeichen nur an 0.581 der Stichtage gleich"
      ]
     },
     {
@@ -506,23 +524,22 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 17,
-     "coverage": 0.8,
-     "same_sign_share": 0.824,
+     "n_dates": 27,
+     "coverage": 0.845,
+     "same_sign_share": 0.815,
      "discovery": {
-      "n_periods": 2,
-      "mean": -0.13961,
-      "t": -1.474,
-      "p_one_sided": 0.8102980594332125,
-      "p_two_sided": 0.3794038811335749
+      "n_periods": 3,
+      "mean": -0.10376,
+      "t": -1.587,
+      "p_one_sided": 0.8733189010727217,
+      "p_two_sided": 0.2533621978545566
      },
      "control_size": null,
-     "p": 0.3794038811335749,
+     "p": 0.2533621978545566,
      "fdr_significant": false,
-     "verdict": "INSUFFICIENT_DATA",
+     "verdict": "NOT_RECURRING",
      "reasons": [
-      "nur 2 unabhängige Fenster (< 3)",
-      "Screen nicht bestanden: p=0.379 >= 0.1"
+      "Screen nicht bestanden: p=0.253 >= 0.1"
      ]
     },
     {
@@ -538,30 +555,30 @@
       "wikimedia_pageviews"
      ],
      "lag_days": 1,
-     "n_dates": 9,
-     "coverage": 0.417,
-     "same_sign_share": 0.667,
+     "n_dates": 19,
+     "coverage": 0.548,
+     "same_sign_share": 0.368,
      "discovery": {
-      "n_periods": 1,
-      "mean": 0.00184,
-      "t": null,
-      "p_one_sided": null,
-      "p_two_sided": null
+      "n_periods": 2,
+      "mean": -0.0016,
+      "t": -0.466,
+      "p_one_sided": 0.6387444705082357,
+      "p_two_sided": 0.7225110589835286
      },
      "control_size": {
-      "n_periods": 1,
-      "mean": 0.01852,
-      "t": null,
-      "p_one_sided": null,
-      "p_two_sided": null
+      "n_periods": 2,
+      "mean": 0.00665,
+      "t": 0.561,
+      "p_one_sided": 0.3373811878442817,
+      "p_two_sided": 0.6747623756885635
      },
-     "p": null,
+     "p": 0.7225110589835286,
      "fdr_significant": false,
      "verdict": "INSUFFICIENT_DATA",
      "reasons": [
-      "nur 1 unabhängige Fenster (< 3)",
-      "Abdeckung 0.417 < 0.5",
-      "Screen nicht bestanden: p=– >= 0.1"
+      "nur 2 unabhängige Fenster (< 3)",
+      "Screen nicht bestanden: p=0.723 >= 0.1",
+      "Vorzeichen nur an 0.368 der Stichtage gleich"
      ]
     },
     {
@@ -577,30 +594,31 @@
       "wikimedia_pageviews"
      ],
      "lag_days": 5,
-     "n_dates": 5,
-     "coverage": 0.235,
-     "same_sign_share": 0.6,
+     "n_dates": 15,
+     "coverage": 0.407,
+     "same_sign_share": 0.533,
      "discovery": {
-      "n_periods": 1,
-      "mean": 0.06953,
-      "t": null,
-      "p_one_sided": null,
-      "p_two_sided": null
+      "n_periods": 2,
+      "mean": 0.05798,
+      "t": 5.022,
+      "p_one_sided": 0.06256686936464946,
+      "p_two_sided": 0.12513373872929892
      },
      "control_size": {
-      "n_periods": 1,
-      "mean": 0.08202,
-      "t": null,
-      "p_one_sided": null,
-      "p_two_sided": null
+      "n_periods": 2,
+      "mean": 0.07099,
+      "t": 6.433,
+      "p_one_sided": 0.0490849983992794,
+      "p_two_sided": 0.0981699967985588
      },
-     "p": null,
+     "p": 0.12513373872929892,
      "fdr_significant": false,
      "verdict": "INSUFFICIENT_DATA",
      "reasons": [
-      "nur 1 unabhängige Fenster (< 3)",
-      "Abdeckung 0.235 < 0.5",
-      "Screen nicht bestanden: p=– >= 0.1"
+      "nur 2 unabhängige Fenster (< 3)",
+      "Abdeckung 0.407 < 0.5",
+      "Screen nicht bestanden: p=0.125 >= 0.1",
+      "Vorzeichen nur an 0.533 der Stichtage gleich"
      ]
     },
     {
@@ -616,28 +634,29 @@
       "finra_short_volume"
      ],
      "lag_days": 1,
-     "n_dates": 12,
-     "coverage": 0.55,
-     "same_sign_share": 0.917,
+     "n_dates": 22,
+     "coverage": 0.651,
+     "same_sign_share": 0.591,
      "discovery": {
-      "n_periods": 2,
-      "mean": 0.06707,
-      "t": 311.967,
-      "p_one_sided": 0.001020326974128478,
-      "p_two_sided": 0.002040653948256956
+      "n_periods": 3,
+      "mean": 0.03135,
+      "t": 0.878,
+      "p_one_sided": 0.23637869518344218,
+      "p_two_sided": 0.47275739036688436
      },
      "control_size": {
-      "n_periods": 2,
-      "mean": 0.04255,
-      "t": 3.419,
-      "p_one_sided": 0.09056511137532211,
-      "p_two_sided": 0.18113022275064422
+      "n_periods": 3,
+      "mean": 0.01913,
+      "t": 0.781,
+      "p_one_sided": 0.25825620532832044,
+      "p_two_sided": 0.5165124106566409
      },
-     "p": 0.002040653948256956,
-     "fdr_significant": true,
-     "verdict": "INSUFFICIENT_DATA",
+     "p": 0.47275739036688436,
+     "fdr_significant": false,
+     "verdict": "NOT_RECURRING",
      "reasons": [
-      "nur 2 unabhängige Fenster (< 3)"
+      "Screen nicht bestanden: p=0.473 >= 0.1",
+      "Vorzeichen nur an 0.591 der Stichtage gleich"
      ]
     },
     {
@@ -653,29 +672,28 @@
       "finra_short_volume"
      ],
      "lag_days": 1,
-     "n_dates": 12,
-     "coverage": 0.55,
-     "same_sign_share": 0.667,
+     "n_dates": 22,
+     "coverage": 0.651,
+     "same_sign_share": 0.636,
      "discovery": {
-      "n_periods": 2,
-      "mean": 0.02968,
-      "t": 1.423,
-      "p_one_sided": 0.1949919893651727,
-      "p_two_sided": 0.3899839787303454
+      "n_periods": 3,
+      "mean": 0.01636,
+      "t": 0.911,
+      "p_one_sided": 0.22932088970124742,
+      "p_two_sided": 0.45864177940249484
      },
      "control_size": {
-      "n_periods": 2,
-      "mean": 0.02358,
-      "t": 1.139,
-      "p_one_sided": 0.22929880299990948,
-      "p_two_sided": 0.45859760599981897
+      "n_periods": 3,
+      "mean": 0.01171,
+      "t": 0.695,
+      "p_one_sided": 0.2795135585470585,
+      "p_two_sided": 0.559027117094117
      },
-     "p": 0.3899839787303454,
+     "p": 0.45864177940249484,
      "fdr_significant": false,
-     "verdict": "INSUFFICIENT_DATA",
+     "verdict": "NOT_RECURRING",
      "reasons": [
-      "nur 2 unabhängige Fenster (< 3)",
-      "Screen nicht bestanden: p=0.39 >= 0.1"
+      "Screen nicht bestanden: p=0.459 >= 0.1"
      ]
     },
     {
@@ -691,30 +709,29 @@
       "finra_short_interest"
      ],
      "lag_days": 1,
-     "n_dates": 9,
-     "coverage": 0.409,
-     "same_sign_share": 0.889,
+     "n_dates": 16,
+     "coverage": 0.486,
+     "same_sign_share": 0.875,
      "discovery": {
-      "n_periods": 2,
-      "mean": 0.13254,
-      "t": 1.264,
-      "p_one_sided": 0.21307338864582526,
-      "p_two_sided": 0.4261467772916505
+      "n_periods": 3,
+      "mean": 0.1349,
+      "t": 2.226,
+      "p_one_sided": 0.07795217436328711,
+      "p_two_sided": 0.15590434872657422
      },
      "control_size": {
-      "n_periods": 2,
-      "mean": 0.10413,
-      "t": 1.218,
-      "p_one_sided": 0.21879645201388268,
-      "p_two_sided": 0.43759290402776535
+      "n_periods": 3,
+      "mean": 0.12189,
+      "t": 2.324,
+      "p_one_sided": 0.07287692687871122,
+      "p_two_sided": 0.14575385375742245
      },
-     "p": 0.4261467772916505,
+     "p": 0.15590434872657422,
      "fdr_significant": false,
      "verdict": "INSUFFICIENT_DATA",
      "reasons": [
-      "nur 2 unabhängige Fenster (< 3)",
-      "Abdeckung 0.409 < 0.5",
-      "Screen nicht bestanden: p=0.426 >= 0.1"
+      "Abdeckung 0.486 < 0.5",
+      "Screen nicht bestanden: p=0.156 >= 0.1"
      ]
     },
     {
@@ -732,30 +749,30 @@
       "candidate_ledger",
       "wikimedia_pageviews"
      ],
-     "n_dates": 9,
-     "coverage": 0.414,
-     "same_sign_share": 0.778,
+     "n_dates": 19,
+     "coverage": 0.542,
+     "same_sign_share": 0.421,
      "discovery": {
-      "n_periods": 1,
-      "mean": 0.02951,
-      "t": null,
-      "p_one_sided": null,
-      "p_two_sided": null
+      "n_periods": 2,
+      "mean": -0.01657,
+      "t": -0.36,
+      "p_one_sided": 0.6098929681027939,
+      "p_two_sided": 0.7802140637944122
      },
      "control_size": {
-      "n_periods": 1,
-      "mean": -0.01486,
-      "t": null,
-      "p_one_sided": null,
-      "p_two_sided": null
+      "n_periods": 2,
+      "mean": -0.02448,
+      "t": -2.543,
+      "p_one_sided": 0.8807618411152494,
+      "p_two_sided": 0.23847631776950118
      },
-     "p": null,
+     "p": 0.7802140637944122,
      "fdr_significant": false,
      "verdict": "INSUFFICIENT_DATA",
      "reasons": [
-      "nur 1 unabhängige Fenster (< 3)",
-      "Abdeckung 0.414 < 0.5",
-      "Screen nicht bestanden: p=– >= 0.1"
+      "nur 2 unabhängige Fenster (< 3)",
+      "Screen nicht bestanden: p=0.78 >= 0.1",
+      "Vorzeichen nur an 0.421 der Stichtage gleich"
      ]
     },
     {
@@ -773,31 +790,30 @@
       "candidate_ledger",
       "wikimedia_pageviews"
      ],
-     "n_dates": 9,
-     "coverage": 0.417,
-     "same_sign_share": 0.444,
+     "n_dates": 19,
+     "coverage": 0.548,
+     "same_sign_share": 0.526,
      "discovery": {
-      "n_periods": 1,
-      "mean": 0.00434,
-      "t": null,
-      "p_one_sided": null,
-      "p_two_sided": null
+      "n_periods": 2,
+      "mean": 0.0057,
+      "t": 4.182,
+      "p_one_sided": 0.07471223139880309,
+      "p_two_sided": 0.14942446279760618
      },
      "control_size": {
-      "n_periods": 1,
-      "mean": 0.02125,
-      "t": null,
-      "p_one_sided": null,
-      "p_two_sided": null
+      "n_periods": 2,
+      "mean": 0.01184,
+      "t": 1.258,
+      "p_one_sided": 0.2137446617815817,
+      "p_two_sided": 0.4274893235631634
      },
-     "p": null,
+     "p": 0.14942446279760618,
      "fdr_significant": false,
      "verdict": "INSUFFICIENT_DATA",
      "reasons": [
-      "nur 1 unabhängige Fenster (< 3)",
-      "Abdeckung 0.417 < 0.5",
-      "Screen nicht bestanden: p=– >= 0.1",
-      "Vorzeichen nur an 0.444 der Stichtage gleich"
+      "nur 2 unabhängige Fenster (< 3)",
+      "Screen nicht bestanden: p=0.149 >= 0.1",
+      "Vorzeichen nur an 0.526 der Stichtage gleich"
      ]
     },
     {
@@ -815,31 +831,30 @@
       "candidate_ledger",
       "wikimedia_pageviews"
      ],
-     "n_dates": 5,
-     "coverage": 0.235,
-     "same_sign_share": 0.4,
+     "n_dates": 15,
+     "coverage": 0.407,
+     "same_sign_share": 0.667,
      "discovery": {
-      "n_periods": 1,
-      "mean": 0.03379,
-      "t": null,
-      "p_one_sided": null,
-      "p_two_sided": null
+      "n_periods": 2,
+      "mean": -0.00079,
+      "t": -0.023,
+      "p_one_sided": 0.5073105236830214,
+      "p_two_sided": 0.9853789526339571
      },
      "control_size": {
-      "n_periods": 1,
-      "mean": 0.04971,
-      "t": null,
-      "p_one_sided": null,
-      "p_two_sided": null
+      "n_periods": 2,
+      "mean": 0.00815,
+      "t": 0.196,
+      "p_one_sided": 0.4384005949522414,
+      "p_two_sided": 0.8768011899044827
      },
-     "p": null,
+     "p": 0.9853789526339571,
      "fdr_significant": false,
      "verdict": "INSUFFICIENT_DATA",
      "reasons": [
-      "nur 1 unabhängige Fenster (< 3)",
-      "Abdeckung 0.235 < 0.5",
-      "Screen nicht bestanden: p=– >= 0.1",
-      "Vorzeichen nur an 0.4 der Stichtage gleich"
+      "nur 2 unabhängige Fenster (< 3)",
+      "Abdeckung 0.407 < 0.5",
+      "Screen nicht bestanden: p=0.985 >= 0.1"
      ]
     },
     {
@@ -857,29 +872,29 @@
       "candidate_ledger",
       "finra_short_volume"
      ],
-     "n_dates": 12,
-     "coverage": 0.55,
-     "same_sign_share": 0.667,
+     "n_dates": 22,
+     "coverage": 0.651,
+     "same_sign_share": 0.455,
      "discovery": {
-      "n_periods": 2,
-      "mean": 0.05604,
-      "t": 2.028,
-      "p_one_sided": 0.14579615308559846,
-      "p_two_sided": 0.2915923061711969
+      "n_periods": 3,
+      "mean": 0.01585,
+      "t": 0.367,
+      "p_one_sided": 0.37451963816239286,
+      "p_two_sided": 0.7490392763247857
      },
      "control_size": {
-      "n_periods": 2,
-      "mean": 0.03911,
-      "t": 1.137,
-      "p_one_sided": 0.2295917719114651,
-      "p_two_sided": 0.4591835438229302
+      "n_periods": 3,
+      "mean": 0.00618,
+      "t": 0.161,
+      "p_one_sided": 0.44350843744051094,
+      "p_two_sided": 0.8870168748810219
      },
-     "p": 0.2915923061711969,
+     "p": 0.7490392763247857,
      "fdr_significant": false,
-     "verdict": "INSUFFICIENT_DATA",
+     "verdict": "NOT_RECURRING",
      "reasons": [
-      "nur 2 unabhängige Fenster (< 3)",
-      "Screen nicht bestanden: p=0.292 >= 0.1"
+      "Screen nicht bestanden: p=0.749 >= 0.1",
+      "Vorzeichen nur an 0.455 der Stichtage gleich"
      ]
     },
     {
@@ -896,28 +911,29 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 21,
+     "n_dates": 31,
      "coverage": 1.0,
-     "same_sign_share": 0.619,
+     "same_sign_share": 0.516,
      "discovery": {
-      "n_periods": 3,
-      "mean": 0.00758,
-      "t": 0.484,
-      "p_one_sided": 0.33810905648978956,
-      "p_two_sided": 0.6762181129795791
+      "n_periods": 4,
+      "mean": -0.00426,
+      "t": -0.263,
+      "p_one_sided": 0.5950784303707706,
+      "p_two_sided": 0.809843139258459
      },
      "control_size": {
-      "n_periods": 3,
-      "mean": 0.01189,
-      "t": 1.387,
-      "p_one_sided": 0.14991921994731283,
-      "p_two_sided": 0.29983843989462566
+      "n_periods": 4,
+      "mean": -0.00487,
+      "t": -0.273,
+      "p_one_sided": 0.5987972477524923,
+      "p_two_sided": 0.8024055044950154
      },
-     "p": 0.6762181129795791,
+     "p": 0.809843139258459,
      "fdr_significant": false,
      "verdict": "NOT_RECURRING",
      "reasons": [
-      "Screen nicht bestanden: p=0.676 >= 0.1"
+      "Screen nicht bestanden: p=0.81 >= 0.1",
+      "Vorzeichen nur an 0.516 der Stichtage gleich"
      ]
     },
     {
@@ -934,49 +950,61 @@
      "sources": [
       "candidate_ledger"
      ],
-     "n_dates": 21,
+     "n_dates": 31,
      "coverage": 1.0,
-     "same_sign_share": 0.667,
+     "same_sign_share": 0.613,
      "discovery": {
-      "n_periods": 3,
-      "mean": -0.01489,
-      "t": -0.881,
-      "p_one_sided": 0.7643146119453722,
-      "p_two_sided": 0.47137077610925565
+      "n_periods": 4,
+      "mean": -0.00474,
+      "t": -0.302,
+      "p_one_sided": 0.6088652800540256,
+      "p_two_sided": 0.7822694398919487
      },
      "control_size": {
-      "n_periods": 3,
-      "mean": -0.00757,
-      "t": -0.526,
-      "p_one_sided": 0.6743229448672814,
-      "p_two_sided": 0.6513541102654373
+      "n_periods": 4,
+      "mean": 0.00076,
+      "t": 0.058,
+      "p_one_sided": 0.4788264179962929,
+      "p_two_sided": 0.9576528359925858
      },
-     "p": 0.47137077610925565,
+     "p": 0.7822694398919487,
      "fdr_significant": false,
      "verdict": "NOT_RECURRING",
      "reasons": [
-      "Screen nicht bestanden: p=0.471 >= 0.1"
+      "Screen nicht bestanden: p=0.782 >= 0.1"
      ]
     }
    ],
    "unexplained_segments": [
     {
      "segment": "high_short_interest",
-     "excess_abs_residual": 0.02679,
-     "t": 4.143,
-     "periods": 5,
-     "p_two_sided": 0.01434,
+     "excess_abs_residual": 0.02752,
+     "t": 5.163,
+     "periods": 6,
+     "p_two_sided": 0.00357,
      "n_segments_tested": 13,
      "dimensions": [
       "positioning"
+     ]
+    },
+    {
+     "segment": "sector:Technology",
+     "excess_abs_residual": 0.05133,
+     "t": 3.931,
+     "periods": 6,
+     "p_two_sided": 0.01105,
+     "n_segments_tested": 13,
+     "dimensions": [
+      "fundamentals",
+      "earnings_momentum"
      ]
     }
    ]
   },
   "20": {
-   "verified_errors": 10154,
-   "dates": 36,
-   "mean_abs_error": 0.3781,
+   "verified_errors": 10507,
+   "dates": 38,
+   "mean_abs_error": 0.3759,
    "ensemble_ic": {
     "n_periods": 1,
     "mean": -0.33939,
@@ -1121,17 +1149,17 @@
    },
    "audits": [],
    "status": "PENDING_FORWARD",
-   "reason": "2 unabhängige Forward-Fenster fertig; nächste Prüfung 1/1 bei 4 Fenstern",
+   "reason": "3 unabhängige Forward-Fenster fertig; nächste Prüfung 1/1 bei 4 Fenstern",
    "forward": {
     "start_after": "2026-11-07",
-    "complete_periods": 2,
+    "complete_periods": 3,
     "looks": []
    },
    "option_check": {
     "status": "NOT_REACHED",
     "reason": "Aktienhypothese (noch) nicht erfolgreich"
    },
-   "next_decision": "2 unabhängige Forward-Fenster fertig; nächste Prüfung 1/1 bei 4 Fenstern"
+   "next_decision": "3 unabhängige Forward-Fenster fertig; nächste Prüfung 1/1 bei 4 Fenstern"
   }
  ],
  "data_gaps": [
@@ -1139,7 +1167,7 @@
    "gap_id": "error:history:pv_shock_l1:5d",
    "kind": "history_too_short",
    "horizon": 5,
-   "finding": "pv_shock_l1: nur 1 unabhängige Fenster (< 3); Abdeckung 0.417 < 0.5; Screen nicht bestanden: p=– >= 0.1",
+   "finding": "pv_shock_l1: nur 2 unabhängige Fenster (< 3); Screen nicht bestanden: p=0.723 >= 0.1; Vorzeichen nur an 0.368 der Stichtage gleich",
    "severity": 0.5,
    "dimensions": [
     "attention",
@@ -1154,7 +1182,7 @@
    "gap_id": "error:history:pv_shock_l5:5d",
    "kind": "history_too_short",
    "horizon": 5,
-   "finding": "pv_shock_l5: nur 1 unabhängige Fenster (< 3); Abdeckung 0.235 < 0.5; Screen nicht bestanden: p=– >= 0.1",
+   "finding": "pv_shock_l5: nur 2 unabhängige Fenster (< 3); Abdeckung 0.407 < 0.5; Screen nicht bestanden: p=0.125 >= 0.1; Vorzeichen nur an 0.533 der Stichtage gleich",
    "severity": 0.5,
    "dimensions": [
     "attention",
@@ -1166,34 +1194,10 @@
    "decision": "Quelle läuft bereits – Historie wächst, erneute Prüfung automatisch"
   },
   {
-   "gap_id": "error:history:short_vol_ratio_l1:5d",
-   "kind": "history_too_short",
-   "horizon": 5,
-   "finding": "short_vol_ratio_l1: nur 2 unabhängige Fenster (< 3)",
-   "severity": 0.5,
-   "dimensions": [],
-   "sources": [
-    "finra_short_volume"
-   ],
-   "decision": "Quelle läuft bereits – Historie wächst, erneute Prüfung automatisch"
-  },
-  {
-   "gap_id": "error:history:short_vol_ratio_chg_l1:5d",
-   "kind": "history_too_short",
-   "horizon": 5,
-   "finding": "short_vol_ratio_chg_l1: nur 2 unabhängige Fenster (< 3); Screen nicht bestanden: p=0.39 >= 0.1",
-   "severity": 0.5,
-   "dimensions": [],
-   "sources": [
-    "finra_short_volume"
-   ],
-   "decision": "Quelle läuft bereits – Historie wächst, erneute Prüfung automatisch"
-  },
-  {
    "gap_id": "error:history:days_to_cover_l1:5d",
    "kind": "history_too_short",
    "horizon": 5,
-   "finding": "days_to_cover_l1: nur 2 unabhängige Fenster (< 3); Abdeckung 0.409 < 0.5; Screen nicht bestanden: p=0.426 >= 0.1",
+   "finding": "days_to_cover_l1: Abdeckung 0.486 < 0.5; Screen nicht bestanden: p=0.156 >= 0.1",
    "severity": 0.5,
    "dimensions": [
     "positioning"
@@ -1207,7 +1211,7 @@
    "gap_id": "error:history:pv_shock_l1*short_pct_float:5d",
    "kind": "history_too_short",
    "horizon": 5,
-   "finding": "pv_shock_l1*short_pct_float: nur 1 unabhängige Fenster (< 3); Abdeckung 0.414 < 0.5; Screen nicht bestanden: p=– >= 0.1",
+   "finding": "pv_shock_l1*short_pct_float: nur 2 unabhängige Fenster (< 3); Screen nicht bestanden: p=0.78 >= 0.1; Vorzeichen nur an 0.421 der Stichtage gleich",
    "severity": 0.5,
    "dimensions": [
     "attention",
@@ -1222,7 +1226,7 @@
    "gap_id": "error:history:pv_shock_l1*scan_day_ret:5d",
    "kind": "history_too_short",
    "horizon": 5,
-   "finding": "pv_shock_l1*scan_day_ret: nur 1 unabhängige Fenster (< 3); Abdeckung 0.417 < 0.5; Screen nicht bestanden: p=– >= 0.1; Vorzeichen nur an 0.444 der Stichtage gleich",
+   "finding": "pv_shock_l1*scan_day_ret: nur 2 unabhängige Fenster (< 3); Screen nicht bestanden: p=0.149 >= 0.1; Vorzeichen nur an 0.526 der Stichtage gleich",
    "severity": 0.5,
    "dimensions": [
     "attention",
@@ -1237,7 +1241,7 @@
    "gap_id": "error:history:pv_shock_l5*sentiment_drift:5d",
    "kind": "history_too_short",
    "horizon": 5,
-   "finding": "pv_shock_l5*sentiment_drift: nur 1 unabhängige Fenster (< 3); Abdeckung 0.235 < 0.5; Screen nicht bestanden: p=– >= 0.1; Vorzeichen nur an 0.4 der Stichtage gleich",
+   "finding": "pv_shock_l5*sentiment_drift: nur 2 unabhängige Fenster (< 3); Abdeckung 0.407 < 0.5; Screen nicht bestanden: p=0.985 >= 0.1",
    "severity": 0.5,
    "dimensions": [
     "attention",
@@ -1249,23 +1253,11 @@
    "decision": "Quelle läuft bereits – Historie wächst, erneute Prüfung automatisch"
   },
   {
-   "gap_id": "error:history:short_vol_ratio_l1*sentiment_score:5d",
-   "kind": "history_too_short",
-   "horizon": 5,
-   "finding": "short_vol_ratio_l1*sentiment_score: nur 2 unabhängige Fenster (< 3); Screen nicht bestanden: p=0.292 >= 0.1",
-   "severity": 0.5,
-   "dimensions": [],
-   "sources": [
-    "finra_short_volume"
-   ],
-   "decision": "Quelle läuft bereits – Historie wächst, erneute Prüfung automatisch"
-  },
-  {
    "gap_id": "error:segment:high_short_interest:5d",
    "kind": "unexplained_segment",
    "horizon": 5,
    "severity": 1.0,
-   "finding": "unerklärter Fehler im Segment high_short_interest um 0.02679 höher (t=4.143, 5 Fenster)",
+   "finding": "unerklärter Fehler im Segment high_short_interest um 0.02752 höher (t=5.163, 6 Fenster)",
    "dimensions": [
     "positioning"
    ],
@@ -1290,6 +1282,44 @@
    "decision": "Quelle der Dimension prüfen/aufnehmen (menschliche Freigabe)"
   },
   {
+   "gap_id": "error:segment:sector:Technology:5d",
+   "kind": "unexplained_segment",
+   "horizon": 5,
+   "severity": 0.983,
+   "finding": "unerklärter Fehler im Segment sector:Technology um 0.05133 höher (t=3.931, 6 Fenster)",
+   "dimensions": [
+    "fundamentals",
+    "earnings_momentum"
+   ],
+   "sources": [
+    {
+     "source": "earnings_calendar_history",
+     "status": "candidate",
+     "license": "ok",
+     "access": "pending",
+     "historical_coverage": "declared_unverified",
+     "usable_now": false
+    },
+    {
+     "source": "ibes_estimate_revisions",
+     "status": "candidate",
+     "license": "review_required",
+     "access": "pending",
+     "historical_coverage": "declared_unverified",
+     "usable_now": false
+    },
+    {
+     "source": "sec_financial_statements",
+     "status": "candidate",
+     "license": "ok",
+     "access": "pending",
+     "historical_coverage": "declared_unverified",
+     "usable_now": false
+    }
+   ],
+   "decision": "Quelle der Dimension prüfen/aufnehmen (menschliche Freigabe)"
+  },
+  {
    "gap_id": "error:periods:20d",
    "kind": "independent_periods",
    "horizon": 20,
@@ -1302,6 +1332,28 @@
  ],
  "decisions": [
   {
+   "subject": "earnings_calendar_history",
+   "decision": "propose_data_source",
+   "because": "Fehlerlücken ['error:segment:sector:Technology:5d']; Priorität 0.33333",
+   "blocked_by": [
+    "access"
+   ],
+   "priority": {
+    "priority": 0.33333
+   }
+  },
+  {
+   "subject": "sec_financial_statements",
+   "decision": "propose_data_source",
+   "because": "Fehlerlücken ['error:segment:sector:Technology:5d']; Priorität 0.33333",
+   "blocked_by": [
+    "access"
+   ],
+   "priority": {
+    "priority": 0.33333
+   }
+  },
+  {
    "subject": "cboe_put_call",
    "decision": "propose_data_source",
    "because": "Fehlerlücken ['error:segment:high_short_interest:5d']; Priorität 0.33333",
@@ -1311,6 +1363,18 @@
    ],
    "priority": {
     "priority": 0.33333
+   }
+  },
+  {
+   "subject": "ibes_estimate_revisions",
+   "decision": "propose_data_source",
+   "because": "Fehlerlücken ['error:segment:sector:Technology:5d']; Priorität 0.2",
+   "blocked_by": [
+    "license",
+    "access"
+   ],
+   "priority": {
+    "priority": 0.2
    }
   }
  ],
@@ -1340,6 +1404,78 @@
   "status": "OK"
  },
  "data_acquisition": [
+  {
+   "source": "earnings_calendar_history",
+   "dimensions": [
+    "event_risk",
+    "earnings_momentum"
+   ],
+   "current_uncertainty": 1.0,
+   "expected_information_gain": 1.0,
+   "available": false,
+   "blocked_by": [
+    "access"
+   ],
+   "reliability": 1.0,
+   "acquisition_cost": 3,
+   "priority": 0.33333,
+   "onboarding_checklist": {
+    "provenance": "ok",
+    "license": "ok",
+    "access": "pending",
+    "historical_coverage": "declared_unverified",
+    "timestamp_integrity": "declared_unverified",
+    "revision_analysis": "pending",
+    "missing_data_analysis": "pending",
+    "leakage_audit": "pending",
+    "incremental_oos_test": "pending"
+   },
+   "license": "gemeinfrei (US Government)",
+   "unverified": [
+    "historical_coverage",
+    "timestamp_integrity"
+   ],
+   "driven_by_error_gaps": [
+    "error:segment:sector:Technology:5d"
+   ],
+   "note": "nicht vertrauenswürdig bis alle Schritte 'ok/done'"
+  },
+  {
+   "source": "sec_financial_statements",
+   "dimensions": [
+    "earnings_momentum",
+    "fundamentals"
+   ],
+   "current_uncertainty": 1.0,
+   "expected_information_gain": 1.0,
+   "available": false,
+   "blocked_by": [
+    "access"
+   ],
+   "reliability": 1.0,
+   "acquisition_cost": 3,
+   "priority": 0.33333,
+   "onboarding_checklist": {
+    "provenance": "ok",
+    "license": "ok",
+    "access": "pending",
+    "historical_coverage": "declared_unverified",
+    "timestamp_integrity": "declared_unverified",
+    "revision_analysis": "pending",
+    "missing_data_analysis": "pending",
+    "leakage_audit": "pending",
+    "incremental_oos_test": "pending"
+   },
+   "license": "gemeinfrei (US Government)",
+   "unverified": [
+    "historical_coverage",
+    "timestamp_integrity"
+   ],
+   "driven_by_error_gaps": [
+    "error:segment:sector:Technology:5d"
+   ],
+   "note": "nicht vertrauenswürdig bis alle Schritte 'ok/done'"
+  },
   {
    "source": "cboe_put_call",
    "dimensions": [
@@ -1376,6 +1512,43 @@
     "error:segment:high_short_interest:5d"
    ],
    "note": "nicht vertrauenswürdig bis alle Schritte 'ok/done'"
+  },
+  {
+   "source": "ibes_estimate_revisions",
+   "dimensions": [
+    "earnings_momentum"
+   ],
+   "current_uncertainty": 1.0,
+   "expected_information_gain": 1.0,
+   "available": false,
+   "blocked_by": [
+    "license",
+    "access"
+   ],
+   "reliability": 1.0,
+   "acquisition_cost": 5,
+   "priority": 0.2,
+   "onboarding_checklist": {
+    "provenance": "ok",
+    "license": "review_required",
+    "access": "pending",
+    "historical_coverage": "declared_unverified",
+    "timestamp_integrity": "declared_unverified",
+    "revision_analysis": "declared_unverified",
+    "missing_data_analysis": "pending",
+    "leakage_audit": "pending",
+    "incremental_oos_test": "pending"
+   },
+   "license": "kommerziell, REVIEW_REQUIRED",
+   "unverified": [
+    "historical_coverage",
+    "timestamp_integrity",
+    "revision_analysis"
+   ],
+   "driven_by_error_gaps": [
+    "error:segment:sector:Technology:5d"
+   ],
+   "note": "nicht vertrauenswürdig bis alle Schritte 'ok/done'"
   }
  ],
  "forward_budget": {
@@ -1392,7 +1565,7 @@
   "problems": []
  },
  "summary": {
-  "verified_forecast_rows": 12755,
+  "verified_forecast_rows": 12856,
   "patterns_recurring": 0,
   "patterns_explained_by_known_factor": 1,
   "registered_total": 1,
@@ -1409,7 +1582,7 @@
   },
   "frozen_looks": 0,
   "audits": 0,
-  "data_gaps": 11,
+  "data_gaps": 9,
   "skipped_by_memory": 0,
   "health": "OK"
  }

@@ -1,12 +1,8 @@
 {
- "active": true,
- "reasons": [
-  "MODEL DRIFT SEVERE: 50% der Modelle 'deteriorating'"
- ],
+ "active": false,
+ "reasons": [],
  "components": {
-  "drift": [
-   "MODEL DRIFT SEVERE: 50% der Modelle 'deteriorating'"
-  ],
+  "drift": [],
   "model": [],
   "data": []
  },
@@ -16,7 +12,7 @@
   "independent_significance": false,
   "production_promotion_eligible": false,
   "raw_rows": 12,
-  "raw_t_12": 0.610192,
+  "raw_t_12": 1.043238,
   "trigger_is_conservative": true
  },
  "drift": {
@@ -30,53 +26,52 @@
     "vix": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": 17.39,
+     "value": 14.82,
      "p01": 12.2374,
      "p99": 33.3101
     },
     "vix_chg_21": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": -7.17,
+     "value": -11.54,
      "p01": -11.8762,
      "p99": 13.7307
     },
     "spy_trend_200": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": -0.0057,
+     "value": 0.0101,
      "p01": -0.1303,
      "p99": 0.1626
     },
     "spy_mom_63": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": -0.0565,
+     "value": -0.0372,
      "p01": -0.1323,
      "p99": 0.1471
     },
     "tnx": {
      "level": "MODERATE",
-     "excess": 0.0536,
-     "value": 4.979,
+     "excess": 0.0669,
+     "value": 5.028,
      "p01": 1.0993,
      "p99": 4.7817
     },
     "curve_10y_3m": {
      "level": "NORMAL",
      "excess": 0.0,
-     "value": 0.689,
+     "value": 0.698,
      "p01": -1.5086,
      "p99": 2.0797
     }
    }
   },
   "model": {
-   "level": "SEVERE",
-   "share_deteriorating": 0.5,
+   "level": "MODERATE",
+   "share_deteriorating": 0.333,
    "deteriorating": [
     "enet_xs20_v1",
-    "hgb_xs20_v1",
     "momentum_12_1"
    ],
    "n_models": 6
@@ -85,11 +80,11 @@
  "canonical": false,
  "see": "outputs/state/system_state.json",
  "fallback": "Referenz (statisches Ensemble); keine HC-Alerts",
- "updated": "2026-12-19T14:34:32+00:00",
+ "updated": "2026-12-26T15:09:47+00:00",
  "independent_forward_audit": {
   "status": "INSUFFICIENT_EVIDENCE",
   "metric": "fwd_xs_20 (cross-sectional stock return, NOT options net P&L)",
-  "unique_signal_dates": 10,
+  "unique_signal_dates": 11,
   "independent_blocks_upper_bound": 0,
   "hac_t_stat": null,
   "alpha_after_costs": "NOT_EVALUATED",

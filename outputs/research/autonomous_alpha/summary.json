@@ -1,5 +1,5 @@
 {
-  "appended": 6,
+  "appended": 75,
   "by_kind": {
     "factory_battery": 7,
     "factory_plan": 39,
@@ -12,19 +12,20 @@
     "DATA_GAP": 20,
     "FORWARD_OBSERVED_UNVALIDATED": 6,
     "INCONCLUSIVE": 2,
-    "REJECTED": 63,
+    "NOT_TESTED": 14,
+    "REJECTED": 49,
     "REJECTED_SO_FAR": 5,
     "RETEST_LATER": 4,
     "SELECTED": 1,
     "VALID": 1
   },
-  "generated": "2026-11-28T17:11:13+00:00",
+  "generated": "2026-12-26T15:11:11+00:00",
   "locked_holdout_policy": "CONTAMINATED",
   "n_experiments": 120,
   "n_forward_observation_sets_unvalidated": 6,
   "n_historically_tested": 75,
   "n_prospectively_confirmed": 0,
-  "n_unique_events": 341,
+  "n_unique_events": 416,
   "next_action": "KEEP_SHADOW_AND_COLLECT_FORWARD",
   "production_effect": "NONE",
   "schema": "alpha-experiment-v1",
@@ -36,7 +37,7 @@
       "factory_battery": {
         "path": "outputs/research/factory_results.json",
         "records": 1,
-        "sha256": "5888f2a2ef1742717d6c295fe769fa868a7c9693ce6fe1cfa9862f35b3584283"
+        "sha256": "00ef0bf87d7fb514643cae228d418ef5b301be2eb2303b9297e99df65cc9308b"
       },
       "factory_plan": {
         "path": "outputs/research/factory_plan.json",
@@ -46,19 +47,19 @@
       "ml_forward": {
         "path": "outputs/research/ml_forward.json",
         "records": 6,
-        "sha256": "33404fe278802e264db4247be325b98fd13b5eebe53455da2c882c4eab2c285a"
+        "sha256": "5c9f5d39b11a9e23b2dfffd85a5103a09bcc833fe5dda4a33792f796cc104065"
       },
       "ml_models": {
         "path": "outputs/research/ml_research.json",
         "records": 6,
-        "sha256": "28a764429694a25fa37345d55c10b40fb14f4f1452dc411780a1085ff82446c5"
+        "sha256": "32b6e5103727463a5e4f4ced866330a10f2d89ca4c7201cd510bf6a67af94c4d"
       },
       "research_lab": {
         "path": "outputs/research/hypothesis_db.json",
         "records": 62,
-        "sha256": "9737d47417ffed068a53dced52b0a7c16a8a4ed97a0e250d72c8f52b46ec4ab5"
+        "sha256": "144a7aa1a54ef9a6a3d6d61a99d0708de1bf205b7e85127397d9606cfc0e36a6"
       }
     }
   },
-  "total_unique": 341
+  "total_unique": 416
 }

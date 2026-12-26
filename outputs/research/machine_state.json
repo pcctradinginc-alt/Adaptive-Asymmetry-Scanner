@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-19T14:34:32+00:00",
+ "generated": "2026-12-26T15:09:48+00:00",
  "self_assessment": {
   "overall_calibration": "WEAK",
   "world_model_uncertainty": "MODERATE",
   "world_model_validation": "MODIFY",
-  "meta_learning": "NEED_MORE_DATA",
+  "meta_learning": "REJECT",
   "next_architecture": "KEEP_CHAMPION",
-  "safe_mode": true
+  "safe_mode": false
  },
  "what_do_we_know": [
-  "Referenz (statisches Ensemble; KEIN registrierter Champion) OOS 2021–2025H1: Expectancy 0.001 je Position, Sharpe 0.135, Trefferquote 0.4826",
-  "Regime-Abhängigkeit: vix_lt_20 -0.00276, vix_ge_20 0.00689, spy_uptrend -0.00126, spy_downtrend 0.00818",
+  "Referenz (statisches Ensemble; KEIN registrierter Champion) OOS 2021–2025H1: Expectancy 0.00064 je Position, Sharpe 0.085, Trefferquote 0.4808",
+  "Regime-Abhängigkeit: vix_lt_20 -0.00429, vix_ge_20 0.00836, spy_uptrend -0.00189, spy_downtrend 0.0087",
   "Abstinenz-Regel historisch [2019, 2020] (Status CONTAMINATED, zählt nicht): aktiv 0.01658 vs. inaktiv 0.00311 (t=1.68)",
   "Abstinenz-Regel VORWÄRTS ab 2026-09-29: 0 aktive / 2 inaktive fertige Kohorten, Status ACCUMULATING"
  ],
  "what_are_we_uncertain_about": [
   "80-%-Intervalle: roh 0.6619, korrigiert 0.7818; P(>+10 %) Skill -0.1638",
-  "World-Model-Unsicherheit 0.4036; nicht verfügbar: ['earnings_momentum', 'inventories']"
+  "World-Model-Unsicherheit 0.4996; nicht verfügbar: ['earnings_momentum']"
  ],
  "where_are_we_systematically_wrong": [
   "UNKNOWN_CLUSTER_001: {'lottery': 'lottery_profile', 'vix': 'vix_lt_20'} (Fehler -0.1868, Lift 2.55, Abdeckung LOW)",
@@ -30,29 +30,28 @@
   "UNKNOWN_CLUSTER_009: {'momentum': 'loser_12m', 'beta': 'high_beta'} (Fehler -0.1672, Lift 1.59, Abdeckung LOW)",
   "UNKNOWN_CLUSTER_010: {'momentum': 'winner_12m', 'recent_move': 'extreme_5d_move'} (Fehler -0.1644, Lift 1.53, Abdeckung LOW)",
   "UNKNOWN_CLUSTER_011: {'liquidity': 'liquid', 'recent_move': 'extreme_5d_move'} (Fehler -0.1638, Lift 1.5, Abdeckung LOW)",
-  "Überkonfident im Bucket 55–60 %: prognostiziert 0.5973, realisiert 0.4615 (n=208)"
+  "Überkonfident im Bucket 50–55 %: prognostiziert 0.51, realisiert 0.4593 (n=18439)",
+  "Überkonfident im Bucket 55–60 %: prognostiziert 0.5714, realisiert 0.4423 (n=260)"
  ],
  "which_assumptions_are_stale": [
-  "tnx: Wert 4.979 außerhalb Trainingsband [1.0993, 4.7817]"
+  "tnx: Wert 5.028 außerhalb Trainingsband [1.0993, 4.7817]"
  ],
  "which_models_are_redundant": [
   "rs_63 ≡ mom_3m (identische Querschnittsränge, Audit A1)",
-  "momentum_12_1: Leave-one-out-Beitrag -3e-05 (≤ 0 = entbehrlich)",
-  "enet_xs20_v1: Leave-one-out-Beitrag -0.00025 (≤ 0 = entbehrlich)",
-  "hgb_asym20_v1: Leave-one-out-Beitrag -0.00019 (≤ 0 = entbehrlich)"
+  "hgb_asym20_v1: Leave-one-out-Beitrag -0.00064 (≤ 0 = entbehrlich)",
+  "hgb_xs20_risk_regime_v1: Leave-one-out-Beitrag -0.00017 (≤ 0 = entbehrlich)"
  ],
  "which_features_are_decaying": [
-  "log_dollar_vol: IC 0.0584 -> -0.008 (t=-2.51)",
-  "Modell momentum_12_1: 0.0382 -> -0.2207 (t=-5.58)",
-  "Modell enet_xs20_v1: 0.0526 -> -0.3148 (t=-6.08)",
-  "Modell hgb_xs20_v1: -0.0124 -> -0.1871 (t=-4.35)",
-  "vol_60: Strukturbruch um 2019-08-02 (CUSUM 1.421)"
+  "log_dollar_vol: IC 0.0581 -> -0.0145 (t=-2.7)",
+  "Modell momentum_12_1: 0.0366 -> -0.2093 (t=-4.96)",
+  "Modell enet_xs20_v1: 0.048 -> -0.2635 (t=-4.27)",
+  "vol_60: Strukturbruch um 2019-08-02 (CUSUM 1.406)"
  ],
  "where_is_data_quality_low": [
   "nasdaq100_members: FAIL"
  ],
  "where_is_model_disagreement_high": [
-  "aktuell NORMAL (mittlere Rang-Streuung 0.2587)"
+  "aktuell NORMAL (mittlere Rang-Streuung 0.2683)"
  ],
  "research_tracks_with_real_oos_value": [],
  "research_tracks_wasting_resources": [
@@ -65,14 +64,14 @@
  ],
  "highest_research_priority": "Warum verliert enet_xs20_v1 an Prognosekraft (t=-2.5)?",
  "option_learner_gaps": [
-  "[1.0] Merkmal news_novelty nur in 0% der 1981 geprüften Labels befüllt – vom Modell verworfen",
-  "[1.0] Merkmal news_novelty nur in 0% der 2571 geprüften Labels befüllt – vom Modell verworfen",
-  "[0.798] Merkmal dealer_oi_ratio nur in 20% der 2571 geprüften Labels befüllt – vom Modell verworfen",
-  "[0.788] Merkmal impact nur in 21% der 2571 geprüften Labels befüllt – vom Modell verworfen",
-  "[0.788] Merkmal options_skew_25d nur in 21% der 2571 geprüften Labels befüllt – vom Modell verworfen",
-  "[0.788] Merkmal surprise nur in 21% der 2571 geprüften Labels befüllt – vom Modell verworfen",
-  "[0.786] Merkmal options_skew_ratio nur in 21% der 2571 geprüften Labels befüllt – vom Modell verworfen",
-  "[0.752] Merkmal dealer_oi_ratio nur in 25% der 1981 geprüften Labels befüllt – vom Modell verworfen"
+  "[1.0] Merkmal news_novelty nur in 0% der 2185 geprüften Labels befüllt – vom Modell verworfen",
+  "[1.0] Merkmal news_novelty nur in 0% der 2990 geprüften Labels befüllt – vom Modell verworfen",
+  "[0.818] Merkmal dealer_oi_ratio nur in 18% der 2990 geprüften Labels befüllt – vom Modell verworfen",
+  "[0.811] Merkmal impact nur in 19% der 2990 geprüften Labels befüllt – vom Modell verworfen",
+  "[0.811] Merkmal surprise nur in 19% der 2990 geprüften Labels befüllt – vom Modell verworfen",
+  "[0.807] Merkmal options_skew_25d nur in 19% der 2990 geprüften Labels befüllt – vom Modell verworfen",
+  "[0.806] Merkmal options_skew_ratio nur in 19% der 2990 geprüften Labels befüllt – vom Modell verworfen",
+  "[0.8] Walk-Forward NOT_VALIDATED (Rang-IC t 9.511, KI [-0.188768, -0.039242])"
  ],
  "open_improvement_tasks": [
   "[P1] IMP-4a0d2d31 Merkmal news_novelty im Options-Lernmodell leer (NOTIFIED)",
@@ -85,195 +84,196 @@
  },
  "alpha_to_options": [
   "Status NEED_MORE_DATA · Prüfpläne 0 · Einstufungen {} · Abdeckung NEED_MORE_DATA · Ökonomie NEED_MORE_DATA",
-  "Fehlende Daten: {'ABSTAIN:CAPITAL_ABOVE_MAX': 30, 'ABSTAIN:IV_ABOVE_MAX': 2, 'ABSTAIN:IV_UNKNOWN': 8, 'ABSTAIN:LONG_BID_BELOW_MIN': 8, 'ABSTAIN:LONG_OPEN_INTEREST_BELOW_MIN': 142}",
+  "Fehlende Daten: {'ABSTAIN:CAPITAL_ABOVE_MAX': 33, 'ABSTAIN:IV_ABOVE_MAX': 2, 'ABSTAIN:IV_UNKNOWN': 8, 'ABSTAIN:LONG_BID_BELOW_MIN': 8, 'ABSTAIN:LONG_OPEN_INTEREST_BELOW_MIN': 170}",
   "Problematische Regime: {'vix_ge_20|spy_uptrend': {'mean': -0.377522, 'n': 28}}"
  ],
  "error_driven_research": [
-  "5 T: 11841 geprüfte Forward-Fehler an 47 Stichtagen; Ensemble-IC je unabhängigem Fenster -0.05647 (t=-0.673, 5 Fenster); Muster: OK",
-  "20 T: 10154 geprüfte Forward-Fehler an 36 Stichtagen; Ensemble-IC je unabhängigem Fenster -0.33939 (t=None, 1 Fenster); Muster: DATA_GAP",
+  "5 T: 12749 geprüfte Forward-Fehler an 51 Stichtagen; Ensemble-IC je unabhängigem Fenster -0.05394 (t=-0.787, 6 Fenster); Muster: OK",
+  "20 T: 10507 geprüfte Forward-Fehler an 38 Stichtagen; Ensemble-IC je unabhängigem Fenster -0.33939 (t=None, 1 Fenster); Muster: DATA_GAP",
   "Testbudget: 1/24 Slots belegt, Slot-Alpha 0.00208 (familienweise <= 0.05)",
-  "ERR-d6695229 sentiment_score (5 T): PENDING_FORWARD – 2 unabhängige Forward-Fenster fertig; nächste Prüfung 1/1 bei 4 Fenstern",
-  "Datenlücke: unerklärter Fehler im Segment high_short_interest um 0.02679 höher (t=4.143, 5 Fenster) -> positioning"
+  "ERR-d6695229 sentiment_score (5 T): PENDING_FORWARD – 3 unabhängige Forward-Fenster fertig; nächste Prüfung 1/1 bei 4 Fenstern",
+  "Datenlücke: unerklärter Fehler im Segment high_short_interest um 0.02752 höher (t=5.163, 6 Fenster) -> positioning",
+  "Datenlücke: unerklärter Fehler im Segment sector:Technology um 0.05133 höher (t=3.931, 6 Fenster) -> fundamentals, earnings_momentum"
  ],
  "feature_decay": {
   "mom_12_1": {
-   "n": 618,
-   "ic_all": -0.0022,
-   "ic_prev_52w": 0.0094,
-   "ic_last_52w": 0.0014,
-   "ic_last_13w": -0.0489,
-   "delta_t": -0.21,
+   "n": 619,
+   "ic_all": -0.0028,
+   "ic_prev_52w": 0.007,
+   "ic_last_52w": -0.002,
+   "ic_last_13w": -0.0643,
+   "delta_t": -0.24,
    "structural_break": {
     "break": false,
-    "stat": 1.062,
+    "stat": 1.031,
     "at": null
    },
    "status": "stable"
   },
   "mom_3m": {
-   "n": 648,
-   "ic_all": -0.0109,
-   "ic_prev_52w": -0.0052,
-   "ic_last_52w": -0.0301,
-   "ic_last_13w": -0.0244,
-   "delta_t": -0.7,
+   "n": 649,
+   "ic_all": -0.0111,
+   "ic_prev_52w": -0.007,
+   "ic_last_52w": -0.0313,
+   "ic_last_13w": -0.0308,
+   "delta_t": -0.69,
    "structural_break": {
     "break": false,
-    "stat": 1.268,
+    "stat": 1.277,
     "at": null
    },
    "status": "stable"
   },
   "rev_1m": {
-   "n": 648,
+   "n": 649,
    "ic_all": -0.0207,
-   "ic_prev_52w": -0.0044,
-   "ic_last_52w": -0.0373,
-   "ic_last_13w": -0.1452,
-   "delta_t": -0.95,
+   "ic_prev_52w": -0.0057,
+   "ic_last_52w": -0.0359,
+   "ic_last_13w": -0.1418,
+   "delta_t": -0.87,
    "structural_break": {
     "break": false,
-    "stat": 0.939,
+    "stat": 0.936,
     "at": null
    },
    "status": "stable"
   },
   "ret_5d": {
-   "n": 648,
-   "ic_all": -0.0129,
-   "ic_prev_52w": -0.0101,
-   "ic_last_52w": -0.0032,
-   "ic_last_13w": -0.038,
-   "delta_t": 0.22,
+   "n": 649,
+   "ic_all": -0.0125,
+   "ic_prev_52w": -0.0093,
+   "ic_last_52w": 0.0033,
+   "ic_last_13w": 0.0024,
+   "delta_t": 0.39,
    "structural_break": {
     "break": false,
-    "stat": 0.464,
+    "stat": 0.489,
     "at": null
    },
    "status": "stable"
   },
   "rs_63": {
-   "n": 648,
-   "ic_all": -0.0109,
-   "ic_prev_52w": -0.0052,
-   "ic_last_52w": -0.0301,
-   "ic_last_13w": -0.0244,
-   "delta_t": -0.7,
+   "n": 649,
+   "ic_all": -0.0111,
+   "ic_prev_52w": -0.007,
+   "ic_last_52w": -0.0313,
+   "ic_last_13w": -0.0308,
+   "delta_t": -0.69,
    "structural_break": {
     "break": false,
-    "stat": 1.268,
+    "stat": 1.277,
     "at": null
    },
    "status": "stable"
   },
   "vol_20": {
-   "n": 648,
-   "ic_all": 0.0045,
-   "ic_prev_52w": 0.0511,
-   "ic_last_52w": 0.0187,
-   "ic_last_13w": -0.1109,
-   "delta_t": -0.79,
+   "n": 649,
+   "ic_all": 0.004,
+   "ic_prev_52w": 0.0535,
+   "ic_last_52w": 0.0119,
+   "ic_last_13w": -0.1324,
+   "delta_t": -1.0,
    "structural_break": {
     "break": false,
-    "stat": 1.295,
+    "stat": 1.273,
     "at": null
    },
    "status": "stable"
   },
   "vol_60": {
-   "n": 648,
-   "ic_all": 0.0036,
-   "ic_prev_52w": 0.0662,
-   "ic_last_52w": 0.0176,
-   "ic_last_13w": -0.1016,
-   "delta_t": -1.07,
+   "n": 649,
+   "ic_all": 0.0033,
+   "ic_prev_52w": 0.0694,
+   "ic_last_52w": 0.0086,
+   "ic_last_13w": -0.1273,
+   "delta_t": -1.32,
    "structural_break": {
     "break": true,
-    "stat": 1.421,
+    "stat": 1.406,
     "at": "2019-08-02"
    },
    "status": "break"
   },
   "vol_ratio": {
-   "n": 648,
-   "ic_all": -0.0014,
-   "ic_prev_52w": -0.005,
-   "ic_last_52w": -0.0093,
-   "ic_last_13w": -0.035,
-   "delta_t": -0.22,
+   "n": 649,
+   "ic_all": -0.0015,
+   "ic_prev_52w": -0.0059,
+   "ic_last_52w": -0.0051,
+   "ic_last_13w": -0.0245,
+   "delta_t": 0.04,
    "structural_break": {
     "break": false,
-    "stat": 1.049,
+    "stat": 1.037,
     "at": null
    },
    "status": "stable"
   },
   "relvol_5_60": {
-   "n": 648,
+   "n": 649,
    "ic_all": -0.0017,
-   "ic_prev_52w": -0.0039,
-   "ic_last_52w": 0.0056,
-   "ic_last_13w": 0.042,
-   "delta_t": 0.55,
+   "ic_prev_52w": -0.0055,
+   "ic_last_52w": 0.0087,
+   "ic_last_13w": 0.0462,
+   "delta_t": 0.83,
    "structural_break": {
     "break": false,
-    "stat": 1.072,
+    "stat": 1.074,
     "at": null
    },
    "status": "stable"
   },
   "log_dollar_vol": {
-   "n": 648,
-   "ic_all": 0.013,
-   "ic_prev_52w": 0.0584,
-   "ic_last_52w": -0.008,
-   "ic_last_13w": -0.0399,
-   "delta_t": -2.51,
+   "n": 649,
+   "ic_all": 0.0123,
+   "ic_prev_52w": 0.0581,
+   "ic_last_52w": -0.0145,
+   "ic_last_13w": -0.0651,
+   "delta_t": -2.7,
    "structural_break": {
     "break": false,
-    "stat": 0.846,
+    "stat": 0.815,
     "at": null
    },
    "status": "decaying"
   },
   "dist_52w_high": {
-   "n": 629,
-   "ic_all": -0.0043,
-   "ic_prev_52w": -0.0117,
-   "ic_last_52w": -0.025,
-   "ic_last_13w": -0.0209,
-   "delta_t": -0.38,
+   "n": 630,
+   "ic_all": -0.0044,
+   "ic_prev_52w": -0.0151,
+   "ic_last_52w": -0.0213,
+   "ic_last_13w": -0.0053,
+   "delta_t": -0.17,
    "structural_break": {
     "break": false,
-    "stat": 1.187,
+    "stat": 1.186,
     "at": null
    },
    "status": "stable"
   },
   "max_ret_21": {
-   "n": 648,
-   "ic_all": 0.0016,
-   "ic_prev_52w": 0.054,
-   "ic_last_52w": 0.0005,
-   "ic_last_13w": -0.1058,
-   "delta_t": -1.46,
+   "n": 649,
+   "ic_all": 0.0013,
+   "ic_prev_52w": 0.0556,
+   "ic_last_52w": -0.0052,
+   "ic_last_13w": -0.1174,
+   "delta_t": -1.65,
    "structural_break": {
     "break": false,
-    "stat": 1.194,
+    "stat": 1.148,
     "at": null
    },
    "status": "stable"
   },
   "beta_126": {
-   "n": 648,
-   "ic_all": 0.0129,
-   "ic_prev_52w": 0.0584,
-   "ic_last_52w": -0.0017,
-   "ic_last_13w": -0.2398,
-   "delta_t": -0.9,
+   "n": 649,
+   "ic_all": 0.0123,
+   "ic_prev_52w": 0.0604,
+   "ic_last_52w": -0.011,
+   "ic_last_13w": -0.2383,
+   "delta_t": -1.06,
    "structural_break": {
     "break": false,
-    "stat": 1.123,
+    "stat": 1.115,
     "at": null
    },
    "status": "stable"
@@ -282,39 +282,39 @@
  "model_decay": {
   "momentum_12_1": {
    "trend": "deteriorating",
-   "trend_t": -5.58,
-   "recent_ic": -0.2207,
-   "prior_ic": 0.0382
+   "trend_t": -4.96,
+   "recent_ic": -0.2093,
+   "prior_ic": 0.0366
   },
   "enet_xs20_v1": {
    "trend": "deteriorating",
-   "trend_t": -6.08,
-   "recent_ic": -0.3148,
-   "prior_ic": 0.0526
+   "trend_t": -4.27,
+   "recent_ic": -0.2635,
+   "prior_ic": 0.048
   },
   "hgb_xs20_v1": {
-   "trend": "deteriorating",
-   "trend_t": -4.35,
-   "recent_ic": -0.1871,
-   "prior_ic": -0.0124
+   "trend": "improving",
+   "trend_t": 3.06,
+   "recent_ic": 0.0552,
+   "prior_ic": -0.0525
   },
   "hgb_asym20_v1": {
    "trend": "improving",
-   "trend_t": 5.47,
-   "recent_ic": 0.1912,
-   "prior_ic": 0.0014
+   "trend_t": 2.51,
+   "recent_ic": 0.0918,
+   "prior_ic": -0.0351
   },
   "hgb_xs20_momentum_v1": {
    "trend": "stable",
-   "trend_t": 0.04,
-   "recent_ic": 0.0041,
-   "prior_ic": 0.0027
+   "trend_t": 0.82,
+   "recent_ic": 0.0254,
+   "prior_ic": 0.0008
   },
   "hgb_xs20_risk_regime_v1": {
    "trend": "improving",
-   "trend_t": 3.91,
-   "recent_ic": 0.1577,
-   "prior_ic": -0.0324
+   "trend_t": 2.7,
+   "recent_ic": 0.0708,
+   "prior_ic": -0.0233
   }
  },
  "research_value": {
@@ -425,32 +425,36 @@
   }
  },
  "safe_mode": {
-  "active": true,
-  "reasons": [
-   "DRIFT: MODEL DRIFT SEVERE: 0.5 der Modelle verschlechtern sich"
-  ],
+  "active": false,
+  "reasons": [],
   "known": true,
-  "state_version": 225,
-  "drift_level": "SEVERE",
+  "state_version": 246,
+  "drift_level": "MODERATE",
   "consequences": {
-   "confidence_multiplier": 0.5,
-   "positive_boost_cap": 0.0,
+   "confidence_multiplier": 0.75,
+   "positive_boost_cap": 0.5,
    "allow_weight_increase": false,
-   "safe_mode": true
+   "safe_mode": false
   },
   "blocked_decisions": [],
   "disabled_signals": [],
-  "unavailable_features": [],
-  "data_quality": 0.976,
+  "unavailable_features": [
+   "cmdx_natural_gas__div_gas_storage_price",
+   "cmdx_natural_gas__lng_exports_yoy",
+   "cmdx_natural_gas__natgas_storage_chg_z_52w",
+   "cmdx_natural_gas__natgas_storage_vs_5y",
+   "cmdx_oil__crude_stocks_chg_z_52w",
+   "cmdx_oil__crude_stocks_vs_5y",
+   "cmdx_oil__div_oil_price_inventory",
+   "cmdx_oil__product_supplied_chg_4w",
+   "cmdx_oil__refinery_utilization_z_52w"
+  ],
+  "data_quality": 0.969,
   "model_health_component": {
-   "active": true,
-   "reasons": [
-    "MODEL DRIFT SEVERE: 50% der Modelle 'deteriorating'"
-   ],
+   "active": false,
+   "reasons": [],
    "components": {
-    "drift": [
-     "MODEL DRIFT SEVERE: 50% der Modelle 'deteriorating'"
-    ],
+    "drift": [],
     "model": [],
     "data": []
    },
@@ -460,7 +464,7 @@
     "independent_significance": false,
     "production_promotion_eligible": false,
     "raw_rows": 12,
-    "raw_t_12": 0.610192,
+    "raw_t_12": 1.043238,
     "trigger_is_conservative": true
    },
    "drift": {
@@ -474,53 +478,52 @@
       "vix": {
        "level": "NORMAL",
        "excess": 0.0,
-       "value": 17.39,
+       "value": 14.82,
        "p01": 12.2374,
        "p99": 33.3101
       },
       "vix_chg_21": {
        "level": "NORMAL",
        "excess": 0.0,
-       "value": -7.17,
+       "value": -11.54,
        "p01": -11.8762,
        "p99": 13.7307
       },
       "spy_trend_200": {
        "level": "NORMAL",
        "excess": 0.0,
-       "value": -0.0057,
+       "value": 0.0101,
        "p01": -0.1303,
        "p99": 0.1626
       },
       "spy_mom_63": {
        "level": "NORMAL",
        "excess": 0.0,
-       "value": -0.0565,
+       "value": -0.0372,
        "p01": -0.1323,
        "p99": 0.1471
       },
       "tnx": {
        "level": "MODERATE",
-       "excess": 0.0536,
-       "value": 4.979,
+       "excess": 0.0669,
+       "value": 5.028,
        "p01": 1.0993,
        "p99": 4.7817
       },
       "curve_10y_3m": {
        "level": "NORMAL",
        "excess": 0.0,
-       "value": 0.689,
+       "value": 0.698,
        "p01": -1.5086,
        "p99": 2.0797
       }
      }
     },
     "model": {
-     "level": "SEVERE",
-     "share_deteriorating": 0.5,
+     "level": "MODERATE",
+     "share_deteriorating": 0.333,
      "deteriorating": [
       "enet_xs20_v1",
-      "hgb_xs20_v1",
       "momentum_12_1"
      ],
      "n_models": 6
@@ -529,11 +532,11 @@
    "canonical": false,
    "see": "outputs/state/system_state.json",
    "fallback": "Referenz (statisches Ensemble); keine HC-Alerts",
-   "updated": "2026-12-19T14:34:32+00:00",
+   "updated": "2026-12-26T15:09:47+00:00",
    "independent_forward_audit": {
     "status": "INSUFFICIENT_EVIDENCE",
     "metric": "fwd_xs_20 (cross-sectional stock return, NOT options net P&L)",
-    "unique_signal_dates": 10,
+    "unique_signal_dates": 11,
     "independent_blocks_upper_bound": 0,
     "hac_t_stat": null,
     "alpha_after_costs": "NOT_EVALUATED",
