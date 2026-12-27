@@ -1,16 +1,16 @@
 {
-  "measured_at": "2026-12-27T13:37:13+00:00",
-  "total_bytes_per_day": 130139878.5,
+  "measured_at": "2026-12-27T21:37:16+00:00",
+  "total_bytes_per_day": 130185476.0,
   "one_off_backfill_bytes": 1172927917,
   "projections_bytes": {
-    "30d": 3904196355.0,
-    "1y": 47501055652.5,
-    "5y": 237505278262.5
+    "30d": 3905564280.0,
+    "1y": 47517698740.0,
+    "5y": 237588493700.0
   },
   "warn_mb_1y": 200.0,
   "flagged": true,
   "backend": "git",
-  "bytes_in_git": 154653060,
+  "bytes_in_git": 154686143,
   "bytes_offloaded": 0,
   "per_source": {
     "bea_release_calendar": {
@@ -189,11 +189,11 @@
       "normalized_bytes_per_day": 0
     },
     "imf_fas": {
-      "retrieval_days": 2,
+      "retrieval_days": 3,
       "rows": 79,
       "one_off_backfill_bytes": 113422,
-      "raw_bytes_per_day": 6694,
-      "normalized_bytes_per_day": 0
+      "raw_bytes_per_day": 6694.0,
+      "normalized_bytes_per_day": 0.0
     },
     "imf_fiscal_monitor": {
       "retrieval_days": 2,
@@ -203,25 +203,25 @@
       "normalized_bytes_per_day": 127241
     },
     "imf_fsi": {
-      "retrieval_days": 3,
-      "rows": 353,
+      "retrieval_days": 4,
+      "rows": 381,
       "one_off_backfill_bytes": 499004,
-      "raw_bytes_per_day": 64636.5,
-      "normalized_bytes_per_day": 9129.0
+      "raw_bytes_per_day": 64755,
+      "normalized_bytes_per_day": 13689
     },
     "imf_gdd": {
-      "retrieval_days": 1,
+      "retrieval_days": 2,
       "rows": 189,
       "one_off_backfill_bytes": 284151,
-      "raw_bytes_per_day": 0.0,
-      "normalized_bytes_per_day": 0.0
+      "raw_bytes_per_day": 40913,
+      "normalized_bytes_per_day": 0
     },
     "imf_mfs": {
-      "retrieval_days": 3,
+      "retrieval_days": 4,
       "rows": 167,
       "one_off_backfill_bytes": 1516903,
-      "raw_bytes_per_day": 671950.0,
-      "normalized_bytes_per_day": 0.0
+      "raw_bytes_per_day": 671956,
+      "normalized_bytes_per_day": 0
     },
     "imf_portwatch_chokepoints": {
       "retrieval_days": 77,
