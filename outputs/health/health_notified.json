@@ -1,19 +1,19 @@
 {
- "at": "2026-12-26T17:50:19+00:00",
+ "at": "2026-12-27T18:13:58+00:00",
  "changes": [
   {
-   "source_id": "imf_mfs",
+   "source_id": "imf_portwatch_ports",
+   "type": "degradation",
+   "from": "HEALTHY",
+   "to": "DEGRADED",
+   "error": "Ingest FAIL: [UPSTREAM_RATE_LIMITED] ArcGIS-Query-Fehler trotz Wartezeit (höchstens 3 Versuche, Wartebudget 130s je Host): {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API c; Data-Quality-Befund schwerwiegend"
+  },
+  {
+   "source_id": "estat_jp_truck",
    "type": "degradation",
    "from": "HEALTHY",
    "to": "STALE",
    "error": "veraltet (Frequenz-Grenze der Registry)"
-  },
-  {
-   "source_id": "estat_jp_truck",
-   "type": "recovery",
-   "from": "DEGRADED",
-   "to": "HEALTHY",
-   "error": null
   }
  ],
  "mail": "sent"
