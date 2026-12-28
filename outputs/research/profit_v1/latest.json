@@ -4,18 +4,20 @@
   "real_orders": 0,
   "accounts": {
     "A": {
-      "nav": 100378.4,
+      "nav": 99485.1,
       "stale": 0,
-      "total_return": 0.0037840000000000096,
+      "total_return": -0.005148999999999959,
       "realized": 0,
-      "cash": 93296.7,
-      "drawdown": 0.0008660000000000334,
+      "cash": 89930.05,
+      "drawdown": 0.008899324954372512,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
-      "open": 2,
+      "open": 3,
       "skipped": {
-        "NO_FRESH_QUOTE": 1
+        "NO_FRESH_QUOTE": 2,
+        "CAPITAL_LIMIT": 2,
+        "DUPLICATE": 1
       },
       "losses": {},
       "validation": {
@@ -25,18 +27,20 @@
       }
     },
     "B": {
-      "nav": 100378.4,
+      "nav": 99485.1,
       "stale": 0,
-      "total_return": 0.0037840000000000096,
+      "total_return": -0.005148999999999959,
       "realized": 0,
-      "cash": 93296.7,
-      "drawdown": 0.0008660000000000334,
+      "cash": 89930.05,
+      "drawdown": 0.008899324954372512,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
-      "open": 2,
+      "open": 3,
       "skipped": {
-        "NO_FRESH_QUOTE": 1
+        "NO_FRESH_QUOTE": 2,
+        "CAPITAL_LIMIT": 2,
+        "DUPLICATE": 1
       },
       "losses": {},
       "validation": {
@@ -46,12 +50,35 @@
       }
     },
     "C": {
-      "nav": 100341.7,
+      "nav": 100108.4,
       "stale": 0,
-      "total_return": 0.0034170000000000034,
+      "total_return": 0.0010839999999998629,
       "realized": 0,
-      "cash": 98113.35,
-      "drawdown": 0.0007329999999999837,
+      "cash": 94746.7,
+      "drawdown": 0.0023250552860875073,
+      "profit_factor": null,
+      "closed": 0,
+      "wins": 0,
+      "open": 2,
+      "skipped": {
+        "NO_FRESH_QUOTE": 2,
+        "CAPITAL_LIMIT": 2,
+        "DUPLICATE": 1
+      },
+      "losses": {},
+      "validation": {
+        "status": "COLLECTING",
+        "blocks": 0,
+        "reference": "A"
+      }
+    },
+    "D": {
+      "nav": 99866.7,
+      "stale": 0,
+      "total_return": -0.0013330000000000286,
+      "realized": 0,
+      "cash": 96633.35,
+      "drawdown": 0.0013330000000000286,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
@@ -66,37 +93,21 @@
         "reference": "A"
       }
     },
-    "D": {
-      "nav": 100000.0,
-      "stale": 0,
-      "total_return": 0.0,
-      "realized": 0,
-      "cash": 100000.0,
-      "drawdown": 0.0,
-      "profit_factor": null,
-      "closed": 0,
-      "wins": 0,
-      "open": 0,
-      "skipped": {},
-      "losses": {},
-      "validation": {
-        "status": "COLLECTING",
-        "blocks": 0,
-        "reference": "A"
-      }
-    },
     "E": {
-      "nav": 100000.0,
+      "nav": 99843.4,
       "stale": 0,
-      "total_return": 0.0,
+      "total_return": -0.0015660000000000673,
       "realized": 0,
-      "cash": 100000.0,
-      "drawdown": 0.0,
+      "cash": 94736.7,
+      "drawdown": 0.0015660000000000673,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
-      "open": 0,
-      "skipped": {},
+      "open": 2,
+      "skipped": {
+        "CAPITAL_LIMIT": 2,
+        "NO_FRESH_QUOTE": 1
+      },
       "losses": {},
       "validation": {
         "status": "COLLECTING",
@@ -105,18 +116,20 @@
       }
     },
     "F": {
-      "nav": 100378.4,
+      "nav": 99485.1,
       "stale": 0,
-      "total_return": 0.0037840000000000096,
+      "total_return": -0.005148999999999959,
       "realized": 0,
-      "cash": 93296.7,
-      "drawdown": 0.0008660000000000334,
+      "cash": 89930.05,
+      "drawdown": 0.008899324954372512,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
-      "open": 2,
+      "open": 3,
       "skipped": {
-        "NO_FRESH_QUOTE": 1
+        "NO_FRESH_QUOTE": 2,
+        "CAPITAL_LIMIT": 2,
+        "DUPLICATE": 1
       },
       "losses": {},
       "validation": {
@@ -126,18 +139,42 @@
       }
     },
     "G": {
-      "nav": 100378.4,
+      "nav": 99461.8,
       "stale": 0,
-      "total_return": 0.0037840000000000096,
+      "total_return": -0.005381999999999998,
+      "realized": -381.6,
+      "cash": 94355.1,
+      "drawdown": 0.009131446606042593,
+      "profit_factor": 0.3877747473126905,
+      "closed": 2,
+      "wins": 1,
+      "open": 2,
+      "skipped": {
+        "NO_FRESH_QUOTE": 2,
+        "CAPITAL_LIMIT": 2
+      },
+      "losses": {
+        "PRICE_MOVE": 1
+      },
+      "validation": {
+        "status": "COLLECTING",
+        "blocks": 0,
+        "reference": "A"
+      }
+    },
+    "H": {
+      "nav": 100202.8,
+      "stale": 0,
+      "total_return": 0.0020279999999999188,
       "realized": 0,
-      "cash": 93296.7,
-      "drawdown": 0.0008660000000000334,
+      "cash": 67270.3,
+      "drawdown": 0.001338886079471635,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
-      "open": 2,
+      "open": 7,
       "skipped": {
-        "NO_FRESH_QUOTE": 1
+        "DUPLICATE": 1
       },
       "losses": {},
       "validation": {
@@ -146,13 +183,57 @@
         "reference": "A"
       }
     },
-    "H": {
-      "nav": 100337.14,
+    "R": {
+      "nav": 99678.5,
       "stale": 0,
-      "total_return": 0.0033714000000000244,
+      "total_return": -0.003214999999999968,
       "realized": 0,
-      "cash": 86397.37,
-      "drawdown": 5.4900000000079885e-05,
+      "cash": 94216.75,
+      "drawdown": 0.003214999999999968,
+      "profit_factor": null,
+      "closed": 0,
+      "wins": 0,
+      "open": 3,
+      "skipped": {
+        "NO_FRESH_QUOTE": 2,
+        "CAPITAL_LIMIT": 2,
+        "DUPLICATE": 1
+      },
+      "losses": {},
+      "validation": {
+        "status": "COLLECTING",
+        "blocks": 0,
+        "reference": "A"
+      }
+    },
+    "K": {
+      "nav": 99621.8,
+      "stale": 0,
+      "total_return": -0.003781999999999952,
+      "realized": -246.6,
+      "cash": 93070.1,
+      "drawdown": 0.003781999999999952,
+      "profit_factor": 0.0,
+      "closed": 1,
+      "wins": 0,
+      "open": 2,
+      "skipped": {},
+      "losses": {
+        "PRICE_MOVE": 1
+      },
+      "validation": {
+        "status": "COLLECTING",
+        "blocks": 0,
+        "reference": "A"
+      }
+    },
+    "L": {
+      "nav": 99621.8,
+      "stale": 0,
+      "total_return": -0.003781999999999952,
+      "realized": 0,
+      "cash": 91568.4,
+      "drawdown": 0.003781999999999952,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
@@ -164,66 +245,9 @@
         "blocks": 0,
         "reference": "A"
       }
-    },
-    "R": {
-      "nav": 99976.8,
-      "stale": 0,
-      "total_return": -0.00023200000000000998,
-      "realized": 0,
-      "cash": 97583.4,
-      "drawdown": 0.0013819999999999943,
-      "profit_factor": null,
-      "closed": 0,
-      "wins": 0,
-      "open": 2,
-      "skipped": {
-        "NO_FRESH_QUOTE": 1
-      },
-      "losses": {},
-      "validation": {
-        "status": "COLLECTING",
-        "blocks": 0,
-        "reference": "A"
-      }
-    },
-    "K": {
-      "nav": 99828.4,
-      "stale": 0,
-      "total_return": -0.0017160000000000508,
-      "realized": 0,
-      "cash": 98251.7,
-      "drawdown": 0.0020660000000000123,
-      "profit_factor": null,
-      "closed": 0,
-      "wins": 0,
-      "open": 1,
-      "skipped": {},
-      "losses": {},
-      "validation": {
-        "status": "COLLECTING",
-        "blocks": 0,
-        "reference": "A"
-      }
-    },
-    "L": {
-      "nav": 99828.4,
-      "stale": 0,
-      "total_return": -0.0017160000000000508,
-      "realized": 0,
-      "cash": 98251.7,
-      "drawdown": 0.0020660000000000123,
-      "profit_factor": null,
-      "closed": 0,
-      "wins": 0,
-      "open": 1,
-      "skipped": {},
-      "losses": {},
-      "validation": {
-        "status": "COLLECTING",
-        "blocks": 0,
-        "reference": "A"
-      }
     }
   },
-  "hypotheses_for_review": []
+  "hypotheses_for_review": [
+    "Momentum und relative St\u00e4rke gemeinsam gegen A pr\u00fcfen."
+  ]
 }

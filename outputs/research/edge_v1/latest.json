@@ -1,6 +1,6 @@
 {
   "policy": "edge-v1",
-  "asof": "2026-12-24",
+  "asof": "2026-12-28",
   "production_influence": "NONE",
   "real_orders": 0,
   "gated_20d": null,
@@ -18,6 +18,17 @@
               "at": "2026-12-24T16:57:10.010648+00:00",
               "age": 3,
               "net": -0.04939794229333683,
+              "gaps": 0,
+              "reasons": [
+                "MOVE_INSUFFICIENT",
+                "IV_DOWN"
+              ],
+              "trigger": null
+            },
+            "d5": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 7,
+              "net": -0.04723421288933616,
               "gaps": 0,
               "reasons": [
                 "MOVE_INSUFFICIENT",
@@ -67,6 +78,18 @@
                 "IV_DOWN"
               ],
               "trigger": null
+            },
+            "d5": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 7,
+              "net": -0.054371545693716605,
+              "gaps": 0,
+              "reasons": [
+                "MOVE_INSUFFICIENT",
+                "IV_DOWN",
+                "THETA_EXPOSURE"
+              ],
+              "trigger": null
             }
           },
           "state": "PENDING",
@@ -97,6 +120,16 @@
                 "TRADING_COST"
               ],
               "trigger": null
+            },
+            "d5": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 7,
+              "net": 0.0025199224639242956,
+              "gaps": 0,
+              "reasons": [
+                "WIN"
+              ],
+              "trigger": null
             }
           },
           "state": "PENDING",
@@ -117,7 +150,28 @@
         "base": {
           "symbol": "NVDA270521C00135000",
           "role": "base",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 6,
+              "net": 0.1281106723557628,
+              "gaps": 0,
+              "reasons": [
+                "WIN"
+              ],
+              "trigger": null
+            },
+            "d5": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 6,
+              "net": 0.1281106723557628,
+              "gaps": 0,
+              "reasons": [
+                "WIN"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-22T16:02:49.488203+00:00",
@@ -137,7 +191,28 @@
         "alternative": {
           "symbol": "NVDA270219C00125000",
           "role": "alternative",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 6,
+              "net": 0.1802863404776136,
+              "gaps": 0,
+              "reasons": [
+                "WIN"
+              ],
+              "trigger": null
+            },
+            "d5": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 6,
+              "net": 0.1802863404776136,
+              "gaps": 0,
+              "reasons": [
+                "WIN"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-22T16:02:49.488203+00:00",
@@ -156,7 +231,28 @@
         "stock": {
           "symbol": "NVDA",
           "role": "stock",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 6,
+              "net": 0.03932708625396608,
+              "gaps": 0,
+              "reasons": [
+                "WIN"
+              ],
+              "trigger": null
+            },
+            "d5": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 6,
+              "net": 0.03932708625396608,
+              "gaps": 0,
+              "reasons": [
+                "WIN"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-22T16:02:49.488203+00:00",
@@ -175,7 +271,30 @@
         "base": {
           "symbol": "MU270521C00760000",
           "role": "base",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 5,
+              "net": -0.18483291880699748,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "IV_DOWN"
+              ],
+              "trigger": null
+            },
+            "d5": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 5,
+              "net": -0.18483291880699748,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "IV_DOWN"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-23T16:59:49.411955+00:00",
@@ -195,7 +314,32 @@
         "alternative": {
           "symbol": "MU270521C00880000",
           "role": "alternative",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 5,
+              "net": -0.24137532072441192,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "IV_DOWN",
+                "THETA_EXPOSURE"
+              ],
+              "trigger": null
+            },
+            "d5": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 5,
+              "net": -0.24137532072441192,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "IV_DOWN",
+                "THETA_EXPOSURE"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-23T16:59:49.411955+00:00",
@@ -214,7 +358,28 @@
         "stock": {
           "symbol": "MU",
           "role": "stock",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 5,
+              "net": -0.031270887668575775,
+              "gaps": 0,
+              "reasons": [
+                "UNEXPLAINED"
+              ],
+              "trigger": null
+            },
+            "d5": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 5,
+              "net": -0.031270887668575775,
+              "gaps": 0,
+              "reasons": [
+                "UNEXPLAINED"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-23T16:59:49.411955+00:00",
@@ -233,7 +398,18 @@
         "base": {
           "symbol": "NVDA270521C00140000",
           "role": "base",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 4,
+              "net": -0.05939798659403006,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-24T16:57:10.010648+00:00",
@@ -253,7 +429,18 @@
         "alternative": {
           "symbol": "NVDA270521C00125000",
           "role": "alternative",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 4,
+              "net": -0.053383943029268965,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-24T16:57:10.010648+00:00",
@@ -272,7 +459,18 @@
         "stock": {
           "symbol": "NVDA",
           "role": "stock",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-28T16:49:49.352064+00:00",
+              "age": 4,
+              "net": -0.011022958646352388,
+              "gaps": 0,
+              "reasons": [
+                "UNEXPLAINED"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-24T16:57:10.010648+00:00",
@@ -283,14 +481,78 @@
           "cost": 142.42999999999998
         }
       }
+    },
+    {
+      "day": "2026-12-28",
+      "action": "ABSTAIN",
+      "paths": {
+        "base": {
+          "symbol": "NVDA270521C00140000",
+          "role": "base",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-28T16:49:49.352064+00:00",
+            "px": 18.96,
+            "mid": 18.85,
+            "age": 0,
+            "spot": 140.875,
+            "proxy": {
+              "iv": 1.0641440604819001,
+              "theta_daily": 0.12295946595190002,
+              "decay": 0.006523048591612733
+            }
+          },
+          "cost": 18.9665,
+          "eligible_fill": false
+        },
+        "alternative": {
+          "symbol": "NVDA270521C00120000",
+          "role": "alternative",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-28T16:49:49.352064+00:00",
+            "px": 30.91,
+            "mid": 30.674999999999997,
+            "age": 0,
+            "spot": 140.875,
+            "proxy": {
+              "iv": 1.1344713188393363,
+              "theta_daily": 0.11743259008230988,
+              "decay": 0.003828283295266826
+            }
+          },
+          "cost": 30.9165
+        },
+        "stock": {
+          "symbol": "NVDA",
+          "role": "stock",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-28T16:49:49.352064+00:00",
+            "px": 140.89,
+            "mid": 140.875,
+            "age": 0
+          },
+          "cost": 140.89
+        }
+      }
     }
   ],
   "observed_exits": {
     "d3": {
-      "n": 1,
-      "mean": -0.04939794229333683,
-      "median": -0.04939794229333683,
-      "positive": 0
+      "n": 4,
+      "mean": -0.041379543834650395,
+      "median": -0.054397964443683444,
+      "positive": 1
+    },
+    "d5": {
+      "n": 3,
+      "mean": -0.03465215311352362,
+      "median": -0.04723421288933616,
+      "positive": 1
     }
   },
   "paired_difference_vs_base20": {},
@@ -577,9 +839,9 @@
       "observations": 0
     }
   },
-  "last_signal_day": "2026-12-24",
+  "last_signal_day": "2026-12-28",
   "last_action": "ABSTAIN",
   "coverage": {
-    "PENDING": 4
+    "PENDING": 5
   }
 }

@@ -1,0 +1,102 @@
+{
+  "policy": "no-llm-acquisition-ridge-v2",
+  "day": "2026-12-28",
+  "mode": "research_only",
+  "production_influence": "NONE",
+  "orders": 0,
+  "model_id": "5b6c28f5ae49",
+  "action": "PAPER_ONLY",
+  "candidates_seen": 23,
+  "eligible_contracts": 23,
+  "watchlist": [
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "TSLA270521C00380000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "TSLA",
+      "signal_id": "ae7cce94be594a84af652850f98afbdf",
+      "contract": "TSLA270521C00380000",
+      "model_net_estimate": 0.039674,
+      "entry_ask_debit": 47.1,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "CRM270521C00155000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "CRM",
+      "signal_id": "d2ba35be59cb4f16b4b3f0629a533419",
+      "contract": "CRM270521C00155000",
+      "model_net_estimate": 0.011521,
+      "entry_ask_debit": 19.3,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "GNRC270521C00240000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "GNRC",
+      "signal_id": "a50a071485774a308761cb04654c88f9",
+      "contract": "GNRC270521C00240000",
+      "model_net_estimate": -0.000122,
+      "entry_ask_debit": 38.3,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "MU270521C00740000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "MU",
+      "signal_id": "9d3181905b294443b474d92dc5b91169",
+      "contract": "MU270521C00740000",
+      "model_net_estimate": -0.0079,
+      "entry_ask_debit": 111.0,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "UBER270617C00060000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "UBER",
+      "signal_id": "1ec7cc48b29e4dc78dbf0f7d6fd558e2",
+      "contract": "UBER270617C00060000",
+      "model_net_estimate": -0.014388,
+      "entry_ask_debit": 7.45,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    }
+  ],
+  "reason": "research_only_unvalidated",
+  "prediction_id": "9332aa201edd0fec",
+  "recorded_at": "2026-12-28T16:48:56.640905+00:00",
+  "execution_basis": "signal_snapshot_only"
+}
