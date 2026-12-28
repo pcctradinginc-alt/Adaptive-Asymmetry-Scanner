@@ -1,19 +1,12 @@
 {
- "at": "2026-12-28T16:42:49+00:00",
+ "at": "2026-12-28T22:56:23+00:00",
  "changes": [
   {
-   "source_id": "eia_petroleum_weekly",
+   "source_id": "imf_portwatch_ports",
    "type": "degradation",
-   "from": "UNVALIDATED",
-   "to": "STALE",
-   "error": "AUTH_MISSING: Zugangsdaten fehlen (Env/Secret); Data-Quality-Befund schwerwiegend; letzte erfolgreiche Aktualisierung 10.16 T > 10 T"
-  },
-  {
-   "source_id": "imf_portwatch_chokepoints",
-   "type": "degradation",
-   "from": "HEALTHY",
-   "to": "DEGRADED",
-   "error": "Ingest FAIL: [UPSTREAM_RATE_LIMITED] ArcGIS-Query-Fehler trotz Wartezeit (höchstens 3 Versuche, Wartebudget 130s je Host): {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API c; Data-Quality-Befund schwerwiegend"
+   "from": "DEGRADED",
+   "to": "BROKEN",
+   "error": "Ingest FAIL: UPSTREAM_RATE_LIMITED host=services9.arcgis.com: Kontingent in diesem Lauf bereits erschöpft (Unable to perform query. Too many requests.) – kein weiterer Abruf (Kreisunterbrecher), kein Rückgriff auf; Data-Quality-Befund schwerwiegend; 3 Fehlschläge in Folge"
   }
  ],
  "mail": "sent"
