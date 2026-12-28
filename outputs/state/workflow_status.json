@@ -1446,17 +1446,17 @@
         "file": "feedback.yml",
         "expected": "2026-12-28T15:30+00:00",
         "deadline": "2026-12-28T23:30+00:00",
-        "actual_last_run": null,
-        "conclusion": null,
-        "delay_hours": null,
-        "runs_today": 0,
+        "actual_last_run": "2026-12-28T23:32:50Z",
+        "conclusion": "success",
+        "delay_hours": 8.0,
+        "runs_today": 1,
         "recovered": true,
         "recoveries_today": 1,
         "artifact_ok": null,
-        "action": "DISPATCH",
+        "action": null,
         "stale_upstream": [],
-        "reason": "Frist 2026-12-28T23:30+00:00 \u00fcberschritten, Tag nicht versorgt",
-        "state": "RECOVERY_TRIGGERED"
+        "reason": null,
+        "state": "OK"
       }
     }
   },
