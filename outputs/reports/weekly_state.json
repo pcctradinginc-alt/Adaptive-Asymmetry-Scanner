@@ -1,7 +1,7 @@
 {
   "calibration_coverage": 0.6619,
   "champion": null,
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "hypotheses": {
     "ALT-SEC-001": "rejected",
     "ALT-SEC-002": "rejected",
@@ -67,35 +67,35 @@
     "RD-f2f24e9e": "blocked_similar_to_rejected"
   },
   "kpi_unchanged_weeks": {
-    "api_cost_month": 1,
-    "entry_quote_coverage": 2,
-    "filters_evaluated": 2,
-    "hypotheses_decided": 2,
-    "independent_periods": 3,
-    "markable_share": 3,
+    "api_cost_month": 0,
+    "entry_quote_coverage": 0,
+    "filters_evaluated": 3,
+    "hypotheses_decided": 3,
+    "independent_periods": 0,
+    "markable_share": 4,
     "net_expectancy": 0,
     "verified_closed": 0,
     "vs_no_trade": 0
   },
   "kpis": {
-    "api_cost_month": 3.25,
-    "entry_quote_coverage": 0.7391,
+    "api_cost_month": 2.56,
+    "entry_quote_coverage": 0.7692,
     "filters_evaluated": 19,
     "hypotheses_decided": 42,
-    "independent_periods": 1.0,
+    "independent_periods": 2.0,
     "markable_share": 1.0,
-    "net_expectancy": -0.71405,
-    "verified_closed": 5.0,
-    "vs_no_trade": -0.039503
+    "net_expectancy": -0.197451,
+    "verified_closed": 16.0,
+    "vs_no_trade": -0.033305
   },
-  "meta_verdict": "NEED_MORE_DATA",
+  "meta_verdict": "REJECT",
   "meta_weights": {
-    "enet_xs20_v1": 0.04,
-    "hgb_asym20_v1": 0.0801,
-    "hgb_xs20_momentum_v1": 0.0011,
-    "hgb_xs20_risk_regime_v1": 0.4257,
-    "hgb_xs20_v1": 0.1654,
-    "momentum_12_1": 0.2876
+    "enet_xs20_v1": 0.0513,
+    "hgb_asym20_v1": 0.0,
+    "hgb_xs20_momentum_v1": 0.0,
+    "hgb_xs20_risk_regime_v1": 0.2743,
+    "hgb_xs20_v1": 0.4207,
+    "momentum_12_1": 0.2538
   },
   "model_verdicts": {
     "enet_xs20_v1": "rejected_so_far",
@@ -104,5 +104,5 @@
     "hgb_xs20_risk_regime_v1": "rejected_so_far",
     "hgb_xs20_v1": "rejected_so_far"
   },
-  "safe_mode": true
+  "safe_mode": false
 }
