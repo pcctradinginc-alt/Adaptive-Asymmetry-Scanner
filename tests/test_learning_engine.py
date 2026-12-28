@@ -269,3 +269,25 @@ def test_target_population_block_in_evaluation(tmp_path):
     tp = st["evaluation"]["target_population"]
     assert tp["status"] == "OK" and set(tp["models"]) == {"logit_l2", "hgb"}
     assert st["n_labels_target_population"] == st["n_labels"]
+
+
+def test_artefakt_aus_cli_lauf_ist_in_anderem_prozess_ladbar(tmp_path, monkeypatch):
+    """Altartefakte verweisen auf `__main__._Masked` (Training per `python -m`) und müssen ladbar bleiben."""
+    import sys
+    t = datetime(2025, 5, 15, tzinfo=timezone.utc)
+    with monkeypatch.context() as m:
+        m.setattr(ml._Masked, "__module__", "__main__")
+        m.setattr(sys.modules["__main__"], "_Masked", ml._Masked, raising=False)
+        ml.train(recs=_recs(), root=tmp_path, as_of=t.date(), now=t)
+    assert not hasattr(sys.modules["__main__"], "_Masked")
+    ml._CACHE.clear()
+    assert ml.active_model(tmp_path)[1] is not None
+
+
+def test_cli_start_laeuft_ueber_das_kanonische_modul(monkeypatch):
+    import runpy
+    called = []
+    monkeypatch.setattr(ml, "main", lambda: called.append(True) or 0)
+    with pytest.raises(SystemExit):
+        runpy.run_module("modules.meta_label", run_name="__main__")
+    assert called

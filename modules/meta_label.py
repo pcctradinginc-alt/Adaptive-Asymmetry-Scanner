@@ -24,6 +24,7 @@ Ohne genügend unabhängige Labels gibt es kein Modell (NEED_MORE_DATA). Es wird
 from __future__ import annotations
 
 import hashlib
+import io
 import json
 import logging
 import pickle
@@ -174,6 +175,16 @@ class _Masked:
 
     def predict_proba(self, X):
         return self.model.predict_proba(np.asarray(X, dtype=float)[:, self.mask])
+
+
+class _Unpickler(pickle.Unpickler):
+    """Lädt auch Artefakte, die unter `python -m modules.meta_label train` als `__main__._Masked` gespeichert wurden
+    (Datei und sha256 bleiben unverändert)."""
+
+    def find_class(self, module, name):
+        if (module, name) == ("__main__", "_Masked"):
+            return _Masked
+        return super().find_class(module, name)
 
 
 def _fit(name: str, X, y, spec: dict):
@@ -425,7 +436,7 @@ def active_model(root: Path | None = None):
     if not p.exists() or _sha(p) != art["sha256"]:
         log.error(f"meta_label: Artefakt {p} fehlt oder Hash weicht ab – kein Modell (fail-safe)")
         return None, None
-    m = pickle.loads(p.read_bytes())
+    m = _Unpickler(io.BytesIO(p.read_bytes())).load()  # noqa: S301 – eigenes Artefakt, sha256 oben geprüft
     _CACHE[key] = m
     return v, m
 
@@ -511,4 +522,7 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
-    raise SystemExit(main())
+    # Über das kanonische Modul starten: sonst pickelt `train` die Klassen als `__main__.*`,
+    # und kein anderer Prozess kann das Modell laden.
+    from modules.meta_label import main as _main
+    raise SystemExit(_main())
