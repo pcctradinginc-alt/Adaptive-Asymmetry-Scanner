@@ -1,19 +1,19 @@
 {
- "at": "2026-12-27T18:13:58+00:00",
+ "at": "2026-12-28T16:42:49+00:00",
  "changes": [
   {
-   "source_id": "imf_portwatch_ports",
+   "source_id": "eia_petroleum_weekly",
+   "type": "degradation",
+   "from": "UNVALIDATED",
+   "to": "STALE",
+   "error": "AUTH_MISSING: Zugangsdaten fehlen (Env/Secret); Data-Quality-Befund schwerwiegend; letzte erfolgreiche Aktualisierung 10.16 T > 10 T"
+  },
+  {
+   "source_id": "imf_portwatch_chokepoints",
    "type": "degradation",
    "from": "HEALTHY",
    "to": "DEGRADED",
    "error": "Ingest FAIL: [UPSTREAM_RATE_LIMITED] ArcGIS-Query-Fehler trotz Wartezeit (höchstens 3 Versuche, Wartebudget 130s je Host): {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API c; Data-Quality-Befund schwerwiegend"
-  },
-  {
-   "source_id": "estat_jp_truck",
-   "type": "degradation",
-   "from": "HEALTHY",
-   "to": "STALE",
-   "error": "veraltet (Frequenz-Grenze der Registry)"
   }
  ],
  "mail": "sent"
