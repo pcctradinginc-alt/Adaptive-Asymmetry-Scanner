@@ -1430,17 +1430,17 @@
         "file": "scanner.yml",
         "expected": "2026-12-29T13:30+00:00",
         "deadline": "2026-12-29T17:30+00:00",
-        "actual_last_run": "2026-12-29T16:00:23Z",
+        "actual_last_run": "2026-12-29T17:31:06Z",
         "conclusion": "success",
         "delay_hours": 2.5,
-        "runs_today": 1,
+        "runs_today": 2,
         "recovered": true,
         "recoveries_today": 1,
-        "artifact_ok": false,
-        "action": "DISPATCH",
+        "artifact_ok": true,
+        "action": null,
         "stale_upstream": [],
-        "reason": "Frist 2026-12-29T17:30+00:00 \u00fcberschritten, Tag nicht versorgt",
-        "state": "RECOVERY_TRIGGERED"
+        "reason": null,
+        "state": "OK"
       },
       "feedback": {
         "file": "feedback.yml",
