@@ -1,6 +1,6 @@
 {
   "policy": "edge-v1",
-  "asof": "2026-12-28",
+  "asof": "2026-12-29",
   "production_influence": "NONE",
   "real_orders": 0,
   "gated_20d": null,
@@ -90,6 +90,17 @@
                 "THETA_EXPOSURE"
               ],
               "trigger": null
+            },
+            "theta": {
+              "at": "2026-12-29T16:03:59.241752+00:00",
+              "age": 8,
+              "net": -0.11759427324454974,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "THETA_EXPOSURE"
+              ],
+              "trigger": "2026-12-28T16:49:49.352064+00:00"
             }
           },
           "state": "PENDING",
@@ -293,6 +304,17 @@
                 "IV_DOWN"
               ],
               "trigger": null
+            },
+            "stop15": {
+              "at": "2026-12-29T16:03:59.241752+00:00",
+              "age": 6,
+              "net": -0.21107930992821833,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "IV_DOWN"
+              ],
+              "trigger": "2026-12-28T16:49:49.352064+00:00"
             }
           },
           "state": "PENDING",
@@ -338,6 +360,28 @@
                 "THETA_EXPOSURE"
               ],
               "trigger": null
+            },
+            "stop15": {
+              "at": "2026-12-29T16:03:59.241752+00:00",
+              "age": 6,
+              "net": -0.27268210681058724,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "THETA_EXPOSURE"
+              ],
+              "trigger": "2026-12-28T16:49:49.352064+00:00"
+            },
+            "theta": {
+              "at": "2026-12-29T16:03:59.241752+00:00",
+              "age": 6,
+              "net": -0.27268210681058724,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "THETA_EXPOSURE"
+              ],
+              "trigger": "2026-12-28T16:49:49.352064+00:00"
             }
           },
           "state": "PENDING",
@@ -408,6 +452,17 @@
                 "WRONG_DIRECTION"
               ],
               "trigger": null
+            },
+            "d5": {
+              "at": "2026-12-29T16:03:59.241752+00:00",
+              "age": 5,
+              "net": -0.06943991163105967,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "IV_DOWN"
+              ],
+              "trigger": null
             }
           },
           "state": "PENDING",
@@ -439,6 +494,17 @@
                 "WRONG_DIRECTION"
               ],
               "trigger": null
+            },
+            "d5": {
+              "at": "2026-12-29T16:03:59.241752+00:00",
+              "age": 5,
+              "net": -0.055125102293106854,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "IV_DOWN"
+              ],
+              "trigger": null
             }
           },
           "state": "PENDING",
@@ -464,6 +530,16 @@
               "at": "2026-12-28T16:49:49.352064+00:00",
               "age": 4,
               "net": -0.011022958646352388,
+              "gaps": 0,
+              "reasons": [
+                "UNEXPLAINED"
+              ],
+              "trigger": null
+            },
+            "d5": {
+              "at": "2026-12-29T16:03:59.241752+00:00",
+              "age": 5,
+              "net": -0.008916660815839195,
               "gaps": 0,
               "reasons": [
                 "UNEXPLAINED"
@@ -549,10 +625,16 @@
       "positive": 1
     },
     "d5": {
-      "n": 3,
-      "mean": -0.03465215311352362,
-      "median": -0.04723421288933616,
+      "n": 4,
+      "mean": -0.04334909274290763,
+      "median": -0.058337062260197914,
       "positive": 1
+    },
+    "stop15": {
+      "n": 1,
+      "mean": -0.21107930992821833,
+      "median": -0.21107930992821833,
+      "positive": 0
     }
   },
   "paired_difference_vs_base20": {},
@@ -839,7 +921,7 @@
       "observations": 0
     }
   },
-  "last_signal_day": "2026-12-28",
+  "last_signal_day": "2026-12-29",
   "last_action": "ABSTAIN",
   "coverage": {
     "PENDING": 5
