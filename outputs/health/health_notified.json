@@ -1,12 +1,26 @@
 {
- "at": "2026-12-28T22:56:23+00:00",
+ "at": "2026-12-29T15:59:59+00:00",
  "changes": [
   {
-   "source_id": "imf_portwatch_ports",
+   "source_id": "imf_portwatch_chokepoints",
    "type": "degradation",
    "from": "DEGRADED",
    "to": "BROKEN",
-   "error": "Ingest FAIL: UPSTREAM_RATE_LIMITED host=services9.arcgis.com: Kontingent in diesem Lauf bereits erschöpft (Unable to perform query. Too many requests.) – kein weiterer Abruf (Kreisunterbrecher), kein Rückgriff auf; Data-Quality-Befund schwerwiegend; 3 Fehlschläge in Folge"
+   "error": "Ingest FAIL: [UPSTREAM_RATE_LIMITED] ArcGIS-Query-Fehler trotz Wartezeit (höchstens 3 Versuche, Wartebudget 130s je Host): {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API c; Data-Quality-Befund schwerwiegend; 3 Fehlschläge in Folge"
+  },
+  {
+   "source_id": "imf_portwatch_disruptions",
+   "type": "degradation",
+   "from": "STALE",
+   "to": "BROKEN",
+   "error": "Ingest FAIL: UPSTREAM_RATE_LIMITED host=services9.arcgis.com: Kontingent in diesem Lauf bereits erschöpft (Unable to perform query. Too many requests.) – kein weiterer Abruf (Kreisunterbrecher), kein Rückgriff auf; veraltet (Frequenz-Grenze der Registry); 3 Fehlschläge in Folge"
+  },
+  {
+   "source_id": "*",
+   "type": "safe_mode_on",
+   "from": false,
+   "to": true,
+   "error": "2 wichtige Quellen ausgefallen aus 1 unabhängigen Ausfall-Domänen: ['imf_portwatch_chokepoints', 'imf_portwatch_ports'] (Domänen: ['imf_portwatch_arcgis']; Safe-Mode-Schwelle unverändert)"
   }
  ],
  "mail": "sent"

@@ -1,9 +1,11 @@
 {
- "generated": "2026-12-28T22:56:23+00:00",
- "active": false,
- "global_reasons": [],
+ "generated": "2026-12-29T15:59:59+00:00",
+ "active": true,
+ "global_reasons": [
+  "2 wichtige Quellen ausgefallen aus 1 unabhängigen Ausfall-Domänen: ['imf_portwatch_chokepoints', 'imf_portwatch_ports'] (Domänen: ['imf_portwatch_arcgis']; Safe-Mode-Schwelle unverändert)"
+ ],
  "reasons": [],
- "data_quality": 0.906,
+ "data_quality": 0.878,
  "blocked_decisions": [],
  "disabled_signals": [],
  "unavailable_features": [
@@ -18,5 +20,11 @@
   "cmdx_oil__refinery_utilization_z_52w"
  ],
  "stale_features": [],
- "effects": []
+ "effects": [
+  "keine neuen High-Confidence-Labels",
+  "keine positiven Intelligence-Boosts",
+  "keine Promotion neuer Hypothesen",
+  "keine Signale mit fehlenden Pflichtdaten",
+  "Champion nur mit HEALTHY-Pflichtdaten"
+ ]
 }
