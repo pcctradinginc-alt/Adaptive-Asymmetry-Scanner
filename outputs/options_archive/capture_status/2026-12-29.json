@@ -10,24 +10,24 @@
     "n_new_decisions": 0,
     "n_trade": 0
   },
-  "targets": 197,
-  "already_captured": 0,
-  "requested": 197,
-  "quotes": 195,
+  "targets": 173,
+  "already_captured": 123,
+  "requested": 50,
+  "quotes": 48,
   "missing": [
     "SNDK270319C00840000",
     "SNDK270319C00920000"
   ],
   "alpha_link_settlement": {
     "status": "OK",
-    "n_new_outcomes": 38,
+    "n_new_outcomes": 0,
     "n_pending_exit": 0,
     "n_exit_missing": 0
   },
   "alpha_link_coverage": {
     "schema": "alpha-option-link-coverage-v1",
     "as_of": "2026-12-29",
-    "generated_at": "2026-12-29T15:01:51+00:00",
+    "generated_at": "2026-12-29T15:58:03+00:00",
     "link_version": "alpha-option-link-v1",
     "link_start": "2026-11-02",
     "rule_version": "alpha-option-rule-v1",
@@ -665,24 +665,23 @@
   "paper_account": {
     "schema": "github-paper-account-report-v1",
     "status": "ACTIVE",
-    "generated_at": "2026-12-29T15:01:51+00:00",
+    "generated_at": "2026-12-29T15:58:03+00:00",
     "activated_at": "2026-11-09T20:00:47+00:00",
     "starting_cash_usd": 100000.0,
     "cash_usd": 83343.5,
     "open_risk_usd": 14396.4,
     "open_cost_basis_usd": 14384.7,
-    "open_market_value_usd": null,
+    "open_market_value_usd": 13353.3,
     "nav_at_cost_usd": 97728.2,
-    "nav_market_usd": null,
-    "nav_market_status": "INCOMPLETE_MISSING_QUOTES",
+    "nav_market_usd": 96696.8,
+    "nav_market_status": "VERIFIED_MARKS",
     "valuation_day": "2026-12-29",
     "observed_mark_days": [
-      "2026-12-28",
       "2026-12-29"
     ],
-    "nav_last_observed_usd": null,
+    "nav_last_observed_usd": 96696.8,
     "realized_pnl_usd": -2271.8,
-    "unrealized_pnl_usd": null,
+    "unrealized_pnl_usd": -1031.4,
     "return_on_starting_capital_realized": -0.022718,
     "return_on_starting_capital_at_cost": -0.022718,
     "open_trades": 13,
@@ -714,44 +713,54 @@
       },
       "ALD-db745c8ea9bafc81fac6": {
         "status": "OBSERVED",
-        "day": "2026-12-28",
-        "value_usd": 1459.35,
+        "day": "2026-12-29",
+        "value_usd": 1429.35,
         "quote_record_ids": [
-          "6df7811a5894bf914cc8"
+          "81a11dc62dfedf0bfdc9"
         ]
       },
       "ALD-aef781fb6b1ea43cdd2c": {
         "status": "OBSERVED",
-        "day": "2026-12-28",
-        "value_usd": 403.7,
+        "day": "2026-12-29",
+        "value_usd": 388.7,
         "quote_record_ids": [
-          "12ee0501c338c1c06d3c",
-          "bc2ec41ce0d271b257b6"
+          "b101ff462167ff698905",
+          "3a58361bce0469d2afa1"
         ]
       },
       "ALD-f4be83a4165d10c05119": {
-        "status": "NO_VERIFIED_MARK",
-        "day": null,
-        "value_usd": null
+        "status": "OBSERVED",
+        "day": "2026-12-29",
+        "value_usd": 1324.35,
+        "quote_record_ids": [
+          "b1fa2bfe12cc2727e48c"
+        ]
       },
       "ALD-5c54c7bb2b6b931ba343": {
-        "status": "NO_VERIFIED_MARK",
-        "day": null,
-        "value_usd": null
+        "status": "OBSERVED",
+        "day": "2026-12-29",
+        "value_usd": 748.7,
+        "quote_record_ids": [
+          "c2dfb0317f67624a03e5",
+          "32331f598df1e70c708d"
+        ]
       },
       "ALD-826565f4ecfb34965d97": {
         "status": "OBSERVED",
-        "day": "2026-12-28",
-        "value_usd": 1148.7,
+        "day": "2026-12-29",
+        "value_usd": 988.7,
         "quote_record_ids": [
-          "02ce0a43ab70cad8e507",
-          "9f079dacad23adf970c6"
+          "d7047ad8d249d27ffc6f",
+          "7de43d005ce478b69957"
         ]
       },
       "ALD-88caed1d01387b3b816b": {
-        "status": "NO_VERIFIED_MARK",
-        "day": null,
-        "value_usd": null
+        "status": "OBSERVED",
+        "day": "2026-12-29",
+        "value_usd": 1059.35,
+        "quote_record_ids": [
+          "0631d323545d89a1e770"
+        ]
       },
       "ALD-34b8e071fe604c1d92eb": {
         "status": "OBSERVED",
@@ -762,9 +771,12 @@
         ]
       },
       "ALD-63c94cc0050787370645": {
-        "status": "NO_VERIFIED_MARK",
-        "day": null,
-        "value_usd": null
+        "status": "OBSERVED",
+        "day": "2026-12-29",
+        "value_usd": 869.35,
+        "quote_record_ids": [
+          "838942b0abffd157fdd7"
+        ]
       },
       "ALD-2df63c3e08edecd644b6": {
         "status": "OBSERVED",
@@ -793,11 +805,11 @@
       },
       "ALD-bf0179245261126ce1c4": {
         "status": "OBSERVED",
-        "day": "2026-12-28",
-        "value_usd": 1493.7,
+        "day": "2026-12-29",
+        "value_usd": 1538.7,
         "quote_record_ids": [
-          "4e36f05a76c5d305bb82",
-          "c8ffd33d565946a810d1"
+          "e00bb1c7bd5ddd851769",
+          "87089ee0fdb5fdb0f191"
         ]
       }
     },
@@ -807,9 +819,9 @@
     "broker_orders": 0,
     "broker_connection": "NONE",
     "production_influence": "NONE",
-    "new_events": 1,
+    "new_events": 0,
     "new_open_or_skip": 0,
-    "new_close": 1
+    "new_close": 0
   },
-  "observed_at": "2026-12-29T15:01:51.786473+00:00"
+  "observed_at": "2026-12-29T15:58:04.197158+00:00"
 }
