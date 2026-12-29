@@ -4,11 +4,11 @@
     "llm_enabled": false,
     "scanner_mode": "research_only",
     "champion_paused": true,
-    "vix": 15.59000015258789,
+    "vix": 15.819999694824219,
     "universe": 514,
-    "candidates": 0,
+    "candidates": 39,
     "prescreened": 0,
-    "sector_ok": 0,
+    "sector_ok": 31,
     "pre_mc": 0,
     "analyzed": 0,
     "mismatch_ok": 0,
@@ -18,7 +18,7 @@
     "final_selected": 0,
     "roi_ok": 0,
     "trades": 0,
-    "stop_reason": "Datenausfall Stufe 1 (Marktdaten-Provider): 52 ohne Daten, 462 ohne B\u00f6rsenwert von 514 \u2013 kein Marktbefund, Tag gilt als nicht versorgt.",
+    "stop_reason": "Forschungsmodus ohne Claude. Champion pausiert.",
     "cost_budget": {
       "level": "OK",
       "week_usd": 0.0,
@@ -52,33 +52,63 @@
     },
     "hard_filter": {
       "total": 514,
-      "no_data": 52,
-      "market_cap": 462,
-      "avg_volume": 0,
+      "no_data": 0,
+      "market_cap": 0,
+      "avg_volume": 70,
       "dollar_volume": 0,
-      "rel_volume": 0,
+      "rel_volume": 405,
       "no_news": 0,
-      "passed": 0
+      "passed": 39
     },
-    "data_failure": {
-      "stage": "hard_filter",
-      "kind": "provider_outage",
-      "reason": "probe_failed_market_cap_missing",
-      "total": 514,
-      "no_data": 52,
-      "market_cap_reject": 462,
-      "share_suspect": 1.0,
-      "probe": {
-        "tickers": [
-          "AAPL",
-          "MSFT",
-          "NVDA"
-        ],
-        "with_market_cap": 0,
-        "ok": false
+    "external_context": {
+      "enabled": true,
+      "mode": "shadow",
+      "snapshot_id": "978533ee6f3b8133",
+      "as_of": "2026-12-29T17:34:27+00:00",
+      "sources": {
+        "destatis_truck_toll": "OK",
+        "destatis_truck_toll_download": "NO_DATA",
+        "bts_freight_tsi": "OK",
+        "bts_open_data_tsi": "OK",
+        "eurostat_road_freight": "OK",
+        "eurostat_road_freight_quarterly": "OK",
+        "estat_jp_truck": "OK",
+        "imf_portwatch_ports": "OK",
+        "imf_portwatch_chokepoints": "OK",
+        "imf_portwatch_disruptions": "OK",
+        "nws_forecast": "OK",
+        "nws_alerts": "OK",
+        "ncei_normals": "OK",
+        "nhc_storms": "OK",
+        "eurostat_sentiment": "OK",
+        "eurostat_industrial_production": "OK",
+        "fred_us_macro": "OK",
+        "fred_regime_macro": "OK",
+        "entsoe_power": "OK"
       },
-      "passed": 0
+      "quality": {
+        "errors": [],
+        "families_with_data": [
+          "road_freight",
+          "maritime",
+          "weather",
+          "real_economy"
+        ],
+        "hard_data_vs_survey_divergence_reason": null
+      },
+      "ledger_noted": 39
     },
+    "economics_first": {
+      "mode": "active",
+      "input": 31,
+      "probed": 8,
+      "quoted_pass": 7,
+      "unknown_selected": 1,
+      "haiku": 8,
+      "audit_haiku": 2,
+      "deferred": 23
+    },
+    "economics_first_candidates": 8,
     "tradier_data_health": {
       "state": "NOT_OBSERVED",
       "total_provider_failures": 0,
@@ -88,12 +118,41 @@
       "additional_api_requests": 0
     },
     "candidate_ledger_flush": {
-      "status": "empty",
-      "rows": 0,
+      "status": "ok",
+      "rows": 39,
       "research_evaluable": true
     }
   },
-  "rejects": {},
+  "rejects": {
+    "sector_momentum_weak": {
+      "count": 8,
+      "tickers": [
+        "SNDK",
+        "LEN",
+        "NVDA",
+        "NOW",
+        "COIN",
+        "CRM",
+        "FSLR",
+        "WSM"
+      ]
+    },
+    "economics_first_quote_probe_budget": {
+      "count": 23,
+      "tickers": [
+        "NCLH",
+        "GNRC",
+        "DVN",
+        "UBER",
+        "CRWD",
+        "APTV",
+        "EXE",
+        "OKTA",
+        "FTNT",
+        "RDDT"
+      ]
+    }
+  },
   "health": {
     "status": "WARN",
     "warnings": [

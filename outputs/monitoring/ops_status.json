@@ -1,11 +1,11 @@
 {
  "schema": "ops-report-v1",
  "as_of": "2026-12-29",
- "generated": "2026-12-29T16:04:57+00:00",
+ "generated": "2026-12-29T17:39:53+00:00",
  "read_only": true,
  "status": {
   "schema": "ops-status-v1",
-  "generated": "2026-12-29T16:04:57+00:00",
+  "generated": "2026-12-29T17:39:53+00:00",
   "as_of": "2026-12-29",
   "read_only": true,
   "run": {
@@ -17,16 +17,16 @@
      "delay_hours": 8.8
     },
     "source_health": {
-     "state": "RECOVERY_TRIGGERED",
-     "conclusion": null,
-     "last_run": null,
-     "delay_hours": null
+     "state": "OK",
+     "conclusion": "success",
+     "last_run": "2026-12-29T15:58:37Z",
+     "delay_hours": 3.3
     },
     "scanner": {
-     "state": "PENDING",
-     "conclusion": null,
-     "last_run": null,
-     "delay_hours": null
+     "state": "RECOVERY_TRIGGERED",
+     "conclusion": "success",
+     "last_run": "2026-12-29T16:00:23Z",
+     "delay_hours": 2.5
     },
     "feedback": {
      "state": "OK",
@@ -43,7 +43,7 @@
     "champion_candidates": 0,
     "contracts_designed": null,
     "trades": 0,
-    "stop_reason": "Datenausfall Stufe 1 (Marktdaten-Provider): 52 ohne Daten, 462 ohne Börsenwert von 514 – kein Marktbefund, Tag gilt als nicht versorgt.",
+    "stop_reason": "Forschungsmodus ohne Claude. Champion pausiert.",
     "session": "regular",
     "direction_conflicts": null,
     "direction_conflict_share": null
@@ -1655,7 +1655,7 @@
    "registry_problems": [],
    "decision_ledger_duplicates": 0,
    "trade_outcome_duplicates": 0,
-   "quote_records_30d": 14080,
+   "quote_records_30d": 14240,
    "quote_duplicate_ids": 0,
    "quote_reobserved_ids": 0,
    "quote_non_observed_prices": 0,
@@ -1702,14 +1702,15 @@
    },
    "quote_archive_days": {
     "2026-12-29": {
-     "n": 448,
+     "n": 608,
      "by_context": {
-      "candidate_mark_rth": 231,
-      "candidate_mark": 217
+      "candidate_mark_rth": 248,
+      "candidate_mark": 246,
+      "candidate_entry": 114
      },
      "by_quality": {
-      "OK": 331,
-      "SUSPECT": 117
+      "OK": 448,
+      "SUSPECT": 160
      }
     },
     "2026-12-28": {
@@ -1825,7 +1826,7 @@
      }
     }
    },
-   "quote_archive_median_14d": 555.0,
+   "quote_archive_median_14d": 595.0,
    "quote_archive_root_exists": true
   },
   "timing": {
@@ -1878,8 +1879,8 @@
   "workflows": {
    "status": "OK",
    "window_hours": 26,
-   "since": "2026-12-28T14:04:57Z",
-   "runs_total": 48,
+   "since": "2026-12-28T15:39:53Z",
+   "runs_total": 50,
    "failed": [
     {
      "workflow": "PortWatch Recovery (read-only source, fail-closed)",
@@ -1914,11 +1915,21 @@
    },
    "recent_outcomes": [
     {
-     "workflow": "Adaptive Asymmetry Scanner (nach Source Health)",
-     "run_id": 52558580252,
-     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/52558580252",
+     "workflow": "Adaptive Asymmetry Scanner",
+     "run_id": 52575507831,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/52575507831",
      "conclusion": "unknown",
      "effective_status": "UNVERIFIED",
+     "skipped_jobs": [],
+     "failed_steps": [],
+     "business_evidence": "NOT_EVALUATED"
+    },
+    {
+     "workflow": "Options-Capture (RTH, nur Quote-Archiv)",
+     "run_id": 52575289805,
+     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/52575289805",
+     "conclusion": "success",
+     "effective_status": "TECHNICALLY_SUCCESSFUL",
      "skipped_jobs": [],
      "failed_steps": [],
      "business_evidence": "NOT_EVALUATED"
@@ -1927,16 +1938,6 @@
      "workflow": "Source Health Check (täglich, vor dem Scanner)",
      "run_id": 52558250083,
      "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/52558250083",
-     "conclusion": "success",
-     "effective_status": "TECHNICALLY_SUCCESSFUL",
-     "skipped_jobs": [],
-     "failed_steps": [],
-     "business_evidence": "NOT_EVALUATED"
-    },
-    {
-     "workflow": "Options-Capture (RTH, nur Quote-Archiv)",
-     "run_id": 52558056633,
-     "url": "https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/52558056633",
      "conclusion": "success",
      "effective_status": "TECHNICALLY_SUCCESSFUL",
      "skipped_jobs": [],
@@ -2013,7 +2014,7 @@
  "row": {
   "schema": "ops-history-v1",
   "as_of": "2026-12-29",
-  "generated": "2026-12-29T16:04:57+00:00",
+  "generated": "2026-12-29T17:39:53+00:00",
   "run.scanner.universe": 514,
   "run.scanner.analyzed": 0,
   "run.scanner.champion_candidates": 0,
@@ -2084,8 +2085,8 @@
   "data.source_health.STALE": 4,
   "data.source_health.UNVALIDATED": 13,
   "data.source_health.n_bad": 10,
-  "data.quote_archive_median_14d": 555.0,
-  "data.quote_archive_today": 448
+  "data.quote_archive_median_14d": 595.0,
+  "data.quote_archive_today": 608
  },
  "deltas": {
   "run.scanner.universe": {
@@ -2611,22 +2612,22 @@
    "diff_d30": 8
   },
   "data.quote_archive_median_14d": {
-   "value": 555.0,
+   "value": 595.0,
    "prev": 555.0,
    "d7": 501.5,
    "d30": 241.0,
-   "diff_prev": 0.0,
-   "diff_d7": 53.5,
-   "diff_d30": 314.0
+   "diff_prev": 40.0,
+   "diff_d7": 93.5,
+   "diff_d30": 354.0
   },
   "data.quote_archive_today": {
-   "value": 448,
+   "value": 608,
    "prev": 1946,
    "d7": 387,
    "d30": 237,
-   "diff_prev": -1498,
-   "diff_d7": 61,
-   "diff_d30": 211
+   "diff_prev": -1338,
+   "diff_d7": 221,
+   "diff_d30": 371
   }
  },
  "delta_refs": {
@@ -2635,22 +2636,6 @@
   "d30": "2026-11-27"
  },
  "alerts": [
-  {
-   "id": "DATA_DEGRADATION:source_health",
-   "severity": "WARNING",
-   "component": "Daten",
-   "cause": "Nicht mehr aktiv – Bedingung behoben.",
-   "since": "2026-12-28",
-   "status": "RESOLVED"
-  },
-  {
-   "id": "WORKFLOW_FAILED:IMF Macro Feeds (research PIT)",
-   "severity": "WARNING",
-   "component": "Lauf",
-   "cause": "Nicht mehr aktiv – Bedingung behoben.",
-   "since": "2026-12-28",
-   "status": "RESOLVED"
-  },
   {
    "id": "BRANCH_UNPROTECTED",
    "severity": "WARNING",
@@ -2695,24 +2680,19 @@
    "id": "WORKFLOW_FAILED:PortWatch Recovery (read-only source, fail-closed)",
    "severity": "WARNING",
    "component": "Lauf",
-   "cause": "„PortWatch Recovery (read-only source, fail-closed)“: 1 fehlgeschlagene(r) Lauf/Läufe seit 2026-12-28T14:04:57Z; Schritte: Verify archival integrity and classify official publisher delay; letzte Fehlerzeile: ##[error]Process completed with exit code 1.; https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/52485402954",
+   "cause": "„PortWatch Recovery (read-only source, fail-closed)“: 1 fehlgeschlagene(r) Lauf/Läufe seit 2026-12-28T15:39:53Z; Schritte: Verify archival integrity and classify official publisher delay; letzte Fehlerzeile: ##[error]Process completed with exit code 1.; https://github.com/pcctradinginc-alt/Adaptive-Asymmetry-Scanner/actions/runs/52485402954",
    "since": "2026-12-28",
    "status": "ONGOING"
   }
  ],
  "mail": {
-  "status": "sent",
-  "attempts": 1,
-  "error": null,
-  "provider": "gmail_smtp",
-  "recipients": [
-   "p***@gmail.com"
-  ],
-  "subject": "[Scanner-Monitor] 2026-12-29: 0 neue Warnung(en), 2 behoben"
+  "status": "skipped",
+  "reason": "keine neuen/geänderten/behobenen oder kritischen Warnungen",
+  "subject": "[Scanner-Monitor] 2026-12-29: 0 neue Warnung(en)"
  },
  "history": {
-  "appended": true,
-  "reason": null
+  "appended": false,
+  "reason": "as_of_exists"
  },
  "errors": []
 }
