@@ -3,40 +3,34 @@
   "activated_at": "2026-11-09T20:00:47+00:00",
   "broker_connection": "NONE",
   "broker_orders": 0,
-  "cash_usd": 83236.8,
-  "closed_trades": 16,
-  "generated_at": "2026-12-28T20:17:37+00:00",
+  "cash_usd": 83343.5,
+  "closed_trades": 17,
+  "generated_at": "2026-12-29T15:01:51+00:00",
   "marks": {
-    "ALD-142e0143cf339e62f6b4": {
-      "day": "2026-12-28",
-      "quote_record_ids": [
-        "a8f7abca2d4a16d49528",
-        "a5d4ae8bc352ef5164ae"
-      ],
-      "status": "OBSERVED",
-      "value_usd": 117.7
-    },
     "ALD-2df63c3e08edecd644b6": {
-      "day": "2026-12-28",
+      "day": "2026-12-29",
       "quote_record_ids": [
-        "b9cccded2008747354d2",
-        "be2a69663201e114dc22"
+        "2695d47a594baf60850e",
+        "68bfcc4c04e114344fba"
       ],
       "status": "OBSERVED",
-      "value_usd": 185.7
+      "value_usd": 178.7
     },
     "ALD-2f82534b017f1b829fd4": {
-      "day": "2026-12-28",
+      "day": "2026-12-29",
       "quote_record_ids": [
-        "69ff3a973b6a90d67d62"
+        "6935c1cd16c32f9db371"
       ],
       "status": "OBSERVED",
-      "value_usd": 1634.35
+      "value_usd": 1639.35
     },
     "ALD-34b8e071fe604c1d92eb": {
-      "day": null,
-      "status": "NO_VERIFIED_MARK",
-      "value_usd": null
+      "day": "2026-12-29",
+      "quote_record_ids": [
+        "711a7859d304e8d77278"
+      ],
+      "status": "OBSERVED",
+      "value_usd": 959.35
     },
     "ALD-5c54c7bb2b6b931ba343": {
       "day": null,
@@ -49,9 +43,12 @@
       "value_usd": null
     },
     "ALD-7ad3924410cd2679eb61": {
-      "day": null,
-      "status": "NO_VERIFIED_MARK",
-      "value_usd": null
+      "day": "2026-12-29",
+      "quote_record_ids": [
+        "39cb5e6fd3b52448c651"
+      ],
+      "status": "OBSERVED",
+      "value_usd": 1114.35
     },
     "ALD-826565f4ecfb34965d97": {
       "day": "2026-12-28",
@@ -68,9 +65,12 @@
       "value_usd": null
     },
     "ALD-92c6866c129bd36ca21e": {
-      "day": null,
-      "status": "NO_VERIFIED_MARK",
-      "value_usd": null
+      "day": "2026-12-29",
+      "quote_record_ids": [
+        "39cb5e6fd3b52448c651"
+      ],
+      "status": "OBSERVED",
+      "value_usd": 1114.35
     },
     "ALD-aef781fb6b1ea43cdd2c": {
       "day": "2026-12-28",
@@ -105,36 +105,37 @@
     }
   },
   "max_drawdown_closed_book": 0.028571,
-  "nav_at_cost_usd": 97718.8,
+  "nav_at_cost_usd": 97728.2,
   "nav_last_observed_usd": null,
   "nav_market_status": "INCOMPLETE_MISSING_QUOTES",
   "nav_market_usd": null,
-  "net_pnl_adverse_usd": -3641.2,
-  "net_pnl_base_usd": -2281.2,
-  "new_close": 0,
-  "new_events": 0,
+  "net_pnl_adverse_usd": -3650.05,
+  "net_pnl_base_usd": -2271.8,
+  "new_close": 1,
+  "new_events": 1,
   "new_open_or_skip": 0,
   "observed_mark_days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
-  "open_cost_basis_usd": 14482.0,
+  "open_cost_basis_usd": 14384.7,
   "open_market_value_usd": null,
-  "open_risk_usd": 14495.0,
-  "open_trades": 14,
+  "open_risk_usd": 14396.4,
+  "open_trades": 13,
   "production_influence": "NONE",
-  "profit_factor_closed": 0.4646,
-  "realized_pnl_usd": -2281.2,
+  "profit_factor_closed": 0.4668,
+  "realized_pnl_usd": -2271.8,
   "research_source": "EXISTING_ALPHA_OPTION_LINK_AND_OPTION_VALIDATION",
-  "return_on_starting_capital_at_cost": -0.022812,
-  "return_on_starting_capital_realized": -0.022812,
+  "return_on_starting_capital_at_cost": -0.022718,
+  "return_on_starting_capital_realized": -0.022718,
   "schema": "github-paper-account-report-v1",
   "starting_cash_usd": 100000.0,
   "statistical_alpha_status": "NOT_ESTABLISHED_BY_ACCOUNT_PERFORMANCE",
   "status": "ACTIVE",
   "trades_by_structure": {
     "BULL_CALL_SPREAD": {
-      "count": 8,
-      "net_pnl_usd": -81.8
+      "count": 9,
+      "net_pnl_usd": -72.4
     },
     "LONG_CALL": {
       "count": 8,
@@ -142,7 +143,7 @@
     }
   },
   "unrealized_pnl_usd": null,
-  "valuation_day": "2026-12-28",
-  "verified_outcome_count": 16,
-  "winrate_closed": 0.3125
+  "valuation_day": "2026-12-29",
+  "verified_outcome_count": 17,
+  "winrate_closed": 0.352941
 }
