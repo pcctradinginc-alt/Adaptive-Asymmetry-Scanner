@@ -4,20 +4,20 @@
   "real_orders": 0,
   "accounts": {
     "A": {
-      "nav": 99575.1,
+      "nav": 99061.8,
       "stale": 0,
-      "total_return": -0.004248999999999947,
+      "total_return": -0.009382000000000001,
       "realized": 0,
-      "cash": 89930.05,
-      "drawdown": 0.008899324954372512,
+      "cash": 86018.4,
+      "drawdown": 0.013116367664756434,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
-      "open": 3,
+      "open": 4,
       "skipped": {
         "NO_FRESH_QUOTE": 2,
-        "CAPITAL_LIMIT": 2,
-        "DUPLICATE": 1
+        "CAPITAL_LIMIT": 5,
+        "DUPLICATE": 2
       },
       "losses": {},
       "validation": {
@@ -27,20 +27,20 @@
       }
     },
     "B": {
-      "nav": 99575.1,
+      "nav": 99061.8,
       "stale": 0,
-      "total_return": -0.004248999999999947,
+      "total_return": -0.009382000000000001,
       "realized": 0,
-      "cash": 89930.05,
-      "drawdown": 0.008899324954372512,
+      "cash": 86018.4,
+      "drawdown": 0.013116367664756434,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
-      "open": 3,
+      "open": 4,
       "skipped": {
         "NO_FRESH_QUOTE": 2,
-        "CAPITAL_LIMIT": 2,
-        "DUPLICATE": 1
+        "CAPITAL_LIMIT": 5,
+        "DUPLICATE": 2
       },
       "losses": {},
       "validation": {
@@ -50,20 +50,20 @@
       }
     },
     "C": {
-      "nav": 100053.4,
+      "nav": 99598.4,
       "stale": 0,
-      "total_return": 0.0005340000000000344,
+      "total_return": -0.0040160000000000196,
       "realized": 0,
       "cash": 94746.7,
-      "drawdown": 0.0028731823359580133,
+      "drawdown": 0.007407687930342077,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
       "open": 2,
       "skipped": {
         "NO_FRESH_QUOTE": 2,
-        "CAPITAL_LIMIT": 2,
-        "DUPLICATE": 1
+        "CAPITAL_LIMIT": 5,
+        "DUPLICATE": 2
       },
       "losses": {},
       "validation": {
@@ -73,18 +73,19 @@
       }
     },
     "D": {
-      "nav": 99836.7,
+      "nav": 99448.4,
       "stale": 0,
-      "total_return": -0.0016329999999999956,
+      "total_return": -0.005516000000000076,
       "realized": 0,
-      "cash": 96633.35,
-      "drawdown": 0.0016329999999999956,
+      "cash": 92721.7,
+      "drawdown": 0.005516000000000076,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
-      "open": 1,
+      "open": 2,
       "skipped": {
-        "NO_FRESH_QUOTE": 1
+        "NO_FRESH_QUOTE": 1,
+        "CAPITAL_LIMIT": 2
       },
       "losses": {},
       "validation": {
@@ -94,41 +95,19 @@
       }
     },
     "E": {
-      "nav": 99753.4,
+      "nav": 99343.4,
       "stale": 0,
-      "total_return": -0.0024660000000000792,
+      "total_return": -0.006566000000000072,
       "realized": 0,
       "cash": 94736.7,
-      "drawdown": 0.0024660000000000792,
+      "drawdown": 0.006566000000000072,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
       "open": 2,
       "skipped": {
-        "CAPITAL_LIMIT": 2,
-        "NO_FRESH_QUOTE": 1
-      },
-      "losses": {},
-      "validation": {
-        "status": "COLLECTING",
-        "blocks": 0,
-        "reference": "A"
-      }
-    },
-    "F": {
-      "nav": 99575.1,
-      "stale": 0,
-      "total_return": -0.004248999999999947,
-      "realized": 0,
-      "cash": 89930.05,
-      "drawdown": 0.008899324954372512,
-      "profit_factor": null,
-      "closed": 0,
-      "wins": 0,
-      "open": 3,
-      "skipped": {
-        "NO_FRESH_QUOTE": 2,
-        "CAPITAL_LIMIT": 2,
+        "CAPITAL_LIMIT": 3,
+        "NO_FRESH_QUOTE": 1,
         "DUPLICATE": 1
       },
       "losses": {},
@@ -138,20 +117,44 @@
         "reference": "A"
       }
     },
-    "G": {
-      "nav": 99371.8,
+    "F": {
+      "nav": 99061.8,
       "stale": 0,
-      "total_return": -0.00628200000000001,
+      "total_return": -0.009382000000000001,
+      "realized": 0,
+      "cash": 86018.4,
+      "drawdown": 0.013116367664756434,
+      "profit_factor": null,
+      "closed": 0,
+      "wins": 0,
+      "open": 4,
+      "skipped": {
+        "NO_FRESH_QUOTE": 2,
+        "CAPITAL_LIMIT": 5,
+        "DUPLICATE": 2
+      },
+      "losses": {},
+      "validation": {
+        "status": "COLLECTING",
+        "blocks": 0,
+        "reference": "A"
+      }
+    },
+    "G": {
+      "nav": 98818.5,
+      "stale": 0,
+      "total_return": -0.01181500000000002,
       "realized": -381.6,
-      "cash": 94355.1,
-      "drawdown": 0.010028053844253204,
+      "cash": 90443.45,
+      "drawdown": 0.015540195898719245,
       "profit_factor": 0.3877747473126905,
       "closed": 2,
       "wins": 1,
-      "open": 2,
+      "open": 3,
       "skipped": {
         "NO_FRESH_QUOTE": 2,
-        "CAPITAL_LIMIT": 2
+        "CAPITAL_LIMIT": 5,
+        "DUPLICATE": 1
       },
       "losses": {
         "PRICE_MOVE": 1
@@ -163,18 +166,18 @@
       }
     },
     "H": {
-      "nav": 100118.04,
+      "nav": 99595.46,
       "stale": 0,
-      "total_return": 0.0011803999999999704,
+      "total_return": -0.004045399999999977,
       "realized": 0,
-      "cash": 67270.3,
-      "drawdown": 0.0021836380825684953,
+      "cash": 52951.17,
+      "drawdown": 0.0073918790190750094,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
-      "open": 7,
+      "open": 10,
       "skipped": {
-        "DUPLICATE": 1
+        "DUPLICATE": 3
       },
       "losses": {},
       "validation": {
@@ -184,20 +187,20 @@
       }
     },
     "R": {
-      "nav": 99678.5,
+      "nav": 97988.7,
       "stale": 0,
-      "total_return": -0.003214999999999968,
+      "total_return": -0.020113000000000048,
       "realized": 0,
-      "cash": 94216.75,
-      "drawdown": 0.003214999999999968,
+      "cash": 89401.85,
+      "drawdown": 0.020113000000000048,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
-      "open": 3,
+      "open": 6,
       "skipped": {
         "NO_FRESH_QUOTE": 2,
-        "CAPITAL_LIMIT": 2,
-        "DUPLICATE": 1
+        "CAPITAL_LIMIT": 3,
+        "DUPLICATE": 2
       },
       "losses": {},
       "validation": {
@@ -207,17 +210,19 @@
       }
     },
     "K": {
-      "nav": 99771.8,
+      "nav": 98627.0,
       "stale": 0,
-      "total_return": -0.0022820000000000062,
+      "total_return": -0.01373000000000002,
       "realized": -246.6,
-      "cash": 93070.1,
-      "drawdown": 0.003781999999999952,
+      "cash": 84265.2,
+      "drawdown": 0.01373000000000002,
       "profit_factor": 0.0,
       "closed": 1,
       "wins": 0,
-      "open": 2,
-      "skipped": {},
+      "open": 6,
+      "skipped": {
+        "DUPLICATE": 1
+      },
       "losses": {
         "PRICE_MOVE": 1
       },
@@ -228,17 +233,19 @@
       }
     },
     "L": {
-      "nav": 99886.8,
+      "nav": 98712.0,
       "stale": 0,
-      "total_return": -0.0011320000000000219,
+      "total_return": -0.012880000000000003,
       "realized": 0,
-      "cash": 91568.4,
-      "drawdown": 0.003781999999999952,
+      "cash": 82763.5,
+      "drawdown": 0.012880000000000003,
       "profit_factor": null,
       "closed": 0,
       "wins": 0,
-      "open": 3,
-      "skipped": {},
+      "open": 7,
+      "skipped": {
+        "DUPLICATE": 1
+      },
       "losses": {},
       "validation": {
         "status": "COLLECTING",

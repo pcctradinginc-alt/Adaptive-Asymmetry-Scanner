@@ -1,0 +1,106 @@
+{
+  "policy": "no-llm-acquisition-ridge-v2",
+  "day": "2026-12-30",
+  "mode": "research_only",
+  "production_influence": "NONE",
+  "orders": 0,
+  "model_id": "7fd993c076b0",
+  "action": "PAPER_ONLY",
+  "candidates_seen": 38,
+  "eligible_contracts": 36,
+  "watchlist": [
+    {
+      "strategy": "BULL_CALL_SPREAD",
+      "contracts": [
+        "CRWD270617C00277500",
+        "CRWD270617C00310000"
+      ],
+      "sides": [
+        "long",
+        "short"
+      ],
+      "ticker": "CRWD",
+      "signal_id": "8c9630051fb74ebf868a3afc725d33d4",
+      "contract": "CRWD270617C00277500",
+      "model_net_estimate": 0.067674,
+      "entry_ask_debit": 14.4,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "BULL_CALL_SPREAD",
+      "contracts": [
+        "PANW270521C00530000",
+        "PANW270521C00580000"
+      ],
+      "sides": [
+        "long",
+        "short"
+      ],
+      "ticker": "PANW",
+      "signal_id": "9776608a5f5e4255ac0962ff2d2b3243",
+      "contract": "PANW270521C00530000",
+      "model_net_estimate": 0.057924,
+      "entry_ask_debit": 23.85,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "CSCO270617C00140000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "CSCO",
+      "signal_id": "327fbff0463643b2b60737e579794e52",
+      "contract": "CSCO270617C00140000",
+      "model_net_estimate": 0.026596,
+      "entry_ask_debit": 17.0,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "PLTR270521C00210000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "PLTR",
+      "signal_id": "1f54356ea2f745949acf5583cf592cbc",
+      "contract": "PLTR270521C00210000",
+      "model_net_estimate": 0.024691,
+      "entry_ask_debit": 32.6,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "TSLA270521C00385000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "TSLA",
+      "signal_id": "fdfc09d087db4211b663cc303e1575bb",
+      "contract": "TSLA270521C00385000",
+      "model_net_estimate": 0.019127,
+      "entry_ask_debit": 47.15,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    }
+  ],
+  "reason": "research_only_unvalidated",
+  "prediction_id": "b5058e21d6234769",
+  "recorded_at": "2026-12-30T17:22:29.569910+00:00",
+  "execution_basis": "signal_snapshot_only"
+}

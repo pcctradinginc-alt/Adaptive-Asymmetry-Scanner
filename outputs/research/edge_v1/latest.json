@@ -1,6 +1,6 @@
 {
   "policy": "edge-v1",
-  "asof": "2026-12-29",
+  "asof": "2026-12-30",
   "production_influence": "NONE",
   "real_orders": 0,
   "gated_20d": null,
@@ -315,6 +315,16 @@
                 "IV_DOWN"
               ],
               "trigger": "2026-12-28T16:49:49.352064+00:00"
+            },
+            "stop25": {
+              "at": "2026-12-30T17:23:18.287630+00:00",
+              "age": 7,
+              "net": -0.3302295934309033,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION"
+              ],
+              "trigger": "2026-12-29T17:35:49.477007+00:00"
             }
           },
           "state": "PENDING",
@@ -626,6 +636,64 @@
           "cost": 140.89
         }
       }
+    },
+    {
+      "day": "2026-12-30",
+      "action": "ABSTAIN",
+      "paths": {
+        "base": {
+          "symbol": "NVDA270521C00135000",
+          "role": "base",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-30T17:23:18.287630+00:00",
+            "px": 19.16,
+            "mid": 19.049999999999997,
+            "age": 0,
+            "spot": 137.035,
+            "proxy": {
+              "iv": 1.080913060367517,
+              "theta_daily": 0.12166905166819837,
+              "decay": 0.006386826859223013
+            }
+          },
+          "cost": 19.1665,
+          "eligible_fill": false
+        },
+        "alternative": {
+          "symbol": "NVDA270219C00150000",
+          "role": "alternative",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-30T17:23:18.287630+00:00",
+            "px": 5.359999999999999,
+            "mid": 5.3,
+            "age": 0,
+            "spot": 137.035,
+            "proxy": {
+              "iv": 1.0482184128893053,
+              "theta_daily": 0.20987892878248576,
+              "decay": 0.03959979788348788
+            }
+          },
+          "cost": 5.366499999999999
+        },
+        "stock": {
+          "symbol": "NVDA",
+          "role": "stock",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-30T17:23:18.287630+00:00",
+            "px": 137.04999999999998,
+            "mid": 137.035,
+            "age": 0
+          },
+          "cost": 137.04999999999998
+        }
+      }
     }
   ],
   "observed_exits": {
@@ -645,6 +713,12 @@
       "n": 1,
       "mean": -0.21107930992821833,
       "median": -0.21107930992821833,
+      "positive": 0
+    },
+    "stop25": {
+      "n": 1,
+      "mean": -0.3302295934309033,
+      "median": -0.3302295934309033,
       "positive": 0
     }
   },
@@ -932,9 +1006,9 @@
       "observations": 0
     }
   },
-  "last_signal_day": "2026-12-29",
+  "last_signal_day": "2026-12-30",
   "last_action": "ABSTAIN",
   "coverage": {
-    "PENDING": 5
+    "PENDING": 6
   }
 }
