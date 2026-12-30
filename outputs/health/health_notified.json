@@ -1,5 +1,20 @@
 {
- "at": "2026-12-29T20:25:19+00:00",
- "changes": [],
- "mail": "no_change"
+ "at": "2026-12-30T17:17:59+00:00",
+ "changes": [
+  {
+   "source_id": "imf_portwatch_disruptions",
+   "type": "degradation",
+   "from": "BROKEN",
+   "to": "STALE",
+   "error": "veraltet (Frequenz-Grenze der Registry)"
+  },
+  {
+   "source_id": "*",
+   "type": "safe_mode_off",
+   "from": true,
+   "to": false,
+   "error": ""
+  }
+ ],
+ "mail": "sent"
 }
