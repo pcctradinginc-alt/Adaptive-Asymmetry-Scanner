@@ -6,6 +6,7 @@
 
 | Datum | Sektor | Quote-Probes | Budget-untersucht: nein | Earnings-Reject | Haiku | Sonnet | Quick-MC | ROI OK | Trades |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2026-12-30 | 32 | 8 | 24 | 0 | 8 | 0 | 0 | 0 | 0 |
 | 2026-12-29 | 31 | 8 | 23 | 0 | 8 | 0 | 0 | 0 | 0 |
 | 2026-12-28 | 18 | 8 | 10 | 0 | 8 | 0 | 0 | 0 | 0 |
 | 2026-12-24 | 14 | 8 | 6 | 0 | 8 | 0 | 0 | 0 | 0 |
@@ -15,7 +16,6 @@
 | 2026-12-18 | 207 | 8 | 199 | 2 | 6 | 2 | 0 | 0 | 0 |
 | 2026-12-17 | 96 | 8 | 88 | 2 | 6 | 1 | 1 | 0 | 0 |
 | 2026-12-16 | 320 | 8 | 312 | 3 | 5 | 2 | 0 | 0 | 0 |
-| 2026-12-14 | 233 | 8 | 225 | 1 | 6 | 2 | 0 | 0 | 0 |
 
 Budget-bedingt nicht untersuchte Kandidaten sind **keine** nachgewiesenen
 ökonomischen Rejects. Für unbepreiste Aktien existieren keine realen Options-Outcomes.
@@ -47,9 +47,9 @@ Es erfolgt keine Änderung an Champion, Gates, Sizing, PPO oder Promotion.
 
 | Ablehnungsgrund | Signale | Richtung bekannt | Aktienmark 5d | Ø 5d* | Aktienmark 20d | Ø 20d* |
 |---|---:|---:|---:|---:|---:|---:|
-| economics_first_quote_probe_budget | 5716 | 0 | 5683 | -0.0% | 4236 | -1.4% |
+| economics_first_quote_probe_budget | 5740 | 0 | 5683 | -0.0% | 4236 | -1.4% |
 | prescreen_no | 4019 | 0 | 3997 | 0.5% | 3979 | 2.0% |
-| sector_momentum_weak | 1548 | 1 | 1515 | -0.2% | 1343 | -0.1% |
+| sector_momentum_weak | 1554 | 1 | 1515 | -0.2% | 1343 | -0.1% |
 | earnings_gate | 441 | 43 | 441 | -0.3% | 441 | -0.0% |
 | mismatch_below_min | 354 | 354 | 353 | 0.2% | 352 | -0.5% |
 | bearish_disabled | 327 | 327 | 323 | -0.1% | 316 | 0.4% |
@@ -58,8 +58,8 @@ Es erfolgt keine Änderung an Champion, Gates, Sizing, PPO oder Promotion.
 | options_design_roi_or_edge | 177 | 177 | 177 | 0.1% | 174 | -1.9% |
 | deep_analysis_veto_or_invalid | 168 | 0 | 167 | -0.5% | 166 | -3.2% |
 | mc_below_threshold | 102 | 102 | 102 | 0.9% | 101 | 4.7% |
+| unlabeled_after_research_only | 54 | 0 | 27 | n/v | 0 | n/v |
 | economics_first_earnings_gate | 49 | 0 | 49 | -1.6% | 37 | -4.0% |
-| unlabeled_after_research_only | 46 | 0 | 27 | n/v | 0 | n/v |
 | prescreen_bearish_prefilter | 39 | 0 | 39 | n/v | 39 | n/v |
 | impact_x_surprise_below_floor | 37 | 37 | 37 | 0.1% | 37 | 2.0% |
 
