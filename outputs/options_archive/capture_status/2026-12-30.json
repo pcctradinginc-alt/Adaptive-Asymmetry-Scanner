@@ -10,8 +10,8 @@
     "n_new_decisions": 0,
     "n_trade": 0
   },
-  "targets": 140,
-  "already_captured": 104,
+  "targets": 55,
+  "already_captured": 19,
   "requested": 36,
   "quotes": 34,
   "missing": [
@@ -27,7 +27,7 @@
   "alpha_link_coverage": {
     "schema": "alpha-option-link-coverage-v1",
     "as_of": "2026-12-30",
-    "generated_at": "2026-12-30T17:15:57+00:00",
+    "generated_at": "2026-12-30T18:24:46+00:00",
     "link_version": "alpha-option-link-v1",
     "link_start": "2026-11-02",
     "rule_version": "alpha-option-rule-v1",
@@ -665,23 +665,24 @@
   "paper_account": {
     "schema": "github-paper-account-report-v1",
     "status": "ACTIVE",
-    "generated_at": "2026-12-30T17:15:57+00:00",
+    "generated_at": "2026-12-30T18:24:46+00:00",
     "activated_at": "2026-11-09T20:00:47+00:00",
     "starting_cash_usd": 100000.0,
     "cash_usd": 83343.5,
     "open_risk_usd": 14396.4,
     "open_cost_basis_usd": 14384.7,
-    "open_market_value_usd": 12533.3,
+    "open_market_value_usd": null,
     "nav_at_cost_usd": 97728.2,
-    "nav_market_usd": 95876.8,
-    "nav_market_status": "VERIFIED_MARKS",
+    "nav_market_usd": null,
+    "nav_market_status": "STALE_OR_MIXED_NAV",
     "valuation_day": "2026-12-30",
     "observed_mark_days": [
+      "2026-12-29",
       "2026-12-30"
     ],
-    "nav_last_observed_usd": 95876.8,
+    "nav_last_observed_usd": 95926.8,
     "realized_pnl_usd": -2271.8,
-    "unrealized_pnl_usd": -1851.4,
+    "unrealized_pnl_usd": null,
     "return_on_starting_capital_realized": -0.022718,
     "return_on_starting_capital_at_cost": -0.022718,
     "open_trades": 13,
@@ -721,11 +722,11 @@
       },
       "ALD-aef781fb6b1ea43cdd2c": {
         "status": "OBSERVED",
-        "day": "2026-12-30",
-        "value_usd": 363.7,
+        "day": "2026-12-29",
+        "value_usd": 388.7,
         "quote_record_ids": [
-          "ef1cafb5b6a0b7af2549",
-          "2d80f38586dc0facb7bb"
+          "b101ff462167ff698905",
+          "3a58361bce0469d2afa1"
         ]
       },
       "ALD-f4be83a4165d10c05119": {
@@ -780,11 +781,11 @@
       },
       "ALD-2df63c3e08edecd644b6": {
         "status": "OBSERVED",
-        "day": "2026-12-30",
-        "value_usd": 153.7,
+        "day": "2026-12-29",
+        "value_usd": 178.7,
         "quote_record_ids": [
-          "f183456e04ccc1d11666",
-          "f448010ccc7c894cd29b"
+          "2695d47a594baf60850e",
+          "68bfcc4c04e114344fba"
         ]
       },
       "ALD-92c6866c129bd36ca21e": {
@@ -823,5 +824,5 @@
     "new_open_or_skip": 0,
     "new_close": 0
   },
-  "observed_at": "2026-12-30T17:15:58.110817+00:00"
+  "observed_at": "2026-12-30T18:24:47.252918+00:00"
 }
