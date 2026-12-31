@@ -1579,7 +1579,8 @@ def test_scanner_fehlerpfad_sichert_nur_beobachtungen_und_laedt_artefakt_hoch():
     schritte = _lade_wf("scanner.yml")["jobs"]["scan"]["steps"]
     fehler = [s for s in schritte if s.get("if") == "failure()"]
     commit = [s for s in fehler if "ci_push.sh" in s.get("run", "")]
-    assert len(commit) == 1 and sorted(_push_pfade(commit[0])) == ["outputs/monitoring/", "outputs/options_archive/"]
+    assert len(commit) == 1 and sorted(_push_pfade(commit[0])) == [
+        "outputs/monitoring/", "outputs/options_archive/", "outputs/research/edge_v1/", "outputs/research/profit_v1/"]
     namen = [s.get("name") for s in schritte]
     assert namen.index(commit[0]["name"]) > namen.index("Run Scanner")
     up = [s for s in fehler if str(s.get("uses", "")).startswith("actions/upload-artifact@")]
@@ -1603,7 +1604,8 @@ def test_feedback_fehlerpfad_sichert_quote_archiv_und_artefakt():
     namen = [s.get("name") for s in schritte]
     fehler = [s for s in schritte if s.get("if") == "failure()"]
     commit = [s for s in fehler if "ci_push.sh" in s.get("run", "")]
-    assert len(commit) == 1 and _push_pfade(commit[0]) == ["outputs/options_archive/"]      # nie history.json/Ledger
+    assert len(commit) == 1 and sorted(_push_pfade(commit[0])) == [                          # nie history.json/Ledger
+        "outputs/options_archive/", "outputs/research/edge_v1/", "outputs/research/profit_v1/"]
     assert namen.index(commit[0]["name"]) > namen.index("Run Feedback Loop")
     up = [s for s in fehler if str(s.get("uses", "")).startswith("actions/upload-artifact@")]
     assert len(up) == 1 and "outputs/options_archive/" in up[0]["with"]["path"]

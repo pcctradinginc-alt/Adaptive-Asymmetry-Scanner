@@ -235,7 +235,8 @@ def _cache_with(tmp_path, owner=IMF_OWNER):
     ep = {"service_url": "https://services9.arcgis.com/imf/arcgis/rest/services/Daily_Ports_Data/FeatureServer",
           "layer_id": 0, "item_id": "imf-item", "title": "Daily_Ports_Data", "ambiguous": False,
           "owner": owner, "orgId": None}
-    payload = {"discovered_at": NOW.isoformat(),
+    # Echte Uhr: discover_endpoints misst die Cache-TTL ohne `now`; ein festes Datum läuft nach 30 Tagen ab.
+    payload = {"discovered_at": datetime.now(timezone.utc).isoformat(),
                "endpoints": {"ports_daily": ep, "ports_reference": {**ep, "fallback_to_daily_layer": True},
                              "chokepoints_daily": ep, "chokepoints_reference": ep}}
     cache.write_text(json.dumps(payload, indent=2, sort_keys=True), encoding="utf-8")
