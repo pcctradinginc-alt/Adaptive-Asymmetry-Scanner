@@ -279,9 +279,14 @@ def discover_endpoints(
                 endpoints = cached.get("endpoints", {})
                 return _apply_override(endpoints, config_override)
 
+    # Provenienz: Ein bereits verifizierter Herausgeber (owner/orgId im Cache) gilt auch nach Ablauf der TTL.
+    # Ohne passenden Treffer: DiscoveryError, der Cache bleibt unverändert (fail-closed).
+    pinned = (cached or {}).get("endpoints", {})
     endpoints: dict[str, dict] = {}
     for key in ("ports_daily", "chokepoints_daily"):
-        item = _search_arcgis_item(DATASET_TITLES[key], fetch_fn)
+        prior = pinned.get(key) or {}
+        item = _search_arcgis_item(DATASET_TITLES[key], fetch_fn,
+                                   require_owner=prior.get("owner"), require_orgid=prior.get("orgId"))
         layer = _resolve_layer(item["service_url"], fetch_fn)
         endpoints[key] = {
             "service_url": item["service_url"],
