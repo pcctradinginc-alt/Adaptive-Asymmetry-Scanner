@@ -153315,7 +153315,7 @@
         "surprise": 3,
         "time_to_materialization": "2-3 Monate"
       },
-      "outcome": null,
+      "outcome": -0.0684,
       "final_mc_shadow": {
         "dte_used": 45,
         "hit_rate_used": 0.534,
@@ -153444,7 +153444,9 @@
           "score_delta": 0.0,
           "veto": false
         }
-      }
+      },
+      "outcome_method": "stock_fallback",
+      "close_date": "2026-12-31"
     },
     {
       "ticker": "TTWO",
@@ -153528,7 +153530,7 @@
       },
       "vix": 20.89,
       "mc_hit_rate": 0.534,
-      "outcome": null,
+      "outcome": -0.8343,
       "external_context_entry": {
         "snapshot_id": "88c2e137932c3d50",
         "feature_version": {
@@ -153649,7 +153651,9 @@
           "score_delta": 0.0,
           "veto": false
         }
-      }
+      },
+      "outcome_method": "spread_quote",
+      "close_date": "2026-12-31"
     },
     {
       "ticker": "INTU",
@@ -156992,9 +156996,9 @@
   "feature_stats_external": {
     "freight_state": {
       "STRONG_CONTRACTION": {
-        "count": 117,
-        "mean": -0.40478034188034195,
-        "_m2": 33.89603764478632,
+        "count": 118,
+        "mean": -0.4084203389830509,
+        "_m2": 34.078961331186434,
         "wins": 25,
         "outcomes": [
           -0.5079,
@@ -157113,10 +157117,11 @@
           -0.8957,
           0.1623,
           -0.2723,
-          -0.6603
+          -0.6603,
+          -0.8343
         ],
-        "strat_ret_sum": -47.3593,
-        "strat_ret_count": 117
+        "strat_ret_sum": -48.193599999999996,
+        "strat_ret_count": 118
       },
       "CONTRACTION": {
         "count": 3,
@@ -157159,9 +157164,9 @@
         "strat_ret_count": 15
       },
       "NEUTRAL": {
-        "count": 104,
-        "mean": -0.40970673076923075,
-        "_m2": 30.609010485288454,
+        "count": 105,
+        "mean": -0.41375047619047617,
+        "_m2": 30.787572982476185,
         "wins": 22,
         "outcomes": [
           -0.1818,
@@ -157267,10 +157272,11 @@
           -0.2723,
           -0.8284,
           -0.8494,
-          -0.6603
+          -0.6603,
+          -0.8343
         ],
-        "strat_ret_sum": -42.60949999999999,
-        "strat_ret_count": 104
+        "strat_ret_sum": -43.44379999999999,
+        "strat_ret_count": 105
       },
       "STRONG_CONTRACTION": {
         "count": 1,
@@ -157412,25 +157418,26 @@
         "strat_ret_count": 116
       },
       "normal": {
-        "count": 4,
-        "mean": -0.447975,
-        "_m2": 0.7071003075,
+        "count": 5,
+        "mean": -0.52524,
+        "_m2": 0.826497912,
         "wins": 1,
         "outcomes": [
           -0.7405,
           -0.6162,
           0.2759,
-          -0.7111
+          -0.7111,
+          -0.8343
         ],
-        "strat_ret_sum": -1.7919,
-        "strat_ret_count": 4
+        "strat_ret_sum": -2.6262,
+        "strat_ret_count": 5
       }
     },
     "external_relation": {
       "NEUTRAL": {
-        "count": 115,
-        "mean": -0.4242860869565217,
-        "_m2": 32.49891293773913,
+        "count": 116,
+        "mean": -0.4278206896551724,
+        "_m2": 32.665575110344825,
         "wins": 22,
         "outcomes": [
           -0.5079,
@@ -157547,10 +157554,11 @@
           -0.2723,
           -0.8284,
           -0.8494,
-          -0.6603
+          -0.6603,
+          -0.8343
         ],
-        "strat_ret_sum": -48.7929,
-        "strat_ret_count": 115
+        "strat_ret_sum": -49.6272,
+        "strat_ret_count": 116
       },
       "CONTRADICT": {
         "count": 5,
@@ -157595,9 +157603,9 @@
         "strat_ret_count": 15
       },
       "A_STRONGER": {
-        "count": 104,
-        "mean": -0.40970673076923075,
-        "_m2": 30.609010485288454,
+        "count": 105,
+        "mean": -0.41375047619047617,
+        "_m2": 30.787572982476185,
         "wins": 22,
         "outcomes": [
           -0.1818,
@@ -157703,10 +157711,11 @@
           -0.2723,
           -0.8284,
           -0.8494,
-          -0.6603
+          -0.6603,
+          -0.8343
         ],
-        "strat_ret_sum": -42.60949999999999,
-        "strat_ret_count": 104
+        "strat_ret_sum": -43.44379999999999,
+        "strat_ret_count": 105
       },
       "BOTH_CONTRACTING": {
         "count": 1,
@@ -157722,9 +157731,9 @@
     },
     "shipping_breadth_bucket": {
       "<0.33": {
-        "count": 80,
-        "mean": -0.48863375,
-        "_m2": 16.367825818875,
+        "count": 81,
+        "mean": -0.4929012345679012,
+        "_m2": 16.485835849876544,
         "wins": 11,
         "outcomes": [
           -0.5079,
@@ -157806,10 +157815,11 @@
           -0.2723,
           -0.8284,
           -0.8494,
-          -0.6603
+          -0.6603,
+          -0.8343
         ],
-        "strat_ret_sum": -39.090699999999984,
-        "strat_ret_count": 80
+        "strat_ret_sum": -39.92499999999998,
+        "strat_ret_count": 81
       },
       "0.33-0.66": {
         "count": 40,
@@ -157889,9 +157899,9 @@
         "strat_ret_count": 15
       },
       "medium": {
-        "count": 90,
-        "mean": -0.4535688888888889,
-        "_m2": 24.247309212888887,
+        "count": 91,
+        "mean": -0.4577527472527473,
+        "_m2": 24.390672466813186,
         "wins": 17,
         "outcomes": [
           -0.1818,
@@ -157983,10 +157993,11 @@
           0.2759,
           -0.8284,
           -0.8494,
-          -0.6603
+          -0.6603,
+          -0.8343
         ],
-        "strat_ret_sum": -40.8212,
-        "strat_ret_count": 90
+        "strat_ret_sum": -41.655499999999996,
+        "strat_ret_count": 91
       },
       "low": {
         "count": 15,
@@ -158447,7 +158458,8 @@
     "shadow:cad1888068c3c7ea:45d:feature_stats_external": "2026-12-21",
     "shadow:220dbcbaf32ce751:45d:feature_stats_external": "2026-12-25",
     "shadow:5037956a683f741a:45d:feature_stats_external": "2026-12-28",
-    "shadow:641478a9f45749e0:45d:feature_stats_external": "2026-12-28"
+    "shadow:641478a9f45749e0:45d:feature_stats_external": "2026-12-28",
+    "shadow:8a20b4c8bb0354fa:45d:feature_stats_external": "2026-12-31"
   },
   "processed_outcomes_meta": {
     "duplicate_skips": 0,
