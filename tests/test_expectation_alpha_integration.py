@@ -36,6 +36,9 @@ def _run_pipeline(tmp_path, monkeypatch, mode: str) -> dict:
     work = tmp_path / mode
     work.mkdir()
     monkeypatch.chdir(work)
+    # Ohne Opt-in endet pipeline.main() im Forschungsmodus vor Stufe 5. Alle LLM-Stufen sind unten ersetzt.
+    monkeypatch.setenv("LLM_ENABLED", "true")
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "test-dummy")
     # Isolation: test Expectation Alpha OFF vs SHADOW without the distinct
     # economics-first acquisition cap (3 Sonnet max). This test's purpose is
     # to verify EA alone never changes the champion's six input candidates.
