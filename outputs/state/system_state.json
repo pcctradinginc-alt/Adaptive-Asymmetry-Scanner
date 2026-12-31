@@ -6,7 +6,7 @@
  "safe_mode_effect": "Wirkt nur auf den Research-Einfluss: keine positiven Boosts/Gewichte des Production Intelligence Adapters (validierte Abstinenz bleibt erlaubt), Promotionen pausiert, Meta-Learning nicht aktiv. Champion-Entscheidungen (Gates, Filter, Optionsauswahl) unverändert.",
  "data_health": {
   "status": "OK",
-  "data_quality": 0.906,
+  "data_quality": 0.945,
   "blocked_decisions": [],
   "disabled_signals": [],
   "unavailable_features": [
@@ -22,12 +22,12 @@
   ],
   "stale_features": [],
   "global_reasons": [],
-  "generated": "2026-12-30T19:52:33+00:00",
+  "generated": "2026-12-31T15:48:18+00:00",
   "counts": {
-   "HEALTHY": 41,
+   "HEALTHY": 42,
    "DEGRADED": 2,
    "STALE": 5,
-   "BROKEN": 3,
+   "BROKEN": 2,
    "UNVALIDATED": 13
   },
   "fallbacks": []
@@ -102,7 +102,7 @@
    },
    "data": {
     "level": "NORMAL",
-    "data_quality": 0.906
+    "data_quality": 0.945
    }
   },
   "reasons": [
@@ -117,7 +117,7 @@
    "safe_mode": false
   },
   "drift_input_timestamp": "2026-12-26T15:09:37+00:00",
-  "drift_input_age_days": 4.4,
+  "drift_input_age_days": 5.0,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -127,7 +127,7 @@
   "version": "scanner_rules@9aaf7a892de0"
  },
  "promotion_state": {
-  "generated": "2026-12-30T21:34:33+00:00",
+  "generated": "2026-12-31T00:38:05+00:00",
   "policy_version": "promo-v1",
   "counts": {
    "PROSPECTIVE_CHALLENGER": 21,
@@ -192,15 +192,15 @@
  "inputs": {
   "model_health": "663673a7aca3",
   "meta_learning": "fddcc51585c2",
-  "data_health": "09733ff93cee",
-  "promotion": "1b53b21b7219",
+  "data_health": "86c603b5a73e",
+  "promotion": "e7b926dabc08",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
   "commodity_status": "8132443814d2"
  },
- "state_version": 258,
- "fingerprint": "e417ff3c1227dd5a",
- "updated_at": "2026-12-31T00:38:05+00:00",
- "code_version": "fc64627df9a9"
+ "state_version": 259,
+ "fingerprint": "a73cb42f792cf278",
+ "updated_at": "2026-12-31T15:48:18+00:00",
+ "code_version": "3273f5998b03"
 }
