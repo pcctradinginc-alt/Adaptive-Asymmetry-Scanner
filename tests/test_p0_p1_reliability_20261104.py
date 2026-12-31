@@ -5,8 +5,10 @@ No network, no orders, no synthetic option marks or claimed source recovery.
 from __future__ import annotations
 
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+import pytest
 
 from modules import candidate_ledger as cl
 from modules import market_snapshot as ms
@@ -280,6 +282,19 @@ def test_portwatch_rediscovery_without_verified_owner_fails_closed(tmp_path):
     calls: list = []
     c = mw.PortWatchPortsConnector(http_fetch=_foreign_search_fetch(foreign, calls), cache_path=str(cache))
     assert c.fetch(NOW).status == SourceStatus.SCHEMA_CHANGED and foreign + "/0" not in calls
+
+
+def test_portwatch_abgelaufener_cache_akzeptiert_keinen_fremden_herausgeber(tmp_path):
+    cache = _cache_with(tmp_path)
+    before = cache.read_text(encoding="utf-8")
+    foreign = "https://services.arcgis.com/foreign/arcgis/rest/services/Daily_Ports_Data/FeatureServer"
+    calls: list = []
+    c = mw.PortWatchPortsConnector(http_fetch=_foreign_search_fetch(foreign, calls), cache_path=str(cache))
+    later = datetime.now(timezone.utc) + timedelta(days=mw.CACHE_TTL_DAYS + 1)
+    with pytest.raises(mw.DiscoveryError):
+        mw.discover_endpoints(http_fetch=c._fetch, cache_path=str(cache), now=later)
+    assert calls == [mw.ARCGIS_SEARCH_URL]                                # fremder Dienst nie angefragt
+    assert cache.read_text(encoding="utf-8") == before
 
 
 def test_option_link_report_conflict_never_costs_the_quote_archive_push(tmp_path):
