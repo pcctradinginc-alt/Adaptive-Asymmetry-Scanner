@@ -1,0 +1,106 @@
+{
+  "policy": "no-llm-acquisition-ridge-v2",
+  "day": "2026-12-31",
+  "mode": "research_only",
+  "production_influence": "NONE",
+  "orders": 0,
+  "model_id": "5ddf77882c6e",
+  "action": "PAPER_ONLY",
+  "candidates_seen": 7,
+  "eligible_contracts": 6,
+  "watchlist": [
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "CRWD270617C00267500"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "CRWD",
+      "signal_id": "d79499c6df7a4aebb60c7a3c0e771926",
+      "contract": "CRWD270617C00267500",
+      "model_net_estimate": 0.054293,
+      "entry_ask_debit": 50.8,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "BULL_CALL_SPREAD",
+      "contracts": [
+        "PANW270521C00510000",
+        "PANW270521C00560000"
+      ],
+      "sides": [
+        "long",
+        "short"
+      ],
+      "ticker": "PANW",
+      "signal_id": "e6999447bbce41fd9aeb87b7476e21ad",
+      "contract": "PANW270521C00510000",
+      "model_net_estimate": 0.04175,
+      "entry_ask_debit": 25.3,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "BULL_CALL_SPREAD",
+      "contracts": [
+        "FCX270521C00057500",
+        "FCX270521C00062500"
+      ],
+      "sides": [
+        "long",
+        "short"
+      ],
+      "ticker": "FCX",
+      "signal_id": "264f5f63f6d94cf1ae0f25a59ee15414",
+      "contract": "FCX270521C00057500",
+      "model_net_estimate": 0.024957,
+      "entry_ask_debit": 2.55,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "PYPL270617C00055000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "PYPL",
+      "signal_id": "4846d5b8b88b45b4a96888449da82c50",
+      "contract": "PYPL270617C00055000",
+      "model_net_estimate": -0.01176,
+      "entry_ask_debit": 5.8,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    },
+    {
+      "strategy": "LONG_CALL",
+      "contracts": [
+        "DDOG270617C00210000"
+      ],
+      "sides": [
+        "long"
+      ],
+      "ticker": "DDOG",
+      "signal_id": "e4860402c2244481b29af1c8f9da7002",
+      "contract": "DDOG270617C00210000",
+      "model_net_estimate": -0.048046,
+      "entry_ask_debit": 38.6,
+      "sample": "research_census",
+      "entry_status": "FILLED",
+      "snapshot_selected": true
+    }
+  ],
+  "reason": "research_only_unvalidated",
+  "prediction_id": "1515c8f7359303d3",
+  "recorded_at": "2026-12-31T15:52:41.545161+00:00",
+  "execution_basis": "signal_snapshot_only"
+}

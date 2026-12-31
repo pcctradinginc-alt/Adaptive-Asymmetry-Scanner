@@ -1,6 +1,6 @@
 {
   "policy": "edge-v1",
-  "asof": "2026-12-30",
+  "asof": "2026-12-31",
   "production_influence": "NONE",
   "real_orders": 0,
   "gated_20d": null,
@@ -33,6 +33,17 @@
               "reasons": [
                 "MOVE_INSUFFICIENT",
                 "IV_DOWN"
+              ],
+              "trigger": null
+            },
+            "d10": {
+              "at": "2026-12-31T15:53:31.726001+00:00",
+              "age": 10,
+              "net": -0.12188287732736147,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "THETA_EXPOSURE"
               ],
               "trigger": null
             }
@@ -101,6 +112,17 @@
                 "THETA_EXPOSURE"
               ],
               "trigger": "2026-12-28T16:49:49.352064+00:00"
+            },
+            "d10": {
+              "at": "2026-12-31T15:53:31.726001+00:00",
+              "age": 10,
+              "net": -0.1400281443109742,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "THETA_EXPOSURE"
+              ],
+              "trigger": null
             }
           },
           "state": "PENDING",
@@ -139,6 +161,16 @@
               "gaps": 0,
               "reasons": [
                 "WIN"
+              ],
+              "trigger": null
+            },
+            "d10": {
+              "at": "2026-12-31T15:53:31.726001+00:00",
+              "age": 10,
+              "net": -0.01602412233469741,
+              "gaps": 0,
+              "reasons": [
+                "UNEXPLAINED"
               ],
               "trigger": null
             }
@@ -222,6 +254,17 @@
                 "WIN"
               ],
               "trigger": null
+            },
+            "theta": {
+              "at": "2026-12-31T15:53:31.726001+00:00",
+              "age": 9,
+              "net": -0.07588307289442986,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION",
+                "THETA_EXPOSURE"
+              ],
+              "trigger": "2026-12-30T17:23:18.287630+00:00"
             }
           },
           "state": "PENDING",
@@ -484,6 +527,16 @@
                 "IV_DOWN"
               ],
               "trigger": null
+            },
+            "stop15": {
+              "at": "2026-12-31T15:53:31.726001+00:00",
+              "age": 7,
+              "net": -0.2250897497050185,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION"
+              ],
+              "trigger": "2026-12-30T17:23:18.287630+00:00"
             }
           },
           "state": "PENDING",
@@ -526,6 +579,16 @@
                 "IV_DOWN"
               ],
               "trigger": null
+            },
+            "stop15": {
+              "at": "2026-12-31T15:53:31.726001+00:00",
+              "age": 7,
+              "net": -0.19267668413629802,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION"
+              ],
+              "trigger": "2026-12-30T17:23:18.287630+00:00"
             }
           },
           "state": "PENDING",
@@ -586,7 +649,18 @@
         "base": {
           "symbol": "NVDA270521C00140000",
           "role": "base",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-31T15:53:31.726001+00:00",
+              "age": 3,
+              "net": -0.1862758020720745,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-28T16:49:49.352064+00:00",
@@ -606,7 +680,18 @@
         "alternative": {
           "symbol": "NVDA270521C00120000",
           "role": "alternative",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-31T15:53:31.726001+00:00",
+              "age": 3,
+              "net": -0.15308977406886293,
+              "gaps": 0,
+              "reasons": [
+                "WRONG_DIRECTION"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-28T16:49:49.352064+00:00",
@@ -625,7 +710,18 @@
         "stock": {
           "symbol": "NVDA",
           "role": "stock",
-          "results": {},
+          "results": {
+            "d3": {
+              "at": "2026-12-31T15:53:31.726001+00:00",
+              "age": 3,
+              "net": -0.04166370927674057,
+              "gaps": 0,
+              "reasons": [
+                "UNEXPLAINED"
+              ],
+              "trigger": null
+            }
+          },
           "state": "PENDING",
           "entry": {
             "at": "2026-12-28T16:49:49.352064+00:00",
@@ -694,13 +790,58 @@
           "cost": 137.04999999999998
         }
       }
+    },
+    {
+      "day": "2026-12-31",
+      "action": "ABSTAIN",
+      "paths": {
+        "base": {
+          "symbol": "PANW270521C00510000",
+          "role": "base",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-31T15:53:31.726001+00:00",
+            "px": 86.31,
+            "mid": 83.725,
+            "age": 0,
+            "spot": 514.64,
+            "proxy": {
+              "iv": 1.3141011528290476,
+              "theta_daily": 0.5445639589785741,
+              "decay": 0.006504197778185419
+            }
+          },
+          "cost": 86.3165,
+          "eligible_fill": false
+        },
+        "alternative": {
+          "symbol": "PANW270219C00510000",
+          "role": "alternative",
+          "results": {},
+          "state": "NO_ENTRY"
+        },
+        "stock": {
+          "symbol": "PANW",
+          "role": "stock",
+          "results": {},
+          "state": "PENDING",
+          "entry": {
+            "at": "2026-12-31T15:53:31.726001+00:00",
+            "px": 514.75,
+            "mid": 514.64,
+            "age": 0
+          },
+          "cost": 514.75
+        }
+      }
     }
   ],
   "observed_exits": {
     "d3": {
-      "n": 4,
-      "mean": -0.041379543834650395,
-      "median": -0.054397964443683444,
+      "n": 5,
+      "mean": -0.07035879548213522,
+      "median": -0.05939798659403006,
       "positive": 1
     },
     "d5": {
@@ -709,10 +850,16 @@
       "median": -0.058337062260197914,
       "positive": 1
     },
-    "stop15": {
+    "d10": {
       "n": 1,
-      "mean": -0.21107930992821833,
-      "median": -0.21107930992821833,
+      "mean": -0.12188287732736147,
+      "median": -0.12188287732736147,
+      "positive": 0
+    },
+    "stop15": {
+      "n": 2,
+      "mean": -0.2180845298166184,
+      "median": -0.2180845298166184,
       "positive": 0
     },
     "stop25": {
@@ -1006,9 +1153,9 @@
       "observations": 0
     }
   },
-  "last_signal_day": "2026-12-30",
+  "last_signal_day": "2026-12-31",
   "last_action": "ABSTAIN",
   "coverage": {
-    "PENDING": 6
+    "PENDING": 7
   }
 }
