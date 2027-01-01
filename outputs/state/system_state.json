@@ -6,7 +6,7 @@
  "safe_mode_effect": "Wirkt nur auf den Research-Einfluss: keine positiven Boosts/Gewichte des Production Intelligence Adapters (validierte Abstinenz bleibt erlaubt), Promotionen pausiert, Meta-Learning nicht aktiv. Champion-Entscheidungen (Gates, Filter, Optionsauswahl) unverändert.",
  "data_health": {
   "status": "OK",
-  "data_quality": 0.945,
+  "data_quality": 0.941,
   "blocked_decisions": [],
   "disabled_signals": [],
   "unavailable_features": [
@@ -18,17 +18,21 @@
    "cmdx_oil__crude_stocks_vs_5y",
    "cmdx_oil__div_oil_price_inventory",
    "cmdx_oil__product_supplied_chg_4w",
-   "cmdx_oil__refinery_utilization_z_52w"
+   "cmdx_oil__refinery_utilization_z_52w",
+   "ted_any_award_365d",
+   "ted_award_value_365d",
+   "ted_awards_90d",
+   "ted_awards_z"
   ],
   "stale_features": [],
   "global_reasons": [],
-  "generated": "2026-12-31T20:09:47+00:00",
+  "generated": "2027-01-01T16:07:08+00:00",
   "counts": {
    "HEALTHY": 42,
-   "DEGRADED": 2,
+   "DEGRADED": 1,
    "STALE": 5,
    "BROKEN": 2,
-   "UNVALIDATED": 13
+   "UNVALIDATED": 14
   },
   "fallbacks": []
  },
@@ -102,7 +106,7 @@
    },
    "data": {
     "level": "NORMAL",
-    "data_quality": 0.945
+    "data_quality": 0.941
    }
   },
   "reasons": [
@@ -117,7 +121,7 @@
    "safe_mode": false
   },
   "drift_input_timestamp": "2026-12-26T15:09:37+00:00",
-  "drift_input_age_days": 5.4,
+  "drift_input_age_days": 6.0,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -127,7 +131,7 @@
   "version": "scanner_rules@9aaf7a892de0"
  },
  "promotion_state": {
-  "generated": "2026-12-31T21:31:47+00:00",
+  "generated": "2027-01-01T00:55:49+00:00",
   "policy_version": "promo-v1",
   "counts": {
    "PROSPECTIVE_CHALLENGER": 21,
@@ -192,15 +196,15 @@
  "inputs": {
   "model_health": "663673a7aca3",
   "meta_learning": "fddcc51585c2",
-  "data_health": "4df553f1eda1",
-  "promotion": "86c2e485c41c",
+  "data_health": "9c3962326b2e",
+  "promotion": "a45c40d8e2d0",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
   "commodity_status": "8132443814d2"
  },
- "state_version": 261,
- "fingerprint": "f346db8ac447f937",
- "updated_at": "2027-01-01T00:55:49+00:00",
- "code_version": "324eac51139f"
+ "state_version": 262,
+ "fingerprint": "7f71031338c85922",
+ "updated_at": "2027-01-01T16:07:08+00:00",
+ "code_version": "b63995c52b6a"
 }
