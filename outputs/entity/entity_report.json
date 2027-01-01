@@ -1,10 +1,10 @@
 {
- "date": "2026-12-25",
+ "date": "2027-01-01",
  "status": "COMPLETE",
  "sec": {
-  "tickers_total": 10317,
+  "tickers_total": 9390,
   "wanted": 775,
-  "mapped": 622,
+  "mapped": 620,
   "unmapped": [
    "ABMD",
    "ACE",
@@ -102,6 +102,7 @@
    "LSI",
    "LVLT",
    "MJN",
+   "MKTX",
    "MNK",
    "MON",
    "MRO",
@@ -109,6 +110,7 @@
    "NBL",
    "NFX",
    "NLSN",
+   "OGN",
    "PBCT",
    "PCL",
    "PCP",
@@ -161,29 +163,33 @@
    "YHOO"
   ],
   "changes": {
-   "opened": 6,
-   "replaced": 2,
-   "unchanged": 1236,
-   "closed": 2
+   "opened": 0,
+   "replaced": 0,
+   "unchanged": 1240,
+   "closed": 4
   }
  },
  "gleif": {
-  "attempted": 3,
-  "HIGH": 1,
-  "MEDIUM": 1,
-  "LOW": 1,
+  "attempted": 64,
+  "HIGH": 0,
+  "MEDIUM": 0,
+  "LOW": 64,
   "with_parent": 0,
-  "cooling_down": 137,
+  "cooling_down": 73,
   "low_reasons": {
-   "mehrdeutig (2 Treffer)": 1
+   "kein exakter Treffer": 37,
+   "mehrdeutig (3 Treffer)": 9,
+   "mehrdeutig (2 Treffer)": 16,
+   "mehrdeutig (4 Treffer)": 1,
+   "mehrdeutig (5 Treffer)": 1
   },
   "remaining": 0
  },
  "errors": [],
  "gleif_children": {
-  "fetched": 2,
-  "children": 2,
-  "opened": 2,
+  "fetched": 60,
+  "children": 886,
+  "opened": 15,
   "linked_entities": 494
  }
 }
