@@ -1,22 +1,203 @@
 {
-  "generated_at": "2026-12-02T04:06:58+00:00",
+  "generated_at": "2027-01-01T15:41:23+00:00",
   "label": "EXPLORATORY — Bestätigung nur prospektiv über challengers.yaml",
   "results": {
     "20": {
       "horizon": 20,
-      "n_rows": 1040,
-      "n_dates": 28,
-      "findings": [],
-      "tested": 0,
-      "status": "INSUFFICIENT_DATA (benötigt 300 Zeilen / 30 Tage)"
+      "n_rows": 1071,
+      "n_dates": 45,
+      "findings": [
+        {
+          "kind": "num",
+          "feature": "features.sigma_30d",
+          "level": null,
+          "discovery": {
+            "kind": "cross_section",
+            "stat": -0.4446492212106119,
+            "t": -7.603782084184894,
+            "p": 7.237515236383546e-07,
+            "n_units": 18
+          },
+          "holdout": {
+            "kind": "time_series",
+            "stat": 0.32121212121212117,
+            "t": 0.9593644138891952,
+            "p": 0.36546831043867045,
+            "n_units": 10
+          },
+          "replicated": false,
+          "tercile_spread": -0.1219199911427588,
+          "cut_low": 0.0163,
+          "cut_high": 0.026,
+          "economic": true,
+          "accepted": false
+        }
+      ],
+      "tested": 111,
+      "discovery_until": "2026-11-10",
+      "holdout_from": "2026-11-10",
+      "status": "OK"
     },
     "45": {
       "horizon": 45,
-      "n_rows": 699,
-      "n_dates": 11,
-      "findings": [],
-      "tested": 0,
-      "status": "INSUFFICIENT_DATA (benötigt 300 Zeilen / 30 Tage)"
+      "n_rows": 1045,
+      "n_dates": 32,
+      "findings": [
+        {
+          "kind": "num",
+          "feature": "external.primitives.usd_63d_chg",
+          "level": null,
+          "discovery": {
+            "kind": "time_series",
+            "stat": 0.5780820072351534,
+            "t": 2.833809398110214,
+            "p": 0.011975368419263461,
+            "n_units": 18
+          },
+          "holdout": {
+            "kind": "time_series",
+            "stat": -0.20510316353559177,
+            "t": -0.6950262445059685,
+            "p": 0.5014566729841377,
+            "n_units": 13
+          },
+          "replicated": false,
+          "tercile_spread": -5.361642451992165e-19,
+          "cut_low": 0.004550006206810897,
+          "cut_high": 0.007130948565238215,
+          "economic": false,
+          "accepted": false
+        },
+        {
+          "kind": "num",
+          "feature": "external.primitives.de_truck_acceleration",
+          "level": null,
+          "discovery": {
+            "kind": "time_series",
+            "stat": 0.6225199015367553,
+            "t": 3.2797115910139545,
+            "p": 0.004419428157272735,
+            "n_units": 19
+          },
+          "holdout": {
+            "kind": "time_series",
+            "stat": 0.12371791482634838,
+            "t": 0.4135026674140678,
+            "p": 0.6871851699928555,
+            "n_units": 13
+          },
+          "replicated": false,
+          "tercile_spread": null,
+          "cut_low": 0.020946968412138098,
+          "cut_high": 0.020946968412138098,
+          "economic": false,
+          "accepted": false
+        },
+        {
+          "kind": "num",
+          "feature": "external.primitives.de_truck_z_1y",
+          "level": null,
+          "discovery": {
+            "kind": "time_series",
+            "stat": 0.5374838498865699,
+            "t": 2.6279745052035794,
+            "p": 0.017628549062445955,
+            "n_units": 19
+          },
+          "holdout": {
+            "kind": "time_series",
+            "stat": 0.12371791482634838,
+            "t": 0.4135026674140678,
+            "p": 0.6871851699928555,
+            "n_units": 13
+          },
+          "replicated": false,
+          "tercile_spread": null,
+          "cut_low": 2.333839863966305,
+          "cut_high": 2.333839863966305,
+          "economic": false,
+          "accepted": false
+        },
+        {
+          "kind": "num",
+          "feature": "external.primitives.forecast_revision_cdd",
+          "level": null,
+          "discovery": {
+            "kind": "time_series",
+            "stat": -0.6105263157894737,
+            "t": -3.178380421236908,
+            "p": 0.005497326431735111,
+            "n_units": 19
+          },
+          "holdout": {
+            "kind": "time_series",
+            "stat": 0.0879120879120879,
+            "t": 0.29270469330584087,
+            "p": 0.775195408889122,
+            "n_units": 13
+          },
+          "replicated": false,
+          "tercile_spread": -2.2641858799073244e-19,
+          "cut_low": 0.2612541225510628,
+          "cut_high": 0.3145631501354461,
+          "economic": false,
+          "accepted": false
+        },
+        {
+          "kind": "num",
+          "feature": "external.primitives.forecast_revision_hdd",
+          "level": null,
+          "discovery": {
+            "kind": "time_series",
+            "stat": 0.6105263157894737,
+            "t": 3.178380421236908,
+            "p": 0.005497326431735111,
+            "n_units": 19
+          },
+          "holdout": {
+            "kind": "time_series",
+            "stat": -0.0879120879120879,
+            "t": -0.29270469330584087,
+            "p": 0.775195408889122,
+            "n_units": 13
+          },
+          "replicated": false,
+          "tercile_spread": 2.2641858799073244e-19,
+          "cut_low": -0.3145631501354461,
+          "cut_high": -0.2612541225510628,
+          "economic": false,
+          "accepted": false
+        },
+        {
+          "kind": "num",
+          "feature": "external.primitives.freight_eu_z",
+          "level": null,
+          "discovery": {
+            "kind": "time_series",
+            "stat": 0.537062982501577,
+            "t": 2.625082118065292,
+            "p": 0.017734594948362756,
+            "n_units": 19
+          },
+          "holdout": {
+            "kind": "time_series",
+            "stat": 0.06725093453742917,
+            "t": 0.22355221803342035,
+            "p": 0.8272032362857759,
+            "n_units": 13
+          },
+          "replicated": false,
+          "tercile_spread": null,
+          "cut_low": 0.7597699079004872,
+          "cut_high": 0.7597699079004872,
+          "economic": false,
+          "accepted": false
+        }
+      ],
+      "tested": 111,
+      "discovery_until": "2026-10-29",
+      "holdout_from": "2026-10-29",
+      "status": "OK"
     }
   },
   "new_proposals": [],
@@ -26,53 +207,60 @@
       "horizon": 20,
       "groups": {
         "bearish_disabled": {
-          "n": 311,
-          "n_dates": 24,
-          "mean_adj": -0.0097,
-          "t_vs_day_mean": 0.69,
-          "p": 0.4977
+          "n": 321,
+          "n_dates": 33,
+          "mean_adj": -0.01,
+          "t_vs_day_mean": 0.19,
+          "p": 0.8516
         },
         "deep_analysis_veto_or_invalid": {
-          "n": 162,
-          "n_dates": 19,
-          "mean_adj": -0.048,
-          "t_vs_day_mean": -3.13,
-          "p": 0.0058
+          "n": 167,
+          "n_dates": 24,
+          "mean_adj": -0.0456,
+          "t_vs_day_mean": -2.08,
+          "p": 0.0489
         },
         "earnings_gate": {
-          "n": 439,
-          "n_dates": 19,
-          "mean_adj": -0.0097,
-          "t_vs_day_mean": 1.26,
-          "p": 0.2254
+          "n": 441,
+          "n_dates": 21,
+          "mean_adj": -0.0095,
+          "t_vs_day_mean": 1.46,
+          "p": 0.1612
         },
         "economics_first_earnings_gate": {
-          "n": 21,
-          "n_dates": 9,
-          "mean_adj": -0.0588,
-          "t_vs_day_mean": -2.63,
-          "p": 0.0299
+          "n": 40,
+          "n_dates": 21,
+          "mean_adj": -0.0234,
+          "t_vs_day_mean": -1.35,
+          "p": 0.1911
         },
         "economics_first_excessive_quote_friction": {
-          "n": 4,
-          "n_dates": 3,
-          "mean_adj": -0.0538,
-          "t_vs_day_mean": -21.22,
-          "p": 0.0022
+          "n": 19,
+          "n_dates": 15,
+          "mean_adj": 0.0465,
+          "t_vs_day_mean": 1.79,
+          "p": 0.0944
         },
         "economics_first_quote_probe_budget": {
-          "n": 2403,
-          "n_dates": 10,
-          "mean_adj": 0.0039,
-          "t_vs_day_mean": 3.41,
-          "p": 0.0077
+          "n": 4808,
+          "n_dates": 29,
+          "mean_adj": 0.0015,
+          "t_vs_day_mean": 0.52,
+          "p": 0.6077
+        },
+        "economics_first_sonnet_budget": {
+          "n": 3,
+          "n_dates": 3,
+          "mean_adj": 0.0415,
+          "t_vs_day_mean": 0.96,
+          "p": 0.4389
         },
         "impact_x_surprise_below_floor": {
-          "n": 36,
-          "n_dates": 16,
-          "mean_adj": 0.0076,
-          "t_vs_day_mean": 1.1,
-          "p": 0.2877
+          "n": 37,
+          "n_dates": 17,
+          "mean_adj": 0.0056,
+          "t_vs_day_mean": 0.68,
+          "p": 0.5086
         },
         "intraday_too_late": {
           "n": 3,
@@ -82,39 +270,39 @@
           "p": 0.8359
         },
         "mc_below_threshold": {
-          "n": 100,
-          "n_dates": 18,
-          "mean_adj": 0.0334,
-          "t_vs_day_mean": 2.94,
-          "p": 0.0092
+          "n": 101,
+          "n_dates": 19,
+          "mean_adj": 0.0329,
+          "t_vs_day_mean": 2.72,
+          "p": 0.014
         },
         "mismatch_below_min": {
-          "n": 345,
-          "n_dates": 24,
-          "mean_adj": -0.0188,
-          "t_vs_day_mean": -1.45,
-          "p": 0.1592
+          "n": 354,
+          "n_dates": 31,
+          "mean_adj": -0.0181,
+          "t_vs_day_mean": -0.74,
+          "p": 0.4659
         },
         "options_design_roi_or_edge": {
-          "n": 166,
-          "n_dates": 19,
-          "mean_adj": -0.0398,
-          "t_vs_day_mean": -2.4,
-          "p": 0.0277
+          "n": 176,
+          "n_dates": 28,
+          "mean_adj": -0.0359,
+          "t_vs_day_mean": -1.06,
+          "p": 0.2987
         },
         "pre_mc_sigma_too_low": {
-          "n": 204,
-          "n_dates": 19,
-          "mean_adj": 0.05,
-          "t_vs_day_mean": 7.47,
+          "n": 206,
+          "n_dates": 21,
+          "mean_adj": 0.0497,
+          "t_vs_day_mean": 6.68,
           "p": 0.0
         },
         "pre_mc_sigma_unavailable": {
-          "n": 9,
-          "n_dates": 7,
-          "mean_adj": 0.0988,
-          "t_vs_day_mean": 2.89,
-          "p": 0.0278
+          "n": 12,
+          "n_dates": 10,
+          "mean_adj": 0.0724,
+          "t_vs_day_mean": 2.38,
+          "p": 0.0411
         },
         "prescreen_bearish_prefilter": {
           "n": 39,
@@ -124,11 +312,11 @@
           "p": 0.8107
         },
         "prescreen_no": {
-          "n": 3923,
-          "n_dates": 29,
+          "n": 3994,
+          "n_dates": 48,
           "mean_adj": 0.0041,
-          "t_vs_day_mean": 2.01,
-          "p": 0.0542
+          "t_vs_day_mean": 1.21,
+          "p": 0.2313
         },
         "proposed": {
           "n": 7,
@@ -138,11 +326,11 @@
           "p": 0.1586
         },
         "sector_momentum_weak": {
-          "n": 902,
-          "n_dates": 29,
-          "mean_adj": -0.0047,
-          "t_vs_day_mean": -0.98,
-          "p": 0.3369
+          "n": 1413,
+          "n_dates": 48,
+          "mean_adj": -0.0029,
+          "t_vs_day_mean": -1.12,
+          "p": 0.2693
         },
         "time_budget_exceeded": {
           "n": 252,
@@ -180,74 +368,116 @@
       "horizon": 45,
       "groups": {
         "bearish_disabled": {
-          "n": 223,
-          "n_dates": 11,
-          "mean_adj": 0.0236,
-          "t_vs_day_mean": -0.15,
-          "p": 0.8811
+          "n": 309,
+          "n_dates": 25,
+          "mean_adj": 0.028,
+          "t_vs_day_mean": 0.39,
+          "p": 0.7008
         },
         "deep_analysis_veto_or_invalid": {
-          "n": 101,
-          "n_dates": 10,
-          "mean_adj": -0.0567,
-          "t_vs_day_mean": -2.77,
-          "p": 0.0218
+          "n": 162,
+          "n_dates": 20,
+          "mean_adj": -0.0612,
+          "t_vs_day_mean": -2.55,
+          "p": 0.0194
         },
         "earnings_gate": {
-          "n": 117,
-          "n_dates": 12,
-          "mean_adj": -0.0123,
-          "t_vs_day_mean": 0.8,
-          "p": 0.4433
+          "n": 439,
+          "n_dates": 19,
+          "mean_adj": -0.0121,
+          "t_vs_day_mean": 0.58,
+          "p": 0.5716
         },
-        "impact_x_surprise_below_floor": {
+        "economics_first_earnings_gate": {
           "n": 23,
-          "n_dates": 9,
-          "mean_adj": -0.0194,
-          "t_vs_day_mean": -0.62,
-          "p": 0.5536
+          "n_dates": 11,
+          "mean_adj": -0.0432,
+          "t_vs_day_mean": -2.05,
+          "p": 0.0672
         },
-        "intraday_too_late": {
-          "n": 1,
-          "n_dates": 1,
-          "mean_adj": -0.432,
+        "economics_first_excessive_quote_friction": {
+          "n": 5,
+          "n_dates": 4,
+          "mean_adj": 0.1625,
+          "t_vs_day_mean": 2.06,
+          "p": 0.1318
+        },
+        "economics_first_quote_probe_budget": {
+          "n": 2875,
+          "n_dates": 14,
+          "mean_adj": -0.0058,
+          "t_vs_day_mean": -2.55,
+          "p": 0.0243
+        },
+        "economics_first_sonnet_budget": {
+          "n": 2,
+          "n_dates": 2,
+          "mean_adj": 0.0055,
           "t_vs_day_mean": null,
           "p": null
         },
+        "impact_x_surprise_below_floor": {
+          "n": 36,
+          "n_dates": 16,
+          "mean_adj": -0.0139,
+          "t_vs_day_mean": -0.37,
+          "p": 0.718
+        },
+        "intraday_too_late": {
+          "n": 3,
+          "n_dates": 3,
+          "mean_adj": -0.091,
+          "t_vs_day_mean": -0.53,
+          "p": 0.6513
+        },
         "mc_below_threshold": {
-          "n": 64,
-          "n_dates": 10,
-          "mean_adj": 0.0209,
-          "t_vs_day_mean": 0.58,
-          "p": 0.575
+          "n": 101,
+          "n_dates": 19,
+          "mean_adj": 0.0202,
+          "t_vs_day_mean": 0.62,
+          "p": 0.5428
         },
         "mismatch_below_min": {
-          "n": 215,
-          "n_dates": 10,
-          "mean_adj": -0.051,
-          "t_vs_day_mean": -2.37,
-          "p": 0.0422
+          "n": 348,
+          "n_dates": 27,
+          "mean_adj": -0.032,
+          "t_vs_day_mean": -0.42,
+          "p": 0.6806
         },
         "options_design_roi_or_edge": {
-          "n": 127,
-          "n_dates": 10,
-          "mean_adj": -0.1016,
-          "t_vs_day_mean": -2.47,
-          "p": 0.0356
+          "n": 169,
+          "n_dates": 22,
+          "mean_adj": -0.0884,
+          "t_vs_day_mean": -3.27,
+          "p": 0.0036
         },
         "pre_mc_sigma_too_low": {
-          "n": 164,
-          "n_dates": 12,
-          "mean_adj": 0.0886,
-          "t_vs_day_mean": 12.26,
+          "n": 204,
+          "n_dates": 19,
+          "mean_adj": 0.0823,
+          "t_vs_day_mean": 8.51,
           "p": 0.0
         },
+        "pre_mc_sigma_unavailable": {
+          "n": 9,
+          "n_dates": 7,
+          "mean_adj": 0.1384,
+          "t_vs_day_mean": 3.26,
+          "p": 0.0172
+        },
+        "prescreen_bearish_prefilter": {
+          "n": 39,
+          "n_dates": 4,
+          "mean_adj": -0.0131,
+          "t_vs_day_mean": -1.7,
+          "p": 0.1884
+        },
         "prescreen_no": {
-          "n": 2546,
-          "n_dates": 12,
-          "mean_adj": 0.0045,
+          "n": 3934,
+          "n_dates": 33,
+          "mean_adj": 0.004,
           "t_vs_day_mean": 2.28,
-          "p": 0.0433
+          "p": 0.0292
         },
         "proposed": {
           "n": 7,
@@ -257,11 +487,11 @@
           "p": 0.2253
         },
         "sector_momentum_weak": {
-          "n": 352,
-          "n_dates": 12,
-          "mean_adj": 0.0284,
-          "t_vs_day_mean": 5.01,
-          "p": 0.0004
+          "n": 1005,
+          "n_dates": 33,
+          "mean_adj": 0.0256,
+          "t_vs_day_mean": 4.13,
+          "p": 0.0002
         },
         "time_budget_exceeded": {
           "n": 252,
@@ -278,11 +508,11 @@
           "p": null
         },
         "unlabeled_after_options_design": {
-          "n": 19,
-          "n_dates": 4,
-          "mean_adj": -0.0017,
-          "t_vs_day_mean": -1.42,
-          "p": 0.2503
+          "n": 20,
+          "n_dates": 5,
+          "mean_adj": -0.008,
+          "t_vs_day_mean": -1.78,
+          "p": 0.1502
         },
         "unlabeled_after_universe": {
           "n": 5,
