@@ -1,0 +1,89 @@
+{
+  "as_of": "2027-01-02",
+  "candidate_rows": 107,
+  "days_with_candidate_rows": 4,
+  "marked_option_returns_are_not_verified_by_this_count": true,
+  "missing_ledger_partitions": [
+    "2027-01"
+  ],
+  "no_real_option_return_imputation": true,
+  "option_mark_present_unverified_rows": 0,
+  "option_sampling_classes": {
+    "none": 3,
+    "research_census": 104
+  },
+  "production_influence": "NONE",
+  "quote_provenance": {
+    "evidence_class": "EXPLORATORY_REPEATED_HOLDOUT",
+    "global_unverified_option_labels": 275,
+    "global_verified_option_labels": 1437,
+    "provenance_counts": {
+      "ENTRY_NOT_ARCHIVED": 272,
+      "EXIT_NOT_ARCHIVED": 1,
+      "EXIT_PRICE_MISMATCH": 2,
+      "VERIFIED": 1437
+    },
+    "scope": "ALL_ELIGIBLE_HISTORICAL_CANDIDATES_NOT_THIS_WEEK",
+    "status": "FROM_EXISTING_RTH_QUOTE_PROVENANCE_AUDIT"
+  },
+  "reject_reasons": {
+    "economics_first_quote_probe_budget": 57,
+    "sector_momentum_weak": 20,
+    "unlabeled_after_research_only": 30
+  },
+  "reject_stages": {
+    "economics_first": 57,
+    "research_only": 30,
+    "universe": 20
+  },
+  "research_only_no_new_capture": true,
+  "sampling_audit_is_not_quote_request": true,
+  "sampling_audit_tickers": [
+    "DOW",
+    "DAL",
+    "APTV",
+    "NVDA",
+    "FCX",
+    "NCLH",
+    "CCL",
+    "NFLX",
+    "OKTA",
+    "TPR",
+    "DLTR",
+    "RDDT",
+    "PPL",
+    "ASML",
+    "COP",
+    "CRM",
+    "DELL",
+    "F",
+    "MDB",
+    "ABT",
+    "AKAM",
+    "MU",
+    "FLEX",
+    "EA",
+    "TGT",
+    "AMAT",
+    "GNRC",
+    "DIS",
+    "UAL",
+    "SNDK",
+    "PYPL",
+    "NRG",
+    "UBER",
+    "GOOGL",
+    "COIN",
+    "RCL",
+    "BA",
+    "GIS",
+    "CRWD",
+    "SKYD"
+  ],
+  "signal_identified_rows": 107,
+  "status": "DATA_GAP",
+  "underlying_mark_present_rows": 0,
+  "unique_tickers": 68,
+  "window_days": 7,
+  "window_start": "2026-12-27"
+}

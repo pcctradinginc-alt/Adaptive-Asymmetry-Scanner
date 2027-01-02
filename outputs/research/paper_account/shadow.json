@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-26",
+  "as_of": "2027-01-02",
   "cases": [
     {
       "cash": 0,
@@ -1162,27 +1162,67 @@
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.107653,
       "group": "OPEN",
+      "inverse": -0.107653,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 103.05,
+              "exit_value_usd": 94.2,
+              "max_loss_usd": 104.35,
+              "pnl_usd": -8.85,
+              "return": -0.085881,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 97.3,
+              "exit_value_usd": 106.7,
+              "max_loss_usd": 98.6,
+              "pnl_usd": 9.4,
+              "return": 0.096608,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 274.4,
+              "exit_value_usd": 311.85,
+              "max_loss_usd": 275.05,
+              "pnl_usd": 37.45,
+              "return": 0.13648,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 272.65,
+              "exit_value_usd": 319.35,
+              "max_loss_usd": 273.3,
+              "pnl_usd": 46.7,
+              "return": 0.171282,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-4b4b11614be7a87ae4b4",
-      "status": "NOT_DUE",
+      "spot_to_target": 0.105098,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.107653,
       "target": "2026-12-29",
       "ticker": "SMCI"
     },
@@ -1266,6 +1306,280 @@
       "status": "NOT_DUE",
       "target": "2027-01-21",
       "ticker": "COIN"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "OPEN",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-036a7f5db2aee4e57bab",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "AAPL"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "OPEN",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-4307e8d3a5776eabe8b5",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "LRCX"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "OPEN",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-ff4ebe09e9b6f1fbd4f9",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "AMAT"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "OPEN",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "SHORT_SPREAD_TOO_WIDE"
+          ],
+          "status": "ABSTAIN"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLI",
+      "signal_id": "ALS-bce93f7403c3f221f520",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "HONA"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "OPEN",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLV",
+      "signal_id": "ALS-79838f2a4b6b3ff54c88",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "JNJ"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "OPEN",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "SHORT_SPREAD_TOO_WIDE"
+          ],
+          "status": "ABSTAIN"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLB",
+      "signal_id": "ALS-3edf3ed5e7475ad577b0",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "APD"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "OPEN",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-b4c694f42c2201eeca6a",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "UBER"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "OPEN",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-72a8c16c0760d324a450",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "NVDA"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "OPEN",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-eaa41a652c088e939f6c",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "NVDA"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "OPEN",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLY",
+      "signal_id": "ALS-6d0b326226a623ed0217",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "TSLA"
     },
     {
       "cash": 0,
@@ -2286,7 +2600,9 @@
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.045294,
       "group": "SHADOW_CONTROL_BULLISH",
+      "inverse": -0.045294,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
@@ -2312,16 +2628,22 @@
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027008,
       "sector_etf": "XLRE",
       "signal_id": "ALS-26f7957c407d13bd047e",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.045294,
       "target": "2026-12-29",
       "ticker": "VMRK"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.047896,
       "group": "SHADOW_CONTROL_BULLISH",
+      "inverse": -0.047896,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
@@ -2334,23 +2656,46 @@
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1438.15,
+              "exit_value_usd": 2086.85,
+              "max_loss_usd": 1438.8,
+              "pnl_usd": 648.7,
+              "return": 0.451066,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 1400.65,
+              "exit_value_usd": 2159.35,
+              "max_loss_usd": 1401.3,
+              "pnl_usd": 758.7,
+              "return": 0.541677,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.013058,
       "sector_etf": "XLI",
       "signal_id": "ALS-6c4221bfebb43cc91d72",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.047896,
       "target": "2026-12-29",
       "ticker": "GD"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.001456,
       "group": "SHADOW_CONTROL_BULLISH",
+      "inverse": 0.001456,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
@@ -2363,23 +2708,46 @@
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 555.65,
+              "exit_value_usd": 254.35,
+              "max_loss_usd": 556.3,
+              "pnl_usd": -301.3,
+              "return": -0.542248,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 530.65,
+              "exit_value_usd": 279.35,
+              "max_loss_usd": 531.3,
+              "pnl_usd": -251.3,
+              "return": -0.47357,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.021599,
       "sector_etf": "XLP",
       "signal_id": "ALS-b35deb49240763e1acd6",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.001456,
       "target": "2026-12-29",
       "ticker": "SJM"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.091351,
       "group": "SHADOW_CONTROL_BULLISH",
+      "inverse": 0.091351,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
@@ -2402,16 +2770,22 @@
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.015546,
       "sector_etf": "XLY",
       "signal_id": "ALS-c0a6a7f3ae08106ced71",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.091351,
       "target": "2026-12-29",
       "ticker": "SW"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.014867,
       "group": "SHADOW_CONTROL_BULLISH",
+      "inverse": 0.014867,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
@@ -2436,9 +2810,13 @@
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027008,
       "sector_etf": "XLRE",
       "signal_id": "ALS-cd49b876edc01ac17804",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.014867,
       "target": "2026-12-29",
       "ticker": "KIM"
     },
@@ -3093,7 +3471,22 @@
       "cash": 0,
       "day": "2026-12-28",
       "group": "SHADOW_CONTROL_BULLISH",
-      "options": {},
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
       "regime": "vix_lt_20|spy_uptrend",
       "sector_etf": "XLK",
       "signal_id": "ALS-1d7cefb955a2787f85d4",
@@ -3105,7 +3498,25 @@
       "cash": 0,
       "day": "2026-12-28",
       "group": "SHADOW_CONTROL_BULLISH",
-      "options": {},
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "SHORT_OPEN_INTEREST_BELOW_MIN",
+            "SHORT_SPREAD_TOO_WIDE"
+          ],
+          "status": "ABSTAIN"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
       "regime": "vix_lt_20|spy_uptrend",
       "sector_etf": "XLRE",
       "signal_id": "ALS-5d9e42e6d869cfdd5859",
@@ -3117,7 +3528,27 @@
       "cash": 0,
       "day": "2026-12-28",
       "group": "SHADOW_CONTROL_BULLISH",
-      "options": {},
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_SPREAD_TOO_WIDE",
+            "SHORT_SPREAD_TOO_WIDE"
+          ],
+          "status": "ABSTAIN"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_SPREAD_TOO_WIDE"
+          ],
+          "status": "ABSTAIN"
+        }
+      },
       "regime": "vix_lt_20|spy_uptrend",
       "sector_etf": "XLF",
       "signal_id": "ALS-879fb8c7c6fb82fea5f2",
@@ -3129,7 +3560,22 @@
       "cash": 0,
       "day": "2026-12-28",
       "group": "SHADOW_CONTROL_BULLISH",
-      "options": {},
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
       "regime": "vix_lt_20|spy_uptrend",
       "sector_etf": "XLI",
       "signal_id": "ALS-8b2320c85a1f47b07778",
@@ -3141,13 +3587,98 @@
       "cash": 0,
       "day": "2026-12-28",
       "group": "SHADOW_CONTROL_BULLISH",
-      "options": {},
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_OPEN_INTEREST_BELOW_MIN",
+            "LONG_SPREAD_TOO_WIDE",
+            "SHORT_BID_BELOW_MIN",
+            "SHORT_OPEN_INTEREST_BELOW_MIN",
+            "SHORT_QUOTE_NOT_USABLE_RTH",
+            "SHORT_SPREAD_TOO_WIDE"
+          ],
+          "status": "ABSTAIN"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_OPEN_INTEREST_BELOW_MIN",
+            "LONG_SPREAD_TOO_WIDE"
+          ],
+          "status": "ABSTAIN"
+        }
+      },
       "regime": "vix_lt_20|spy_uptrend",
       "sector_etf": "XLU",
       "signal_id": "ALS-a70e31959e97bd6f91b8",
       "status": "NOT_DUE",
       "target": "2027-01-27",
       "ticker": "EVRG"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_CONTROL_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLV",
+      "signal_id": "ALS-11567aa1666cd1acd79a",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "WST"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_CONTROL_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLV",
+      "signal_id": "ALS-a35f888629c2e93f509d",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "BDX"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_CONTROL_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-b1cadc1d31bb44de3022",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "GEN"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_CONTROL_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-b799c5ca67805c79df67",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "WDAY"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_CONTROL_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLP",
+      "signal_id": "ALS-eb1a7771c94572f8b191",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "MKC"
     },
     {
       "cash": 0,
@@ -3368,36 +3899,54 @@
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.109546,
       "group": "SHADOW_REFERENCE_BEARISH",
+      "inverse": -0.109546,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-3c1e7ccb5f7de07ff9be",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.109546,
       "target": "2026-12-29",
       "ticker": "FICO"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.027009,
       "group": "SHADOW_REFERENCE_BEARISH",
+      "inverse": 0.027009,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.008674,
       "sector_etf": "XLV",
       "signal_id": "ALS-b2abae8eae2f92be06d3",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.027009,
       "target": "2026-12-29",
       "ticker": "BSX"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.043491,
       "group": "SHADOW_REFERENCE_BEARISH",
+      "inverse": -0.043491,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027008,
       "sector_etf": "XLRE",
       "signal_id": "ALS-dd387581d2cd77fef155",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.043491,
       "target": "2026-12-29",
       "ticker": "CSGP"
     },
@@ -3580,6 +4129,42 @@
       "status": "NOT_DUE",
       "target": "2027-01-27",
       "ticker": "FIS"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_REFERENCE_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-5e3dbeefa8b145ed441d",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "INTU"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_REFERENCE_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-96b5bb2710e69dece993",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "FIS"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_REFERENCE_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-d9fd74b912873594174f",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "FICO"
     },
     {
       "cash": 0,
@@ -4121,68 +4706,167 @@
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.029532,
       "group": "SHADOW_REFERENCE_BULLISH",
+      "inverse": -0.029532,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1022.55,
+              "exit_value_usd": 617.45,
+              "max_loss_usd": 1023.85,
+              "pnl_usd": -405.1,
+              "return": -0.396166,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 951.3,
+              "exit_value_usd": 698.7,
+              "max_loss_usd": 952.6,
+              "pnl_usd": -252.6,
+              "return": -0.265531,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 2974.4,
+              "exit_value_usd": 1974.35,
+              "max_loss_usd": 2975.05,
+              "pnl_usd": -1000.05,
+              "return": -0.336219,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 2930.65,
+              "exit_value_usd": 1999.35,
+              "max_loss_usd": 2931.3,
+              "pnl_usd": -931.3,
+              "return": -0.317779,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.008674,
       "sector_etf": "XLV",
       "signal_id": "ALS-0f7faff3c1324853dffa",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.029532,
       "target": "2026-12-29",
       "ticker": "MRNA"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.087637,
       "group": "SHADOW_REFERENCE_BULLISH",
+      "inverse": -0.087637,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1390.05,
+              "exit_value_usd": 1826.2,
+              "max_loss_usd": 1391.35,
+              "pnl_usd": 436.15,
+              "return": 0.313766,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 1346.3,
+              "exit_value_usd": 1848.7,
+              "max_loss_usd": 1347.6,
+              "pnl_usd": 502.4,
+              "return": 0.373171,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 3669.4,
+              "exit_value_usd": 3781.85,
+              "max_loss_usd": 3670.05,
+              "pnl_usd": 112.45,
+              "return": 0.030645,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 3650.65,
+              "exit_value_usd": 3794.35,
+              "max_loss_usd": 3651.3,
+              "pnl_usd": 143.7,
+              "return": 0.039363,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-2f1a9d1118ec562a3bde",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.087637,
       "target": "2026-12-29",
       "ticker": "DELL"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.031703,
       "group": "SHADOW_REFERENCE_BULLISH",
+      "inverse": -0.031703,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 3197.55,
+              "exit_value_usd": 3417.45,
+              "max_loss_usd": 3198.85,
+              "pnl_usd": 219.9,
+              "return": 0.068771,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 3051.3,
+              "exit_value_usd": 3548.7,
+              "max_loss_usd": 3052.6,
+              "pnl_usd": 497.4,
+              "return": 0.163012,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
@@ -4195,9 +4879,13 @@
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-d3c1ff783fb647178179",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.031703,
       "target": "2026-12-29",
       "ticker": "MU"
     },
@@ -4567,7 +5255,22 @@
       "cash": 0,
       "day": "2026-12-28",
       "group": "SHADOW_REFERENCE_BULLISH",
-      "options": {},
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
       "regime": "vix_lt_20|spy_uptrend",
       "sector_etf": "XLK",
       "signal_id": "ALS-186838267888b2b8a995",
@@ -4579,7 +5282,22 @@
       "cash": 0,
       "day": "2026-12-28",
       "group": "SHADOW_REFERENCE_BULLISH",
-      "options": {},
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
       "regime": "vix_lt_20|spy_uptrend",
       "sector_etf": "XLV",
       "signal_id": "ALS-e9bf27a0734f7b95d81b",
@@ -4591,13 +5309,64 @@
       "cash": 0,
       "day": "2026-12-28",
       "group": "SHADOW_REFERENCE_BULLISH",
-      "options": {},
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [],
+          "status": "PENDING"
+        }
+      },
       "regime": "vix_lt_20|spy_uptrend",
       "sector_etf": "XLK",
       "signal_id": "ALS-f98c176627563e09a75c",
       "status": "NOT_DUE",
       "target": "2027-01-27",
       "ticker": "DELL"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_REFERENCE_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-0775c06815f93e1914e7",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "SNDK"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_REFERENCE_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-20a8f687b0443b85bebc",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "DELL"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_REFERENCE_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLV",
+      "signal_id": "ALS-905ff0d00ad51d9e8824",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "MRNA"
     },
     {
       "cash": 0,
@@ -5838,84 +6607,126 @@
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.109546,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": -0.109546,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-02cea46048384ea2dff4",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.109546,
       "target": "2026-12-29",
       "ticker": "FICO"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.050683,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": -0.050683,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.015826,
       "sector_etf": "XLF",
       "signal_id": "ALS-08b3bf39d41308573298",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.050683,
       "target": "2026-12-29",
       "ticker": "ACGL"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.207973,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": 0.207973,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.061871,
       "sector_etf": "XLC",
       "signal_id": "ALS-1397fe47a7264e14df67",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.207973,
       "target": "2026-12-29",
       "ticker": "APP"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.028213,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": 0.028213,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.008674,
       "sector_etf": "XLV",
       "signal_id": "ALS-206a1b3d3eb753919926",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.028213,
       "target": "2026-12-29",
       "ticker": "IDXX"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.033183,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": -0.033183,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.015826,
       "sector_etf": "XLF",
       "signal_id": "ALS-37e6cd7ae28006a2d711",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.033183,
       "target": "2026-12-29",
       "ticker": "WRB"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.101288,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": -0.101288,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-51348109b8fae6bb16ba",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.101288,
       "target": "2026-12-29",
       "ticker": "AMAT"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.327217,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": 0.327217,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.061871,
       "sector_etf": "XLC",
       "signal_id": "ALS-5e5fa396bc1061aa5625",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.327217,
       "target": "2026-12-29",
       "ticker": "SKYD"
     },
@@ -5927,103 +6738,151 @@
       "regime": "vix_ge_20|spy_downtrend",
       "sector_etf": "XLC",
       "signal_id": "ALS-5f7d2c4c557b0e47c6d6",
-      "status": "NOT_DUE",
+      "status": "DUPLICATE",
       "target": "2026-12-29",
       "ticker": "APP"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.003409,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": 0.003409,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-6ba007d2bef27423ce95",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.003409,
       "target": "2026-12-29",
       "ticker": "PTC"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.019672,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": 0.019672,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-6cb75d3c6c556926e050",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.019672,
       "target": "2026-12-29",
       "ticker": "ADP"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.048978,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": 0.048978,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.03588,
       "sector_etf": "XLB",
       "signal_id": "ALS-6df886451072679779dd",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.048978,
       "target": "2026-12-29",
       "ticker": "MOS"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.043491,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": -0.043491,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027008,
       "sector_etf": "XLRE",
       "signal_id": "ALS-8517b6a40938f66f5ad6",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.043491,
       "target": "2026-12-29",
       "ticker": "CSGP"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.029532,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": 0.029532,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.008674,
       "sector_etf": "XLV",
       "signal_id": "ALS-9b89e0ef48cf08740bc1",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.029532,
       "target": "2026-12-29",
       "ticker": "MRNA"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.028716,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": -0.028716,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-a2dc69a590608bb0eb75",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.028716,
       "target": "2026-12-29",
       "ticker": "INTC"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.06885,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": -0.06885,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-b2940cb79adc17d5c47d",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.06885,
       "target": "2026-12-29",
       "ticker": "TER"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.02477,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": -0.02477,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-b57c481dfc3c66d880a3",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.02477,
       "target": "2026-12-29",
       "ticker": "GLW"
     },
@@ -6035,7 +6894,7 @@
       "regime": "vix_ge_20|spy_downtrend",
       "sector_etf": "XLK",
       "signal_id": "ALS-ba06c199ca0514eafc60",
-      "status": "NOT_DUE",
+      "status": "DUPLICATE",
       "target": "2026-12-29",
       "ticker": "FICO"
     },
@@ -6047,43 +6906,61 @@
       "regime": "vix_ge_20|spy_downtrend",
       "sector_etf": "XLRE",
       "signal_id": "ALS-de30da15749fdb0e2b46",
-      "status": "NOT_DUE",
+      "status": "DUPLICATE",
       "target": "2026-12-29",
       "ticker": "CSGP"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.055641,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": -0.055641,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.015826,
       "sector_etf": "XLF",
       "signal_id": "ALS-f20375ebed7ce68a7b85",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.055641,
       "target": "2026-12-29",
       "ticker": "EG"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.032456,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": -0.032456,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.015546,
       "sector_etf": "XLY",
       "signal_id": "ALS-f3024f4ac61fabd3c844",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.032456,
       "target": "2026-12-29",
       "ticker": "LULU"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.022514,
       "group": "SHADOW_TREATMENT_BEARISH",
+      "inverse": 0.022514,
       "options": {},
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.015546,
       "sector_etf": "XLY",
       "signal_id": "ALS-f877feb187a156c3967e",
-      "status": "NOT_DUE",
+      "spot_to_target": null,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.022514,
       "target": "2026-12-29",
       "ticker": "ABNB"
     },
@@ -7130,6 +8007,186 @@
       "status": "NOT_DUE",
       "target": "2027-01-27",
       "ticker": "V"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLV",
+      "signal_id": "ALS-0835c656b6941ba19dd6",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "UHS"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-25f3ac85c950dca6a9d1",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "MRVL"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-33039078152ab02acc8d",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "AMAT"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-3a6e101f1f503183918f",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "DELL"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-4e0783984309bdba1143",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "LRCX"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLI",
+      "signal_id": "ALS-54688ad78a52fedab9cf",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "BE"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLV",
+      "signal_id": "ALS-6be1c188e844b8d90e27",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "ILMN"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-8238ae8c61f2c05930ed",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "ANET"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLP",
+      "signal_id": "ALS-93c70e222bf66c17738d",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "TSN"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-9c4bed3006ed344574a7",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "FLEX"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-9c6faa85734de8f9b60e",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "DDOG"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLV",
+      "signal_id": "ALS-bba5a0ca1f0dd1009ac8",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "MRNA"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLY",
+      "signal_id": "ALS-f0e1ef7fd6c6159f04c8",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "DPZ"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-f9bc0c0f11a491c1b1f5",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "DDOG"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BEARISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-fe4f111dfb78256d53ec",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "HPE"
     },
     {
       "cash": 0,
@@ -8410,183 +9467,183 @@
     },
     {
       "cash": 0,
-      "day": "2026-12-28",
+      "day": "2027-01-04",
       "group": "SHADOW_TREATMENT_BULLISH",
       "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
-      "sector_etf": "XLK",
-      "signal_id": "ALS-036a7f5db2aee4e57bab",
-      "status": "NOT_DUE",
-      "target": "2027-01-27",
-      "ticker": "AAPL"
-    },
-    {
-      "cash": 0,
-      "day": "2026-12-28",
-      "group": "SHADOW_TREATMENT_BULLISH",
-      "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
-      "sector_etf": "XLF",
-      "signal_id": "ALS-2850ab6a44ac8d8c4ef7",
-      "status": "NOT_DUE",
-      "target": "2027-01-27",
-      "ticker": "CFG"
-    },
-    {
-      "cash": 0,
-      "day": "2026-12-28",
-      "group": "SHADOW_TREATMENT_BULLISH",
-      "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
-      "sector_etf": "XLK",
-      "signal_id": "ALS-303b689659517314c22c",
-      "status": "NOT_DUE",
-      "target": "2027-01-27",
-      "ticker": "PTC"
-    },
-    {
-      "cash": 0,
-      "day": "2026-12-28",
-      "group": "SHADOW_TREATMENT_BULLISH",
-      "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
-      "sector_etf": "XLB",
-      "signal_id": "ALS-3edf3ed5e7475ad577b0",
-      "status": "NOT_DUE",
-      "target": "2027-01-27",
-      "ticker": "APD"
-    },
-    {
-      "cash": 0,
-      "day": "2026-12-28",
-      "group": "SHADOW_TREATMENT_BULLISH",
-      "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
-      "sector_etf": "XLK",
-      "signal_id": "ALS-4307e8d3a5776eabe8b5",
-      "status": "NOT_DUE",
-      "target": "2027-01-27",
-      "ticker": "LRCX"
-    },
-    {
-      "cash": 0,
-      "day": "2026-12-28",
-      "group": "SHADOW_TREATMENT_BULLISH",
-      "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
-      "sector_etf": "XLY",
-      "signal_id": "ALS-6d0b326226a623ed0217",
-      "status": "NOT_DUE",
-      "target": "2027-01-27",
-      "ticker": "TSLA"
-    },
-    {
-      "cash": 0,
-      "day": "2026-12-28",
-      "group": "SHADOW_TREATMENT_BULLISH",
-      "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
-      "sector_etf": "XLK",
-      "signal_id": "ALS-72a8c16c0760d324a450",
-      "status": "NOT_DUE",
-      "target": "2027-01-27",
-      "ticker": "NVDA"
-    },
-    {
-      "cash": 0,
-      "day": "2026-12-28",
-      "group": "SHADOW_TREATMENT_BULLISH",
-      "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
+      "regime": "vix_lt_20|spy_downtrend",
       "sector_etf": "XLV",
-      "signal_id": "ALS-79838f2a4b6b3ff54c88",
+      "signal_id": "ALS-2111809f804ed9bb2bd6",
       "status": "NOT_DUE",
-      "target": "2027-01-27",
-      "ticker": "JNJ"
+      "target": "2027-02-02",
+      "ticker": "MRNA"
     },
     {
       "cash": 0,
-      "day": "2026-12-28",
+      "day": "2027-01-04",
       "group": "SHADOW_TREATMENT_BULLISH",
       "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
+      "regime": "vix_lt_20|spy_downtrend",
       "sector_etf": "XLK",
-      "signal_id": "ALS-7e8f8e0ac2e40d4f3e5c",
+      "signal_id": "ALS-2f36d3af484b294cd1f9",
       "status": "NOT_DUE",
-      "target": "2027-01-27",
+      "target": "2027-02-02",
       "ticker": "FIS"
     },
     {
       "cash": 0,
-      "day": "2026-12-28",
+      "day": "2027-01-04",
       "group": "SHADOW_TREATMENT_BULLISH",
       "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
-      "sector_etf": "XLRE",
-      "signal_id": "ALS-7f2ec988aee768071323",
-      "status": "NOT_DUE",
-      "target": "2027-01-27",
-      "ticker": "CSGP"
-    },
-    {
-      "cash": 0,
-      "day": "2026-12-28",
-      "group": "SHADOW_TREATMENT_BULLISH",
-      "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
+      "regime": "vix_lt_20|spy_downtrend",
       "sector_etf": "XLK",
-      "signal_id": "ALS-b4c694f42c2201eeca6a",
+      "signal_id": "ALS-3997a9279fb4eb53e550",
       "status": "NOT_DUE",
-      "target": "2027-01-27",
-      "ticker": "UBER"
-    },
-    {
-      "cash": 0,
-      "day": "2026-12-28",
-      "group": "SHADOW_TREATMENT_BULLISH",
-      "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
-      "sector_etf": "XLI",
-      "signal_id": "ALS-bce93f7403c3f221f520",
-      "status": "NOT_DUE",
-      "target": "2027-01-27",
-      "ticker": "HONA"
-    },
-    {
-      "cash": 0,
-      "day": "2026-12-28",
-      "group": "SHADOW_TREATMENT_BULLISH",
-      "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
-      "sector_etf": "XLY",
-      "signal_id": "ALS-ccf659d3731103af3196",
-      "status": "NOT_DUE",
-      "target": "2027-01-27",
-      "ticker": "EXPE"
-    },
-    {
-      "cash": 0,
-      "day": "2026-12-28",
-      "group": "SHADOW_TREATMENT_BULLISH",
-      "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
-      "sector_etf": "XLK",
-      "signal_id": "ALS-eaa41a652c088e939f6c",
-      "status": "NOT_DUE",
-      "target": "2027-01-27",
+      "target": "2027-02-02",
       "ticker": "NVDA"
     },
     {
       "cash": 0,
-      "day": "2026-12-28",
+      "day": "2027-01-04",
       "group": "SHADOW_TREATMENT_BULLISH",
       "options": {},
-      "regime": "vix_lt_20|spy_uptrend",
-      "sector_etf": "XLK",
-      "signal_id": "ALS-ff4ebe09e9b6f1fbd4f9",
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLC",
+      "signal_id": "ALS-4dd48a4267ce24374d13",
       "status": "NOT_DUE",
-      "target": "2027-01-27",
-      "ticker": "AMAT"
+      "target": "2027-02-02",
+      "ticker": "CHTR"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-4fb6ad4cda4ac8c74892",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "NVDA"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLY",
+      "signal_id": "ALS-664f166e8181350b0d4f",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "LEN"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLU",
+      "signal_id": "ALS-6bec70312871b78c9989",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "FE"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLF",
+      "signal_id": "ALS-6daeaaed210398ccdb6f",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "COIN"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLY",
+      "signal_id": "ALS-73fab21c9f8666233a95",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "ROL"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-79dcb4bfd2c776fc4959",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "SNDK"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLC",
+      "signal_id": "ALS-8b66c7a3d9c25ff9e757",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "CMCSA"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLU",
+      "signal_id": "ALS-b47cb4d5e27c510c024c",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "EXC"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-b86ca01514a887341395",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "FICO"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLU",
+      "signal_id": "ALS-bd10a2fd391019439d33",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "ATO"
+    },
+    {
+      "cash": 0,
+      "day": "2027-01-04",
+      "group": "SHADOW_TREATMENT_BULLISH",
+      "options": {},
+      "regime": "vix_lt_20|spy_downtrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-f36b9cfc58d211b7f1e3",
+      "status": "NOT_DUE",
+      "target": "2027-02-02",
+      "ticker": "LRCX"
     },
     {
       "cash": 0,
@@ -8894,91 +9951,224 @@
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1178.8,
+              "exit_value_usd": 664.2,
+              "max_loss_usd": 1180.1,
+              "pnl_usd": -514.6,
+              "return": -0.436546,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 1161.3,
+              "exit_value_usd": 676.7,
+              "max_loss_usd": 1162.6,
+              "pnl_usd": -484.6,
+              "return": -0.417291,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1598.15,
+              "exit_value_usd": 740.6,
+              "max_loss_usd": 1598.8,
+              "pnl_usd": -857.55,
+              "return": -0.536589,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 1590.65,
+              "exit_value_usd": 749.35,
+              "max_loss_usd": 1591.3,
+              "pnl_usd": -841.3,
+              "return": -0.528903,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
       "sector_etf": "XLC",
       "signal_id": "ALS-9afef73f8510d6c621d7",
-      "status": "NOT_DUE",
+      "status": "DUPLICATE",
       "target": "2026-12-29",
       "ticker": "GOOG"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.029532,
       "group": "SKIP_CAPACITY",
+      "inverse": -0.029532,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1022.55,
+              "exit_value_usd": 617.45,
+              "max_loss_usd": 1023.85,
+              "pnl_usd": -405.1,
+              "return": -0.396166,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 951.3,
+              "exit_value_usd": 698.7,
+              "max_loss_usd": 952.6,
+              "pnl_usd": -252.6,
+              "return": -0.265531,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 2974.4,
+              "exit_value_usd": 1974.35,
+              "max_loss_usd": 2975.05,
+              "pnl_usd": -1000.05,
+              "return": -0.336219,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 2930.65,
+              "exit_value_usd": 1999.35,
+              "max_loss_usd": 2931.3,
+              "pnl_usd": -931.3,
+              "return": -0.317779,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.008674,
       "sector_etf": "XLV",
       "signal_id": "ALS-72986ba33a63a8990f8d",
-      "status": "NOT_DUE",
+      "spot_to_target": 0.061266,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.029532,
       "target": "2026-12-29",
       "ticker": "MRNA"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.007128,
       "group": "SKIP_CAPACITY",
+      "inverse": 0.007128,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 641.3,
+              "exit_value_usd": 294.95,
+              "max_loss_usd": 642.6,
+              "pnl_usd": -346.35,
+              "return": -0.540075,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 621.3,
+              "exit_value_usd": 313.7,
+              "max_loss_usd": 622.6,
+              "pnl_usd": -307.6,
+              "return": -0.495091,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 808.15,
+              "exit_value_usd": 324.35,
+              "max_loss_usd": 808.8,
+              "pnl_usd": -483.8,
+              "return": -0.598651,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 790.65,
+              "exit_value_usd": 339.35,
+              "max_loss_usd": 791.3,
+              "pnl_usd": -451.3,
+              "return": -0.570796,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.014304,
       "sector_etf": "XLE",
       "signal_id": "ALS-2ca2b39919f0b7187cea",
-      "status": "NOT_DUE",
+      "spot_to_target": -0.007619,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.007128,
       "target": "2026-12-29",
       "ticker": "EOG"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.031703,
       "group": "SKIP_CAPACITY",
+      "inverse": -0.031703,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 3197.55,
+              "exit_value_usd": 3417.45,
+              "max_loss_usd": 3198.85,
+              "pnl_usd": 219.9,
+              "return": 0.068771,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 3051.3,
+              "exit_value_usd": 3548.7,
+              "max_loss_usd": 3052.6,
+              "pnl_usd": 497.4,
+              "return": 0.163012,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
@@ -8991,306 +10181,750 @@
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-bdfced52b685b099bc82",
-      "status": "NOT_DUE",
+      "spot_to_target": 0.03543,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.031703,
       "target": "2026-12-29",
       "ticker": "MU"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.032559,
       "group": "SKIP_CAPACITY",
+      "inverse": 0.032559,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1091.3,
+              "exit_value_usd": 647.45,
+              "max_loss_usd": 1092.6,
+              "pnl_usd": -443.85,
+              "return": -0.406717,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 1081.3,
+              "exit_value_usd": 655.7,
+              "max_loss_usd": 1082.6,
+              "pnl_usd": -425.6,
+              "return": -0.3936,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1501.9,
+              "exit_value_usd": 716.85,
+              "max_loss_usd": 1502.55,
+              "pnl_usd": -785.05,
+              "return": -0.522705,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 1495.65,
+              "exit_value_usd": 724.35,
+              "max_loss_usd": 1496.3,
+              "pnl_usd": -771.3,
+              "return": -0.515696,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.061871,
       "sector_etf": "XLC",
       "signal_id": "ALS-213a41f08310ff3eaa30",
-      "status": "NOT_DUE",
+      "spot_to_target": -0.009058,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.032559,
       "target": "2026-12-29",
       "ticker": "GOOGL"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.052053,
       "group": "SKIP_CAPACITY",
+      "inverse": 0.052053,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1970.05,
+              "exit_value_usd": 203.95,
+              "max_loss_usd": 1971.35,
+              "pnl_usd": -1766.1,
+              "return": -0.896475,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 1951.3,
+              "exit_value_usd": 217.7,
+              "max_loss_usd": 1952.6,
+              "pnl_usd": -1733.6,
+              "return": -0.888433,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 2513.15,
+              "exit_value_usd": 224.6,
+              "max_loss_usd": 2513.8,
+              "pnl_usd": -2288.55,
+              "return": -0.91063,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 2500.65,
+              "exit_value_usd": 236.35,
+              "max_loss_usd": 2501.3,
+              "pnl_usd": -2264.3,
+              "return": -0.905485,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-989073139838bab8c305",
-      "status": "NOT_DUE",
+      "spot_to_target": -0.060155,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.052053,
       "target": "2026-12-29",
       "ticker": "MSFT"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.012925,
       "group": "SKIP_CAPACITY",
+      "inverse": 0.012925,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 184.05,
+              "exit_value_usd": 27.45,
+              "max_loss_usd": 185.35,
+              "pnl_usd": -156.6,
+              "return": -0.850856,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 180.3,
+              "exit_value_usd": 29.7,
+              "max_loss_usd": 181.6,
+              "pnl_usd": -150.6,
+              "return": -0.835275,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 210.65,
+              "exit_value_usd": 32.85,
+              "max_loss_usd": 211.3,
+              "pnl_usd": -177.8,
+              "return": -0.844054,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 207.65,
+              "exit_value_usd": 34.35,
+              "max_loss_usd": 208.3,
+              "pnl_usd": -173.3,
+              "return": -0.834577,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.021599,
       "sector_etf": "XLP",
       "signal_id": "ALS-5316588ffbc5f1c24116",
-      "status": "NOT_DUE",
+      "spot_to_target": -0.016257,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.012925,
       "target": "2026-12-29",
       "ticker": "KO"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.014812,
       "group": "SKIP_CAPACITY",
+      "inverse": -0.014812,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 868.3,
+              "exit_value_usd": 728.45,
+              "max_loss_usd": 869.6,
+              "pnl_usd": -139.85,
+              "return": -0.161062,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 852.3,
+              "exit_value_usd": 732.7,
+              "max_loss_usd": 853.6,
+              "pnl_usd": -119.6,
+              "return": -0.140326,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1066.9,
+              "exit_value_usd": 780.6,
+              "max_loss_usd": 1067.55,
+              "pnl_usd": -286.3,
+              "return": -0.268348,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 1055.65,
+              "exit_value_usd": 784.35,
+              "max_loss_usd": 1056.3,
+              "pnl_usd": -271.3,
+              "return": -0.256998,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.014304,
       "sector_etf": "XLE",
       "signal_id": "ALS-da6841754d7785d2c179",
-      "status": "NOT_DUE",
+      "spot_to_target": 0.00747,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.014812,
       "target": "2026-12-29",
       "ticker": "CVX"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.043644,
       "group": "SKIP_CAPACITY",
+      "inverse": -0.043644,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 466.3,
+              "exit_value_usd": 507.45,
+              "max_loss_usd": 467.6,
+              "pnl_usd": 41.15,
+              "return": 0.088248,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 451.3,
+              "exit_value_usd": 523.7,
+              "max_loss_usd": 452.6,
+              "pnl_usd": 72.4,
+              "return": 0.160425,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1189.4,
+              "exit_value_usd": 883.1,
+              "max_loss_usd": 1190.05,
+              "pnl_usd": -306.3,
+              "return": -0.257525,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 1180.65,
+              "exit_value_usd": 894.35,
+              "max_loss_usd": 1181.3,
+              "pnl_usd": -286.3,
+              "return": -0.242494,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-eea794dc3bcd1c90d756",
-      "status": "NOT_DUE",
+      "spot_to_target": 0.046296,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.043644,
       "target": "2026-12-29",
       "ticker": "ORCL"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.072274,
       "group": "SKIP_CAPACITY",
+      "inverse": 0.072274,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 491.3,
+              "exit_value_usd": 171.2,
+              "max_loss_usd": 492.6,
+              "pnl_usd": -320.1,
+              "return": -0.651537,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 466.3,
+              "exit_value_usd": 183.7,
+              "max_loss_usd": 467.6,
+              "pnl_usd": -282.6,
+              "return": -0.606048,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1213.15,
+              "exit_value_usd": 296.85,
+              "max_loss_usd": 1213.8,
+              "pnl_usd": -916.3,
+              "return": -0.755306,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 1195.65,
+              "exit_value_usd": 304.35,
+              "max_loss_usd": 1196.3,
+              "pnl_usd": -891.3,
+              "return": -0.745452,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.015826,
       "sector_etf": "XLF",
       "signal_id": "ALS-4895c91525cbb3e27634",
-      "status": "NOT_DUE",
+      "spot_to_target": -0.088373,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.072274,
       "target": "2026-12-29",
       "ticker": "COIN"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.139865,
       "group": "SKIP_CAPACITY",
+      "inverse": -0.139865,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 2505.05,
+              "exit_value_usd": 4857.45,
+              "max_loss_usd": 2506.35,
+              "pnl_usd": 2352.4,
+              "return": 0.939063,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 2471.3,
+              "exit_value_usd": 5048.7,
+              "max_loss_usd": 2472.6,
+              "pnl_usd": 2577.4,
+              "return": 1.042933,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 3979.4,
+              "exit_value_usd": 9924.35,
+              "max_loss_usd": 3980.05,
+              "pnl_usd": 5944.95,
+              "return": 1.493931,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 3960.65,
+              "exit_value_usd": 10054.35,
+              "max_loss_usd": 3961.3,
+              "pnl_usd": 6093.7,
+              "return": 1.538561,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.061871,
       "sector_etf": "XLC",
       "signal_id": "ALS-eb0b1c0ad7f2a1cd2849",
-      "status": "NOT_DUE",
+      "spot_to_target": 0.151645,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.139865,
       "target": "2026-12-29",
       "ticker": "META"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.071278,
       "group": "SKIP_CAPACITY",
+      "inverse": 0.071278,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1697.55,
+              "exit_value_usd": 436.2,
+              "max_loss_usd": 1698.85,
+              "pnl_usd": -1261.35,
+              "return": -0.743041,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 1686.3,
+              "exit_value_usd": 443.7,
+              "max_loss_usd": 1687.6,
+              "pnl_usd": -1242.6,
+              "return": -0.73688,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 2896.9,
+              "exit_value_usd": 493.1,
+              "max_loss_usd": 2897.55,
+              "pnl_usd": -2403.8,
+              "return": -0.829784,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 2890.65,
+              "exit_value_usd": 499.35,
+              "max_loss_usd": 2891.3,
+              "pnl_usd": -2391.3,
+              "return": -0.827253,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": -0.015546,
       "sector_etf": "XLY",
       "signal_id": "ALS-beb9f49712758b35053d",
-      "status": "NOT_DUE",
+      "spot_to_target": -0.06722,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.071278,
       "target": "2026-12-29",
       "ticker": "TSLA"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.090943,
       "group": "SKIP_CAPACITY",
+      "inverse": -0.090943,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1417.55,
+              "exit_value_usd": 1313.7,
+              "max_loss_usd": 1418.85,
+              "pnl_usd": -103.85,
+              "return": -0.07326,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 1371.3,
+              "exit_value_usd": 1538.7,
+              "max_loss_usd": 1372.6,
+              "pnl_usd": 167.4,
+              "return": 0.122074,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 3613.15,
+              "exit_value_usd": 4079.35,
+              "max_loss_usd": 3613.8,
+              "pnl_usd": 466.2,
+              "return": 0.129029,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 3590.65,
+              "exit_value_usd": 4169.35,
+              "max_loss_usd": 3591.3,
+              "pnl_usd": 578.7,
+              "return": 0.161169,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-afe6af823f297a273b03",
-      "status": "NOT_DUE",
+      "spot_to_target": 0.090909,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.090943,
       "target": "2026-12-29",
       "ticker": "WDC"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.238375,
       "group": "SKIP_CAPACITY",
+      "inverse": -0.238375,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 693.8,
+              "exit_value_usd": 1306.2,
+              "max_loss_usd": 695.1,
+              "pnl_usd": 612.4,
+              "return": 0.882675,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 686.3,
+              "exit_value_usd": 1348.7,
+              "max_loss_usd": 687.6,
+              "pnl_usd": 662.4,
+              "return": 0.965176,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 1369.4,
+              "exit_value_usd": 3776.85,
+              "max_loss_usd": 1370.05,
+              "pnl_usd": 2407.45,
+              "return": 1.758033,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 1365.65,
+              "exit_value_usd": 3804.35,
+              "max_loss_usd": 1366.3,
+              "pnl_usd": 2438.7,
+              "return": 1.785743,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-3742a51d99802f504433",
-      "status": "NOT_DUE",
+      "spot_to_target": 0.21323,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.238375,
       "target": "2026-12-29",
       "ticker": "PLTR"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": 0.008297,
       "group": "SKIP_CAPACITY",
+      "inverse": -0.008297,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 626.3,
+              "exit_value_usd": 468.2,
+              "max_loss_usd": 627.6,
+              "pnl_usd": -158.1,
+              "return": -0.252435,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 620.3,
+              "exit_value_usd": 479.7,
+              "max_loss_usd": 621.6,
+              "pnl_usd": -140.6,
+              "return": -0.226665,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         },
         "LONG_CALL": {
           "day": "2026-11-30",
-          "economics": {},
-          "exit": null,
+          "economics": {
+            "ADVERSE": {
+              "capital_usd": 794.4,
+              "exit_value_usd": 514.35,
+              "max_loss_usd": 795.05,
+              "pnl_usd": -280.05,
+              "return": -0.35253,
+              "scenario": "ADVERSE"
+            },
+            "BASE": {
+              "capital_usd": 790.65,
+              "exit_value_usd": 524.35,
+              "max_loss_usd": 791.3,
+              "pnl_usd": -266.3,
+              "return": -0.336811,
+              "scenario": "BASE"
+            }
+          },
+          "exit": "2026-12-29",
           "reasons": [],
-          "status": "PENDING"
+          "status": "SETTLED"
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.014304,
       "sector_etf": "XLE",
       "signal_id": "ALS-5ec24a03d171fdb21713",
-      "status": "NOT_DUE",
+      "spot_to_target": 0.003018,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": 0.008297,
       "target": "2026-12-29",
       "ticker": "XOM"
     },
@@ -10692,7 +12326,9 @@
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.021876,
       "group": "SKIP_ECONOMICS",
+      "inverse": 0.021876,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
@@ -10715,9 +12351,13 @@
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.013058,
       "sector_etf": "XLI",
       "signal_id": "ALS-9f6d097412ef72fd9590",
-      "status": "NOT_DUE",
+      "spot_to_target": -0.019067,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.021876,
       "target": "2026-12-29",
       "ticker": "FDXF"
     },
@@ -10756,7 +12396,7 @@
       "regime": "vix_ge_20|spy_downtrend",
       "sector_etf": "XLK",
       "signal_id": "ALS-2036b6ec49c0bd337f84",
-      "status": "NOT_DUE",
+      "status": "DUPLICATE",
       "target": "2026-12-29",
       "ticker": "Q"
     },
@@ -10795,14 +12435,16 @@
       "regime": "vix_ge_20|spy_downtrend",
       "sector_etf": null,
       "signal_id": "ALS-f456182d4929f7d33177",
-      "status": "NOT_DUE",
+      "status": "NO_PRICE",
       "target": "2026-12-29",
       "ticker": "TECH"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.000406,
       "group": "SKIP_ECONOMICS",
+      "inverse": 0.000406,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
@@ -10829,16 +12471,22 @@
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027008,
       "sector_etf": "XLRE",
       "signal_id": "ALS-1b47e2329e441b267ca3",
-      "status": "NOT_DUE",
+      "spot_to_target": -0.008127,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.000406,
       "target": "2026-12-29",
       "ticker": "REG"
     },
     {
       "cash": 0,
       "day": "2026-11-30",
+      "direction": -0.053049,
       "group": "SKIP_ECONOMICS",
+      "inverse": 0.053049,
       "options": {
         "BULL_CALL_SPREAD": {
           "day": "2026-11-30",
@@ -10868,9 +12516,13 @@
         }
       },
       "regime": "vix_ge_20|spy_downtrend",
+      "sector": 0.027495,
       "sector_etf": "XLK",
       "signal_id": "ALS-02656e9eb9948be9ea4e",
-      "status": "NOT_DUE",
+      "spot_to_target": -0.052719,
+      "spy": 0.004571,
+      "status": "PRICED",
+      "stock": -0.053049,
       "target": "2026-12-29",
       "ticker": "Q"
     },
@@ -12631,12 +14283,179 @@
       "status": "NOT_DUE",
       "target": "2027-01-21",
       "ticker": "TWLO"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "SKIP_ECONOMICS",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_OPEN_INTEREST_BELOW_MIN",
+            "SHORT_OPEN_INTEREST_BELOW_MIN"
+          ],
+          "status": "ABSTAIN"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_OPEN_INTEREST_BELOW_MIN"
+          ],
+          "status": "ABSTAIN"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLY",
+      "signal_id": "ALS-ccf659d3731103af3196",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "EXPE"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "SKIP_ECONOMICS",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_OPEN_INTEREST_BELOW_MIN",
+            "LONG_SPREAD_TOO_WIDE",
+            "SHORT_SPREAD_TOO_WIDE"
+          ],
+          "status": "ABSTAIN"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_OPEN_INTEREST_BELOW_MIN",
+            "LONG_SPREAD_TOO_WIDE"
+          ],
+          "status": "ABSTAIN"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLF",
+      "signal_id": "ALS-2850ab6a44ac8d8c4ef7",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "CFG"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "SKIP_ECONOMICS",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_OPEN_INTEREST_BELOW_MIN",
+            "SHORT_OPEN_INTEREST_BELOW_MIN",
+            "SHORT_SPREAD_TOO_WIDE"
+          ],
+          "status": "ABSTAIN"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_OPEN_INTEREST_BELOW_MIN"
+          ],
+          "status": "ABSTAIN"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-7e8f8e0ac2e40d4f3e5c",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "FIS"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "SKIP_ECONOMICS",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_OPEN_INTEREST_BELOW_MIN",
+            "SHORT_OPEN_INTEREST_BELOW_MIN",
+            "SHORT_SPREAD_TOO_WIDE"
+          ],
+          "status": "ABSTAIN"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_OPEN_INTEREST_BELOW_MIN"
+          ],
+          "status": "ABSTAIN"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLRE",
+      "signal_id": "ALS-7f2ec988aee768071323",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "CSGP"
+    },
+    {
+      "cash": 0,
+      "day": "2026-12-28",
+      "group": "SKIP_ECONOMICS",
+      "options": {
+        "BULL_CALL_SPREAD": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_SPREAD_TOO_WIDE",
+            "SHORT_BID_BELOW_MIN",
+            "SHORT_OPEN_INTEREST_BELOW_MIN",
+            "SHORT_QUOTE_NOT_USABLE_RTH",
+            "SHORT_SPREAD_TOO_WIDE"
+          ],
+          "status": "ABSTAIN"
+        },
+        "LONG_CALL": {
+          "day": "2026-12-28",
+          "economics": {},
+          "exit": null,
+          "reasons": [
+            "LONG_SPREAD_TOO_WIDE"
+          ],
+          "status": "ABSTAIN"
+        }
+      },
+      "regime": "vix_lt_20|spy_uptrend",
+      "sector_etf": "XLK",
+      "signal_id": "ALS-303b689659517314c22c",
+      "status": "NOT_DUE",
+      "target": "2027-01-27",
+      "ticker": "PTC"
     }
   ],
   "forward_adverse_delta_usd": null,
   "forward_after": "2026-12-26",
   "forward_weeks": 0,
-  "generated_at": "2026-12-26T15:09:58+00:00",
+  "generated_at": "2027-01-02T15:45:44+00:00",
   "matched": [
     {
       "control": "SKIP_ECONOMICS",
@@ -12687,6 +14506,26 @@
       "open_mean": 0.146144,
       "skip_mean": 0.21192175,
       "target": "2026-12-24"
+    },
+    {
+      "control": "SKIP_ECONOMICS",
+      "day": "2026-11-30",
+      "delta": 0.131736,
+      "n_open": 1,
+      "n_skip": 3,
+      "open_mean": 0.105098,
+      "skip_mean": -0.026637666666666667,
+      "target": "2026-12-29"
+    },
+    {
+      "control": "SKIP_CAPACITY",
+      "day": "2026-11-30",
+      "delta": 0.079342,
+      "n_open": 1,
+      "n_skip": 14,
+      "open_mean": 0.105098,
+      "skip_mean": 0.025755857142857143,
+      "target": "2026-12-29"
     }
   ],
   "note": "Gross close-to-close controls, inverse excludes borrow; non-PIT sector ETF proxy. Verified option fills only. Overlapping samples, no causal or alpha claim.",
@@ -12747,6 +14586,11 @@
       "spread_minus_call": -0.699235
     },
     {
+      "group": "OPEN",
+      "signal_id": "ALS-4b4b11614be7a87ae4b4",
+      "spread_minus_call": -0.222361
+    },
+    {
       "group": "SHADOW_CONTROL_BULLISH",
       "signal_id": "ALS-88561a56b305d068a3db",
       "spread_minus_call": -0.01544
@@ -12790,6 +14634,16 @@
       "group": "SHADOW_REFERENCE_BULLISH",
       "signal_id": "ALS-f7c0319afca75f83ed8b",
       "spread_minus_call": 0.037596
+    },
+    {
+      "group": "SHADOW_REFERENCE_BULLISH",
+      "signal_id": "ALS-0f7faff3c1324853dffa",
+      "spread_minus_call": -0.059947
+    },
+    {
+      "group": "SHADOW_REFERENCE_BULLISH",
+      "signal_id": "ALS-2f1a9d1118ec562a3bde",
+      "spread_minus_call": 0.283121
     },
     {
       "group": "SHADOW_TREATMENT_BULLISH",
@@ -12857,6 +14711,71 @@
       "spread_minus_call": -1.010343
     },
     {
+      "group": "SKIP_CAPACITY",
+      "signal_id": "ALS-9afef73f8510d6c621d7",
+      "spread_minus_call": 0.100043
+    },
+    {
+      "group": "SKIP_CAPACITY",
+      "signal_id": "ALS-72986ba33a63a8990f8d",
+      "spread_minus_call": -0.059947
+    },
+    {
+      "group": "SKIP_CAPACITY",
+      "signal_id": "ALS-2ca2b39919f0b7187cea",
+      "spread_minus_call": 0.058576
+    },
+    {
+      "group": "SKIP_CAPACITY",
+      "signal_id": "ALS-989073139838bab8c305",
+      "spread_minus_call": 0.014155
+    },
+    {
+      "group": "SKIP_CAPACITY",
+      "signal_id": "ALS-5316588ffbc5f1c24116",
+      "spread_minus_call": -0.006802
+    },
+    {
+      "group": "SKIP_CAPACITY",
+      "signal_id": "ALS-da6841754d7785d2c179",
+      "spread_minus_call": 0.107286
+    },
+    {
+      "group": "SKIP_CAPACITY",
+      "signal_id": "ALS-eea794dc3bcd1c90d756",
+      "spread_minus_call": 0.345773
+    },
+    {
+      "group": "SKIP_CAPACITY",
+      "signal_id": "ALS-4895c91525cbb3e27634",
+      "spread_minus_call": 0.103769
+    },
+    {
+      "group": "SKIP_CAPACITY",
+      "signal_id": "ALS-eb0b1c0ad7f2a1cd2849",
+      "spread_minus_call": -0.554868
+    },
+    {
+      "group": "SKIP_CAPACITY",
+      "signal_id": "ALS-beb9f49712758b35053d",
+      "spread_minus_call": 0.086743
+    },
+    {
+      "group": "SKIP_CAPACITY",
+      "signal_id": "ALS-afe6af823f297a273b03",
+      "spread_minus_call": -0.202289
+    },
+    {
+      "group": "SKIP_CAPACITY",
+      "signal_id": "ALS-3742a51d99802f504433",
+      "spread_minus_call": -0.875358
+    },
+    {
+      "group": "SKIP_CAPACITY",
+      "signal_id": "ALS-5ec24a03d171fdb21713",
+      "spread_minus_call": 0.100095
+    },
+    {
       "group": "SKIP_DATA",
       "signal_id": "ALS-929df631227774477b9d",
       "spread_minus_call": 0.023828
@@ -12879,58 +14798,58 @@
   },
   "plan_hash": "2ba81c8a9389872d1cc8ff6c38e6f53e4946e8d4dae72e28a6a1c221403c9f09",
   "price_states": {
-    "DUPLICATE": 17,
-    "NOT_DUE": 282,
-    "NO_PRICE": 1,
-    "PRICED": 161,
+    "DUPLICATE": 22,
+    "NOT_DUE": 270,
+    "NO_PRICE": 2,
+    "PRICED": 208,
     "SPLIT_REVIEW": 9
   },
   "production_influence": "NONE",
   "quality": {
-    "DUPLICATE": 7,
+    "DUPLICATE": 9,
     "SPLIT_REVIEW": 2
   },
   "regimes": [
     {
       "group": "OPEN",
-      "mean_excess_spy": 0.111583,
-      "n": 9,
+      "mean_excess_spy": 0.110733,
+      "n": 10,
       "regime": "vix_ge_20|spy_downtrend"
     },
     {
       "group": "SHADOW_CONTROL_BULLISH",
-      "mean_excess_spy": -0.026095,
-      "n": 5,
+      "mean_excess_spy": -0.016781,
+      "n": 10,
       "regime": "vix_ge_20|spy_downtrend"
     },
     {
       "group": "SHADOW_REFERENCE_BEARISH",
-      "mean_excess_spy": -0.013345,
-      "n": 3,
+      "mean_excess_spy": -0.029963,
+      "n": 6,
       "regime": "vix_ge_20|spy_downtrend"
     },
     {
       "group": "SHADOW_REFERENCE_BULLISH",
-      "mean_excess_spy": 0.163166,
-      "n": 3,
+      "mean_excess_spy": 0.104109,
+      "n": 6,
       "regime": "vix_ge_20|spy_downtrend"
     },
     {
       "group": "SHADOW_TREATMENT_BEARISH",
-      "mean_excess_spy": 0.000561,
-      "n": 16,
+      "mean_excess_spy": 0.001929,
+      "n": 34,
       "regime": "vix_ge_20|spy_downtrend"
     },
     {
       "group": "SKIP_CAPACITY",
-      "mean_excess_spy": 0.177144,
-      "n": 4,
+      "mean_excess_spy": 0.055196,
+      "n": 18,
       "regime": "vix_ge_20|spy_downtrend"
     },
     {
       "group": "SKIP_ECONOMICS",
-      "mean_excess_spy": 0.047986,
-      "n": 4,
+      "mean_excess_spy": 0.0147,
+      "n": 7,
       "regime": "vix_ge_20|spy_downtrend"
     },
     {
@@ -13056,9 +14975,19 @@
       "week": "2026-W48"
     },
     {
-      "complete": false,
+      "adverse_pnl_usd": {
+        "baseline": -8.85,
+        "capped": -8.85,
+        "delta": 0.0
+      },
+      "complete": true,
       "forward": false,
       "held_cash": [],
+      "pnl_usd": {
+        "baseline": 9.4,
+        "capped": 9.4,
+        "delta": 0.0
+      },
       "risk_kept_usd": 98.6,
       "week": "2026-W49"
     },
@@ -13068,6 +14997,19 @@
       "held_cash": [],
       "risk_kept_usd": 3625.2,
       "week": "2026-W52"
+    },
+    {
+      "complete": false,
+      "forward": true,
+      "held_cash": [
+        "ALD-34b8e071fe604c1d92eb",
+        "ALD-63c94cc0050787370645",
+        "ALD-92c6866c129bd36ca21e",
+        "ALD-7ad3924410cd2679eb61",
+        "ALD-bf0179245261126ce1c4"
+      ],
+      "risk_kept_usd": 4898.4,
+      "week": "2026-W53"
     }
   ]
 }

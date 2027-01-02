@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-26T15:05:01+00:00",
+  "generated": "2027-01-02T15:40:16+00:00",
   "mode": "weekly",
-  "n_rows": 297775,
+  "n_rows": 298278,
   "n_tickers": 600,
-  "panel_hash": "e79e476754c24008",
-  "code_sha": "c9fcc6eb4b3e",
-  "period": "2014-06-06..2026-12-24",
+  "panel_hash": "ac190f4926167860",
+  "code_sha": "55bbaf130a9d",
+  "period": "2014-06-06..2026-12-31",
   "locked_from": "2025-07-01",
   "locked_status": "CONTAMINATED",
   "forward_holdout_from": "2026-09-29",
@@ -23,11 +23,11 @@
     "removed_price_coverage": 0.49,
     "residual_bias": "entfernte Titel ohne Yahoo-Kurse fehlen weiterhin",
     "sector_assignment": "point-in-time: Sektor erst ab erster Beobachtung (Candidate-Ledger/Abrufdatum, outputs/research/sector_history.jsonl); davor 'unknown' – historische Sektor-Attribution daher meist unknown",
-    "sector_pit_coverage": 0.0266,
+    "sector_pit_coverage": 0.0283,
     "survivorship": {
       "available": true,
       "label": "fwd_xs_20",
-      "mean_missing_member_share": 0.1098,
+      "mean_missing_member_share": 0.1096,
       "max_missing_member_share": 0.249,
       "missing_share_by_year": {
         "2014": 0.246,
@@ -42,19 +42,19 @@
         "2023": 0.0498,
         "2024": 0.0411,
         "2025": 0.0282,
-        "2026": 0.0102
+        "2026": 0.0101
       },
-      "worst_case_xs_mean_shift": -0.00836,
+      "worst_case_xs_mean_shift": -0.00835,
       "note": "Schranke: fehlende Mitglieder am 10-%-Quantil des Stichtags; verschiebt das Querschnittsmittel (Benchmark der Top-Dezil-Rendite) um diesen Betrag – Top-Dezil-Überrenditen darunter sind nicht von Survivorship unterscheidbar"
     }
   },
   "new_predictions": [
-    "momentum_12_1@2026-12-24",
-    "enet_xs20_v1@2026-12-24",
-    "hgb_xs20_v1@2026-12-24",
-    "hgb_asym20_v1@2026-12-24",
-    "hgb_xs20_momentum_v1@2026-12-24",
-    "hgb_xs20_risk_regime_v1@2026-12-24"
+    "momentum_12_1@2026-12-31",
+    "enet_xs20_v1@2026-12-31",
+    "hgb_xs20_v1@2026-12-31",
+    "hgb_asym20_v1@2026-12-31",
+    "hgb_xs20_momentum_v1@2026-12-31",
+    "hgb_xs20_risk_regime_v1@2026-12-31"
   ],
   "calibration": {
     "status": "ok",
@@ -238,139 +238,139 @@
     "p_up_informative": false
   },
   "cards": {
-    "date": "2026-12-24",
+    "date": "2026-12-31",
     "n": 503
   },
   "forward": {
     "momentum_12_1": {
       "base": {
-        "n_cohorts": 11,
+        "n_cohorts": 12,
         "n_months": 2,
-        "mean": -0.08649,
-        "median": -0.11141,
-        "hit_rate": 0.273,
+        "mean": -0.07388,
+        "median": -0.10184,
+        "hit_rate": 0.333,
         "t_months": null,
         "sharpe_ann": null,
         "max_dd": 0.0,
         "years_positive_share": 0.0,
-        "top_mfe": 0.09158,
-        "top_mae": -0.18649,
-        "top_asymmetry": 0.491,
-        "univ_asymmetry": 1.189
+        "top_mfe": 0.09599,
+        "top_mae": -0.17725,
+        "top_asymmetry": 0.542,
+        "univ_asymmetry": 1.146
       },
       "ic": {
-        "n_dates": 11,
-        "mean_ic": -0.20106,
+        "n_dates": 12,
+        "mean_ic": -0.17387,
         "t_months": null
       }
     },
     "enet_xs20_v1": {
       "base": {
-        "n_cohorts": 11,
+        "n_cohorts": 12,
         "n_months": 2,
-        "mean": -0.09522,
-        "median": -0.10798,
-        "hit_rate": 0.273,
+        "mean": -0.08167,
+        "median": -0.09833,
+        "hit_rate": 0.333,
         "t_months": null,
         "sharpe_ann": null,
         "max_dd": 0.0,
         "years_positive_share": 0.0,
-        "top_mfe": 0.09745,
-        "top_mae": -0.20956,
-        "top_asymmetry": 0.465,
-        "univ_asymmetry": 1.187
+        "top_mfe": 0.10226,
+        "top_mae": -0.19879,
+        "top_asymmetry": 0.514,
+        "univ_asymmetry": 1.145
       },
       "ic": {
-        "n_dates": 11,
-        "mean_ic": -0.2235,
+        "n_dates": 12,
+        "mean_ic": -0.18232,
         "t_months": null
       }
     },
     "hgb_xs20_v1": {
       "base": {
-        "n_cohorts": 11,
+        "n_cohorts": 12,
         "n_months": 2,
-        "mean": -0.07052,
-        "median": -0.09231,
-        "hit_rate": 0.364,
+        "mean": -0.0648,
+        "median": -0.05943,
+        "hit_rate": 0.333,
         "t_months": null,
         "sharpe_ann": null,
         "max_dd": 0.0,
         "years_positive_share": 0.0,
-        "top_mfe": 0.08148,
-        "top_mae": -0.17376,
-        "top_asymmetry": 0.469,
-        "univ_asymmetry": 1.187
+        "top_mfe": 0.08036,
+        "top_mae": -0.16661,
+        "top_asymmetry": 0.482,
+        "univ_asymmetry": 1.145
       },
       "ic": {
-        "n_dates": 11,
-        "mean_ic": -0.14247,
+        "n_dates": 12,
+        "mean_ic": -0.13629,
         "t_months": null
       }
     },
     "hgb_asym20_v1": {
       "base": {
-        "n_cohorts": 11,
+        "n_cohorts": 12,
         "n_months": 2,
-        "mean": -0.03404,
-        "median": -0.03396,
-        "hit_rate": 0.273,
+        "mean": -0.02824,
+        "median": -0.02927,
+        "hit_rate": 0.333,
         "t_months": null,
         "sharpe_ann": null,
-        "max_dd": -0.01084,
+        "max_dd": -0.00156,
         "years_positive_share": 0.0,
-        "top_mfe": 0.07543,
-        "top_mae": -0.12523,
-        "top_asymmetry": 0.602,
-        "univ_asymmetry": 1.187
+        "top_mfe": 0.0774,
+        "top_mae": -0.12166,
+        "top_asymmetry": 0.636,
+        "univ_asymmetry": 1.145
       },
       "ic": {
-        "n_dates": 11,
-        "mean_ic": -0.07873,
+        "n_dates": 12,
+        "mean_ic": -0.05856,
         "t_months": null
       }
     },
     "hgb_xs20_momentum_v1": {
       "base": {
-        "n_cohorts": 11,
+        "n_cohorts": 12,
         "n_months": 2,
-        "mean": -0.05583,
-        "median": -0.05502,
-        "hit_rate": 0.091,
+        "mean": -0.04476,
+        "median": -0.04235,
+        "hit_rate": 0.167,
         "t_months": null,
         "sharpe_ann": null,
         "max_dd": 0.0,
         "years_positive_share": 0.0,
-        "top_mfe": 0.10362,
-        "top_mae": -0.16346,
-        "top_asymmetry": 0.634,
-        "univ_asymmetry": 1.187
+        "top_mfe": 0.10756,
+        "top_mae": -0.15636,
+        "top_asymmetry": 0.688,
+        "univ_asymmetry": 1.145
       },
       "ic": {
-        "n_dates": 11,
-        "mean_ic": -0.09608,
+        "n_dates": 12,
+        "mean_ic": -0.06994,
         "t_months": null
       }
     },
     "hgb_xs20_risk_regime_v1": {
       "base": {
-        "n_cohorts": 11,
+        "n_cohorts": 12,
         "n_months": 2,
-        "mean": -0.07481,
-        "median": -0.02622,
-        "hit_rate": 0.273,
+        "mean": -0.06278,
+        "median": -0.02187,
+        "hit_rate": 0.333,
         "t_months": null,
         "sharpe_ann": null,
-        "max_dd": -0.00136,
+        "max_dd": 0.0,
         "years_positive_share": 0.0,
-        "top_mfe": 0.08227,
-        "top_mae": -0.16643,
-        "top_asymmetry": 0.494,
-        "univ_asymmetry": 1.187
+        "top_mfe": 0.08646,
+        "top_mae": -0.15825,
+        "top_asymmetry": 0.546,
+        "univ_asymmetry": 1.145
       },
       "ic": {
-        "n_dates": 11,
-        "mean_ic": -0.10902,
+        "n_dates": 12,
+        "mean_ic": -0.09048,
         "t_months": null
       }
     }

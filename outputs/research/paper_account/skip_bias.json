@@ -1,30 +1,31 @@
 {
-  "as_of": "2026-12-26",
+  "as_of": "2027-01-02",
   "groups": {
     "OPEN": {
       "diff_vs_open": null,
-      "mean_underlying_ret": 0.067148,
-      "n": 20,
-      "n_priced": 14,
+      "mean_underlying_ret": 0.069678,
+      "n": 30,
+      "n_priced": 15,
       "states": {
         "DUPLICATE": 2,
-        "NOT_DUE": 4,
-        "PRICED": 14
+        "NOT_DUE": 13,
+        "PRICED": 15
       }
     },
     "SKIP_CAPACITY": {
-      "diff_vs_open": 0.144774,
-      "mean_underlying_ret": 0.211922,
+      "diff_vs_open": -0.002552,
+      "mean_underlying_ret": 0.067126,
       "n": 35,
-      "n_priced": 4,
+      "n_priced": 18,
       "states": {
-        "NOT_DUE": 30,
-        "PRICED": 4,
+        "DUPLICATE": 1,
+        "NOT_DUE": 15,
+        "PRICED": 18,
         "SPLIT_REVIEW": 1
       }
     },
     "SKIP_DATA": {
-      "diff_vs_open": -0.107667,
+      "diff_vs_open": -0.110197,
       "mean_underlying_ret": -0.040519,
       "n": 6,
       "n_priced": 2,
@@ -35,21 +36,21 @@
       }
     },
     "SKIP_ECONOMICS": {
-      "diff_vs_open": -0.067245,
-      "mean_underlying_ret": -9.7e-05,
-      "n": 78,
-      "n_priced": 16,
+      "diff_vs_open": -0.073966,
+      "mean_underlying_ret": -0.004288,
+      "n": 83,
+      "n_priced": 19,
       "states": {
-        "DUPLICATE": 2,
+        "DUPLICATE": 3,
         "NOT_DUE": 59,
-        "NO_PRICE": 1,
-        "PRICED": 16
+        "NO_PRICE": 2,
+        "PRICED": 19
       }
     }
   },
   "note": "Underlying vom Entscheidungs-Spot bis Schluss am Exit-Zieltag; beschreibend, kleine und zeitlich gebündelte Stichprobe – keine Signifikanzaussage.",
   "quality": {
-    "DUPLICATE": 7,
+    "DUPLICATE": 9,
     "SPLIT_REVIEW": 2
   },
   "rows": {
@@ -187,8 +188,9 @@
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": 0.105098,
         "signal_id": "ALS-4b4b11614be7a87ae4b4",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "SMCI"
       },
       {
@@ -211,6 +213,76 @@
         "signal_id": "ALS-30e434f7c1fc7dfef887",
         "status": "NOT_DUE",
         "ticker": "COIN"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-036a7f5db2aee4e57bab",
+        "status": "NOT_DUE",
+        "ticker": "AAPL"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-4307e8d3a5776eabe8b5",
+        "status": "NOT_DUE",
+        "ticker": "LRCX"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-ff4ebe09e9b6f1fbd4f9",
+        "status": "NOT_DUE",
+        "ticker": "AMAT"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-bce93f7403c3f221f520",
+        "status": "NOT_DUE",
+        "ticker": "HONA"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-79838f2a4b6b3ff54c88",
+        "status": "NOT_DUE",
+        "ticker": "JNJ"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-3edf3ed5e7475ad577b0",
+        "status": "NOT_DUE",
+        "ticker": "APD"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-b4c694f42c2201eeca6a",
+        "status": "NOT_DUE",
+        "ticker": "UBER"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-72a8c16c0760d324a450",
+        "status": "NOT_DUE",
+        "ticker": "NVDA"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-eaa41a652c088e939f6c",
+        "status": "NOT_DUE",
+        "ticker": "NVDA"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-6d0b326226a623ed0217",
+        "status": "NOT_DUE",
+        "ticker": "TSLA"
       }
     ],
     "SKIP_CAPACITY": [
@@ -256,107 +328,123 @@
       },
       {
         "decision_day": "2026-11-30",
+        "duplicate_of": "ALS-213a41f08310ff3eaa30",
         "exit_target_day": "2026-12-29",
+        "ret": -0.012841,
         "signal_id": "ALS-9afef73f8510d6c621d7",
-        "status": "NOT_DUE",
+        "status": "DUPLICATE",
         "ticker": "GOOG"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": 0.061266,
         "signal_id": "ALS-72986ba33a63a8990f8d",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "MRNA"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": -0.007619,
         "signal_id": "ALS-2ca2b39919f0b7187cea",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "EOG"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": 0.03543,
         "signal_id": "ALS-bdfced52b685b099bc82",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "MU"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": -0.009058,
         "signal_id": "ALS-213a41f08310ff3eaa30",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "GOOGL"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": -0.060155,
         "signal_id": "ALS-989073139838bab8c305",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "MSFT"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": -0.016257,
         "signal_id": "ALS-5316588ffbc5f1c24116",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "KO"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": 0.00747,
         "signal_id": "ALS-da6841754d7785d2c179",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "CVX"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": 0.046296,
         "signal_id": "ALS-eea794dc3bcd1c90d756",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "ORCL"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": -0.088373,
         "signal_id": "ALS-4895c91525cbb3e27634",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "COIN"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": 0.151645,
         "signal_id": "ALS-eb0b1c0ad7f2a1cd2849",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "META"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": -0.06722,
         "signal_id": "ALS-beb9f49712758b35053d",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "TSLA"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": 0.090909,
         "signal_id": "ALS-afe6af823f297a273b03",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "WDC"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": 0.21323,
         "signal_id": "ALS-3742a51d99802f504433",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "PLTR"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": 0.003018,
         "signal_id": "ALS-5ec24a03d171fdb21713",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "XOM"
       },
       {
@@ -675,36 +763,41 @@
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": -0.019067,
         "signal_id": "ALS-9f6d097412ef72fd9590",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "FDXF"
       },
       {
         "decision_day": "2026-11-30",
+        "duplicate_of": "ALS-02656e9eb9948be9ea4e",
         "exit_target_day": "2026-12-29",
+        "ret": -0.052719,
         "signal_id": "ALS-2036b6ec49c0bd337f84",
-        "status": "NOT_DUE",
+        "status": "DUPLICATE",
         "ticker": "Q"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
         "signal_id": "ALS-f456182d4929f7d33177",
-        "status": "NOT_DUE",
+        "status": "NO_PRICE",
         "ticker": "TECH"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": -0.008127,
         "signal_id": "ALS-1b47e2329e441b267ca3",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "REG"
       },
       {
         "decision_day": "2026-11-30",
         "exit_target_day": "2026-12-29",
+        "ret": -0.052719,
         "signal_id": "ALS-02656e9eb9948be9ea4e",
-        "status": "NOT_DUE",
+        "status": "PRICED",
         "ticker": "Q"
       },
       {
@@ -1084,6 +1177,41 @@
         "signal_id": "ALS-c77b09cbdf3587a62361",
         "status": "NOT_DUE",
         "ticker": "TWLO"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-ccf659d3731103af3196",
+        "status": "NOT_DUE",
+        "ticker": "EXPE"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-2850ab6a44ac8d8c4ef7",
+        "status": "NOT_DUE",
+        "ticker": "CFG"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-7e8f8e0ac2e40d4f3e5c",
+        "status": "NOT_DUE",
+        "ticker": "FIS"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-7f2ec988aee768071323",
+        "status": "NOT_DUE",
+        "ticker": "CSGP"
+      },
+      {
+        "decision_day": "2026-12-28",
+        "exit_target_day": "2027-01-27",
+        "signal_id": "ALS-303b689659517314c22c",
+        "status": "NOT_DUE",
+        "ticker": "PTC"
       }
     ]
   },

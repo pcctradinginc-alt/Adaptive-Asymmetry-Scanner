@@ -5,10 +5,10 @@
     "random_control": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)"
   },
   "coverage": {
-    "ABSTAIN": 297,
+    "ABSTAIN": 314,
     "EXIT_MISSING": 7,
-    "PENDING": 83,
-    "SETTLED": 87
+    "PENDING": 74,
+    "SETTLED": 125
   },
   "data_origin": "REPOSITORY_JOURNALS_ONLY",
   "decision_type": "RESEARCH_ONLY",
@@ -24,7 +24,7 @@
       "rule": "documented broker execution (entry and exit fills) AND ex-ante alpha_signal_id",
       "status": "NONE_DOCUMENTED"
     },
-    "QUOTE_VERIFIED_PAPER": 87,
+    "QUOTE_VERIFIED_PAPER": 125,
     "UNVERIFIABLE": 7
   },
   "execution_model": {
@@ -35,12 +35,12 @@
     "fee_usd_per_contract_per_side": 0.65
   },
   "existing_base_strategy": {
-    "base_decisions": 390,
-    "base_mean_per_decision_verified": -0.074,
-    "base_trades": 125,
-    "base_unverified_or_pending": 15,
+    "base_decisions": 413,
+    "base_mean_per_decision_verified": -0.070926,
+    "base_trades": 132,
+    "base_unverified_or_pending": 14,
     "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-    "common_decision_days": 10,
+    "common_decision_days": 11,
     "comparability": {
       "execution": "ask/bid + commission (no adverse scenario)",
       "holding_horizon": "20 calendar days vs 20 trading days",
@@ -50,16 +50,16 @@
     "status": "NOT_COMPARABLE",
     "used_for_superiority": false
   },
-  "generated_at": "2026-12-26T15:09:53+00:00",
+  "generated_at": "2027-01-02T15:45:37+00:00",
   "hypotheses": {
     "AUTO-9F3C98A8BD0B": {
       "BULL_CALL_SPREAD": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": null,
-            "n": 0,
-            "net_ev_return": null,
-            "winrate": null
+            "capital_weighted_return": -0.850856,
+            "n": 1,
+            "net_ev_return": -0.850856,
+            "winrate": 0.0
           },
           "vix_ge_20|spy_uptrend": {
             "capital_weighted_return": null,
@@ -71,12 +71,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -89,51 +89,51 @@
           "frozen_ml_benchmark": {
             "benchmark": "FROZEN_ML_BENCHMARK – frozen registry benchmark model (role benchmark), identical rule and dates",
             "ci": [
-              -0.716043,
-              0.582303
+              -1.185363,
+              0.94552
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.06687,
-            "n_dates": 3,
+            "mean_difference": -0.119921,
+            "n_dates": 4,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              0.0,
-              0.0
+              -0.659727,
+              0.54628
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.0,
-            "n_dates": 4,
+            "mean_difference": -0.056724,
+            "n_dates": 5,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              0.0,
-              0.0
+              -0.659727,
+              0.54628
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.0,
-            "n_dates": 4,
+            "mean_difference": -0.056724,
+            "n_dates": 5,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -1.370327,
-              1.604883
+              -0.357281,
+              0.431478
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.117278,
-            "n_dates": 4,
+            "mean_difference": 0.037099,
+            "n_dates": 5,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
@@ -154,19 +154,63 @@
           "excluded_by_correction": 0,
           "exit_missing": 0,
           "failure_reasons": {},
-          "pending": 1,
-          "settled_verified": 0,
+          "pending": 0,
+          "settled_verified": 1,
           "trade_decided": 1,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "n": 0,
-            "status": "NO_VERIFIED_OUTCOMES"
+            "avg_loss_return": -0.850856,
+            "avg_win_return": null,
+            "capital_weighted_return": -0.850856,
+            "concentration": {
+              "distinct_tickers": 1,
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 1.0,
+              "top_ticker": "KO",
+              "top_ticker_share_abs_pnl": 1.0
+            },
+            "distinct_signal_dates": 1,
+            "independent_periods": 1,
+            "max_drawdown_usd": -156.6,
+            "max_loss_usd": -156.6,
+            "max_structural_loss_usd": 185.35,
+            "n": 1,
+            "net_ev_return": -0.850856,
+            "net_ev_usd": -156.6,
+            "peak_concurrent_capital_usd": 184.05,
+            "profit_factor": 0.0,
+            "total_capital_usd": 184.05,
+            "total_pnl_usd": -156.6,
+            "winrate": 0.0,
+            "worst_return": -0.850856
           },
           "BASE": {
-            "n": 0,
-            "status": "NO_VERIFIED_OUTCOMES"
+            "avg_loss_return": -0.835275,
+            "avg_win_return": null,
+            "capital_weighted_return": -0.835275,
+            "concentration": {
+              "distinct_tickers": 1,
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 1.0,
+              "top_ticker": "KO",
+              "top_ticker_share_abs_pnl": 1.0
+            },
+            "distinct_signal_dates": 1,
+            "independent_periods": 1,
+            "max_drawdown_usd": -150.6,
+            "max_loss_usd": -150.6,
+            "max_structural_loss_usd": 181.6,
+            "n": 1,
+            "net_ev_return": -0.835275,
+            "net_ev_usd": -150.6,
+            "peak_concurrent_capital_usd": 180.3,
+            "profit_factor": 0.0,
+            "total_capital_usd": 180.3,
+            "total_pnl_usd": -150.6,
+            "winrate": 0.0,
+            "worst_return": -0.835275
           }
         },
         "research_decision": {
@@ -175,11 +219,10 @@
           "next_step": "Keep collecting prospective, quote-verified outcomes",
           "order": null,
           "production_influence": "NONE",
-          "quote_coverage": null,
+          "quote_coverage": 1.0,
           "reasons": [
             "TOO_FEW_VERIFIED_OUTCOMES",
-            "TOO_FEW_INDEPENDENT_PERIODS",
-            "QUOTE_COVERAGE_BELOW_MIN"
+            "TOO_FEW_INDEPENDENT_PERIODS"
           ]
         },
         "versions": [
@@ -189,10 +232,10 @@
       "LONG_CALL": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": null,
-            "n": 0,
-            "net_ev_return": null,
-            "winrate": null
+            "capital_weighted_return": -0.844054,
+            "n": 1,
+            "net_ev_return": -0.844054,
+            "winrate": 0.0
           },
           "vix_ge_20|spy_uptrend": {
             "capital_weighted_return": null,
@@ -204,12 +247,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -222,51 +265,51 @@
           "frozen_ml_benchmark": {
             "benchmark": "FROZEN_ML_BENCHMARK – frozen registry benchmark model (role benchmark), identical rule and dates",
             "ci": [
-              -0.382264,
-              0.310866
+              -0.7082,
+              0.564905
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.035699,
-            "n_dates": 3,
+            "mean_difference": -0.071648,
+            "n_dates": 4,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              0.0,
-              0.0
+              -0.654453,
+              0.541912
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.0,
-            "n_dates": 4,
+            "mean_difference": -0.05627,
+            "n_dates": 5,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              0.0,
-              0.0
+              -0.654453,
+              0.541912
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.0,
-            "n_dates": 4,
+            "mean_difference": -0.05627,
+            "n_dates": 5,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -1.779911,
-              2.188711
+              -0.690063,
+              0.865106
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.2044,
-            "n_dates": 3,
+            "mean_difference": 0.087521,
+            "n_dates": 4,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
@@ -283,19 +326,63 @@
           "excluded_by_correction": 0,
           "exit_missing": 0,
           "failure_reasons": {},
-          "pending": 1,
-          "settled_verified": 0,
+          "pending": 0,
+          "settled_verified": 1,
           "trade_decided": 1,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "n": 0,
-            "status": "NO_VERIFIED_OUTCOMES"
+            "avg_loss_return": -0.844054,
+            "avg_win_return": null,
+            "capital_weighted_return": -0.844054,
+            "concentration": {
+              "distinct_tickers": 1,
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 1.0,
+              "top_ticker": "KO",
+              "top_ticker_share_abs_pnl": 1.0
+            },
+            "distinct_signal_dates": 1,
+            "independent_periods": 1,
+            "max_drawdown_usd": -177.8,
+            "max_loss_usd": -177.8,
+            "max_structural_loss_usd": 211.3,
+            "n": 1,
+            "net_ev_return": -0.844054,
+            "net_ev_usd": -177.8,
+            "peak_concurrent_capital_usd": 210.65,
+            "profit_factor": 0.0,
+            "total_capital_usd": 210.65,
+            "total_pnl_usd": -177.8,
+            "winrate": 0.0,
+            "worst_return": -0.844054
           },
           "BASE": {
-            "n": 0,
-            "status": "NO_VERIFIED_OUTCOMES"
+            "avg_loss_return": -0.834577,
+            "avg_win_return": null,
+            "capital_weighted_return": -0.834577,
+            "concentration": {
+              "distinct_tickers": 1,
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 1.0,
+              "top_ticker": "KO",
+              "top_ticker_share_abs_pnl": 1.0
+            },
+            "distinct_signal_dates": 1,
+            "independent_periods": 1,
+            "max_drawdown_usd": -173.3,
+            "max_loss_usd": -173.3,
+            "max_structural_loss_usd": 208.3,
+            "n": 1,
+            "net_ev_return": -0.834577,
+            "net_ev_usd": -173.3,
+            "peak_concurrent_capital_usd": 207.65,
+            "profit_factor": 0.0,
+            "total_capital_usd": 207.65,
+            "total_pnl_usd": -173.3,
+            "winrate": 0.0,
+            "worst_return": -0.834577
           }
         },
         "research_decision": {
@@ -304,11 +391,10 @@
           "next_step": "Keep collecting prospective, quote-verified outcomes",
           "order": null,
           "production_influence": "NONE",
-          "quote_coverage": null,
+          "quote_coverage": 1.0,
           "reasons": [
             "TOO_FEW_VERIFIED_OUTCOMES",
-            "TOO_FEW_INDEPENDENT_PERIODS",
-            "QUOTE_COVERAGE_BELOW_MIN"
+            "TOO_FEW_INDEPENDENT_PERIODS"
           ]
         },
         "versions": [
@@ -320,9 +406,9 @@
       "BULL_CALL_SPREAD": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": -0.886143,
-            "n": 1,
-            "net_ev_return": -0.886143,
+            "capital_weighted_return": -0.365743,
+            "n": 4,
+            "net_ev_return": -0.459929,
             "winrate": 0.0
           },
           "vix_ge_20|spy_uptrend": {
@@ -335,12 +421,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -353,51 +439,51 @@
           "frozen_ml_benchmark": {
             "benchmark": "FROZEN_ML_BENCHMARK – frozen registry benchmark model (role benchmark), identical rule and dates",
             "ci": [
-              -1.770353,
-              1.439692
+              -1.999894,
+              1.595242
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.16533,
-            "n_dates": 3,
+            "mean_difference": -0.202326,
+            "n_dates": 4,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              -1.010529,
-              0.862839
+              -1.426457,
+              1.181162
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.073845,
-            "n_dates": 4,
+            "mean_difference": -0.122648,
+            "n_dates": 5,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -1.010529,
-              0.862839
+              -1.426457,
+              1.181162
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.073845,
-            "n_dates": 4,
+            "mean_difference": -0.122648,
+            "n_dates": 5,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -0.507488,
-              0.594354
+              -0.335252,
+              0.277601
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.043433,
-            "n_dates": 4,
+            "mean_difference": -0.028825,
+            "n_dates": 5,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
@@ -414,61 +500,61 @@
           "excluded_by_correction": 0,
           "exit_missing": 0,
           "failure_reasons": {},
-          "pending": 3,
-          "settled_verified": 1,
+          "pending": 0,
+          "settled_verified": 4,
           "trade_decided": 4,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.886143,
+            "avg_loss_return": -0.459929,
             "avg_win_return": null,
-            "capital_weighted_return": -0.886143,
+            "capital_weighted_return": -0.365743,
             "concentration": {
-              "distinct_tickers": 1,
-              "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 1.0,
-              "top_ticker": "KO",
-              "top_ticker_share_abs_pnl": 1.0
+              "distinct_tickers": 4,
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 0.7343,
+              "top_ticker": "EOG",
+              "top_ticker_share_abs_pnl": 0.3947
             },
-            "distinct_signal_dates": 1,
+            "distinct_signal_dates": 2,
             "independent_periods": 1,
-            "max_drawdown_usd": -233.1,
-            "max_loss_usd": -233.1,
-            "max_structural_loss_usd": 264.35,
-            "n": 1,
-            "net_ev_return": -0.886143,
-            "net_ev_usd": -233.1,
-            "peak_concurrent_capital_usd": 263.05,
+            "max_drawdown_usd": -877.4,
+            "max_loss_usd": -346.35,
+            "max_structural_loss_usd": 869.6,
+            "n": 4,
+            "net_ev_return": -0.459929,
+            "net_ev_usd": -219.35,
+            "peak_concurrent_capital_usd": 2398.95,
             "profit_factor": 0.0,
-            "total_capital_usd": 263.05,
-            "total_pnl_usd": -233.1,
+            "total_capital_usd": 2398.95,
+            "total_pnl_usd": -877.4,
             "winrate": 0.0,
             "worst_return": -0.886143
           },
           "BASE": {
-            "avg_loss_return": -0.873403,
+            "avg_loss_return": -0.433871,
             "avg_win_return": null,
-            "capital_weighted_return": -0.873403,
+            "capital_weighted_return": -0.337301,
             "concentration": {
-              "distinct_tickers": 1,
-              "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 1.0,
-              "top_ticker": "KO",
-              "top_ticker_share_abs_pnl": 1.0
+              "distinct_tickers": 4,
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 0.7157,
+              "top_ticker": "EOG",
+              "top_ticker_share_abs_pnl": 0.3877
             },
-            "distinct_signal_dates": 1,
+            "distinct_signal_dates": 2,
             "independent_periods": 1,
-            "max_drawdown_usd": -225.6,
-            "max_loss_usd": -225.6,
-            "max_structural_loss_usd": 259.6,
-            "n": 1,
-            "net_ev_return": -0.873403,
-            "net_ev_usd": -225.6,
-            "peak_concurrent_capital_usd": 258.3,
+            "max_drawdown_usd": -793.4,
+            "max_loss_usd": -307.6,
+            "max_structural_loss_usd": 853.6,
+            "n": 4,
+            "net_ev_return": -0.433871,
+            "net_ev_usd": -198.35,
+            "peak_concurrent_capital_usd": 2352.2,
             "profit_factor": 0.0,
-            "total_capital_usd": 258.3,
-            "total_pnl_usd": -225.6,
+            "total_capital_usd": 2352.2,
+            "total_pnl_usd": -793.4,
             "winrate": 0.0,
             "worst_return": -0.873403
           }
@@ -492,10 +578,10 @@
       "LONG_CALL": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": -0.15682,
-            "n": 2,
-            "net_ev_return": -0.206051,
-            "winrate": 0.5
+            "capital_weighted_return": -0.34369,
+            "n": 5,
+            "net_ev_return": -0.326326,
+            "winrate": 0.2
           },
           "vix_ge_20|spy_uptrend": {
             "capital_weighted_return": null,
@@ -507,12 +593,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -525,51 +611,51 @@
           "frozen_ml_benchmark": {
             "benchmark": "FROZEN_ML_BENCHMARK – frozen registry benchmark model (role benchmark), identical rule and dates",
             "ci": [
-              -0.872572,
-              0.709596
+              -1.356934,
+              1.082376
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.081488,
-            "n_dates": 3,
+            "mean_difference": -0.137279,
+            "n_dates": 4,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              -0.469948,
-              0.401264
+              -1.265115,
+              1.047565
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.034342,
-            "n_dates": 4,
+            "mean_difference": -0.108775,
+            "n_dates": 5,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -0.469948,
-              0.401264
+              -1.265115,
+              1.047565
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.034342,
-            "n_dates": 4,
+            "mean_difference": -0.108775,
+            "n_dates": 5,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -1.381181,
-              1.698403
+              -0.172592,
+              0.216372
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.158611,
-            "n_dates": 3,
+            "mean_difference": 0.02189,
+            "n_dates": 4,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
@@ -584,62 +670,62 @@
           "excluded_by_correction": 0,
           "exit_missing": 0,
           "failure_reasons": {},
-          "pending": 3,
-          "settled_verified": 2,
+          "pending": 0,
+          "settled_verified": 5,
           "trade_decided": 5,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.88813,
+            "avg_loss_return": -0.526915,
             "avg_win_return": 0.476028,
-            "capital_weighted_return": -0.15682,
+            "capital_weighted_return": -0.34369,
             "concentration": {
-              "distinct_tickers": 2,
-              "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 1.0,
-              "top_ticker": "KO",
-              "top_ticker_share_abs_pnl": 0.6175
+              "distinct_tickers": 5,
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 0.6891,
+              "top_ticker": "EOG",
+              "top_ticker_share_abs_pnl": 0.3175
             },
-            "distinct_signal_dates": 1,
+            "distinct_signal_dates": 2,
             "independent_periods": 1,
-            "max_drawdown_usd": -292.55,
-            "max_loss_usd": -292.55,
-            "max_structural_loss_usd": 381.3,
-            "n": 2,
-            "net_ev_return": -0.206051,
-            "net_ev_usd": -55.675,
-            "peak_concurrent_capital_usd": 710.05,
-            "profit_factor": 0.6194,
-            "total_capital_usd": 710.05,
-            "total_pnl_usd": -111.35,
-            "winrate": 0.5,
+            "max_drawdown_usd": -1161.5,
+            "max_loss_usd": -483.8,
+            "max_structural_loss_usd": 1067.55,
+            "n": 5,
+            "net_ev_return": -0.326326,
+            "net_ev_usd": -232.3,
+            "peak_concurrent_capital_usd": 3379.5,
+            "profit_factor": 0.135,
+            "total_capital_usd": 3379.5,
+            "total_pnl_usd": -1161.5,
+            "winrate": 0.2,
             "worst_return": -0.88813
           },
           "BASE": {
-            "avg_loss_return": -0.882236,
+            "avg_loss_return": -0.51171,
             "avg_win_return": 0.617024,
-            "capital_weighted_return": -0.084159,
+            "capital_weighted_return": -0.314258,
             "concentration": {
-              "distinct_tickers": 2,
-              "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 1.0,
-              "top_ticker": "KO",
-              "top_ticker_share_abs_pnl": 0.5568
+              "distinct_tickers": 5,
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 0.6571,
+              "top_ticker": "EOG",
+              "top_ticker_share_abs_pnl": 0.2999
             },
-            "distinct_signal_dates": 1,
+            "distinct_signal_dates": 2,
             "independent_periods": 1,
-            "max_drawdown_usd": -287.3,
-            "max_loss_usd": -287.3,
-            "max_structural_loss_usd": 371.3,
-            "n": 2,
-            "net_ev_return": -0.132606,
-            "net_ev_usd": -29.3,
-            "peak_concurrent_capital_usd": 696.3,
-            "profit_factor": 0.796,
-            "total_capital_usd": 696.3,
-            "total_pnl_usd": -58.6,
-            "winrate": 0.5,
+            "max_drawdown_usd": -1047.5,
+            "max_loss_usd": -451.3,
+            "max_structural_loss_usd": 1056.3,
+            "n": 5,
+            "net_ev_return": -0.285963,
+            "net_ev_usd": -209.5,
+            "peak_concurrent_capital_usd": 3333.25,
+            "profit_factor": 0.1792,
+            "total_capital_usd": 3333.25,
+            "total_pnl_usd": -1047.5,
+            "winrate": 0.2,
             "worst_return": -0.882236
           }
         },
@@ -691,12 +777,12 @@
         "comparison_group": "CONTROL",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -709,14 +795,14 @@
           "frozen_ml_benchmark": {
             "benchmark": "FROZEN_ML_BENCHMARK – frozen registry benchmark model (role benchmark), identical rule and dates",
             "ci": [
-              -1.437694,
-              1.135627
+              -1.165593,
+              0.915385
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.151034,
-            "n_dates": 5,
+            "mean_difference": -0.125104,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
@@ -748,24 +834,24 @@
           }
         },
         "coverage": {
-          "abstain": 38,
+          "abstain": 41,
           "abstain_reasons": {
             "IV_UNKNOWN": 1,
-            "LONG_OPEN_INTEREST_BELOW_MIN": 20,
-            "LONG_SPREAD_TOO_WIDE": 10,
+            "LONG_OPEN_INTEREST_BELOW_MIN": 21,
+            "LONG_SPREAD_TOO_WIDE": 12,
             "NO_EXPIRY_IN_DTE_WINDOW": 7,
-            "SHORT_BID_BELOW_MIN": 4,
-            "SHORT_OPEN_INTEREST_BELOW_MIN": 18,
-            "SHORT_QUOTE_NOT_USABLE_RTH": 4,
-            "SHORT_SPREAD_TOO_WIDE": 29
+            "SHORT_BID_BELOW_MIN": 5,
+            "SHORT_OPEN_INTEREST_BELOW_MIN": 20,
+            "SHORT_QUOTE_NOT_USABLE_RTH": 5,
+            "SHORT_SPREAD_TOO_WIDE": 32
           },
-          "decisions": 45,
+          "decisions": 50,
           "excluded_by_correction": 0,
           "exit_missing": 0,
           "failure_reasons": {},
-          "pending": 1,
+          "pending": 3,
           "settled_verified": 6,
-          "trade_decided": 7,
+          "trade_decided": 9,
           "unverifiable": 0
         },
         "metrics": {
@@ -835,10 +921,10 @@
       "LONG_CALL": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": -0.143919,
-            "n": 5,
-            "net_ev_return": -0.417045,
-            "winrate": 0.2
+            "capital_weighted_return": -0.06945,
+            "n": 7,
+            "net_ev_return": -0.310916,
+            "winrate": 0.2857
           },
           "vix_ge_20|spy_uptrend": {
             "capital_weighted_return": -0.452616,
@@ -862,12 +948,12 @@
         "comparison_group": "CONTROL",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -880,38 +966,38 @@
           "frozen_ml_benchmark": {
             "benchmark": "FROZEN_ML_BENCHMARK – frozen registry benchmark model (role benchmark), identical rule and dates",
             "ci": [
-              -1.801917,
-              1.423324
+              -1.339874,
+              1.052254
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.189296,
-            "n_dates": 5,
+            "mean_difference": -0.14381,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              -1.680232,
-              1.366404
+              -1.398482,
+              1.124275
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.156914,
-            "n_dates": 6,
+            "mean_difference": -0.137103,
+            "n_dates": 7,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -1.680232,
-              1.366404
+              -1.398482,
+              1.124275
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.156914,
-            "n_dates": 6,
+            "mean_difference": -0.137103,
+            "n_dates": 7,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
@@ -919,73 +1005,73 @@
           }
         },
         "coverage": {
-          "abstain": 29,
+          "abstain": 31,
           "abstain_reasons": {
             "IV_UNKNOWN": 1,
-            "LONG_OPEN_INTEREST_BELOW_MIN": 20,
-            "LONG_SPREAD_TOO_WIDE": 10,
+            "LONG_OPEN_INTEREST_BELOW_MIN": 21,
+            "LONG_SPREAD_TOO_WIDE": 12,
             "NO_EXPIRY_IN_DTE_WINDOW": 7
           },
-          "decisions": 45,
+          "decisions": 50,
           "excluded_by_correction": 0,
           "exit_missing": 0,
           "failure_reasons": {},
-          "pending": 5,
-          "settled_verified": 11,
-          "trade_decided": 16,
+          "pending": 6,
+          "settled_verified": 13,
+          "trade_decided": 19,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.603086,
-            "avg_win_return": 0.360173,
-            "capital_weighted_return": -0.355684,
+            "avg_loss_return": -0.597002,
+            "avg_win_return": 0.390471,
+            "capital_weighted_return": -0.309287,
             "concentration": {
-              "distinct_tickers": 10,
+              "distinct_tickers": 12,
               "top_date": "2026-11-02",
-              "top_date_share_abs_pnl": 0.4366,
+              "top_date_share_abs_pnl": 0.3951,
               "top_ticker": "INTU",
-              "top_ticker_share_abs_pnl": 0.3183
+              "top_ticker_share_abs_pnl": 0.2881
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
             "max_drawdown_usd": -7660.45,
             "max_loss_usd": -2876.3,
             "max_structural_loss_usd": 4248.8,
-            "n": 11,
-            "net_ev_return": -0.427948,
-            "net_ev_usd": -671.8682,
-            "peak_concurrent_capital_usd": 20778.4,
-            "profit_factor": 0.1001,
-            "total_capital_usd": 20778.4,
-            "total_pnl_usd": -7390.55,
-            "winrate": 0.1818,
+            "n": 13,
+            "net_ev_return": -0.369124,
+            "net_ev_usd": -541.7808,
+            "peak_concurrent_capital_usd": 22772.2,
+            "profit_factor": 0.1728,
+            "total_capital_usd": 22772.2,
+            "total_pnl_usd": -7043.15,
+            "winrate": 0.2308,
             "worst_return": -1.008453
           },
           "BASE": {
-            "avg_loss_return": -0.661255,
-            "avg_win_return": 0.332178,
-            "capital_weighted_return": -0.319715,
+            "avg_loss_return": -0.640401,
+            "avg_win_return": 0.384553,
+            "capital_weighted_return": -0.26911,
             "concentration": {
-              "distinct_tickers": 10,
+              "distinct_tickers": 12,
               "top_date": "2026-11-02",
-              "top_date_share_abs_pnl": 0.4444,
+              "top_date_share_abs_pnl": 0.3994,
               "top_ticker": "INTU",
-              "top_ticker_share_abs_pnl": 0.3154
+              "top_ticker_share_abs_pnl": 0.2834
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
             "max_drawdown_usd": -7157.8,
             "max_loss_usd": -2826.3,
             "max_structural_loss_usd": 4121.3,
-            "n": 11,
-            "net_ev_return": -0.390319,
-            "net_ev_usd": -589.9364,
-            "peak_concurrent_capital_usd": 20297.15,
-            "profit_factor": 0.16,
-            "total_capital_usd": 20297.15,
-            "total_pnl_usd": -6489.3,
-            "winrate": 0.2727,
+            "n": 13,
+            "net_ev_return": -0.325031,
+            "net_ev_usd": -460.1462,
+            "peak_concurrent_capital_usd": 22228.45,
+            "profit_factor": 0.2501,
+            "total_capital_usd": 22228.45,
+            "total_pnl_usd": -5981.9,
+            "winrate": 0.3077,
             "worst_return": -1.008592
           }
         },
@@ -1004,9 +1090,9 @@
       "BULL_CALL_SPREAD": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": 0.27053,
-            "n": 3,
-            "net_ev_return": 0.092378,
+            "capital_weighted_return": 0.118963,
+            "n": 6,
+            "net_ev_return": 0.058045,
             "winrate": 0.6667
           },
           "vix_ge_20|spy_uptrend": {
@@ -1031,12 +1117,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -1052,45 +1138,45 @@
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 1,
-            "mean_difference": -0.12809,
-            "n_dates": 4,
+            "mean_difference": -0.096821,
+            "n_dates": 5,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              -0.798779,
-              0.630951
+              -0.614698,
+              0.482746
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.083914,
-            "n_dates": 5,
+            "mean_difference": -0.065976,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -1.875318,
-              1.481304
+              -1.492772,
+              1.172331
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.197007,
-            "n_dates": 5,
+            "mean_difference": -0.160221,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -0.365137,
-              0.462261
+              -0.325022,
+              0.413862
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.048562,
-            "n_dates": 5,
+            "mean_difference": 0.04442,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
@@ -1103,68 +1189,68 @@
             "SHORT_OPEN_INTEREST_BELOW_MIN": 5,
             "SHORT_SPREAD_TOO_WIDE": 1
           },
-          "decisions": 27,
+          "decisions": 30,
           "excluded_by_correction": 0,
           "exit_missing": 2,
           "failure_reasons": {
             "NO_USABLE_RTH_EXIT_QUOTE_IN_WINDOW": 2
           },
           "pending": 10,
-          "settled_verified": 5,
-          "trade_decided": 17,
+          "settled_verified": 8,
+          "trade_decided": 20,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.537793,
-            "avg_win_return": 0.329136,
-            "capital_weighted_return": -0.258416,
+            "avg_loss_return": -0.424815,
+            "avg_win_return": 0.203823,
+            "capital_weighted_return": -0.081568,
             "concentration": {
-              "distinct_tickers": 4,
+              "distinct_tickers": 5,
               "top_date": "2026-11-02",
-              "top_date_share_abs_pnl": 0.6817,
+              "top_date_share_abs_pnl": 0.5835,
               "top_ticker": "DELL",
-              "top_ticker_share_abs_pnl": 0.6817
+              "top_ticker_share_abs_pnl": 0.5835
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
             "max_drawdown_usd": -1167.2,
             "max_loss_usd": -1093.85,
-            "max_structural_loss_usd": 1751.35,
-            "n": 5,
-            "net_ev_return": -0.191021,
-            "net_ev_usd": -163.5,
-            "peak_concurrent_capital_usd": 3163.5,
-            "profit_factor": 0.325,
-            "total_capital_usd": 3163.5,
-            "total_pnl_usd": -817.5,
-            "winrate": 0.4,
+            "max_structural_loss_usd": 3198.85,
+            "n": 8,
+            "net_ev_return": -0.110496,
+            "net_ev_usd": -70.6625,
+            "peak_concurrent_capital_usd": 6930.4,
+            "profit_factor": 0.5366,
+            "total_capital_usd": 6930.4,
+            "total_pnl_usd": -565.3,
+            "winrate": 0.5,
             "worst_return": -0.625039
           },
           "BASE": {
             "avg_loss_return": -0.425064,
-            "avg_win_return": 0.51495,
-            "capital_weighted_return": -0.165009,
+            "avg_win_return": 0.289989,
+            "capital_weighted_return": 0.01098,
             "concentration": {
-              "distinct_tickers": 4,
+              "distinct_tickers": 5,
               "top_date": "2026-11-02",
-              "top_date_share_abs_pnl": 0.6048,
+              "top_date_share_abs_pnl": 0.4522,
               "top_ticker": "DELL",
-              "top_ticker_share_abs_pnl": 0.6048
+              "top_ticker_share_abs_pnl": 0.4522
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
             "max_drawdown_usd": -1097.2,
             "max_loss_usd": -1037.6,
-            "max_structural_loss_usd": 1707.6,
-            "n": 5,
-            "net_ev_return": -0.049058,
-            "net_ev_usd": -101.2,
-            "peak_concurrent_capital_usd": 3066.5,
-            "profit_factor": 0.5445,
-            "total_capital_usd": 3066.5,
-            "total_pnl_usd": -506.0,
-            "winrate": 0.4,
+            "max_structural_loss_usd": 3052.6,
+            "n": 8,
+            "net_ev_return": 0.021844,
+            "net_ev_usd": 9.15,
+            "peak_concurrent_capital_usd": 6666.4,
+            "profit_factor": 1.0659,
+            "total_capital_usd": 6666.4,
+            "total_pnl_usd": 73.2,
+            "winrate": 0.625,
             "worst_return": -0.608099
           }
         },
@@ -1174,11 +1260,10 @@
           "next_step": "Keep collecting prospective, quote-verified outcomes",
           "order": null,
           "production_influence": "NONE",
-          "quote_coverage": 0.7143,
+          "quote_coverage": 0.8,
           "reasons": [
             "TOO_FEW_VERIFIED_OUTCOMES",
-            "TOO_FEW_INDEPENDENT_PERIODS",
-            "QUOTE_COVERAGE_BELOW_MIN"
+            "TOO_FEW_INDEPENDENT_PERIODS"
           ]
         },
         "versions": [
@@ -1188,10 +1273,10 @@
       "LONG_CALL": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": 0.845564,
-            "n": 3,
-            "net_ev_return": 0.592785,
-            "winrate": 1.0
+            "capital_weighted_return": 0.57124,
+            "n": 5,
+            "net_ev_return": 0.331462,
+            "winrate": 0.8
           },
           "vix_ge_20|spy_uptrend": {
             "capital_weighted_return": -0.777227,
@@ -1215,12 +1300,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -1236,45 +1321,45 @@
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 1,
-            "mean_difference": 0.028733,
-            "n_dates": 4,
+            "mean_difference": 0.035289,
+            "n_dates": 5,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              -0.180349,
-              0.22832
+              -0.097048,
+              0.123574
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.023986,
-            "n_dates": 5,
+            "mean_difference": 0.013263,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -0.180349,
-              0.22832
+              -0.097048,
+              0.123574
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.023986,
-            "n_dates": 5,
+            "mean_difference": 0.013263,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -1.596161,
-              2.020727
+              -1.267425,
+              1.613859
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.212283,
-            "n_dates": 5,
+            "mean_difference": 0.173217,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
@@ -1285,66 +1370,66 @@
             "LONG_OPEN_INTEREST_BELOW_MIN": 9,
             "LONG_SPREAD_TOO_WIDE": 1
           },
-          "decisions": 27,
+          "decisions": 30,
           "excluded_by_correction": 0,
           "exit_missing": 0,
           "failure_reasons": {},
-          "pending": 9,
-          "settled_verified": 5,
-          "trade_decided": 14,
+          "pending": 10,
+          "settled_verified": 7,
+          "trade_decided": 17,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.709284,
-            "avg_win_return": 0.592785,
-            "capital_weighted_return": -0.045314,
+            "avg_loss_return": -0.558698,
+            "avg_win_return": 0.478708,
+            "capital_weighted_return": -0.064672,
             "concentration": {
               "distinct_tickers": 4,
               "top_date": "2026-11-02",
-              "top_date_share_abs_pnl": 0.4962,
+              "top_date_share_abs_pnl": 0.4737,
               "top_ticker": "DELL",
-              "top_ticker_share_abs_pnl": 0.4962
+              "top_ticker_share_abs_pnl": 0.4737
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
             "max_drawdown_usd": -3813.85,
             "max_loss_usd": -3582.55,
             "max_structural_loss_usd": 4610.05,
-            "n": 5,
-            "net_ev_return": 0.071957,
-            "net_ev_usd": -81.55,
-            "peak_concurrent_capital_usd": 8998.25,
-            "profit_factor": 0.8931,
-            "total_capital_usd": 8998.25,
-            "total_pnl_usd": -407.75,
-            "winrate": 0.6,
+            "n": 7,
+            "net_ev_return": 0.034106,
+            "net_ev_usd": -96.6571,
+            "peak_concurrent_capital_usd": 10462.05,
+            "profit_factor": 0.8358,
+            "total_capital_usd": 10462.05,
+            "total_pnl_usd": -676.6,
+            "winrate": 0.5714,
             "worst_return": -0.777227
           },
           "BASE": {
-            "avg_loss_return": -0.702311,
-            "avg_win_return": 0.639936,
-            "capital_weighted_return": -0.025117,
+            "avg_loss_return": -0.549038,
+            "avg_win_return": 0.522772,
+            "capital_weighted_return": -0.044661,
             "concentration": {
               "distinct_tickers": 4,
               "top_date": "2026-11-02",
-              "top_date_share_abs_pnl": 0.4847,
+              "top_date_share_abs_pnl": 0.4635,
               "top_ticker": "DELL",
-              "top_ticker_share_abs_pnl": 0.4847
+              "top_ticker_share_abs_pnl": 0.4635
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
             "max_drawdown_usd": -3765.6,
             "max_loss_usd": -3541.3,
             "max_structural_loss_usd": 4576.3,
-            "n": 5,
-            "net_ev_return": 0.103037,
-            "net_ev_usd": -44.9,
-            "peak_concurrent_capital_usd": 8938.25,
-            "profit_factor": 0.9404,
-            "total_capital_usd": 8938.25,
-            "total_pnl_usd": -224.5,
-            "winrate": 0.6,
+            "n": 7,
+            "net_ev_return": 0.063425,
+            "net_ev_usd": -66.3,
+            "peak_concurrent_capital_usd": 10391.55,
+            "profit_factor": 0.8855,
+            "total_capital_usd": 10391.55,
+            "total_pnl_usd": -464.1,
+            "winrate": 0.5714,
             "worst_return": -0.773945
           }
         },
@@ -1369,10 +1454,10 @@
       "BULL_CALL_SPREAD": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": 0.234775,
-            "n": 3,
-            "net_ev_return": 0.198893,
-            "winrate": 1.0
+            "capital_weighted_return": 0.265711,
+            "n": 6,
+            "net_ev_return": 0.115413,
+            "winrate": 0.6667
           },
           "vix_ge_20|spy_uptrend": {
             "capital_weighted_return": -0.24054,
@@ -1396,12 +1481,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -1414,125 +1499,125 @@
           "frozen_ml_benchmark": {
             "benchmark": "FROZEN_ML_BENCHMARK – frozen registry benchmark model (role benchmark), identical rule and dates",
             "ci": [
-              -0.766784,
-              0.605679
+              -0.568782,
+              0.446686
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.080553,
-            "n_dates": 5,
+            "mean_difference": -0.061048,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              -0.536758,
-              0.448194
+              -0.383816,
+              0.322029
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.044282,
-            "n_dates": 7,
+            "mean_difference": -0.030893,
+            "n_dates": 9,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -0.536758,
-              0.448194
+              -0.383816,
+              0.322029
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.044282,
-            "n_dates": 7,
+            "mean_difference": -0.030893,
+            "n_dates": 9,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -0.509545,
-              0.610232
+              -0.444451,
+              0.540535
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.050343,
-            "n_dates": 7,
+            "mean_difference": 0.048042,
+            "n_dates": 8,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
         "coverage": {
-          "abstain": 15,
+          "abstain": 18,
           "abstain_reasons": {
-            "LONG_OPEN_INTEREST_BELOW_MIN": 6,
-            "LONG_SPREAD_TOO_WIDE": 5,
+            "LONG_OPEN_INTEREST_BELOW_MIN": 8,
+            "LONG_SPREAD_TOO_WIDE": 6,
             "NO_EXPIRY_IN_DTE_WINDOW": 5,
             "SHORT_BID_BELOW_MIN": 1,
-            "SHORT_OPEN_INTEREST_BELOW_MIN": 8,
+            "SHORT_OPEN_INTEREST_BELOW_MIN": 9,
             "SHORT_QUOTE_NOT_USABLE_RTH": 1,
-            "SHORT_SPREAD_TOO_WIDE": 7
+            "SHORT_SPREAD_TOO_WIDE": 9
           },
-          "decisions": 27,
+          "decisions": 30,
           "excluded_by_correction": 0,
           "exit_missing": 0,
           "failure_reasons": {},
-          "pending": 5,
-          "settled_verified": 7,
+          "pending": 2,
+          "settled_verified": 10,
           "trade_decided": 12,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.666423,
-            "avg_win_return": 0.267337,
-            "capital_weighted_return": -0.026663,
+            "avg_loss_return": -0.568506,
+            "avg_win_return": 0.401682,
+            "capital_weighted_return": 0.083854,
             "concentration": {
               "distinct_tickers": 6,
-              "top_date": "2026-11-02",
-              "top_date_share_abs_pnl": 0.5237,
-              "top_ticker": "NVDA",
-              "top_ticker_share_abs_pnl": 0.4283
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 0.505,
+              "top_ticker": "META",
+              "top_ticker_share_abs_pnl": 0.4126
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
-            "max_drawdown_usd": -1742.8,
+            "max_drawdown_usd": -1751.55,
             "max_loss_usd": -793.85,
-            "max_structural_loss_usd": 2275.1,
-            "n": 7,
-            "net_ev_return": -0.132846,
-            "net_ev_usd": -34.2429,
-            "peak_concurrent_capital_usd": 8989.85,
-            "profit_factor": 0.8625,
-            "total_capital_usd": 8989.85,
-            "total_pnl_usd": -239.7,
-            "winrate": 0.5714,
+            "max_structural_loss_usd": 2506.35,
+            "n": 10,
+            "net_ev_return": -0.083412,
+            "net_ev_usd": 115.425,
+            "peak_concurrent_capital_usd": 13765.0,
+            "profit_factor": 1.4273,
+            "total_capital_usd": 13765.0,
+            "total_pnl_usd": 1154.25,
+            "winrate": 0.5,
             "worst_return": -0.995361
           },
           "BASE": {
-            "avg_loss_return": -0.659143,
-            "avg_win_return": 0.322704,
-            "capital_weighted_return": 0.0135,
+            "avg_loss_return": -0.557664,
+            "avg_win_return": 0.46675,
+            "capital_weighted_return": 0.131513,
             "concentration": {
               "distinct_tickers": 6,
-              "top_date": "2026-11-02",
-              "top_date_share_abs_pnl": 0.4848,
-              "top_ticker": "NVDA",
-              "top_ticker_share_abs_pnl": 0.3931
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 0.5002,
+              "top_ticker": "META",
+              "top_ticker_share_abs_pnl": 0.4145
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
             "max_drawdown_usd": -1682.8,
             "max_loss_usd": -786.6,
-            "max_structural_loss_usd": 2247.6,
-            "n": 7,
-            "net_ev_return": -0.098087,
-            "net_ev_usd": 17.1143,
-            "peak_concurrent_capital_usd": 8874.1,
-            "profit_factor": 1.0712,
-            "total_capital_usd": 8874.1,
-            "total_pnl_usd": 119.8,
-            "winrate": 0.5714,
+            "max_structural_loss_usd": 2472.6,
+            "n": 10,
+            "net_ev_return": -0.045457,
+            "net_ev_usd": 178.7,
+            "peak_concurrent_capital_usd": 13588.0,
+            "profit_factor": 1.6892,
+            "total_capital_usd": 13588.0,
+            "total_pnl_usd": 1787.0,
+            "winrate": 0.5,
             "worst_return": -0.99406
           }
         },
@@ -1555,10 +1640,10 @@
       "LONG_CALL": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": -0.034586,
-            "n": 2,
-            "net_ev_return": -0.036439,
-            "winrate": 0.5
+            "capital_weighted_return": 0.396347,
+            "n": 5,
+            "net_ev_return": 0.072352,
+            "winrate": 0.4
           },
           "vix_ge_20|spy_uptrend": {
             "capital_weighted_return": -0.439534,
@@ -1582,12 +1667,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -1600,122 +1685,122 @@
           "frozen_ml_benchmark": {
             "benchmark": "FROZEN_ML_BENCHMARK – frozen registry benchmark model (role benchmark), identical rule and dates",
             "ci": [
-              -1.501891,
-              1.186336
+              -0.841869,
+              0.661152
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.157778,
-            "n_dates": 5,
+            "mean_difference": -0.090358,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              -1.357407,
-              1.133438
+              -0.898714,
+              0.73896
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.111985,
-            "n_dates": 7,
+            "mean_difference": -0.079877,
+            "n_dates": 8,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -1.357407,
-              1.133438
+              -0.898714,
+              0.73896
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.111985,
-            "n_dates": 7,
+            "mean_difference": -0.079877,
+            "n_dates": 8,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -0.228718,
-              0.281249
+              -0.375696,
+              0.467327
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.026265,
-            "n_dates": 6,
+            "mean_difference": 0.045815,
+            "n_dates": 7,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
         "coverage": {
-          "abstain": 15,
+          "abstain": 17,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 1,
-            "LONG_OPEN_INTEREST_BELOW_MIN": 6,
-            "LONG_SPREAD_TOO_WIDE": 5,
+            "LONG_OPEN_INTEREST_BELOW_MIN": 8,
+            "LONG_SPREAD_TOO_WIDE": 6,
             "NO_EXPIRY_IN_DTE_WINDOW": 5
           },
-          "decisions": 27,
+          "decisions": 30,
           "excluded_by_correction": 0,
           "exit_missing": 0,
           "failure_reasons": {},
-          "pending": 5,
-          "settled_verified": 7,
-          "trade_decided": 12,
+          "pending": 3,
+          "settled_verified": 10,
+          "trade_decided": 13,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.54552,
-            "avg_win_return": 0.187962,
-            "capital_weighted_return": -0.330204,
+            "avg_loss_return": -0.540985,
+            "avg_win_return": 0.623285,
+            "capital_weighted_return": 0.002771,
             "concentration": {
               "distinct_tickers": 5,
-              "top_date": "2026-11-02",
-              "top_date_share_abs_pnl": 0.5632,
-              "top_ticker": "NVDA",
-              "top_ticker_share_abs_pnl": 0.5227
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 0.5906,
+              "top_ticker": "META",
+              "top_ticker_share_abs_pnl": 0.5569
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
             "max_drawdown_usd": -4247.1,
             "max_loss_usd": -1489.55,
-            "max_structural_loss_usd": 3606.3,
-            "n": 7,
-            "net_ev_return": -0.335954,
-            "net_ev_usd": -606.7286,
-            "peak_concurrent_capital_usd": 12862.05,
-            "profit_factor": 0.1065,
-            "total_capital_usd": 12862.05,
-            "total_pnl_usd": -4247.1,
-            "winrate": 0.2857,
+            "max_structural_loss_usd": 3980.05,
+            "n": 10,
+            "net_ev_return": -0.191704,
+            "net_ev_usd": 5.525,
+            "peak_concurrent_capital_usd": 19941.5,
+            "profit_factor": 1.0086,
+            "total_capital_usd": 19941.5,
+            "total_pnl_usd": 55.25,
+            "winrate": 0.3,
             "worst_return": -0.988544
           },
           "BASE": {
-            "avg_loss_return": -0.536413,
-            "avg_win_return": 0.208952,
-            "capital_weighted_return": -0.319048,
+            "avg_loss_return": -0.532381,
+            "avg_win_return": 0.652155,
+            "capital_weighted_return": 0.020538,
             "concentration": {
               "distinct_tickers": 5,
-              "top_date": "2026-11-02",
-              "top_date_share_abs_pnl": 0.5693,
-              "top_ticker": "NVDA",
-              "top_ticker_share_abs_pnl": 0.5256
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 0.5967,
+              "top_ticker": "META",
+              "top_ticker_share_abs_pnl": 0.5637
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
             "max_drawdown_usd": -4074.1,
             "max_loss_usd": -1482.3,
-            "max_structural_loss_usd": 3591.3,
-            "n": 7,
-            "net_ev_return": -0.323452,
-            "net_ev_usd": -582.0143,
-            "peak_concurrent_capital_usd": 12769.55,
-            "profit_factor": 0.1222,
-            "total_capital_usd": 12769.55,
-            "total_pnl_usd": -4074.1,
-            "winrate": 0.2857,
+            "max_structural_loss_usd": 3961.3,
+            "n": 10,
+            "net_ev_return": -0.17702,
+            "net_ev_usd": 40.7,
+            "peak_concurrent_capital_usd": 19816.5,
+            "profit_factor": 1.0651,
+            "total_capital_usd": 19816.5,
+            "total_pnl_usd": 407.0,
+            "winrate": 0.3,
             "worst_return": -0.98792
           }
         },
@@ -1740,10 +1825,10 @@
       "BULL_CALL_SPREAD": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": 0.248457,
-            "n": 3,
-            "net_ev_return": 0.233548,
-            "winrate": 0.6667
+            "capital_weighted_return": -0.020855,
+            "n": 6,
+            "net_ev_return": -0.070053,
+            "winrate": 0.3333
           },
           "vix_ge_20|spy_uptrend": {
             "capital_weighted_return": -0.521897,
@@ -1767,12 +1852,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -1785,56 +1870,56 @@
           "frozen_ml_benchmark": {
             "benchmark": "FROZEN_ML_BENCHMARK – frozen registry benchmark model (role benchmark), identical rule and dates",
             "ci": [
-              -1.1182,
-              0.88326
+              -1.485221,
+              1.166401
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.11747,
-            "n_dates": 5,
+            "mean_difference": -0.15941,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              -0.882621,
-              0.717768
+              -1.265139,
+              1.017077
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.082427,
-            "n_dates": 6,
+            "mean_difference": -0.124031,
+            "n_dates": 7,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -1.405055,
-              1.142624
+              -1.691706,
+              1.360006
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.131216,
-            "n_dates": 6,
+            "mean_difference": -0.16585,
+            "n_dates": 7,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -0.24356,
-              0.299499
+              -0.299938,
+              0.241128
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.02797,
-            "n_dates": 6,
+            "mean_difference": -0.029405,
+            "n_dates": 7,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
         "coverage": {
-          "abstain": 12,
+          "abstain": 13,
           "abstain_reasons": {
             "IV_ABOVE_MAX": 1,
             "IV_UNKNOWN": 1,
@@ -1845,70 +1930,70 @@
             "SHORT_BID_BELOW_MIN": 2,
             "SHORT_OPEN_INTEREST_BELOW_MIN": 9,
             "SHORT_QUOTE_NOT_USABLE_RTH": 2,
-            "SHORT_SPREAD_TOO_WIDE": 4
+            "SHORT_SPREAD_TOO_WIDE": 5
           },
-          "decisions": 27,
+          "decisions": 30,
           "excluded_by_correction": 0,
           "exit_missing": 1,
           "failure_reasons": {
             "NO_USABLE_RTH_EXIT_QUOTE_IN_WINDOW": 1
           },
-          "pending": 6,
-          "settled_verified": 8,
-          "trade_decided": 15,
+          "pending": 5,
+          "settled_verified": 11,
+          "trade_decided": 17,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.386319,
+            "avg_loss_return": -0.382097,
             "avg_win_return": 0.478013,
-            "capital_weighted_return": -0.306386,
+            "capital_weighted_return": -0.301409,
             "concentration": {
-              "distinct_tickers": 5,
+              "distinct_tickers": 6,
               "top_date": "2026-11-02",
-              "top_date_share_abs_pnl": 0.5716,
+              "top_date_share_abs_pnl": 0.4937,
               "top_ticker": "MU",
-              "top_ticker_share_abs_pnl": 0.4848
+              "top_ticker_share_abs_pnl": 0.4188
             },
-            "distinct_signal_dates": 4,
+            "distinct_signal_dates": 5,
             "independent_periods": 1,
             "max_drawdown_usd": -4304.85,
             "max_loss_usd": -2547.6,
             "max_structural_loss_usd": 3637.6,
-            "n": 8,
-            "net_ev_return": -0.170236,
-            "net_ev_usd": -419.3812,
-            "peak_concurrent_capital_usd": 10950.4,
-            "profit_factor": 0.2206,
-            "total_capital_usd": 10950.4,
-            "total_pnl_usd": -3355.05,
-            "winrate": 0.25,
+            "n": 11,
+            "net_ev_return": -0.225714,
+            "net_ev_usd": -380.3727,
+            "peak_concurrent_capital_usd": 13881.8,
+            "profit_factor": 0.185,
+            "total_capital_usd": 13881.8,
+            "total_pnl_usd": -4184.1,
+            "winrate": 0.1818,
             "worst_return": -0.700602
           },
           "BASE": {
-            "avg_loss_return": -0.287183,
-            "avg_win_return": 0.707013,
-            "capital_weighted_return": -0.213244,
+            "avg_loss_return": -0.324334,
+            "avg_win_return": 0.512034,
+            "capital_weighted_return": -0.196328,
             "concentration": {
-              "distinct_tickers": 5,
+              "distinct_tickers": 6,
               "top_date": "2026-11-02",
-              "top_date_share_abs_pnl": 0.5538,
+              "top_date_share_abs_pnl": 0.4847,
               "top_ticker": "MU",
-              "top_ticker_share_abs_pnl": 0.503
+              "top_ticker_share_abs_pnl": 0.4402
             },
-            "distinct_signal_dates": 4,
+            "distinct_signal_dates": 5,
             "independent_periods": 1,
             "max_drawdown_usd": -3595.6,
             "max_loss_usd": -2477.6,
             "max_structural_loss_usd": 3602.6,
-            "n": 8,
-            "net_ev_return": -0.038634,
-            "net_ev_usd": -283.225,
-            "peak_concurrent_capital_usd": 10625.4,
-            "profit_factor": 0.3698,
-            "total_capital_usd": 10625.4,
-            "total_pnl_usd": -2265.8,
-            "winrate": 0.25,
+            "n": 11,
+            "net_ev_return": -0.096234,
+            "net_ev_usd": -239.4182,
+            "peak_concurrent_capital_usd": 13414.3,
+            "profit_factor": 0.3624,
+            "total_capital_usd": 13414.3,
+            "total_pnl_usd": -2633.6,
+            "winrate": 0.2727,
             "worst_return": -0.687974
           }
         },
@@ -1918,7 +2003,7 @@
           "next_step": "Keep collecting prospective, quote-verified outcomes",
           "order": null,
           "production_influence": "NONE",
-          "quote_coverage": 0.8889,
+          "quote_coverage": 0.9167,
           "reasons": [
             "TOO_FEW_VERIFIED_OUTCOMES",
             "TOO_FEW_INDEPENDENT_PERIODS"
@@ -1931,10 +2016,10 @@
       "LONG_CALL": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": 0.867095,
-            "n": 3,
-            "net_ev_return": 0.951675,
-            "winrate": 0.6667
+            "capital_weighted_return": 0.332633,
+            "n": 6,
+            "net_ev_return": 0.315422,
+            "winrate": 0.5
           },
           "vix_ge_20|spy_uptrend": {
             "capital_weighted_return": -0.091895,
@@ -1958,12 +2043,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -1976,51 +2061,51 @@
           "frozen_ml_benchmark": {
             "benchmark": "FROZEN_ML_BENCHMARK – frozen registry benchmark model (role benchmark), identical rule and dates",
             "ci": [
-              -0.826712,
-              1.04661
+              -0.403375,
+              0.513633
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.109949,
-            "n_dates": 5,
+            "mean_difference": 0.055129,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              -0.805112,
-              0.990025
+              -0.274015,
+              0.340847
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.092457,
-            "n_dates": 6,
+            "mean_difference": 0.033416,
+            "n_dates": 7,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -0.805112,
-              0.990025
+              -0.274015,
+              0.340847
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.092457,
-            "n_dates": 6,
+            "mean_difference": 0.033416,
+            "n_dates": 7,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -2.171515,
-              2.670258
+              -1.398291,
+              1.739328
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.249371,
-            "n_dates": 6,
+            "mean_difference": 0.170519,
+            "n_dates": 7,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
@@ -2035,67 +2120,67 @@
             "LONG_QUOTE_NOT_USABLE_RTH": 2,
             "LONG_SPREAD_TOO_WIDE": 3
           },
-          "decisions": 27,
+          "decisions": 30,
           "excluded_by_correction": 0,
           "exit_missing": 0,
           "failure_reasons": {},
           "pending": 7,
-          "settled_verified": 7,
-          "trade_decided": 14,
+          "settled_verified": 10,
+          "trade_decided": 17,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.38005,
-            "avg_win_return": 1.061475,
-            "capital_weighted_return": 0.228452,
+            "avg_loss_return": -0.435288,
+            "avg_win_return": 0.828364,
+            "capital_weighted_return": 0.104124,
             "concentration": {
-              "distinct_tickers": 4,
+              "distinct_tickers": 5,
               "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 0.6714,
+              "top_date_share_abs_pnl": 0.5534,
               "top_ticker": "WDC",
-              "top_ticker_share_abs_pnl": 0.5489
+              "top_ticker_share_abs_pnl": 0.4869
             },
-            "distinct_signal_dates": 4,
+            "distinct_signal_dates": 5,
             "independent_periods": 1,
             "max_drawdown_usd": -2877.75,
             "max_loss_usd": -1708.8,
             "max_structural_loss_usd": 3761.3,
-            "n": 7,
-            "net_ev_return": 0.237746,
-            "net_ev_usd": 593.8786,
-            "peak_concurrent_capital_usd": 18197.05,
-            "profit_factor": 2.1835,
-            "total_capital_usd": 18197.05,
-            "total_pnl_usd": 4157.15,
-            "winrate": 0.4286,
-            "worst_return": -0.560143
+            "n": 10,
+            "net_ev_return": 0.070173,
+            "net_ev_usd": 270.7,
+            "peak_concurrent_capital_usd": 25997.75,
+            "profit_factor": 1.4986,
+            "total_capital_usd": 25997.75,
+            "total_pnl_usd": 2707.0,
+            "winrate": 0.4,
+            "worst_return": -0.755306
           },
           "BASE": {
-            "avg_loss_return": -0.356446,
-            "avg_win_return": 1.118585,
-            "capital_weighted_return": 0.264412,
+            "avg_loss_return": -0.414836,
+            "avg_win_return": 0.879231,
+            "capital_weighted_return": 0.136822,
             "concentration": {
-              "distinct_tickers": 4,
+              "distinct_tickers": 5,
               "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 0.6761,
+              "top_date_share_abs_pnl": 0.5574,
               "top_ticker": "WDC",
-              "top_ticker_share_abs_pnl": 0.5704
+              "top_ticker_share_abs_pnl": 0.5126
             },
-            "distinct_signal_dates": 4,
+            "distinct_signal_dates": 5,
             "independent_periods": 1,
             "max_drawdown_usd": -2486.5,
             "max_loss_usd": -1691.3,
             "max_structural_loss_usd": 3726.3,
-            "n": 7,
-            "net_ev_return": 0.27571,
-            "net_ev_usd": 680.8429,
-            "peak_concurrent_capital_usd": 18024.55,
-            "profit_factor": 2.4641,
-            "total_capital_usd": 18024.55,
-            "total_pnl_usd": 4765.9,
-            "winrate": 0.4286,
-            "worst_return": -0.55623
+            "n": 10,
+            "net_ev_return": 0.102791,
+            "net_ev_usd": 352.2,
+            "peak_concurrent_capital_usd": 25741.5,
+            "profit_factor": 1.6936,
+            "total_capital_usd": 25741.5,
+            "total_pnl_usd": 3522.0,
+            "winrate": 0.4,
+            "worst_return": -0.745452
           }
         },
         "research_decision": {
@@ -2119,9 +2204,9 @@
       "BULL_CALL_SPREAD": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": -0.089893,
-            "n": 2,
-            "net_ev_return": -0.044789,
+            "capital_weighted_return": -0.198587,
+            "n": 4,
+            "net_ev_return": 0.012514,
             "winrate": 0.5
           },
           "vix_ge_20|spy_uptrend": {
@@ -2146,12 +2231,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -2164,129 +2249,129 @@
           "frozen_ml_benchmark": {
             "benchmark": "FROZEN_ML_BENCHMARK – frozen registry benchmark model (role benchmark), identical rule and dates",
             "ci": [
-              -1.150638,
-              0.908883
+              -0.859182,
+              0.674748
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.120878,
-            "n_dates": 5,
+            "mean_difference": -0.092217,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              -0.885895,
-              0.739724
+              -0.641974,
+              0.538629
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.073085,
-            "n_dates": 7,
+            "mean_difference": -0.051673,
+            "n_dates": 9,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -1.463103,
-              1.221694
+              -1.102118,
+              0.924699
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.120704,
-            "n_dates": 7,
+            "mean_difference": -0.08871,
+            "n_dates": 9,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -0.218014,
-              0.261094
+              -0.228188,
+              0.277519
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.02154,
-            "n_dates": 7,
+            "mean_difference": 0.024666,
+            "n_dates": 8,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
         "coverage": {
-          "abstain": 17,
+          "abstain": 20,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 1,
             "IV_UNKNOWN": 1,
-            "LONG_OPEN_INTEREST_BELOW_MIN": 12,
-            "LONG_SPREAD_TOO_WIDE": 2,
+            "LONG_OPEN_INTEREST_BELOW_MIN": 14,
+            "LONG_SPREAD_TOO_WIDE": 3,
             "NO_EXPIRY_IN_DTE_WINDOW": 3,
-            "SHORT_BID_BELOW_MIN": 2,
-            "SHORT_OPEN_INTEREST_BELOW_MIN": 10,
-            "SHORT_QUOTE_NOT_USABLE_RTH": 1,
-            "SHORT_SPREAD_TOO_WIDE": 5
+            "SHORT_BID_BELOW_MIN": 3,
+            "SHORT_OPEN_INTEREST_BELOW_MIN": 13,
+            "SHORT_QUOTE_NOT_USABLE_RTH": 2,
+            "SHORT_SPREAD_TOO_WIDE": 8
           },
-          "decisions": 27,
+          "decisions": 30,
           "excluded_by_correction": 0,
           "exit_missing": 1,
           "failure_reasons": {
             "NO_USABLE_RTH_EXIT_QUOTE_IN_WINDOW": 1
           },
-          "pending": 4,
-          "settled_verified": 5,
+          "pending": 2,
+          "settled_verified": 7,
           "trade_decided": 10,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.472125,
-            "avg_win_return": 0.353707,
-            "capital_weighted_return": -0.366614,
+            "avg_loss_return": -0.526308,
+            "avg_win_return": 0.618191,
+            "capital_weighted_return": -0.326739,
             "concentration": {
-              "distinct_tickers": 5,
-              "top_date": "2026-11-13",
-              "top_date_share_abs_pnl": 0.4478,
-              "top_ticker": "FANG",
-              "top_ticker_share_abs_pnl": 0.4478
+              "distinct_tickers": 7,
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 0.5215,
+              "top_ticker": "TSLA",
+              "top_ticker_share_abs_pnl": 0.351
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
-            "max_drawdown_usd": -1217.25,
-            "max_loss_usd": -770.1,
-            "max_structural_loss_usd": 892.6,
-            "n": 5,
-            "net_ev_return": -0.306959,
-            "net_ev_usd": -243.45,
-            "peak_concurrent_capital_usd": 3320.25,
-            "profit_factor": 0.171,
-            "total_capital_usd": 3320.25,
-            "total_pnl_usd": -1217.25,
-            "winrate": 0.2,
+            "max_drawdown_usd": -1866.2,
+            "max_loss_usd": -1261.35,
+            "max_structural_loss_usd": 1698.85,
+            "n": 7,
+            "net_ev_return": -0.199309,
+            "net_ev_usd": -266.6,
+            "peak_concurrent_capital_usd": 5711.6,
+            "profit_factor": 0.3163,
+            "total_capital_usd": 5711.6,
+            "total_pnl_usd": -1866.2,
+            "winrate": 0.2857,
             "worst_return": -0.929175
           },
           "BASE": {
-            "avg_loss_return": -0.350861,
-            "avg_win_return": 0.586333,
-            "capital_weighted_return": -0.196414,
+            "avg_loss_return": -0.428065,
+            "avg_win_return": 0.775755,
+            "capital_weighted_return": -0.217085,
             "concentration": {
-              "distinct_tickers": 5,
-              "top_date": "2026-11-13",
-              "top_date_share_abs_pnl": 0.5005,
-              "top_ticker": "FANG",
-              "top_ticker_share_abs_pnl": 0.5005
+              "distinct_tickers": 7,
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 0.5723,
+              "top_ticker": "TSLA",
+              "top_ticker_share_abs_pnl": 0.3733
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
-            "max_drawdown_usd": -978.8,
-            "max_loss_usd": -712.6,
-            "max_structural_loss_usd": 812.6,
-            "n": 5,
-            "net_ev_return": -0.163422,
-            "net_ev_usd": -123.8,
-            "peak_concurrent_capital_usd": 3151.5,
-            "profit_factor": 0.394,
-            "total_capital_usd": 3151.5,
-            "total_pnl_usd": -619.0,
-            "winrate": 0.2,
+            "max_drawdown_usd": -1242.6,
+            "max_loss_usd": -1242.6,
+            "max_structural_loss_usd": 1687.6,
+            "n": 7,
+            "net_ev_return": -0.084116,
+            "net_ev_usd": -171.3143,
+            "peak_concurrent_capital_usd": 5524.1,
+            "profit_factor": 0.4703,
+            "total_capital_usd": 5524.1,
+            "total_pnl_usd": -1199.2,
+            "winrate": 0.2857,
             "worst_return": -0.91207
           }
         },
@@ -2296,7 +2381,7 @@
           "next_step": "Keep collecting prospective, quote-verified outcomes",
           "order": null,
           "production_influence": "NONE",
-          "quote_coverage": 0.8333,
+          "quote_coverage": 0.875,
           "reasons": [
             "TOO_FEW_VERIFIED_OUTCOMES",
             "TOO_FEW_INDEPENDENT_PERIODS"
@@ -2309,10 +2394,10 @@
       "LONG_CALL": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": 1.064637,
-            "n": 2,
-            "net_ev_return": 1.076903,
-            "winrate": 1.0
+            "capital_weighted_return": 0.595737,
+            "n": 4,
+            "net_ev_return": 0.770514,
+            "winrate": 0.75
           },
           "vix_ge_20|spy_uptrend": {
             "capital_weighted_return": -0.515536,
@@ -2336,12 +2421,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -2357,117 +2442,117 @@
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 1,
-            "mean_difference": 0.031333,
-            "n_dates": 4,
+            "mean_difference": 0.107321,
+            "n_dates": 5,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              -0.189147,
-              0.232589
+              -0.508522,
+              0.618458
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.021721,
-            "n_dates": 6,
+            "mean_difference": 0.054968,
+            "n_dates": 8,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -0.189147,
-              0.232589
+              -0.508522,
+              0.618458
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.021721,
-            "n_dates": 6,
+            "mean_difference": 0.054968,
+            "n_dates": 8,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -1.611799,
-              2.040523
+              -1.706643,
+              2.173131
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.214362,
-            "n_dates": 5,
+            "mean_difference": 0.233244,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
         "coverage": {
-          "abstain": 18,
+          "abstain": 21,
           "abstain_reasons": {
             "CAPITAL_ABOVE_MAX": 5,
             "IV_UNKNOWN": 1,
-            "LONG_OPEN_INTEREST_BELOW_MIN": 12,
-            "LONG_SPREAD_TOO_WIDE": 2,
+            "LONG_OPEN_INTEREST_BELOW_MIN": 14,
+            "LONG_SPREAD_TOO_WIDE": 3,
             "NO_EXPIRY_IN_DTE_WINDOW": 3
           },
-          "decisions": 27,
+          "decisions": 30,
           "excluded_by_correction": 0,
           "exit_missing": 0,
           "failure_reasons": {},
-          "pending": 4,
-          "settled_verified": 5,
+          "pending": 2,
+          "settled_verified": 7,
           "trade_decided": 9,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.587608,
-            "avg_win_return": 1.076903,
-            "capital_weighted_return": 0.384235,
+            "avg_loss_return": -0.648152,
+            "avg_win_return": 1.303946,
+            "capital_weighted_return": 0.260893,
             "concentration": {
-              "distinct_tickers": 5,
+              "distinct_tickers": 7,
               "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 0.7142,
+              "top_date_share_abs_pnl": 0.4474,
               "top_ticker": "BE",
-              "top_ticker_share_abs_pnl": 0.3716
+              "top_ticker_share_abs_pnl": 0.2328
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
-            "max_drawdown_usd": -2306.4,
-            "max_loss_usd": -1128.8,
+            "max_drawdown_usd": -2403.8,
+            "max_loss_usd": -2403.8,
             "max_structural_loss_usd": 2946.3,
-            "n": 5,
-            "net_ev_return": 0.078196,
-            "net_ev_usd": 691.2,
-            "peak_concurrent_capital_usd": 8994.5,
-            "profit_factor": 2.4984,
-            "total_capital_usd": 8994.5,
-            "total_pnl_usd": 3456.0,
-            "winrate": 0.4,
+            "n": 7,
+            "net_ev_return": 0.188461,
+            "net_ev_usd": 494.2357,
+            "peak_concurrent_capital_usd": 13260.8,
+            "profit_factor": 1.7345,
+            "total_capital_usd": 13260.8,
+            "total_pnl_usd": 3459.65,
+            "winrate": 0.4286,
             "worst_return": -0.924899
           },
           "BASE": {
-            "avg_loss_return": -0.579497,
-            "avg_win_return": 1.130661,
-            "capital_weighted_return": 0.423272,
+            "avg_loss_return": -0.641436,
+            "avg_win_return": 1.349022,
+            "capital_weighted_return": 0.289972,
             "concentration": {
-              "distinct_tickers": 5,
+              "distinct_tickers": 7,
               "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 0.7282,
+              "top_date_share_abs_pnl": 0.4594,
               "top_ticker": "BE",
-              "top_ticker_share_abs_pnl": 0.3723
+              "top_ticker_share_abs_pnl": 0.2349
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
-            "max_drawdown_usd": -2243.9,
-            "max_loss_usd": -1111.3,
+            "max_drawdown_usd": -2391.3,
+            "max_loss_usd": -2391.3,
             "max_structural_loss_usd": 2911.3,
-            "n": 5,
-            "net_ev_return": 0.104566,
-            "net_ev_usd": 753.7,
-            "peak_concurrent_capital_usd": 8903.25,
-            "profit_factor": 2.6794,
-            "total_capital_usd": 8903.25,
-            "total_pnl_usd": 3768.5,
-            "winrate": 0.4,
+            "n": 7,
+            "net_ev_return": 0.211617,
+            "net_ev_usd": 545.1286,
+            "peak_concurrent_capital_usd": 13159.55,
+            "profit_factor": 1.8232,
+            "total_capital_usd": 13159.55,
+            "total_pnl_usd": 3815.9,
+            "winrate": 0.4286,
             "worst_return": -0.918076
           }
         },
@@ -2492,9 +2577,9 @@
       "BULL_CALL_SPREAD": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": -0.61176,
-            "n": 2,
-            "net_ev_return": -0.434233,
+            "capital_weighted_return": -0.759798,
+            "n": 3,
+            "net_ev_return": -0.588314,
             "winrate": 0.0
           },
           "vix_ge_20|spy_uptrend": {
@@ -2519,12 +2604,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -2537,51 +2622,51 @@
           "frozen_ml_benchmark": {
             "benchmark": "FROZEN_ML_BENCHMARK – frozen registry benchmark model (role benchmark), identical rule and dates",
             "ci": [
-              -1.606631,
-              1.269069
+              -1.76741,
+              1.388014
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.168781,
-            "n_dates": 5,
+            "mean_difference": -0.189698,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              -1.340484,
-              1.090113
+              -1.529944,
+              1.229961
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.125186,
-            "n_dates": 6,
+            "mean_difference": -0.149991,
+            "n_dates": 7,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -1.935371,
-              1.573889
+              -2.015669,
+              1.620448
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.180741,
-            "n_dates": 6,
+            "mean_difference": -0.19761,
+            "n_dates": 7,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -0.158364,
-              0.128785
+              -0.564744,
+              0.454012
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.014789,
-            "n_dates": 6,
+            "mean_difference": -0.055366,
+            "n_dates": 7,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
@@ -2598,68 +2683,68 @@
             "SHORT_QUOTE_NOT_USABLE_RTH": 1,
             "SHORT_SPREAD_TOO_WIDE": 8
           },
-          "decisions": 27,
+          "decisions": 30,
           "excluded_by_correction": 0,
           "exit_missing": 1,
           "failure_reasons": {
             "NO_USABLE_RTH_EXIT_QUOTE_IN_WINDOW": 1
           },
-          "pending": 3,
-          "settled_verified": 5,
-          "trade_decided": 9,
+          "pending": 5,
+          "settled_verified": 6,
+          "trade_decided": 12,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.450668,
+            "avg_loss_return": -0.524969,
             "avg_win_return": null,
-            "capital_weighted_return": -0.445137,
+            "capital_weighted_return": -0.587168,
             "concentration": {
-              "distinct_tickers": 5,
-              "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 0.5826,
-              "top_ticker": "AMAT",
-              "top_ticker_share_abs_pnl": 0.5558
+              "distinct_tickers": 6,
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 0.4805,
+              "top_ticker": "MSFT",
+              "top_ticker_share_abs_pnl": 0.4805
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
-            "max_drawdown_usd": -1909.75,
-            "max_loss_usd": -1061.35,
+            "max_drawdown_usd": -3675.85,
+            "max_loss_usd": -1766.1,
             "max_structural_loss_usd": 2122.6,
-            "n": 5,
-            "net_ev_return": -0.450668,
-            "net_ev_usd": -381.95,
-            "peak_concurrent_capital_usd": 4290.25,
+            "n": 6,
+            "net_ev_return": -0.524969,
+            "net_ev_usd": -612.6417,
+            "peak_concurrent_capital_usd": 6260.3,
             "profit_factor": 0.0,
-            "total_capital_usd": 4290.25,
-            "total_pnl_usd": -1909.75,
+            "total_capital_usd": 6260.3,
+            "total_pnl_usd": -3675.85,
             "winrate": 0.0,
             "worst_return": -0.989455
           },
           "BASE": {
-            "avg_loss_return": -0.493224,
+            "avg_loss_return": -0.572266,
             "avg_win_return": 0.074345,
-            "capital_weighted_return": -0.401776,
+            "capital_weighted_return": -0.556998,
             "concentration": {
-              "distinct_tickers": 5,
-              "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 0.576,
-              "top_ticker": "AMAT",
-              "top_ticker_share_abs_pnl": 0.563
+              "distinct_tickers": 6,
+              "top_date": "2026-11-27",
+              "top_date_share_abs_pnl": 0.5021,
+              "top_ticker": "MSFT",
+              "top_ticker_share_abs_pnl": 0.5021
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
-            "max_drawdown_usd": -1696.4,
-            "max_loss_usd": -967.6,
+            "max_drawdown_usd": -3407.6,
+            "max_loss_usd": -1733.6,
             "max_structural_loss_usd": 2092.6,
-            "n": 5,
-            "net_ev_return": -0.37971,
-            "net_ev_usd": -334.8,
-            "peak_concurrent_capital_usd": 4166.5,
-            "profit_factor": 0.0132,
-            "total_capital_usd": 4166.5,
-            "total_pnl_usd": -1674.0,
-            "winrate": 0.2,
+            "n": 6,
+            "net_ev_return": -0.464497,
+            "net_ev_usd": -567.9333,
+            "peak_concurrent_capital_usd": 6117.8,
+            "profit_factor": 0.0065,
+            "total_capital_usd": 6117.8,
+            "total_pnl_usd": -3407.6,
+            "winrate": 0.1667,
             "worst_return": -0.966757
           }
         },
@@ -2669,7 +2754,7 @@
           "next_step": "Keep collecting prospective, quote-verified outcomes",
           "order": null,
           "production_influence": "NONE",
-          "quote_coverage": 0.8333,
+          "quote_coverage": 0.8571,
           "reasons": [
             "TOO_FEW_VERIFIED_OUTCOMES",
             "TOO_FEW_INDEPENDENT_PERIODS"
@@ -2682,10 +2767,10 @@
       "LONG_CALL": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": -0.633627,
-            "n": 2,
-            "net_ev_return": -0.290274,
-            "winrate": 0.5
+            "capital_weighted_return": -0.731135,
+            "n": 3,
+            "net_ev_return": -0.49706,
+            "winrate": 0.3333
           },
           "vix_ge_20|spy_uptrend": {
             "capital_weighted_return": -0.45786,
@@ -2709,12 +2794,12 @@
         "comparison_group": "TREATMENT",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -2727,51 +2812,51 @@
           "frozen_ml_benchmark": {
             "benchmark": "FROZEN_ML_BENCHMARK – frozen registry benchmark model (role benchmark), identical rule and dates",
             "ci": [
-              -1.880796,
-              1.485631
+              -1.847244,
+              1.450712
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.197583,
-            "n_dates": 5,
+            "mean_difference": -0.198266,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade": {
             "ci": [
-              -1.702044,
-              1.42121
+              -1.809289,
+              1.487673
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.140417,
-            "n_dates": 7,
+            "mean_difference": -0.160808,
+            "n_dates": 8,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -1.702044,
-              1.42121
+              -1.809289,
+              1.487673
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.140417,
-            "n_dates": 7,
+            "mean_difference": -0.160808,
+            "n_dates": 8,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -0.073943,
-              0.060132
+              -0.476116,
+              0.382762
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.006905,
-            "n_dates": 6,
+            "mean_difference": -0.046677,
+            "n_dates": 7,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
@@ -2784,66 +2869,66 @@
             "LONG_SPREAD_TOO_WIDE": 2,
             "NO_EXPIRY_IN_DTE_WINDOW": 2
           },
-          "decisions": 27,
+          "decisions": 30,
           "excluded_by_correction": 0,
           "exit_missing": 0,
           "failure_reasons": {},
-          "pending": 2,
-          "settled_verified": 6,
-          "trade_decided": 8,
+          "pending": 4,
+          "settled_verified": 7,
+          "trade_decided": 11,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.636978,
+            "avg_loss_return": -0.682587,
             "avg_win_return": 0.236139,
-            "capital_weighted_return": -0.563873,
+            "capital_weighted_return": -0.627982,
             "concentration": {
-              "distinct_tickers": 6,
+              "distinct_tickers": 7,
               "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 0.4996,
+              "top_date_share_abs_pnl": 0.3714,
               "top_ticker": "AMAT",
-              "top_ticker_share_abs_pnl": 0.4709
+              "top_ticker_share_abs_pnl": 0.3501
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
-            "max_drawdown_usd": -6437.75,
+            "max_drawdown_usd": -8536.35,
             "max_loss_usd": -3121.3,
             "max_structural_loss_usd": 4620.05,
-            "n": 6,
-            "net_ev_return": -0.491459,
-            "net_ev_usd": -1041.3,
-            "peak_concurrent_capital_usd": 11080.15,
-            "profit_factor": 0.0295,
-            "total_capital_usd": 11080.15,
-            "total_pnl_usd": -6247.8,
-            "winrate": 0.1667,
+            "n": 7,
+            "net_ev_return": -0.55134,
+            "net_ev_usd": -1219.4786,
+            "peak_concurrent_capital_usd": 13593.3,
+            "profit_factor": 0.0218,
+            "total_capital_usd": 13593.3,
+            "total_pnl_usd": -8536.35,
+            "winrate": 0.1429,
             "worst_return": -0.940964
           },
           "BASE": {
-            "avg_loss_return": -0.624319,
+            "avg_loss_return": -0.67118,
             "avg_win_return": 0.289256,
-            "capital_weighted_return": -0.551972,
+            "capital_weighted_return": -0.617529,
             "concentration": {
-              "distinct_tickers": 6,
+              "distinct_tickers": 7,
               "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 0.5061,
+              "top_date_share_abs_pnl": 0.3757,
               "top_ticker": "AMAT",
-              "top_ticker_share_abs_pnl": 0.471
+              "top_ticker_share_abs_pnl": 0.3496
             },
-            "distinct_signal_dates": 3,
+            "distinct_signal_dates": 4,
             "independent_periods": 1,
-            "max_drawdown_usd": -6291.5,
+            "max_drawdown_usd": -8327.1,
             "max_loss_usd": -3071.3,
             "max_structural_loss_usd": 4606.3,
-            "n": 6,
-            "net_ev_return": -0.472056,
-            "net_ev_usd": -1010.4667,
-            "peak_concurrent_capital_usd": 10983.9,
-            "profit_factor": 0.0364,
-            "total_capital_usd": 10983.9,
-            "total_pnl_usd": -6062.8,
-            "winrate": 0.1667,
+            "n": 7,
+            "net_ev_return": -0.533975,
+            "net_ev_usd": -1189.5857,
+            "peak_concurrent_capital_usd": 13484.55,
+            "profit_factor": 0.0267,
+            "total_capital_usd": 13484.55,
+            "total_pnl_usd": -8327.1,
+            "winrate": 0.1429,
             "worst_return": -0.934965
           }
         },
@@ -2868,9 +2953,9 @@
       "BULL_CALL_SPREAD": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": 0.275092,
-            "n": 3,
-            "net_ev_return": 0.20061,
+            "capital_weighted_return": 0.154904,
+            "n": 6,
+            "net_ev_return": 0.098034,
             "winrate": 0.6667
           },
           "vix_ge_20|spy_uptrend": {
@@ -2895,12 +2980,12 @@
         "comparison_group": "REFERENCE",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -2915,39 +3000,39 @@
           },
           "no_trade": {
             "ci": [
-              -0.139538,
-              0.176654
+              -0.107617,
+              0.137033
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.018558,
-            "n_dates": 5,
+            "mean_difference": 0.014708,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -1.092551,
-              0.863
+              -0.898188,
+              0.705381
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": -0.114775,
-            "n_dates": 5,
+            "mean_difference": -0.096403,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -1.135627,
-              1.437694
+              -0.915385,
+              1.165593
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.151034,
-            "n_dates": 5,
+            "mean_difference": 0.125104,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
@@ -2958,69 +3043,69 @@
             "LONG_OPEN_INTEREST_BELOW_MIN": 12,
             "SHORT_OPEN_INTEREST_BELOW_MIN": 8
           },
-          "decisions": 27,
+          "decisions": 30,
           "excluded_by_correction": 0,
           "exit_missing": 2,
           "failure_reasons": {
             "NO_USABLE_RTH_EXIT_QUOTE_IN_WINDOW": 2
           },
           "pending": 8,
-          "settled_verified": 4,
-          "trade_decided": 14,
+          "settled_verified": 7,
+          "trade_decided": 17,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.289422,
-            "avg_win_return": 0.428607,
-            "capital_weighted_return": 0.184258,
+            "avg_loss_return": -0.325003,
+            "avg_win_return": 0.309938,
+            "capital_weighted_return": 0.117199,
             "concentration": {
               "distinct_tickers": 3,
               "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 0.8644,
+              "top_date_share_abs_pnl": 0.5827,
               "top_ticker": "MU",
-              "top_ticker_share_abs_pnl": 0.4441
+              "top_ticker_share_abs_pnl": 0.3669
             },
-            "distinct_signal_dates": 2,
+            "distinct_signal_dates": 3,
             "independent_periods": 1,
             "max_drawdown_usd": -538.95,
-            "max_loss_usd": -297.6,
-            "max_structural_loss_usd": 2887.6,
-            "n": 4,
-            "net_ev_return": 0.069592,
-            "net_ev_usd": 279.275,
-            "peak_concurrent_capital_usd": 6062.7,
-            "profit_factor": 3.0727,
-            "total_capital_usd": 6062.7,
-            "total_pnl_usd": 1117.1,
-            "winrate": 0.5,
-            "worst_return": -0.323461
+            "max_loss_usd": -405.1,
+            "max_structural_loss_usd": 3198.85,
+            "n": 7,
+            "net_ev_return": 0.03782,
+            "net_ev_usd": 195.4357,
+            "peak_concurrent_capital_usd": 11672.85,
+            "profit_factor": 2.4491,
+            "total_capital_usd": 11672.85,
+            "total_pnl_usd": 1368.05,
+            "winrate": 0.5714,
+            "worst_return": -0.396166
           },
           "BASE": {
-            "avg_loss_return": -0.12289,
-            "avg_win_return": 0.591175,
-            "capital_weighted_return": 0.360574,
+            "avg_loss_return": -0.170437,
+            "avg_win_return": 0.429633,
+            "capital_weighted_return": 0.254556,
             "concentration": {
               "distinct_tickers": 3,
               "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 0.9513,
+              "top_date_share_abs_pnl": 0.6355,
               "top_ticker": "MU",
-              "top_ticker_share_abs_pnl": 0.5863
+              "top_ticker_share_abs_pnl": 0.5235
             },
-            "distinct_signal_dates": 2,
+            "distinct_signal_dates": 3,
             "independent_periods": 1,
-            "max_drawdown_usd": -215.2,
-            "max_loss_usd": -122.6,
-            "max_structural_loss_usd": 2767.6,
-            "n": 4,
-            "net_ev_return": 0.234142,
-            "net_ev_usd": 522.4,
-            "peak_concurrent_capital_usd": 5795.2,
-            "profit_factor": 10.71,
-            "total_capital_usd": 5795.2,
-            "total_pnl_usd": 2089.6,
-            "winrate": 0.5,
-            "worst_return": -0.140709
+            "max_drawdown_usd": -252.6,
+            "max_loss_usd": -252.6,
+            "max_structural_loss_usd": 3052.6,
+            "n": 7,
+            "net_ev_return": 0.17246,
+            "net_ev_usd": 405.2571,
+            "peak_concurrent_capital_usd": 11144.1,
+            "profit_factor": 7.0641,
+            "total_capital_usd": 11144.1,
+            "total_pnl_usd": 2836.8,
+            "winrate": 0.5714,
+            "worst_return": -0.265531
           }
         },
         "research_decision": {
@@ -3029,7 +3114,7 @@
           "next_step": "Keep collecting prospective, quote-verified outcomes",
           "order": null,
           "production_influence": "NONE",
-          "quote_coverage": 0.6667,
+          "quote_coverage": 0.7778,
           "reasons": [
             "TOO_FEW_VERIFIED_OUTCOMES",
             "TOO_FEW_INDEPENDENT_PERIODS",
@@ -3043,9 +3128,9 @@
       "LONG_CALL": {
         "by_regime": {
           "vix_ge_20|spy_downtrend": {
-            "capital_weighted_return": 0.206038,
-            "n": 2,
-            "net_ev_return": 0.160645,
+            "capital_weighted_return": 0.038877,
+            "n": 4,
+            "net_ev_return": 0.003929,
             "winrate": 0.5
           },
           "vix_ge_20|spy_uptrend": {
@@ -3070,12 +3155,12 @@
         "comparison_group": "REFERENCE",
         "comparisons": {
           "existing_base_strategy": {
-            "base_decisions": 390,
-            "base_mean_per_decision_verified": -0.074,
-            "base_trades": 125,
-            "base_unverified_or_pending": 15,
+            "base_decisions": 413,
+            "base_mean_per_decision_verified": -0.070926,
+            "base_trades": 132,
+            "base_unverified_or_pending": 14,
             "benchmark": "EXISTING_BASE_STRATEGY – existing scanner/option_learner base decisions on scanner candidates (descriptive only: different population and holding horizon)",
-            "common_decision_days": 10,
+            "common_decision_days": 11,
             "comparability": {
               "execution": "ask/bid + commission (no adverse scenario)",
               "holding_horizon": "20 calendar days vs 20 trading days",
@@ -3090,39 +3175,39 @@
           },
           "no_trade": {
             "ci": [
-              -0.007512,
-              0.00951
+              -0.150411,
+              0.118124
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.000999,
-            "n_dates": 5,
+            "mean_difference": -0.016144,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "no_trade_conservative": {
             "ci": [
-              -0.007512,
-              0.00951
+              -0.150411,
+              0.118124
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.000999,
-            "n_dates": 5,
+            "mean_difference": -0.016144,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           },
           "random_control": {
             "benchmark": "RANDOM_CONTROL – identical frozen rule on random names of the same PIT universe and signal date (not the existing base strategy)",
             "ci": [
-              -1.423324,
-              1.801917
+              -1.052254,
+              1.339874
             ],
             "ci_level": 0.95,
             "ci_method": "block_bootstrap_t_non_overlapping_windows",
             "independent_periods": 2,
-            "mean_difference": 0.189296,
-            "n_dates": 5,
+            "mean_difference": 0.14381,
+            "n_dates": 6,
             "status": "DESCRIPTIVE_NOT_A_TEST"
           }
         },
@@ -3132,67 +3217,67 @@
             "CAPITAL_ABOVE_MAX": 12,
             "LONG_OPEN_INTEREST_BELOW_MIN": 12
           },
-          "decisions": 27,
+          "decisions": 30,
           "excluded_by_correction": 0,
           "exit_missing": 0,
           "failure_reasons": {},
-          "pending": 6,
-          "settled_verified": 3,
-          "trade_decided": 9,
+          "pending": 7,
+          "settled_verified": 5,
+          "trade_decided": 12,
           "unverifiable": 0
         },
         "metrics": {
           "ADVERSE": {
-            "avg_loss_return": -0.233432,
-            "avg_win_return": 0.48185,
-            "capital_weighted_return": 0.051868,
+            "avg_loss_return": -0.267694,
+            "avg_win_return": 0.256248,
+            "capital_weighted_return": -0.02304,
             "concentration": {
               "distinct_tickers": 2,
               "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 0.7229,
-              "top_ticker": "DELL",
-              "top_ticker_share_abs_pnl": 0.578
+              "top_date_share_abs_pnl": 0.539,
+              "top_ticker": "MRNA",
+              "top_ticker_share_abs_pnl": 0.5433
             },
-            "distinct_signal_dates": 2,
+            "distinct_signal_dates": 3,
             "independent_periods": 1,
-            "max_drawdown_usd": -903.8,
-            "max_loss_usd": -903.8,
+            "max_drawdown_usd": -1472.6,
+            "max_loss_usd": -1000.05,
             "max_structural_loss_usd": 3912.55,
-            "n": 3,
-            "net_ev_return": 0.004995,
-            "net_ev_usd": 169.5333,
-            "peak_concurrent_capital_usd": 9805.7,
-            "profit_factor": 1.3695,
-            "total_capital_usd": 9805.7,
-            "total_pnl_usd": 508.6,
-            "winrate": 0.3333,
-            "worst_return": -0.306305
+            "n": 5,
+            "net_ev_return": -0.058118,
+            "net_ev_usd": -75.8,
+            "peak_concurrent_capital_usd": 16449.5,
+            "profit_factor": 0.8405,
+            "total_capital_usd": 16449.5,
+            "total_pnl_usd": -379.0,
+            "winrate": 0.4,
+            "worst_return": -0.336219
           },
           "BASE": {
-            "avg_loss_return": -0.198735,
-            "avg_win_return": 0.504075,
-            "capital_weighted_return": 0.082958,
+            "avg_loss_return": -0.238416,
+            "avg_win_return": 0.271719,
+            "capital_weighted_return": 0.001135,
             "concentration": {
               "distinct_tickers": 2,
               "top_date": "2026-11-20",
-              "top_date_share_abs_pnl": 0.7481,
+              "top_date_share_abs_pnl": 0.5564,
               "top_ticker": "DELL",
-              "top_ticker_share_abs_pnl": 0.6291
+              "top_ticker_share_abs_pnl": 0.5022
             },
-            "distinct_signal_dates": 2,
+            "distinct_signal_dates": 3,
             "independent_periods": 1,
-            "max_drawdown_usd": -786.3,
-            "max_loss_usd": -786.3,
+            "max_drawdown_usd": -1302.6,
+            "max_loss_usd": -931.3,
             "max_structural_loss_usd": 3896.3,
-            "n": 3,
-            "net_ev_return": 0.035535,
-            "net_ev_usd": 268.7,
-            "peak_concurrent_capital_usd": 9716.95,
-            "profit_factor": 1.6964,
-            "total_capital_usd": 9716.95,
-            "total_pnl_usd": 806.1,
-            "winrate": 0.3333,
-            "worst_return": -0.269683
+            "n": 5,
+            "net_ev_return": -0.034362,
+            "net_ev_usd": 3.7,
+            "peak_concurrent_capital_usd": 16298.25,
+            "profit_factor": 1.0089,
+            "total_capital_usd": 16298.25,
+            "total_pnl_usd": 18.5,
+            "winrate": 0.4,
+            "worst_return": -0.317779
           }
         },
         "research_decision": {

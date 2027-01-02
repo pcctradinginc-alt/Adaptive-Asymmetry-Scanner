@@ -1,7 +1,9 @@
 {
  "schema": "system-state-v2",
- "safe_mode": false,
- "safe_mode_reason": [],
+ "safe_mode": true,
+ "safe_mode_reason": [
+  "MODEL: EXCESSIVE MODEL DISAGREEMENT"
+ ],
  "safe_mode_scope": "research_influence_only",
  "safe_mode_effect": "Wirkt nur auf den Research-Einfluss: keine positiven Boosts/Gewichte des Production Intelligence Adapters (validierte Abstinenz bleibt erlaubt), Promotionen pausiert, Meta-Learning nicht aktiv. Champion-Entscheidungen (Gates, Filter, Optionsauswahl) unverändert.",
  "data_health": {
@@ -37,9 +39,11 @@
   "fallbacks": []
  },
  "model_health": {
-  "status": "OK",
-  "reasons": [],
-  "updated": "2026-12-26T15:09:47+00:00"
+  "status": "SAFE_MODE",
+  "reasons": [
+   "EXCESSIVE MODEL DISAGREEMENT"
+  ],
+  "updated": "2027-01-02T15:45:30+00:00"
  },
  "drift_state": {
   "level": "MODERATE",
@@ -54,42 +58,42 @@
      "vix": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": 14.82,
+      "value": 17.69,
       "p01": 12.2374,
       "p99": 33.3101
      },
      "vix_chg_21": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": -11.54,
+      "value": -1.57,
       "p01": -11.8762,
       "p99": 13.7307
      },
      "spy_trend_200": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": 0.0101,
+      "value": -0.0148,
       "p01": -0.1303,
       "p99": 0.1626
      },
      "spy_mom_63": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": -0.0372,
+      "value": -0.05,
       "p01": -0.1323,
       "p99": 0.1471
      },
      "tnx": {
       "level": "MODERATE",
-      "excess": 0.0669,
-      "value": 5.028,
+      "excess": 0.1136,
+      "value": 5.2,
       "p01": 1.0993,
       "p99": 4.7817
      },
      "curve_10y_3m": {
       "level": "NORMAL",
       "excess": 0.0,
-      "value": 0.698,
+      "value": 0.893,
       "p01": -1.5086,
       "p99": 2.0797
      }
@@ -120,8 +124,8 @@
    "allow_weight_increase": false,
    "safe_mode": false
   },
-  "drift_input_timestamp": "2026-12-26T15:09:37+00:00",
-  "drift_input_age_days": 6.4,
+  "drift_input_timestamp": "2027-01-02T15:45:16+00:00",
+  "drift_input_age_days": 0.0,
   "drift_input_status": "FRESH"
  },
  "champion_version": {
@@ -131,7 +135,7 @@
   "version": "scanner_rules@9aaf7a892de0"
  },
  "promotion_state": {
-  "generated": "2027-01-01T21:48:14+00:00",
+  "generated": "2027-01-02T00:54:33+00:00",
   "policy_version": "promo-v1",
   "counts": {
    "PROSPECTIVE_CHALLENGER": 21,
@@ -194,17 +198,17 @@
   }
  },
  "inputs": {
-  "model_health": "663673a7aca3",
-  "meta_learning": "fddcc51585c2",
+  "model_health": "35bb89c6ee0c",
+  "meta_learning": "78f70be6552d",
   "data_health": "f592b9740b3b",
-  "promotion": "1e60b1fc5a29",
+  "promotion": "eaf91513abad",
   "model_registry": "a0c0ce90b949",
   "champion_config": "9aaf7a892de0",
   "universe_v1_frozen": "17ce31b69fde",
-  "commodity_status": "8132443814d2"
+  "commodity_status": "d2ad68608783"
  },
- "state_version": 264,
- "fingerprint": "a6a5649b70e2805e",
- "updated_at": "2027-01-02T00:54:33+00:00",
- "code_version": "6001403f9d12"
+ "state_version": 266,
+ "fingerprint": "42dfce5487fdff6f",
+ "updated_at": "2027-01-02T15:45:30+00:00",
+ "code_version": "55bbaf130a9d"
 }

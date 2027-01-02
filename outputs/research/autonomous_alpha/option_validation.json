@@ -3,7 +3,7 @@
   "decision_type": "RESEARCH_ONLY",
   "disclaimer": "No return promises. No automatically released trades. Human decision required.",
   "economics_status": "NEED_MORE_DATA",
-  "generated_at": "2026-12-26T15:09:57+00:00",
+  "generated_at": "2027-01-02T15:45:43+00:00",
   "learning": {
     "budget_rule": "Suggestions are never auto-registered; new hypotheses stay within the explorer budget.",
     "economically_unsuitable_structures": {},
@@ -44,7 +44,6 @@
       "cmdx_wheat__cot_wheat_mm_net_chg_4w",
       "cmdx_wheat__cot_wheat_mm_pctile_1y",
       "cmdx_wheat__wheat_ret_3m",
-      "cpi_yoy",
       "sec_insider_buy_value_90d",
       "sec_insider_buyers_90d",
       "sec_insider_cluster_30d",
@@ -60,19 +59,23 @@
       "ABSTAIN:IV_ABOVE_MAX": 2,
       "ABSTAIN:IV_UNKNOWN": 8,
       "ABSTAIN:LONG_BID_BELOW_MIN": 8,
-      "ABSTAIN:LONG_OPEN_INTEREST_BELOW_MIN": 186,
+      "ABSTAIN:LONG_OPEN_INTEREST_BELOW_MIN": 196,
       "ABSTAIN:LONG_QUOTE_NOT_USABLE_RTH": 6,
-      "ABSTAIN:LONG_SPREAD_TOO_WIDE": 64,
+      "ABSTAIN:LONG_SPREAD_TOO_WIDE": 72,
       "ABSTAIN:NO_EXPIRY_IN_DTE_WINDOW": 54,
-      "ABSTAIN:SHORT_BID_BELOW_MIN": 14,
-      "ABSTAIN:SHORT_OPEN_INTEREST_BELOW_MIN": 79,
-      "ABSTAIN:SHORT_QUOTE_NOT_USABLE_RTH": 13,
-      "ABSTAIN:SHORT_SPREAD_TOO_WIDE": 67,
+      "ABSTAIN:SHORT_BID_BELOW_MIN": 16,
+      "ABSTAIN:SHORT_OPEN_INTEREST_BELOW_MIN": 85,
+      "ABSTAIN:SHORT_QUOTE_NOT_USABLE_RTH": 15,
+      "ABSTAIN:SHORT_SPREAD_TOO_WIDE": 76,
       "NO_EXECUTED_TRADES_WITH_EX_ANTE_SIGNAL_ID": 1,
       "NO_USABLE_RTH_EXIT_QUOTE_IN_WINDOW": 7,
       "PRE_LINK_PREDICTIONS_WITHOUT_OPTION_DECISION": 48
     },
     "problematic_regimes": {
+      "vix_ge_20|spy_downtrend": {
+        "mean": -0.002236,
+        "n": 69
+      },
       "vix_ge_20|spy_uptrend": {
         "mean": -0.377522,
         "n": 28

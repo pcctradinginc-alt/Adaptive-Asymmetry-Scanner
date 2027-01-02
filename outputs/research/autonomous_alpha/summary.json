@@ -1,5 +1,5 @@
 {
-  "appended": 75,
+  "appended": 6,
   "by_kind": {
     "factory_battery": 7,
     "factory_plan": 39,
@@ -19,13 +19,13 @@
     "SELECTED": 1,
     "VALID": 1
   },
-  "generated": "2026-12-26T15:11:11+00:00",
+  "generated": "2027-01-02T15:47:03+00:00",
   "locked_holdout_policy": "CONTAMINATED",
   "n_experiments": 120,
   "n_forward_observation_sets_unvalidated": 6,
   "n_historically_tested": 75,
   "n_prospectively_confirmed": 0,
-  "n_unique_events": 416,
+  "n_unique_events": 422,
   "next_action": "KEEP_SHADOW_AND_COLLECT_FORWARD",
   "production_effect": "NONE",
   "schema": "alpha-experiment-v1",
@@ -47,7 +47,7 @@
       "ml_forward": {
         "path": "outputs/research/ml_forward.json",
         "records": 6,
-        "sha256": "5c9f5d39b11a9e23b2dfffd85a5103a09bcc833fe5dda4a33792f796cc104065"
+        "sha256": "03c1eda5fafe05837b85457b5ed555977978a0c8261e7d3ff4238312375d22a6"
       },
       "ml_models": {
         "path": "outputs/research/ml_research.json",
@@ -61,5 +61,5 @@
       }
     }
   },
-  "total_unique": 416
+  "total_unique": 422
 }
