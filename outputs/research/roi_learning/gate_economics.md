@@ -1,4 +1,4 @@
-# Gate- und Optionsökonomie – 2027-01-01
+# Gate- und Optionsökonomie – 2027-01-02
 
 **READ-ONLY SHADOW – keine Handels- oder Gate-Freigabe.**
 
